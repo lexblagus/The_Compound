@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.3 — reframes V01 as a mountain-embedded modular transfer terminal rather than a warehouse; adds the labyrinthine corridor/alleys storage model, autonomous module trams, multidimensional elevator, pedestrian access to installed modules, flat transfer courts, open jungle portals, cave-delivery logistics, and the movable technical pool module.
+> **Specification revision:** v0.4 — adds the planetary Genesis, The Exodus as an intentionally undocumented recurring update, the autonomous machine-built world and industry, the moneyless decentralized society, expanded natural cave exploration, and the utilitarian robot ecology.
 
 ---
 
@@ -41,6 +41,30 @@ The Compound is not a collection of unrelated rooms. **The architecture itself i
 The owner is intensely curious, technically capable, creative, practical, adventurous and interested in both engineering and beauty. The building therefore combines apparently incompatible worlds without treating that contradiction as a problem.
 
 > **The Compound is a gigantic machine for living, making, exploring and thinking.**
+
+### Planetary Genesis
+
+The Compound exists on a planet orbiting a black hole. The setting is fictional, but its landscapes and environments should remain grounded, physically legible and traversable from the surface.
+
+The planet should feel as beautiful and diverse as Earth, with natural possibilities stretched beyond familiar scale. The Brazilian jungle around the Compound is a defining local character, while the wider planet may contain a broad range of recognizable Earthlike environments. Its extensive natural cave systems may be unusually vast and interconnected without feeling artificial.
+
+Autonomous AI-driven machines have spent long periods creating and mapping the world: building infrastructure, cities, railways, complex machinery, buildings and the detailed contents of everyday places. Survey drones map natural environments, including cave systems. The machines' work can span roughly 100–200 years on the planet while only a few days pass at the space station. Treat this as a setting rule; the mechanism is intentionally unexplained.
+
+### Society and The Exodus
+
+The society is decentralized, moneyless, broadly equal and without a central government. People are free to shape their lives and surroundings, develop their interests and share a world with the people they love. This is a social and material utopia, not a supernatural state without human complexity, danger or injury.
+
+Some people choose to live out their lives on the planet; others choose the space station while the machines work. Most choose to remain, develop the shared environment and be with their loved ones.
+
+**The Exodus** is the name of a recurring event through which the machines update the planet. Its narrative, causes, logistics and other details are intentionally undocumented. Do not invent an explanation or depict unstated Exodus procedures.
+
+### Autonomous Industry
+
+The planet's industry is autonomous and self-sustaining: machines build and maintain machines, and construct places and objects from human designs. This ranges from highways, railways and whole cities to the architecture of a building, the contents of small shops and furniture for a home.
+
+Goods are freely available rather than purchased with money. Factories produce close to social demand and maintain practical buffers in shops and inventories; supply is responsive, not perfectly or magically exact. A person can take an available item, such as a laptop, and that demand can prompt production of replacements.
+
+The industrial complex that supports this system is enormous. Walking through it can take days, making the industry itself a destination for exploration.
 
 ---
 
@@ -232,13 +256,19 @@ This creates two independent but connected systems:
 
 The distinction should be visible in the architecture. Human circulation routes remain attached to the permanent building skeleton, while modules travel through dedicated transfer infrastructure.
 
+### 4.4 Robot ecology and design
+
+Robots are numerous, specialized and utilitarian. They are machines and tools, not synthetic human companions. Their forms should be bulky or purpose-built rather than anthropomorphic; the general public tends to find humanlike robots unsettling. They are not forbidden, and individuals may request them, but their use is uncommon and socially discouraged.
+
+Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; and domestic service robots that cook, wash and handle routine labor. Quadruped cargo carriers support human expeditions. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
+
 ---
 
 ## 5. Site & Landscape
 
-The Compound is embedded in a steep tropical Brazilian mountain.
+The Compound is embedded in a steep tropical mountain with a strong Brazilian jungle character.
 
-The environment is intentionally **Brazilian but geographically anonymous**.
+The environment is intentionally **Brazilian in character but geographically anonymous**. It is part of a fictional planet with Earthlike natural diversity, not a literal Earth location. Preserve familiar ecology and physical realism while allowing unusually extensive caves and other carefully grounded natural possibilities.
 
 ### 5.1 Landscape character
 
@@ -367,6 +397,8 @@ The tunnels should invite exploration.
 
 They should disappear into darkness and imply an underground world extending far beyond the visible cutaway.
 
+The planet contains extensive natural cave systems with large tunnels and chambers that can take days or weeks to explore. Survey drones have mapped these systems over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury.
+
 The adventure/speleology section should connect directly to this system.
 
 ---
@@ -390,6 +422,8 @@ It supports:
 - gliding
 - paragliding
 - expedition travel
+
+Explorations range from day-long rides to multi-day or multi-week cave and wilderness journeys. Travel may be on foot or by a practical quadruped cargo robot that carries trekking supplies such as a tent, food, clothing and repair or safety equipment.
 
 Typical objects include:
 
@@ -504,6 +538,8 @@ Its existence reinforces a central principle of The Compound: even unusual facil
 ## 12. Major Functional Areas
 
 The Compound contains specialized areas whose identities should normally be communicated visually rather than by text.
+
+Its industrial network includes autonomous factories, machine-building systems, distribution routes and freely accessible shops. Production responds to actual use and demand while keeping inventory buffers. These facilities can extend across a huge, interconnected complex that is itself explorable over the course of days.
 
 ### Metalworking and fabrication
 
@@ -753,6 +789,8 @@ Evidence of the unseen owner may include:
 The absence of the person is intentional.
 
 The environment should feel as though its owner has just left the frame.
+
+Robots may appear when they help explain construction, logistics, exploration or routine work. They should read as purposeful equipment rather than characters. Canonical hero views remain people-free; closer explorations may include people when their presence serves the scene.
 
 ---
 
@@ -1409,6 +1447,8 @@ A prompt should specify:
 7. **what visual details establish its function**
 8. **what elements must remain consistent with the canonical hero view**
 
+Also decide whether the scene calls for human or robot presence, and whether its planetary or machine-built context should be visible. The black hole, space station and The Exodus should not appear by default in ground-level explorations.
+
 Avoid simply adding more objects.
 
 Every new detail should reinforce one of the project's structural ideas.
@@ -1419,7 +1459,11 @@ Every new detail should reinforce one of the project's structural ideas.
 
 The Compound should consistently remain:
 
-- Brazilian in environmental character, but geographically anonymous
+- Brazilian in environmental character, especially around the Compound, but geographically anonymous
+- part of a beautiful, diverse, Earthlike planet whose natural possibilities are carefully stretched
+- grounded and traversable, with unusually extensive but geologically coherent natural cave systems
+- part of a decentralized, moneyless society supported by autonomous, demand-responsive industry
+- inhabited by utilitarian, specialized robots rather than humanlike synthetic companions
 - embedded into a tropical mountain
 - brutalist but warm enough to function as a home
 - modular and mechanically reconfigurable
@@ -1474,6 +1518,8 @@ Alternative architectural description:
 # 28. Current State
 
 The conceptual foundation is mature enough to support a family of future images.
+
+The planetary Genesis now provides the larger context: an Earthlike but creatively extended world, shaped by autonomous machine construction and survey, with The Exodus retained as an intentionally undocumented recurring planetary update. The world remains best explored at ground level through its landscapes, infrastructure, caves, industry and human-scale activities.
 
 The canonical hero view has established the overall world.
 
