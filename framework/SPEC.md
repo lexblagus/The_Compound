@@ -1,12 +1,12 @@
-# The Compound — Concept & Visual Specification
+# The Compound — World & Visual Specification
 
-> **Status:** Concept / visual-world specification
+> **Status:** Canonical world, planetary, society and visual specification
 > 
-> **Purpose:** Canonical source for future image-generation prompts and close-up explorations of *The Compound*.
+> **Purpose:** Canonical source for the world rules, planetary environment, society, infrastructure and visual language of *The Compound*. Media-specific specifications and individual artifacts are derived from this source.
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.6 — extends v0.5 with the suspended canopy infrastructure concept, cave-scale cable networks, expanded spider-construction roles, the autonomous industrial world as an explorable environment, and the nomadic railway as a social and mobile way of life.
+> **Specification revision:** v0.7 — establishes the planetary design, ecology, astronomy, temporal and social canon; separates planetary and temporal Exodus; and defines the relationship between world canon and media-specific specifications.
 
 ---
 
@@ -42,21 +42,21 @@ The owner is intensely curious, technically capable, creative, practical, advent
 
 > **The Compound is a gigantic machine for living, making, exploring and thinking.**
 
-### Planetary Genesis
+### Planetary Setting
 
-The Compound exists on a planet orbiting a black hole. The setting is fictional, but its landscapes and environments should remain grounded, physically legible and traversable from the surface.
+The Compound exists on a fictional, highly habitable planet in an astronomical setting that includes a black hole. The planet is not an altered Earth, and its setting does not require an Earth-origin story, an arrival narrative or a conventional interstellar voyage. It is simply the world in which this society lives.
 
-The planet should feel as beautiful and diverse as Earth, with natural possibilities stretched beyond familiar scale. The Brazilian jungle around the Compound is a defining local character, while the wider planet may contain a broad range of recognizable Earthlike environments. Its extensive natural cave systems may be unusually vast and interconnected without feeling artificial.
+The planet is designed around human habitability while retaining meaningful natural diversity and physical constraints. Its environments should be scientifically legible: familiar enough to understand, varied enough to invite exploration, and occasionally exceptional without becoming arbitrary. The Brazilian-character tropical landscape around The Compound is one local region, not a description of the entire planet.
 
-Autonomous AI-driven machines have spent long periods creating and mapping the world: building infrastructure, cities, railways, complex machinery, buildings and the detailed contents of everyday places. Survey drones map natural environments, including cave systems. The machines' work can span roughly 100–200 years on the planet while only a few days pass at the space station. Treat this as a setting rule; the mechanism is intentionally unexplained.
+The world includes autonomous infrastructure, specialized machines, extensive natural cave systems, planetary railways, varied climates and ecosystems, and human-scale places for living, making, travelling and exploring. The planetary specification in Section 34 defines the shared environmental and astronomical canon.
 
-### Society and The Exodus
+### Society and Time
 
 The society is decentralized, moneyless, broadly equal and without a central government. People are free to shape their lives and surroundings, develop their interests and share a world with the people they love. This is a social and material utopia, not a supernatural state without human complexity, danger or injury.
 
-Some people choose to live out their lives on the planet; others choose the space station while the machines work. Most choose to remain, develop the shared environment and be with their loved ones.
+The society is not organized around economic competition, arms races or endless technological acceleration. Technology is highly capable, but it advances selectively when it serves a meaningful purpose or captures people's curiosity. Human-scale life remains valuable: people can spend centuries exploring caves, making things, designing clothes, studying, travelling, caring for others or simply living.
 
-**The Exodus** is the name of a recurring event through which the machines update the planet. Its narrative, causes, logistics and other details are intentionally undocumented. Do not invent an explanation or depict unstated Exodus procedures.
+People may choose a settled life or a time-nomadic life. These are respected ways of living, not opposing factions. The temporal technology and the two distinct meanings of Exodus are defined in Section 35.
 
 ### Autonomous Industry
 
@@ -66,7 +66,7 @@ Goods are freely available rather than purchased with money. Factories produce c
 
 The industrial complex that supports this system is enormous. Walking through it can take days, making the industry itself a destination for exploration.
 
-Some people use an Exodus to have machines build exceptional architectural environments over long periods. These may be large, coherent works of architecture realized through the sustained labor of countless specialized robots. Their specific forms remain open to discovery.
+People may commission or request exceptional architectural environments through the autonomous industrial system. These may be large, coherent works realized through the sustained labor of countless specialized robots. Their specific forms remain open to discovery; they do not depend on a particular Exodus procedure.
 
 ---
 
@@ -428,7 +428,7 @@ The planet contains extensive natural cave systems with large tunnels and chambe
 
 The adventure/speleology section should connect directly to this system.
 
-Some rail-served cave entrances are integrated with the jungle landscape through technically precise, brutalist industrial construction. During an Exodus, spider-like construction robots may build tunnels from the underground railway to a chosen natural cave. At the cave mouth, they can form flat, engineered platforms around the footprints of parked personal wagons. The owner furnishes these platforms, creating intimate outdoor living spaces amid jungle, waterfalls and rock.
+Some rail-served cave entrances are integrated with the jungle landscape through technically precise, brutalist industrial construction. Specialized spider-like construction robots may build tunnels from the underground railway to a chosen natural cave. At the cave mouth, they can form flat, engineered platforms around the footprints of parked personal wagons. The owner furnishes these platforms, creating intimate outdoor living spaces amid jungle, waterfalls and rock.
 
 The cave system includes both natural passages and artificial construction galleries made by robots as they build tunnels and infrastructure. Cave-diving and exploration of these robot-made spaces can become an extreme form of urbex: the human explorer moves through immense, functional spaces never intended as conventional public architecture. Keep the distinction between natural caves and construction passages understandable, while allowing them to connect.
 
@@ -1482,7 +1482,7 @@ A prompt should specify:
 7. **what visual details establish its function**
 8. **what elements must remain consistent with the canonical hero view**
 
-Also decide whether the scene calls for human or robot presence, and whether its planetary or machine-built context should be visible. The black hole, space station and The Exodus should not appear by default in ground-level explorations.
+Also decide whether the scene calls for human or robot presence, and whether its planetary or machine-built context should be visible. Astronomical features, turnstiles and Exodus events should not appear by default in ground-level explorations unless they are relevant to the specific scene.
 
 Avoid simply adding more objects.
 
@@ -1554,7 +1554,7 @@ Alternative architectural description:
 
 The conceptual foundation is mature enough to support a family of future images. The latest explorations have expanded the visual vocabulary beyond the central mountain Compound into distinct environments within the same planetary world: the nomadic railway, the autonomous industrial landscape, elevated canopy infrastructure, and a suspended underground network inside immense cave chambers.
 
-The planetary Genesis now provides the larger context: an Earthlike but creatively extended world, shaped by autonomous machine construction and survey, with The Exodus retained as an intentionally undocumented recurring planetary update. The world remains best explored at ground level through its landscapes, infrastructure, caves, industry and human-scale activities.
+The planetary canon now defines a highly habitable but varied world with explicit astronomical, climatic, geological and ecological constraints. Temporal Exodus and planetary Exodus are separate concepts: instantaneous turnstile travel enables movement between periods, while a planetary Exodus is a voluntary, staggered departure associated with a long-term environmental event or recovery period. Neither should be reduced to a generic machine-update cycle.
 
 The canonical hero view has established the overall world.
 
@@ -1562,7 +1562,7 @@ The first detailed exploration, **V01 — Modular Transfer Hall / Transfer Termi
 
 The latest V01 exploration shifts the terminal away from a warehouse model and toward a **mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage spaces**. Its defining mechanisms are flat tram courts, autonomous module trams, pedestrian access to installed modules, a multidimensional module-transfer elevator, open portals to the tropical landscape, and cave-connected logistics routes.
 
-The railway is now understood as a planetwide, multi-scale network. Mini-trains provide a personal way to explore underground terminals and autonomous factories; large carriers move several standard modules and can form a mobile home or social gathering. The owner's personal wagons are distributed across the mountain, surface and caves, connected through an underground terminal. Standardized services, privacy controls, advance route scouts and scenic sidings make this way of living practical as well as exploratory. Natural cave routes may meet robot-built construction galleries, including monumental works created during an Exodus.
+The railway is now understood as a planetwide, multi-scale network. Mini-trains provide a personal way to explore underground terminals and autonomous factories; large carriers move several standard modules and can form a mobile home or social gathering. The owner's personal wagons are distributed across the mountain, surface and caves, connected through an underground terminal. Standardized services, privacy controls, advance route scouts and scenic sidings make this way of living practical as well as exploratory. Natural cave routes may meet robot-built construction galleries, including monumental works commissioned through the autonomous industrial system.
 
 The latest V01 prompt is a successful experimental rendering of these rules and should be treated as a reference for future refinement rather than as the conceptual source of truth.
 
@@ -1959,7 +1959,7 @@ Examples include:
 - the planetary railway hierarchy
 - standardized interchangeable modules
 - the distinction between natural caves and engineered construction galleries
-- the intentionally undocumented nature of The Exodus
+- the distinction between temporal Exodus and planetary Exodus
 - the use of specialized, utilitarian robots
 
 ### 33.2 Recurring architectural and visual patterns
@@ -2009,3 +2009,441 @@ When creating a new prompt:
 
 The objective is not to repeat the entire specification in every prompt. It is to select the right subset of the world and describe it with enough precision to produce a coherent image.
 
+
+---
+
+# 34. Planetary Specification
+
+This section defines the planetary environment as world canon. It is not an image prompt and should not be treated as a requirement to show every planetary feature in every visual artifact.
+
+The planet should be an unusually favorable place for human life without becoming physically consequence-free. The design goal is a coherent combination of comfortable human conditions, rich environmental diversity, abundant usable resources, and natural processes that remain legible.
+
+## 34.1 Planetary design philosophy
+
+The planetary design is guided by the following principles:
+
+- Human habitability is a primary design objective.
+- Atmospheric pressure, oxygen availability and surface gravity remain comfortable for unmodified human life.
+- The planet supports a broad range of ecosystems and landscapes rather than one global biome.
+- Natural processes remain real: weather, rainfall, rivers, erosion, geological activity and ecological succession continue to operate.
+- Environmental risks are monitored and managed so that ordinary life and travel are not routinely exposed to catastrophic outcomes.
+- Exceptional features should have plausible geological, astronomical or engineering explanations where practical.
+- The planet is not required to resemble Earth in every detail, but its environments should remain physically understandable.
+
+The design may later support multiple habitable planets. The principles in this section are shared design guidance; numerical parameters belong to each planet's individual profile and should not be assumed universal.
+
+## 34.2 Baseline planetary parameters
+
+The current reference planet uses the following target parameters:
+
+| Parameter | Current target | Status / notes |
+|---|---:|---|
+| Surface gravity | 0.98–1.00 g | Canonical target; ordinary local variations only |
+| Planetary radius | 1.1–1.2 Earth radii | Target range |
+| Approximate mass at the target gravity | 1.21–1.44 Earth masses | Depends on bulk density and radius |
+| Surface water / land | 50% / 50% | Settled design decision |
+| Solar day | 30 hours | Settled design decision |
+| Axial tilt | Low, provisionally 5–10° | Design target, not a final measured value |
+| Orbital eccentricity | Low, provisionally 0.01–0.03 | Design target, not a final measured value |
+| Stars | One sun | Settled |
+| Natural moons | Two | Settled |
+| Primary moon apparent diameter | 1.5× Earth's Moon | Settled visual/astronomical target |
+| Secondary moon apparent diameter | Approximately 0.3–0.5° | Provisional design range |
+
+The values are design targets, not a complete orbital solution. Exact density, composition, orbital distance, moon masses and orbital periods remain open until they are needed to validate tides, eclipses, long-term stability or a particular narrative event.
+
+The 50/50 water-to-land ratio allows extensive oceans while leaving room for large continental regions, inland seas, mountain systems, plateaus and connected terrestrial routes. The arrangement of continents and ocean basins matters as much as the global ratio.
+
+## 34.3 Gravity, size and atmosphere
+
+Surface gravity should remain stable around 0.98–1.00 g. Natural local variations are acceptable, but there should be no deliberate daily, weekly or monthly gravity cycle.
+
+A radius around 1.1–1.2 Earth radii is a suitable target. At approximately Earthlike surface gravity, the corresponding planetary mass is roughly 1.21–1.44 Earth masses, subject to composition and average density. Planetary radius alone does not imply proportionally taller mountains, deeper caves or larger geological chambers.
+
+The atmosphere should remain broadly Earthlike in human physiological terms:
+
+- surface pressure near 1 bar
+- nitrogen as the dominant atmospheric gas
+- oxygen partial pressure comparable to Earth's
+- carbon dioxide concentration compatible with the intended climate and biosphere
+- no need for unusual breathing equipment in ordinary outdoor environments
+
+The atmosphere may differ in detailed composition, humidity and trace gases, but those differences should not undermine comfortable unassisted human habitation unless a specific environment requires protective equipment.
+
+## 34.4 Astronomy and the sky
+
+The planet has one sun and two natural moons.
+
+The 30-hour solar day creates a longer daylight/night cycle than Earth's. At the equator, a near-equinox day is approximately divided into 15 hours of daylight and 15 hours of night. The longer day is a worldbuilding choice, not a claim that human circadian rhythms have a universal 30-hour optimum. Social schedules can adapt independently of the solar cycle.
+
+The low axial tilt reduces the strength of conventional seasonal changes, but does not eliminate all seasonal, latitudinal or regional variation. Ocean circulation, elevation, prevailing winds, geography and rainfall patterns continue to create substantial climatic diversity.
+
+The primary moon has an apparent diameter 1.5 times that of Earth's Moon as viewed from the planet. This is a deliberate astronomical target for a more prominent moon in the sky and for striking horizon and trekking scenes. Its mass and orbital distance must be selected together; apparent diameter alone does not determine tidal strength. The secondary moon is smaller, with a provisional apparent diameter around 0.3–0.5 degrees.
+
+Both moons can sometimes be visible together with the sun, depending on orbital inclination, phase and local sky geometry. Their orbital configuration should produce visually interesting skies without imposing extreme or destructive tides.
+
+Tidal effects are a design constraint. For comparable density, increasing a moon's apparent diameter substantially increases its tidal influence if other factors are unchanged. The primary moon's density, mass and orbital distance should therefore be selected together with the secondary moon's contribution to produce manageable tides. Do not infer exact tidal ranges from apparent size alone.
+
+The planet orbits in an astronomical setting that includes a black hole. The black hole is part of the wider setting, but it is not required to explain surface gravity, the temporal technology or planetary environmental cycles. Do not invent an extreme orbital configuration or claim that the black hole directly causes the time transitions.
+
+## 34.5 Climate and environmental diversity
+
+The planet should support a wide range of recognizable environments, including:
+
+- tropical rainforests and humid lowlands
+- wet mountain ranges and cloud forests
+- high-altitude plateaus
+- dry rain-shadow plateaus and arid interiors
+- deserts and semi-arid basins
+- grasslands and open plains
+- temperate or cool uplands
+- cold and alpine highlands
+- coasts, islands and archipelagos
+- large freshwater inland seas
+- extensive river systems and wetlands
+
+These environments should arise from geography, elevation, atmospheric circulation, ocean influence, prevailing winds and rainfall distribution. Dry highlands and wet mountain forests can coexist in different geographic provinces, especially where mountain ranges create rain shadows.
+
+Elevation should create meaningful temperature gradients. A rough environmental lapse rate around 6.5°C per kilometre can be used as a broad reference, not as a universal fixed rule. Humidity, cloud cover, local circulation and terrain modify actual conditions.
+
+The planet should not have one uniform climate. Continental interiors, coastal regions, windward slopes, leeward basins and highlands should have distinct environmental identities.
+
+## 34.6 Rainfall and monsoons
+
+Rain is common and can be a defining environmental feature. The planet has three broad rainfall regimes:
+
+1. **Ordinary wet periods:** frequent rain and showers integrated into everyday life.
+2. **Monsoon periods:** intense, sustained rainfall lasting days or weeks, producing swollen rivers, powerful waterfalls, saturated forests and dramatic changes in the landscape.
+3. **Dry periods:** intervals of reduced rainfall, with regional differences in duration and intensity.
+
+The regimes are broad climatic patterns, not a universal calendar shared by every region. Local topography and atmospheric circulation determine when and how they occur.
+
+Indicative rainfall ranges for visual and environmental design may include:
+
+- humid tropical lowlands: approximately 2,000–3,500 mm/year
+- windward mountain slopes: approximately 3,000–5,000 mm/year, locally higher
+- highlands: variable, including wet uplands and rain-shadow regions
+- dry plateaus and basins: approximately 500–1,500 mm/year, with more arid areas below that range
+
+These are regional design ranges, not fixed planetary averages or a completed climate model.
+
+Monsoons may make trekking difficult or temporarily unattractive. People can choose to remain indoors, travel by train or wait for conditions to improve. Rivers and waterfalls may become dramatically larger, but settlements and transport infrastructure are designed around predictable hydrological extremes.
+
+## 34.7 Environmental safety and management
+
+The planet retains weather, wind, storms, geological activity, floods and other natural hazards. The intended society does not routinely experience catastrophic consequences from these processes.
+
+Environmental monitoring combines real-time observation with long-term and secular data. Autonomous infrastructure can forecast conditions, manage drainage, maintain protective systems, coordinate transport and support ecological restoration.
+
+The canon does not require the planet to be naturally free of hurricanes, tornadoes, tsunamis or other severe phenomena. It requires that environmental systems and infrastructure manage risks effectively enough that such events do not routinely become civilization-scale disasters.
+
+Do not invent a detailed history of past disasters or claim that a particular hazard never existed. The emphasis is on present environmental competence and risk management.
+
+## 34.8 Hydrology and freshwater
+
+Water is abundant and geographically varied. The planet contains large rivers, waterfalls, aquifers, groundwater systems, wetlands, lakes, underground drainage networks and extensive coastal environments.
+
+A large freshwater inland sea is possible and desirable as a distinct geographical feature. It should be supported by a coherent hydrological and geological system. Over geological time, a freshwater basin needs a means of exporting dissolved minerals, commonly through an outlet river or another effective drainage process; otherwise dissolved salts and minerals tend to accumulate.
+
+Freshwater does not automatically mean potable water. Local microbiological and chemical quality still varies, and water treatment remains a practical part of infrastructure.
+
+Hydroelectric power is important in suitable regions. Its availability depends on rainfall, elevation differences, river flow, storage and ecological constraints. The Compound's cascading hydroelectric system should remain physically tied to the local mountain watershed.
+
+## 34.9 Geology and natural cave systems
+
+The planet contains unusually extensive natural cave systems, but they must remain geologically coherent. Natural caves are formed by geological and hydrological processes, not by the autonomous construction machines.
+
+The geology includes multiple provinces and cave-forming mechanisms:
+
+- karst systems in thick limestone and dolomite formations
+- fracture-controlled and tectonic caves
+- lava tubes where volcanic geology supports them
+- hypogenic caves formed by groundwater and deep geological processes
+- large chambers created by favorable combinations of rock structure, water circulation and geological history
+
+Extensive karst systems require soluble rock, fractures, long-term groundwater circulation, hydraulic gradients, drainage and changes in base level. Tectonic uplift and changing water tables can help produce deep and vertically complex cave networks.
+
+Large chambers may reach hundreds of metres in exceptional geological settings. Kilometer-scale chambers should be rare and require unusually favorable geology; they should not be treated as ordinary cave dimensions.
+
+Autonomous survey drones map natural cave systems. Machines may install repeaters, infrastructure, railways, supports, lighting in designated built areas and engineered connections. They may also construct artificial galleries and monumental underground facilities. The distinction remains important:
+
+- **natural caves** are geological formations;
+- **engineered galleries** are machine-built infrastructure;
+- **hybrid spaces** occur where infrastructure is inserted into or connected with natural caves.
+
+## 34.10 Mineral resources and material cycles
+
+The planet has unusually rich and accessible mineral deposits. Gold, crystals, gemstones, industrial minerals and ordinary construction materials can be abundant in selected geological provinces.
+
+Abundance is not uniform. Different minerals occur in different geological settings, and deposits vary in concentration, accessibility, quality and scale. Precious metals and platinum-group elements remain geologically uncommon relative to common crustal materials. The world should not make every mineral equally abundant everywhere.
+
+The society's material abundance is supported by autonomous extraction, refining, manufacturing, repair and extensive recycling. Recovery and reuse reduce the need for continual virgin extraction, especially for valuable or energy-intensive materials.
+
+Materials are not assigned social value primarily through scarcity, money or competitive ownership. Nevertheless, physical constraints remain real: deposits must be located, extracted, processed and transported, and recycling cannot eliminate all losses.
+
+## 34.11 Energy and autonomous production
+
+Energy is abundant enough to support a highly automated material society, but it is not magical or without infrastructure. Hydroelectric generation is an important source where hydrology and terrain permit it. Other energy sources may exist where useful, but their exact mix is not fixed by this specification.
+
+Autonomous industry builds and maintains machines, infrastructure, homes, tools and everyday objects. Production responds to use and demand, with inventory buffers, repair loops, material recovery and logistics. Goods are freely available within a decentralized, moneyless social system.
+
+High material throughput is balanced by long-lived equipment, repair, remanufacturing, recycling and selective use of resources. Abundance should feel operationally supported, not like matter appears without processes.
+
+## 34.12 Optical daylight infrastructure
+
+Selected underground environments use distributed optical daylight systems. These systems collect natural sunlight at the surface and transport visible light into nearby underground spaces, generally over local distances of a few kilometres rather than across the planet.
+
+A system may include:
+
+- sun-tracking heliostats or optical collectors
+- concentrating optics
+- spectrally selective filters
+- optical coupling and distribution equipment
+- fiber bundles or other light guides
+- distribution trunks
+- local diffusers and architectural light outlets
+- thermal management at collection and coupling points
+
+This is daylight transport, not photovoltaic generation or electrical lighting. The intended output is natural visible light.
+
+The system should reject or manage unwanted ultraviolet and excess infrared radiation. Concentrating optics and receivers require thermal management. Optical fibers and connectors have finite power and acceptance limits; use distributed collectors and multiple optical channels rather than one implausibly enormous fiber.
+
+Optical energy absorbed in fibers, connectors or diffusers becomes local heat and must be managed. The system should not be depicted as transporting a hot beam or as eliminating thermal constraints.
+
+At night, the daylight system has no sunlight to collect. Moonlight collection is a possible specialized feature, not a practical replacement for daytime illumination.
+
+## 34.13 Cave darkness and ecological protection
+
+Natural cave darkness is a valuable environmental condition, not a defect that must be illuminated.
+
+The default nighttime condition inside natural caves is complete darkness. Many cave organisms and microbial communities are adapted to stable darkness and may be sensitive to artificial illumination, heat, altered activity cycles or introduced wavelengths.
+
+Ultraviolet radiation can be harmful to sensitive organisms, depending on wavelength, intensity and exposure duration. Artificial UV should therefore be excluded from ecologically sensitive cave environments. Daylight systems serving engineered spaces should use appropriate spectral filtering and containment.
+
+Where human-use spaces require illumination, it should be localized, controllable and separated from sensitive natural habitats. Preserve dark zones and avoid turning entire cave systems into illuminated public interiors.
+
+## 34.14 Moonlight collection
+
+Surface heliostats and optical collectors already track the sky for daylight collection. Some installations may also be configured to collect moonlight and route it into a specially designed chamber.
+
+Moonlight is reflected sunlight and is vastly dimmer than direct daylight. It cannot provide ordinary functional illumination at useful scale. Its role is atmospheric and architectural: a subtle ambient presence in a chamber designed around darkness and low light.
+
+This is an optional feature, not a general cave-lighting system. Most natural caves remain dark at night.
+
+## 34.15 Visual implications of the planetary canon
+
+Daytime planetary imagery should remain broadly familiar and Earthlike in its physical appearance, even when the geography or scale is exceptional. The planet should not look alien merely for the sake of novelty.
+
+Nighttime scenes can reveal more distinctive astronomical character through the two moons, especially the larger primary moon. Their presence should be physically integrated into the sky and landscape rather than treated as decorative symbols.
+
+The planetary canon should inform visual work without forcing all of its details into a single image. A cave interior, for example, may show only the local geology and infrastructure; a night trekking scene may foreground the moons; a planetary map may show the water/land distribution and climate regions.
+
+---
+
+# 35. Society, Time and the Two Exoduses
+
+The society's defining feature is not technological acceleration or centralized abundance management. It is the ability to live freely, with material needs met through autonomous production and with a deep respect for different ways of spending a life.
+
+## 35.1 Settled people and time nomads
+
+Two broad lifestyles coexist:
+
+- **Settled people** choose continuity in a particular period, place or community. They may remain with loved ones, develop a home, maintain relationships and experience the unfolding of ordinary life.
+- **Time nomads** choose to move between periods. Some travel occasionally; others minimize the time they spend in any one period and may be regarded as eccentric time jumpers.
+
+These are not social classes, factions or competing ideologies. Neither is considered more advanced, courageous or enlightened. The choice is personal and is treated with deep respect, including when it means that loved ones spend different spans of time apart.
+
+Do not assume that everyone wants to travel through time, that settled people are left behind against their will, or that time nomads are socially detached. The emotional consequences of separation matter, but the society does not frame the two lifestyles as a conflict.
+
+## 35.2 Turnstiles and temporal travel
+
+The setting includes interstellar and temporal quantum technology. A turnstile provides an effectively instantaneous transition: a person crosses at one point and emerges at another point or period, with the transition taking approximately a second from the traveller's perspective.
+
+This is a speculative technology and a poetic license of the setting. It is not ordinary relativistic time dilation, a long conventional space voyage or a consequence that must be derived from the planet's orbit around the black hole.
+
+Turnstiles exist in the world. Their deeper engineering, infrastructure, operating procedures, limitations and governance are intentionally outside the scope of this specification unless a future narrative specifically requires them.
+
+The wider setting allows interstellar connections, including the possibility of connections between Earth and habitable exoplanets. Such connections operate within strong societal guardrails and space-exploration rules. This fact does not establish an Earth-origin story for the planet or require Earth to appear in the narrative.
+
+## 35.3 Temporal Exodus
+
+Temporal Exodus refers to the use of turnstile technology to move between periods. It is a temporal phenomenon and a personal or social choice. It does not require a planetary evacuation, a period of environmental recovery or the departure of everyone.
+
+People may make temporal transitions at different times and for different reasons. The exact mechanics of how individuals experience elapsed time, aging, reunion or continuity across periods are not fixed here.
+
+## 35.4 Planetary Exodus
+
+A planetary Exodus is a distinct, large-scale event associated with a secular planetary need: a long-term environmental recovery, transformation or other benefit intended for the whole of humanity and the planet.
+
+A planetary Exodus is voluntary. People decide whether to participate or remain, including when participation means being separated in time from loved ones. Settled people may remain on the planet if they choose. Participation is not a moral duty, and remaining is not treated as disloyalty or failure.
+
+Departures do not need to occur simultaneously. A planetary Exodus may unfold over days, weeks or even years. People can leave at different times, and the final departure becomes a historically significant moment.
+
+The final person to leave during a particular planetary Exodus is remembered as **the last human to leave that Exodus**. This person is a historical figure. The phrase does not imply that no other humans remain: settled people may have chosen to stay, and the title refers to the final departure among those participating in that event.
+
+A planetary Exodus may be followed by a long period with little or no human presence. A possible interval of approximately 500 years is an established example for the setting, not a universal fixed duration. During such a period, autonomous systems may monitor, maintain and restore ecological and infrastructural systems.
+
+The absence of people is not automatically a total ecological reset. Ecosystems differ: some benefit from reduced human pressure, while others may depend on forms of active stewardship. Autonomous environmental systems can support habitat recovery, water management, ecological monitoring and carefully considered restoration.
+
+Do not invent a compulsory departure ritual, a universal Exodus schedule, a detailed evacuation procedure or a single fixed cause for every planetary Exodus. The defining facts are its voluntary and staggered character, its connection to a long-term planetary event, and the historical significance of the final departure.
+
+## 35.5 Relationship between the two Exoduses
+
+Temporal Exodus and planetary Exodus are separate concepts.
+
+- Temporal Exodus is enabled by turnstiles and concerns movement between periods.
+- Planetary Exodus is a voluntary collective departure associated with a secular planetary event or recovery period.
+- A planetary Exodus may involve temporal transitions, but it is not simply another name for temporal travel.
+- Temporal travel can occur without a planetary Exodus.
+- A planetary Exodus does not require every person to leave, and it does not require a simultaneous departure.
+
+Do not conflate the two processes in world descriptions, narratives or visual prompts.
+
+## 35.6 Technology, progress and human-scale life
+
+The society is technologically capable without being technologically obsessed. Innovation is not driven by arms races, economic competition or a universal imperative to accelerate.
+
+Technology advances when people find it useful, meaningful, beautiful, interesting or worth exploring. Some fields may change rapidly; others may remain stable for centuries because existing methods serve people well.
+
+A person may spend centuries exploring caves, building a workshop, making garments, studying geology, travelling by railway, learning an instrument, tending a garden or deepening relationships. These activities are not signs of stagnation. Human-scale experience remains valuable even in a society with extraordinary technology.
+
+The society's abundance does not erase individuality, disagreement, grief, curiosity, risk or the need to make choices. It changes the material and institutional conditions under which people live; it does not remove human complexity.
+
+---
+
+# 36. World Canon and Media Specifications
+
+The Compound is intended to support more than images. It may become a coherent textual narrative, video work, photography-like visual studies, comics and other forms. These media share one world but do not share identical production rules.
+
+## 36.1 One world canon
+
+This document is the canonical source for established facts about the world. It defines what exists, how systems relate, and which constraints future work should respect.
+
+The canon includes:
+
+- planetary and astronomical parameters
+- geography, climate, geology and ecology
+- society, technology and temporal concepts
+- The Compound's architecture and modular logic
+- railways, autonomous industry and infrastructure
+- recurring environments and established visual language
+
+A medium-specific specification may decide what to show, emphasize, omit or stylize. It must not silently change canonical facts.
+
+## 36.2 Media-specific specifications
+
+Each medium should have its own production guidance derived from the world canon.
+
+### Visual specification: still images and photography-like work
+
+Defines:
+
+- visual identity and material language
+- composition, framing and camera conventions
+- lighting, color and atmospheric treatment
+- spatial readability and visual density
+- depiction of architecture, machinery, landscape and people
+- acceptable visual exaggeration without changing world facts
+
+A still image is a view into the world, not the complete world specification.
+
+### Video specification
+
+Defines:
+
+- motion and temporal continuity
+- shot design, duration and camera movement
+- transitions and visual rhythm
+- continuity of architecture, vehicles, weather and lighting
+- environmental motion, machinery and human activity
+- editing, sound design and music relationships
+
+Video should preserve the spatial and physical continuity established by the canon, even when individual shots are composed for cinematic effect.
+
+### Text-narrative specification
+
+Defines:
+
+- narrative voice and point of view
+- chronology and treatment of time
+- character interiority and dialogue
+- exposition and how world information is revealed
+- pacing, scene construction and continuity
+- the distinction between established facts and a narrator's interpretation
+
+Narrative can explore subjective experience, social relationships and historical significance that a still image cannot communicate. It should not turn unresolved world details into facts without an intentional canon decision.
+
+### Comics specification
+
+Defines:
+
+- panel grammar and page composition
+- visual continuity between panels
+- pacing, sequence and transitions
+- dialogue, captions and sound effects
+- balance between visual storytelling and exposition
+- depiction of time jumps and simultaneous events
+
+Comics combine visual and textual storytelling but need their own rules for page rhythm and information density.
+
+Other media may be added later without changing the underlying world canon.
+
+## 36.3 Canon, recurring patterns and artifact choices
+
+Keep three levels distinct:
+
+1. **Canonical world rules:** stable facts that apply wherever relevant.
+2. **Recurring patterns:** established architectural, environmental or visual approaches that may appear in some places but are not universal.
+3. **Artifact-specific choices:** decisions made for one image, shot, story, scene, comic page or sequence.
+
+Examples of recurring patterns include mountain-integrated brutalism, the modular transfer terminal, canopy infrastructure, underground cable networks, hydroelectric cascades and technical poolrooms.
+
+Examples of artifact-specific choices include camera position, weather at a particular moment, which robots are visible, a character's point of view, a panel's composition, or whether a train is moving or parked.
+
+An artifact-specific choice must not silently become a universal world rule.
+
+## 36.4 Source-of-truth discipline
+
+- The world canon takes precedence over an individual prompt or artifact.
+- Media specifications interpret the canon for their medium; they do not replace it.
+- Individual prompts, scripts, story drafts, shot lists and comic pages are derived artifacts.
+- Generated images and videos are visual interpretations, not authoritative sources for world facts.
+- If an artifact reveals a useful new idea, record it as a proposal and deliberately decide whether it becomes canon.
+- If a contradiction appears, resolve it at the specification level rather than allowing incompatible versions to accumulate.
+
+## 36.5 Open questions and provisional values
+
+Not every parameter needs an exact value immediately. Provisional ranges and unresolved questions are legitimate parts of a mature specification.
+
+When a value is not settled:
+
+- label it as provisional or open;
+- avoid presenting it as a measured fact;
+- identify which other parameters constrain it;
+- resolve it only when the narrative, visual or physical design requires greater precision.
+
+This is particularly relevant to exact lunar masses and orbital periods, detailed climate maps, the duration and causes of individual planetary Exoduses, and the deeper operation of turnstiles.
+
+---
+
+# 37. Current State
+
+The Compound has developed from a single mountain-integrated creative-industrial habitat into a coherent world with planetary geography, autonomous industry, a multi-scale railway civilization, extensive natural and engineered subterranean environments, and multiple ways of living and travelling.
+
+The planetary specification now establishes the principal habitability targets and environmental boundaries: near-Earth surface gravity, a slightly larger planet, a 30-hour day, one sun, two moons, a 50/50 water-to-land ratio, varied climate and geology, abundant but unevenly distributed mineral resources, extensive cave systems, and controlled environmental risk.
+
+The society is decentralized, moneyless and materially abundant, but not organized around endless technological acceleration. Settled people and time nomads coexist with mutual respect. Turnstiles provide effectively instantaneous temporal transitions. Temporal Exodus and planetary Exodus are separate: the former is a use of temporal technology; the latter is a voluntary, staggered departure associated with a long-term planetary event or recovery period. A planetary Exodus may leave the world with little or no human presence for centuries, while autonomous systems support ecological and infrastructural stewardship.
+
+The wider world now supports multiple kinds of exploration:
+
+- the central mountain Compound
+- the nomadic railway world
+- the autonomous industrial landscape
+- elevated canopy infrastructure
+- the underground canopy suspended inside immense natural caves
+- remote wilderness, plateaus, rivers, lakes and coastlines
+- the social and historical experiences of settled life and temporal travel
+
+The next phase is to explore the world through multiple media while preserving one coherent canon. Still images, video, textual narratives and comics should each receive dedicated production specifications derived from this document.
+
+The Compound should remain recognizable as the same world across every future artifact. The goal is not merely to produce disconnected images or stories, but to gradually reveal a coherent place with believable systems, human-scale experiences and room for discovery.
