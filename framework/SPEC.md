@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.5 — extends v0.4 with the planetary rail hierarchy, dispersed personal carriers, mobile living, underground terminal exploration, cave-connected carrier platforms, and artificial-cave urbex.
+> **Specification revision:** v0.6 — extends v0.5 with the suspended canopy infrastructure concept, cave-scale cable networks, expanded spider-construction roles, the autonomous industrial world as an explorable environment, and the nomadic railway as a social and mobile way of life.
 
 ---
 
@@ -189,7 +189,7 @@ The building has a **circulatory infrastructure** comparable to the internal log
 
 ### 4.1 Railway
 
-Railways are deeply integrated into life across the planet, connecting Compounds, cities, factories, wilderness destinations and underground environments. The system uses several interoperable gauges and vehicle scales, from micro-freight routes to very large carriers. It is both planetary infrastructure and a way to explore and inhabit the world.
+Railways are deeply integrated into life across the planet, connecting Compounds, cities, factories, wilderness destinations and underground environments. The system uses several interoperable gauges and vehicle scales, from micro-freight routes to very large carriers. It is both planetary infrastructure and a way to explore and inhabit the world. It also supports a nomadic culture: people can travel with mobile homes, visit one another while in transit, gather around shared carriers, and temporarily occupy scenic sidings or remote destinations. The railway is connective tissue for everyday life and social experience, not merely a means of moving freight.
 
 The rail hierarchy includes:
 
@@ -286,6 +286,8 @@ The distinction should be visible in the architecture. Human circulation routes 
 Robots are numerous, specialized and utilitarian. They are machines and tools, not synthetic human companions. Their forms should be bulky or purpose-built rather than anthropomorphic; the general public tends to find humanlike robots unsettling. They are not forbidden, and individuals may request them, but their use is uncommon and socially discouraged.
 
 Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; and domestic service robots that cook, wash and handle routine labor. Quadruped cargo carriers support human expeditions. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
+
+Spider construction machines deserve particular visual and mechanical specificity. Depending on the task, they may install rock anchors, drill and secure attachment points, deploy and tension structural cables, assemble bridge and platform sections, carry materials across difficult terrain, inspect connections, or perform maintenance on suspended structures. Their limbs, feet, manipulators, cable-handling equipment and tool interfaces should make their task legible. They are specialized machines, not biological-looking creatures.
 
 ---
 
@@ -429,6 +431,8 @@ The adventure/speleology section should connect directly to this system.
 Some rail-served cave entrances are integrated with the jungle landscape through technically precise, brutalist industrial construction. During an Exodus, spider-like construction robots may build tunnels from the underground railway to a chosen natural cave. At the cave mouth, they can form flat, engineered platforms around the footprints of parked personal wagons. The owner furnishes these platforms, creating intimate outdoor living spaces amid jungle, waterfalls and rock.
 
 The cave system includes both natural passages and artificial construction galleries made by robots as they build tunnels and infrastructure. Cave-diving and exploration of these robot-made spaces can become an extreme form of urbex: the human explorer moves through immense, functional spaces never intended as conventional public architecture. Keep the distinction between natural caves and construction passages understandable, while allowing them to connect.
+
+Some very large chambers may also support a distinct suspended infrastructure system: rock-anchored cable networks carrying bridges, platforms, corridors and railway guideways across open voids. This is an optional, specialized way of inhabiting selected cave spaces, not a default treatment for every cave. See **Section 29 — The Underground Canopy**.
 
 ---
 
@@ -1482,7 +1486,7 @@ Also decide whether the scene calls for human or robot presence, and whether its
 
 Avoid simply adding more objects.
 
-Every new detail should reinforce one of the project's structural ideas.
+Every new detail should reinforce one of the project's structural ideas. Distinguish between canonical world rules, recurring architectural patterns, and one-off visual choices made for a particular image. A close-up exploration may introduce a new environment or construction technique without making it mandatory throughout the world.
 
 ---
 
@@ -1548,7 +1552,7 @@ Alternative architectural description:
 
 # 28. Current State
 
-The conceptual foundation is mature enough to support a family of future images.
+The conceptual foundation is mature enough to support a family of future images. The latest explorations have expanded the visual vocabulary beyond the central mountain Compound into distinct environments within the same planetary world: the nomadic railway, the autonomous industrial landscape, elevated canopy infrastructure, and a suspended underground network inside immense cave chambers.
 
 The planetary Genesis now provides the larger context: an Earthlike but creatively extended world, shaped by autonomous machine construction and survey, with The Exodus retained as an intentionally undocumented recurring planetary update. The world remains best explored at ground level through its landscapes, infrastructure, caves, industry and human-scale activities.
 
@@ -1562,7 +1566,7 @@ The railway is now understood as a planetwide, multi-scale network. Mini-trains 
 
 The latest V01 prompt is a successful experimental rendering of these rules and should be treated as a reference for future refinement rather than as the conceptual source of truth.
 
-The next phase is not to redesign The Compound, but to **explore it spatially**:
+The next phase is not to redesign The Compound, but to **explore it spatially** — and to explore the wider world and infrastructure that make its way of life possible:
 
 - from the outside
 - from inside individual modules
@@ -1579,4 +1583,429 @@ The next phase is not to redesign The Compound, but to **explore it spatially**:
 The Compound should remain recognizable as the same place in every future image.
 
 The goal is to create the sensation that the viewer is gradually discovering a real, enormous, coherent private world.
+
+---
+
+# 29. The Underground Canopy — Suspended Cave Infrastructure
+
+The **Underground Canopy** is a specialized architectural and transportation system developed inside selected enormous natural cave chambers.
+
+It translates the spatial principle of an elevated rainforest canopy into a subterranean geological environment. Instead of relying on trees and branches, it uses the cave's walls, ceilings, pillars and rock formations as anchoring terrain.
+
+The cave remains the primary landscape. The engineered network is a second, suspended layer within it.
+
+This is not a conventional mine, underground city, or single railway tunnel. It is a three-dimensional system of cable-supported structures that makes otherwise inaccessible cave volumes usable for exploration, circulation, transport, temporary occupation and parking.
+
+### 29.1 Geological setting
+
+The system is most compelling in very large natural spaces:
+
+- enormous chambers with ceilings far above the cave floor
+- deep vertical shafts and open chasms
+- irregular rock walls and natural pillars
+- long tunnels connecting major chambers
+- elevated ledges and inaccessible wall formations
+- underground rivers, lakes and waterfalls where geology permits
+- smaller passages branching into darkness
+- distant caverns whose full extent is not visible
+
+The geology must remain irregular, ancient and visually dominant. Do not turn every cave into a uniform excavated hall. The engineered network adapts to the natural geometry rather than replacing it.
+
+The scale should be difficult to comprehend. Bridges, platforms, trains and robots may appear small against the surrounding rock.
+
+### 29.2 Rock-anchored cable network
+
+The defining structural feature is a network of engineered cables attached to the cave geology.
+
+Specialized construction robots install anchors into suitable rock, then deploy, tension and connect structural cables across the chamber. The resulting system supports suspended infrastructure at multiple elevations.
+
+Possible components include:
+
+- heavy primary suspension cables spanning large voids
+- secondary and diagonal stabilizing cables
+- rock anchors and mounting assemblies
+- cable clamps, tensioners and load-bearing junctions
+- vertical suspension members
+- structural frames connected to multiple cable directions
+- inspection and maintenance access along critical connections
+
+The cables are structural engineering, not decorative spider webs. Their attachment points, tension directions, support arrangements and load paths should be visually credible.
+
+Do not cover every cave wall uniformly with cables. The network should be selectively dense where it supports useful infrastructure, and sparse or absent in areas that remain natural or unexplored.
+
+### 29.3 Suspended architectural network
+
+The cable system supports an interconnected set of structures:
+
+**Bridges:** pedestrian bridges cross chambers and chasms, linking rock ledges, platforms, stations and distant infrastructure. Some are narrow inspection routes; others are wide enough for people and service equipment.
+
+**Platforms:** level suspended decks support observation areas, workspaces, transfer points, equipment, parking and temporary occupation.
+
+**Corridors:** enclosed or partially enclosed walkways connect different areas. Some follow cave walls; others cross open voids.
+
+**Observation decks:** platforms occupy dramatic geological viewpoints, overlooking deep shafts, underground lakes or enormous chambers.
+
+**Railway guideways:** elevated tracks integrate with the suspended structure, crossing chambers, following walls and connecting tunnels.
+
+**Transfer stations:** pedestrian circulation, mini-train platforms, cargo handling, module transfer and service access meet at mechanically legible junctions.
+
+**Parking structures:** dedicated sidings and platforms accommodate mini-trains, autonomous vehicles and standardized mobile modules where clearances and loads permit.
+
+**Vertical connections:** stairs, ladders, elevators, mechanical lifts and multi-level platforms connect different elevations.
+
+The network should feel like a layered underground district without becoming a conventional city. Its spatial vocabulary is bridges, rails, platforms, corridors, shafts, transfer structures and geological passages.
+
+### 29.4 Structural and operational credibility
+
+Suspended structures must visibly connect to a credible support system.
+
+- Platforms should have identifiable suspension or support arrangements.
+- Railway guideways require appropriate structural support and clearance.
+- Heavy carriers must use routes designed for their dimensions and loads.
+- Large carriers should appear only in chambers, tunnels and transfer areas with sufficient clearance.
+- Pedestrian routes should remain distinguishable from freight and module-transfer routes.
+- Structural junctions should allow inspection and maintenance.
+- Level operational surfaces should remain level even when the surrounding cave floor is irregular.
+
+The cable network is not a magical universal support system. It is an engineered solution applied where the geology, span, load and intended use make it practical.
+
+### 29.5 Transportation and parking
+
+The Underground Canopy extends the planetary railway into the vertical volume of the cave.
+
+Mini-trains can cross suspended bridges, follow wall-mounted guideways, stop at observation platforms and enter natural or engineered tunnels. Module trains may serve suitable transfer platforms. Large carriers require purpose-designed clearances and should not be forced onto narrow suspended routes.
+
+Parking and staging areas are important destinations in their own right:
+
+- several mini-trains parked side by side
+- a module carrier waiting at a transfer platform
+- a mobile module parked on a dedicated structural deck
+- a quiet railway siding overlooking a cavern
+- a maintenance vehicle beside a cable junction
+- an isolated observation platform with a small furnished module
+
+These spaces allow people to stop, explore and temporarily occupy the cave rather than merely pass through it. Temporary occupation does not imply permanent private ownership of the surrounding cave.
+
+### 29.6 Spider construction ecology
+
+Spider construction robots are central to the creation and maintenance of this environment. Their roles are specialized:
+
+- **Anchor-installation spiders** drill and install structural anchors in difficult rock surfaces.
+- **Cable-deployment spiders** carry or guide cable reels, route cables across chambers and secure them to prepared anchors.
+- **Structural-assembly spiders** assemble bridge sections, platform frames and railway supports.
+- **Material-handling spiders** transport components and tools across rough rock and suspended structures.
+- **Survey and climbing spiders** map geometry, inspect inaccessible surfaces and identify suitable construction locations.
+- **Maintenance spiders** inspect cable junctions, adjust tensioners and repair mechanical connections.
+
+Their forms should reflect their tasks. Some are large and robust, with heavy manipulators; others are compact and precise. Show articulated limbs, mechanical joints, actuators, gripping feet, tool interfaces and task-specific equipment.
+
+They are machines and tools, not creatures. Avoid biological faces, expressive animal behavior or generic humanoid robot forms.
+
+When shown working, make the operation understandable: a robot drilling an anchor, securing a cable, carrying a bridge component, inspecting a tensioner or assembling a platform.
+
+### 29.7 Human experience and exploration
+
+The network should make the cave more accessible without eliminating its mystery or danger.
+
+A journey might pass through:
+
+- a narrow tunnel opening into an enormous chamber
+- a suspended bridge emerging from darkness
+- a railway following a distant wall
+- an observation platform above a deep shaft
+- a corridor leading into a natural geological formation
+- a transfer station partially concealed behind a rock pillar
+- an underground lake visible far below the infrastructure
+- a small train disappearing into an unexplored passage
+
+Not every region is illuminated or developed. Large portions of the cave remain dark, natural, unmapped in detail or simply outside the current infrastructure.
+
+The engineered network is a growing layer of access and occupation within a much larger geological world.
+
+### 29.8 Visual and emotional character
+
+The contrast is essential:
+
+- ancient irregular geology against precise engineered structures
+- immense darkness against localized pools of light
+- heavy structural cables against open voids
+- small mechanical robots against enormous rock formations
+- exposed industrial platforms against quiet furnished observation spaces
+
+Use weathered gray concrete, dark wet rock, structural steel, heavy cables, brushed metal, glass and restrained industrial yellow. Cool industrial lighting can mark routes and working areas; warm light may come from occupied modules. Moisture, reflected light and distant haze help communicate depth.
+
+The result should feel exploratory, technically credible, mysterious and inviting — not dystopian.
+
+### 29.9 Relationship to the wider cave system
+
+The Underground Canopy is one possible way of developing selected large chambers. It does not replace:
+
+- natural cave passages
+- engineered railway tunnels
+- robot-built construction galleries
+- ordinary cave-survey routes
+- cave entrances and surface connections
+- the mountain-embedded transfer terminal
+
+These systems may connect, but they remain distinct. A natural cave does not automatically contain suspended infrastructure, and a cable-supported chamber should not be mistaken for a conventional excavated industrial hall.
+
+**Central idea:** the cave is the landscape; the cables are the skeleton; bridges and platforms are the architecture; railways are the circulation; spider machines are the builders; and the open spaces between them invite exploration.
+
+---
+
+# 30. The Canopy — An Elevated Infrastructure Typology
+
+The Canopy is a broader architectural idea: a network of elevated paths, platforms, stations and structures that creates a second, accessible landscape above or within a natural environment.
+
+It is not restricted to rainforest, and it is not restricted to caves.
+
+### 30.1 Rainforest canopy
+
+In tropical forest environments, elevated infrastructure may connect:
+
+- observation platforms
+- research stations
+- suspended gardens
+- elevated greenhouses
+- small architectural habitats
+- bridges between large trees and rock formations
+- vertical access routes to the forest floor
+- service and railway connections where appropriate
+
+The structures should coexist with the living forest rather than clear it away. The rainforest remains dominant, and the network occupies selected routes and clearings.
+
+Spider construction machines may climb trees, cliffs and difficult terrain while assembling bridges, platforms and structural connections. Their tasks should be visible and mechanically credible.
+
+### 30.2 Underground canopy
+
+In cave environments, the same broad principle becomes the Underground Canopy described in Section 29. The geological walls and ceilings replace the elevated natural supports of the forest, while rock anchors and structural cables create the supporting network.
+
+### 30.3 Shared principles
+
+Both environments share a few architectural principles:
+
+- infrastructure occupies multiple elevations
+- circulation is continuous but not necessarily linear
+- bridges connect distinct natural features
+- platforms create destinations, not merely passages
+- observation and exploration are integral functions
+- service and transportation systems are integrated where useful
+- specialized autonomous machines construct and maintain the network
+- the natural environment remains visually dominant
+
+Do not make the two environments look identical. The rainforest canopy should respond to vegetation, tree growth, humidity and sunlight. The underground canopy should respond to geology, darkness, moisture, rock strength and enormous enclosed volumes.
+
+The Canopy is a reusable spatial typology, not a mandatory feature of every landscape.
+
+---
+
+# 31. The Autonomous Industrial World
+
+The planet's autonomous industry is not merely a collection of factories. It is an immense, interconnected environment whose scale, organization and specialized machinery make it a destination for exploration.
+
+A journey through it may take hours or days. Mini-trains and pedestrian routes reveal different layers of production, logistics, maintenance and machine construction.
+
+### 31.1 Industrial geography
+
+The industrial world contains distinct but interconnected production environments, potentially including:
+
+- metal production and fabrication
+- electronics and precision assembly
+- robotics manufacturing
+- construction machinery and structural components
+- chemical and materials processing
+- additive manufacturing and 3D printing
+- textiles and garment production
+- food production and processing
+- testing, calibration and maintenance
+- storage, inventory and distribution
+
+These are not necessarily departments inside one building. They may occupy enormous facilities, linked by railways, conveyors, freight elevators, service corridors and autonomous transport.
+
+The overall industrial landscape should feel coherent but not monotonous. Each production environment has a recognizable spatial and mechanical identity.
+
+### 31.2 Production and logistics
+
+Production responds to social demand and maintains practical inventory buffers. Goods are freely available rather than purchased. The system is autonomous and self-sustaining, but not magical: materials, components, energy, storage, maintenance and transport remain real operational concerns.
+
+Show the physical relationship between:
+
+- raw materials
+- intermediate components
+- machine tools
+- assembly
+- inspection and testing
+- finished goods
+- storage
+- distribution
+- repair and recycling where appropriate
+
+Avoid portraying every factory as a single automated assembly line. Different processes require different machinery, spaces, handling methods and safety arrangements.
+
+### 31.3 The robot ecology
+
+The industrial world contains many specialized machines, each designed for a particular task. Robot forms should be varied and functional.
+
+Possible examples include:
+
+- material-handling robots
+- assembly machines
+- machine-tending robots
+- inspection and measurement systems
+- autonomous maintenance units
+- construction robots
+- mobile delivery systems
+- specialized spider machines for difficult terrain and structural work
+
+Robots should be shown doing recognizable work. Their design should follow their function, not a single generic futuristic aesthetic.
+
+### 31.4 Mini-train exploration
+
+Mini-trains are a natural way to experience the industrial world. They can travel through factory corridors, pass machinery, stop at inspection platforms and explore spaces that are not intended as ordinary pedestrian routes.
+
+Provide believable rail clearances, sidings, platforms, switches, crossings and safe places to stop. Some routes may pass close enough to machinery for a visitor to inspect mechanisms, while other areas remain separated for operational reasons.
+
+The experience should reveal the scale and variety of the industry without turning the facilities into a theme park.
+
+### 31.5 Visual character
+
+Industrial images should emphasize depth, production scale, repeated machinery, branching logistics routes, elevated walkways, structural frames and the movement of materials.
+
+Avoid generic factory clichés. The strongest images show a specific production process and the infrastructure that makes it possible.
+
+The industrial world is a functioning part of the planet's social and material system — and an extraordinary place to explore.
+
+---
+
+# 32. The Nomadic Railway World
+
+The planetary railway is also a way of life. It allows people to move their homes, workspaces, social spaces and equipment through a connected world of cities, wilderness, industrial environments and remote destinations.
+
+This is not simply a railway with passenger trains. It is a mobile culture supported by interoperable railway scales and standardized infrastructure.
+
+### 32.1 Mobile living
+
+People may travel in standardized modules and large carriers configured as:
+
+- bedrooms
+- home offices
+- workshops
+- shops
+- markets
+- shared living spaces
+- complete mobile homes
+
+A carrier may transport one person's assembled home or several modules together. Different carrier scales serve different needs, and the vehicle must fit the route and available clearances.
+
+The mobile home is not necessarily a permanent residence at one location. It can travel between cities, wilderness destinations, industrial regions and cave networks.
+
+### 32.2 Social railway life
+
+The railway supports social experiences as well as individual travel.
+
+People may visit friends aboard a moving carrier, gather in shared modules, travel together for part of a journey, or form temporary social groups around a destination.
+
+Mini-trains can connect with larger carriers using appropriate coupling or transfer arrangements, including designated low-speed sections. Such interactions should be physically legible and operationally plausible.
+
+The railway should feel lived in, but avoid turning every scene into a crowded festival. Quiet journeys, solitary exploration and small gatherings are equally valid.
+
+### 32.3 Destinations and temporary occupation
+
+The network connects permanent settlements and industrial infrastructure with temporary destinations:
+
+- mountain overlooks
+- waterfalls
+- beaches
+- jungle clearings
+- cave entrances
+- remote lakes
+- scenic sidings
+- isolated observation platforms
+
+Dedicated parking forks and sidings allow carriers to stop without obstructing through traffic. People may stay for weeks or months, then move on. Temporary occupation does not create permanent private property; unused space returns to public availability.
+
+A parked carrier should have believable access to power, water, network, waste handling or other services where those are available. Some carriers provide their own capacity.
+
+### 32.4 The railway as landscape
+
+Railway infrastructure should be visible as a distributed network rather than one continuous track.
+
+It may cross valleys, enter mountains, pass through industrial facilities, follow elevated routes, connect cities, and reach remote wilderness destinations. Different vehicle scales and track systems should be integrated without losing their distinct purposes.
+
+Scenic routes, transfer stations, maintenance facilities and ordinary utility lines all belong to the same world, but they should not look identical.
+
+### 32.5 Visual character
+
+A nomadic railway scene should communicate both movement and the possibility of stopping.
+
+Show a coherent landscape with rail routes, mobile carriers, sidings, stations or remote platforms. A few occupied or parked carriers can establish the human scale and social possibility of the system.
+
+The essential idea is freedom of movement: people can carry meaningful parts of their lives with them and choose where to stay, without needing to own the landscape permanently.
+
+---
+
+# 33. Canon, Patterns and Image-Specific Choices
+
+The Compound has a growing visual vocabulary. To keep the world coherent without making it rigid, future work should distinguish three levels of specification.
+
+### 33.1 Canonical world rules
+
+These are stable facts about the world and should remain consistent unless the specification is deliberately revised.
+
+Examples include:
+
+- the moneyless, decentralized society
+- autonomous, self-sustaining industry
+- the planetary railway hierarchy
+- standardized interchangeable modules
+- the distinction between natural caves and engineered construction galleries
+- the intentionally undocumented nature of The Exodus
+- the use of specialized, utilitarian robots
+
+### 33.2 Recurring architectural and visual patterns
+
+These are established ways of building or representing environments, but they do not have to appear everywhere.
+
+Examples include:
+
+- the permanent megastructure and interchangeable modules
+- mountain-integrated brutalist architecture
+- the modular transfer terminal
+- the rainforest canopy
+- the underground canopy
+- cable-supported bridges and platforms
+- cave-connected railway infrastructure
+- hydroelectric cascades
+- technical poolrooms
+
+A pattern may be appropriate in one environment and irrelevant in another.
+
+### 33.3 Image-specific choices
+
+These are decisions made for a particular composition or exploration:
+
+- camera position and lens
+- time of day
+- which robots are visible
+- whether a train is moving or parked
+- how much of a cable network is shown
+- which tunnels remain visible
+- whether an observation platform contains a module
+- the exact density of machinery and infrastructure
+
+An image-specific choice must not silently become a universal world rule.
+
+### 33.4 Prompt discipline
+
+When creating a new prompt:
+
+1. Identify the environment and its role in the wider world.
+2. Select the canonical rules that apply.
+3. Select only the architectural patterns relevant to that environment.
+4. Define the specific view, activity and composition.
+5. Include structural and mechanical details that make the scene understandable.
+6. Preserve the emotional and visual identity of The Compound.
+7. State exclusions only when they prevent a likely misinterpretation.
+
+The objective is not to repeat the entire specification in every prompt. It is to select the right subset of the world and describe it with enough precision to produce a coherent image.
 
