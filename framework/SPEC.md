@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.4 — adds the planetary Genesis, The Exodus as an intentionally undocumented recurring update, the autonomous machine-built world and industry, the moneyless decentralized society, expanded natural cave exploration, and the utilitarian robot ecology.
+> **Specification revision:** v0.5 — extends v0.4 with the planetary rail hierarchy, dispersed personal carriers, mobile living, underground terminal exploration, cave-connected carrier platforms, and artificial-cave urbex.
 
 ---
 
@@ -65,6 +65,8 @@ The planet's industry is autonomous and self-sustaining: machines build and main
 Goods are freely available rather than purchased with money. Factories produce close to social demand and maintain practical buffers in shops and inventories; supply is responsive, not perfectly or magically exact. A person can take an available item, such as a laptop, and that demand can prompt production of replacements.
 
 The industrial complex that supports this system is enormous. Walking through it can take days, making the industry itself a destination for exploration.
+
+Some people use an Exodus to have machines build exceptional architectural environments over long periods. These may be large, coherent works of architecture realized through the sustained labor of countless specialized robots. Their specific forms remain open to discovery.
 
 ---
 
@@ -187,11 +189,18 @@ The building has a **circulatory infrastructure** comparable to the internal log
 
 ### 4.1 Railway
 
-A narrow-gauge industrial railway runs through the Compound.
+Railways are deeply integrated into life across the planet, connecting Compounds, cities, factories, wilderness destinations and underground environments. The system uses several interoperable gauges and vehicle scales, from micro-freight routes to very large carriers. It is both planetary infrastructure and a way to explore and inhabit the world.
 
-It is comparable to the internal rail systems found in factories, mines, ports and other large industrial facilities.
+The rail hierarchy includes:
 
-It transports:
+- **Micro-freight:** compact cargo units for food and other small goods, including refrigerated pods around 50 × 50 cm. Outside dense city networks, micro-freight units are commonly paired with or accompanied by mini-trains.
+- **Mini-trains:** small, amusement-park-like trains of single-person open or enclosed cars, also usable for cargo. They fit nearly all routes except micro-freight-only lines. They can couple with larger carriers and are a favored way to explore underground terminals, factories and the mechanisms of autonomous industry. Occasionally, a person may inspect a mechanism directly.
+- **Module trains:** personal or utility trains carrying standardized thematic rooms and other modules. They serve routes inside Compounds as well as long-distance connections between cities.
+- **Large carriers:** very wide carriers, approximately 12 m across, that transport several standard modules together. Loads may include bedrooms, home offices, shops, markets or a complete house. Carriers may serve utility logistics or personal travel.
+
+Large carriers use articulated interconnectors that allow up to 90 degrees of relative movement, helping long vehicles negotiate curved railways. Their width and articulation require generous clearances, broad curves and purpose-designed junctions; they should feel like consequential infrastructure rather than ordinary train cars.
+
+The railway transports:
 
 - materials
 - components
@@ -202,6 +211,22 @@ It transports:
 - storage containers
 - expedition equipment
 - complete modules
+
+Personal and utilitarian use are separate from vehicle scale: a carrier of any suitable class may serve a person or the shared logistics network. Large carriers can take a person's assembled home into the mountains or deep cave regions. On long-distance journeys, a carrier may send mini-trains or micro-freight scout units ahead—sometimes hundreds of meters or kilometers—to inspect the route and report conditions.
+
+Rail branches and scenic sidings provide places to stop, park and settle. Some destinations have dedicated landing or parking forks near waterfalls, beaches, mountain overlooks, jungle clearings and cave entrances. People may stay for weeks or months, then move on; temporary occupation does not make a place permanent private property. Unused claimed space eventually returns to public availability. Many such sites are near a railway.
+
+Mini-trains can also make social visits to large carriers, including during a journey. Coupling and transfer arrangements allow guests to join an on-the-rails gathering or moving party. Such connections should remain physically legible and use appropriate low-speed or designated transfer sections.
+
+The rail network includes elevated routes and connections between buildings where appropriate, allowing recreational journeys to places such as jungle waterfalls or rooftop-connected city districts. These routes should respect terrain, safety and the distinct scales of the rail system.
+
+#### The owner's dispersed personal railway home
+
+There is no room in the owner's Compound for one enormous personal carrier. Instead, personal large wagons are distributed across the mountain, the surface and caves, forming a dispersed home landscape connected by rail. An underground terminal acts as a personal hub, with railway branches serving the different areas. The owner especially enjoys exploring its subterranean routes by mini-train, including routes that reveal the inner workings of the autonomous industry.
+
+The owner's home-base wagons include a wardrobe-shop, a home office with its own data servers, a bedroom and intimate spaces. While travelling, these spaces can be made opaque or transparent according to place and circumstance. Privacy systems allow the owner to sleep even beside a busy downtown street with windows and walls discreetly closed.
+
+Standard utility interfaces let parked wagons share hydraulics, power, network and sewer services. Some large carriers also have to bring their own water tanks or waste, sewage and garbage collection capacity. The system should show believable standardized connections without implying that every stop provides every service.
 
 The railway is not a single scenic train track.
 
@@ -400,6 +425,10 @@ They should disappear into darkness and imply an underground world extending far
 The planet contains extensive natural cave systems with large tunnels and chambers that can take days or weeks to explore. Survey drones have mapped these systems over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury.
 
 The adventure/speleology section should connect directly to this system.
+
+Some rail-served cave entrances are integrated with the jungle landscape through technically precise, brutalist industrial construction. During an Exodus, spider-like construction robots may build tunnels from the underground railway to a chosen natural cave. At the cave mouth, they can form flat, engineered platforms around the footprints of parked personal wagons. The owner furnishes these platforms, creating intimate outdoor living spaces amid jungle, waterfalls and rock.
+
+The cave system includes both natural passages and artificial construction galleries made by robots as they build tunnels and infrastructure. Cave-diving and exploration of these robot-made spaces can become an extreme form of urbex: the human explorer moves through immense, functional spaces never intended as conventional public architecture. Keep the distinction between natural caves and construction passages understandable, while allowing them to connect.
 
 ---
 
@@ -725,6 +754,8 @@ This creates a deliberate contrast:
 > intimate personal room ↔ enormous industrial mountain compound ↔ distant tropical landscape
 
 These rooms should feel warm, refined and personal, not like a generic luxury hotel.
+
+Personal intimacy also extends to the owner's mobile home distributed among large carriers. The bedroom, wardrobe-shop and server-equipped home office are each part of this dispersed domestic landscape. Windows and walls can switch between transparent and discreetly closed configurations to suit the setting and preserve privacy, including when a wagon is parked in a public or busy place.
 
 ---
 
@@ -1526,6 +1557,8 @@ The canonical hero view has established the overall world.
 The first detailed exploration, **V01 — Modular Transfer Hall / Transfer Terminal**, has established a promising interpretation of the Compound's interchangeable-module infrastructure.
 
 The latest V01 exploration shifts the terminal away from a warehouse model and toward a **mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage spaces**. Its defining mechanisms are flat tram courts, autonomous module trams, pedestrian access to installed modules, a multidimensional module-transfer elevator, open portals to the tropical landscape, and cave-connected logistics routes.
+
+The railway is now understood as a planetwide, multi-scale network. Mini-trains provide a personal way to explore underground terminals and autonomous factories; large carriers move several standard modules and can form a mobile home or social gathering. The owner's personal wagons are distributed across the mountain, surface and caves, connected through an underground terminal. Standardized services, privacy controls, advance route scouts and scenic sidings make this way of living practical as well as exploratory. Natural cave routes may meet robot-built construction galleries, including monumental works created during an Exodus.
 
 The latest V01 prompt is a successful experimental rendering of these rules and should be treated as a reference for future refinement rather than as the conceptual source of truth.
 
