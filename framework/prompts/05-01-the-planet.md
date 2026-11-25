@@ -58,8 +58,11 @@ Canonical planetary parameters:
 - Orbital eccentricity: provisionally 0.01–0.03
 - One sun
 - Two natural moons
+- Approximate natural, complex-life-compatible surface-habitability window: about 6 billion years in total, from the earliest broadly habitable surface conditions to the loss of naturally sustained surface conditions for complex life. This is a provisional Earth-analog planning target, not a precise forecast or a statement of how much time remains.
 
 Clearly distinguish settled design decisions from provisional parameters. Do not present provisional values as measured or finalized facts.
+
+If represented in the atlas, show this as a broad planetary-evolution timescale, not a countdown clock. Do not imply that complex life begins at the first habitable moment, that the planet itself is destroyed at the end of the interval, or that microbial refugia and technological intervention must end at the same time.
 
 The globe should communicate the 50/50 water-to-land distribution without implying a specific finalized continental arrangement.
 

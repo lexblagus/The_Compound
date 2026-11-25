@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.7 — establishes the planetary design, ecology, astronomy, temporal and social canon; separates planetary and temporal Exodus; and defines the relationship between world canon and media-specific specifications.
+> **Specification revision:** v0.10 — adds cross-generator image guidance, refines cinematic composition rules, and records a provisional total window for natural complex-life-compatible surface habitability.
 
 ---
 
@@ -284,6 +284,10 @@ The distinction should be visible in the architecture. Human circulation routes 
 ### 4.4 Robot ecology and design
 
 Robots are numerous, specialized and utilitarian. They are machines and tools, not synthetic human companions. Their forms should be bulky or purpose-built rather than anthropomorphic; the general public tends to find humanlike robots unsettling. They are not forbidden, and individuals may request them, but their use is uncommon and socially discouraged.
+
+Humans respect robots and the work they perform, while social life and emotional companionship remain human-to-human. Robots accept direct commands and carry out assigned or autonomous tasks; they are not designed with social training or companion roles. Respect for a robot does not imply that people treat it as a person, and utilitarian design does not imply careless or contemptuous treatment.
+
+Some industrial robots may be finished partly or wholly in safety yellow. Yellow is a suitable recurring visual accent, but colors do not yet encode a universal robot taxonomy or function.
 
 Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; and domestic service robots that cook, wash and handle routine labor. Quadruped cargo carriers support human expeditions. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
 
@@ -655,6 +659,10 @@ Includes:
 
 This department should feel warmer and softer than the metalworking areas.
 
+Clothing is freely available and maintained through autonomous production and laundering. Personal style is varied rather than tied to one historical period or a single futuristic uniform. People may choose elegant, vintage-influenced or otherwise expressive clothing for a social occasion; technical, modern and utilitarian clothing suits specialized work and outdoor activity. Dress should feel intentional and appropriate to what the person is doing.
+
+Shopping and wardrobe displays may use stationary, non-expressive humanoid mannequins. They are utilitarian display forms, not social robots: they respond only to direct operational commands and have no social training. Their forms represent a broad range of realistic body types and proportions. This narrow display function is an accepted exception to the general discomfort with humanlike robots.
+
 ### Software / CAD
 
 Includes:
@@ -906,6 +914,7 @@ The strongest established visual language is:
 - deep blue/green water
 - lush green vegetation
 - restrained industrial yellow details
+- selective yellow or partial-yellow finishes on some utilitarian robots, without a fixed color code
 
 ### Lighting
 
@@ -918,6 +927,24 @@ A visual gradient is desirable:
 Large glazed openings and skylights should allow natural light deep into the structure.
 
 Industrial lighting supports the spaces rather than replacing daylight.
+
+### Cinematic rendering
+
+The preferred treatment is cinematic photographic realism, not a polished illustration, concept-art plate or glossy architectural product render. Use a credible camera position and lens perspective, naturally varied exposure, convincing material response, atmospheric depth and controlled highlights. Fine detail should resolve into believable surfaces rather than uniform crispness everywhere. A restrained film-like softness or subtle halation around practical lights is acceptable; avoid heavy bloom, artificial edge glow, plastic-looking surfaces and excessive sharpening.
+
+Use motivated light sources and preserve a clear exposure hierarchy. Cool ambient daylight and shadow may contrast with warm interior or task lighting, but warm light should remain localized rather than turning every window and surface gold. Keep concrete, rock and foliage within a natural, restrained range of color and luminance.
+
+### Atmospheric mood
+
+The world may produce a subtly eerie, almost mystical atmosphere while remaining physically credible. Favor immense scale, isolation, stillness, humid haze, long sightlines, softened distance, restrained color shifts and carefully controlled light. These effects come from the environment and composition, not supernatural forces or impossible architecture.
+
+The planet's atmospheric optics may be tuned to create a distinctive but modest quality of daylight: gentle wavelength-dependent color shifts, layered haze, and occasional subtle distortion near the horizon under suitable conditions. Keep the sky and landscape recognizable and habitable. Do not imply that the ozone layer acts as a strong refractive lens; the exact atmospheric composition and optical mechanism remain open pending a physically coherent planetary profile.
+
+### Structural scale and human detail
+
+At the largest scale, architecture and infrastructure remain bold, legible and predominantly brutalist: clear structural masses, rational load paths, robust concrete and steel, and purposeful machinery. Intricate craft belongs primarily to human-scale elements and places people encounter at close range.
+
+Fine-grained ornament may be commissioned after the primary machine-built structure is complete. It may decorate a doorway, public interior or even a large façade—for example, a Gothic-inspired tracery system—provided the overall building massing remains structurally clear and brutalist. Ornament is an intentional layer of human-directed finishing, not a reason to turn the entire world into ornate historical architecture.
 
 ---
 
@@ -1488,6 +1515,14 @@ Avoid simply adding more objects.
 
 Every new detail should reinforce one of the project's structural ideas. Distinguish between canonical world rules, recurring architectural patterns, and one-off visual choices made for a particular image. A close-up exploration may introduce a new environment or construction technique without making it mandatory throughout the world.
 
+### Cross-generator robustness
+
+Different image generators can interpret the same prompt as different visual genres. Prompt wording should therefore make the scene's spatial organization and focal hierarchy explicit before adding mood or detail. Prefer one camera viewpoint, one continuous environment and a small number of supporting cues over a list of equally weighted rooms and objects.
+
+When a continuous cinematic view is intended, say so directly. Do not rely on terms such as *sectional*, *cutaway* or *architectural study* without defining the desired result; some generators may turn them into an exploded diagram, isolated room panels, a miniature model or black voids between spaces. Show interiors through actual openings, galleries, glazing and connected corridors—not as detached vignettes—unless a diagrammatic cutaway is specifically wanted.
+
+Separate stable world invariants from rendering preferences. Evaluate outputs for spatial continuity, believable structure, mood, color and legibility rather than expecting different generators to reproduce identical images from identical text. Revise the individual prompt to correct generator-specific misreadings without promoting those corrections into new world facts.
+
 ---
 
 # 26. Non-Negotiable Rules for Future Images
@@ -2049,8 +2084,11 @@ The current reference planet uses the following target parameters:
 | Natural moons | Two | Settled |
 | Primary moon apparent diameter | 1.5× Earth's Moon | Settled visual/astronomical target |
 | Secondary moon apparent diameter | Approximately 0.3–0.5° | Provisional design range |
+| Natural complex-life-compatible surface-habitability window | Approximately 6 billion years total | Provisional Earth-analog planning target; not a remaining-time countdown |
 
 The values are design targets, not a complete orbital solution. Exact density, composition, orbital distance, moon masses and orbital periods remain open until they are needed to validate tides, eclipses, long-term stability or a particular narrative event.
+
+The approximate six-billion-year interval is the total natural window from the emergence of broadly habitable surface conditions to the loss of naturally sustained surface conditions for complex life. It is not the planet's physical lifetime, does not mean complex life appears at the beginning of that interval, and is not six billion years remaining from the society's present. The star's type, age and luminosity history, and the precise habitability thresholds, remain open; treat this as a provisional Earth-analog scale rather than a precise forecast. Microbial refugia or technological intervention may persist beyond the natural complex-life-compatible surface window.
 
 The 50/50 water-to-land ratio allows extensive oceans while leaving room for large continental regions, inland seas, mountain systems, plateaus and connected terrestrial routes. The arrangement of continents and ocean basins matters as much as the global ratio.
 
@@ -2069,6 +2107,8 @@ The atmosphere should remain broadly Earthlike in human physiological terms:
 - no need for unusual breathing equipment in ordinary outdoor environments
 
 The atmosphere may differ in detailed composition, humidity and trace gases, but those differences should not undermine comfortable unassisted human habitation unless a specific environment requires protective equipment.
+
+Atmospheric optical character is a visual design opportunity, not yet a fixed chemical specification. Subtle shifts in scattering, absorption, humidity, aerosols or vertical temperature structure may produce the world's distinctive hazy and softly uncanny light while preserving ordinary human habitability. Avoid assigning strong refraction to ozone alone or specifying ozone concentrations without a complete atmospheric model.
 
 ## 34.4 Astronomy and the sky
 
@@ -2422,7 +2462,7 @@ When a value is not settled:
 - identify which other parameters constrain it;
 - resolve it only when the narrative, visual or physical design requires greater precision.
 
-This is particularly relevant to exact lunar masses and orbital periods, detailed climate maps, the duration and causes of individual planetary Exoduses, and the deeper operation of turnstiles.
+This is particularly relevant to exact lunar masses and orbital periods, the planet's star and age, the provisional total surface-habitability window, detailed climate maps, the duration and causes of individual planetary Exoduses, and the deeper operation of turnstiles.
 
 ---
 
@@ -2430,7 +2470,7 @@ This is particularly relevant to exact lunar masses and orbital periods, detaile
 
 The Compound has developed from a single mountain-integrated creative-industrial habitat into a coherent world with planetary geography, autonomous industry, a multi-scale railway civilization, extensive natural and engineered subterranean environments, and multiple ways of living and travelling.
 
-The planetary specification now establishes the principal habitability targets and environmental boundaries: near-Earth surface gravity, a slightly larger planet, a 30-hour day, one sun, two moons, a 50/50 water-to-land ratio, varied climate and geology, abundant but unevenly distributed mineral resources, extensive cave systems, and controlled environmental risk.
+The planetary specification now establishes the principal habitability targets and environmental boundaries: near-Earth surface gravity, a slightly larger planet, a 30-hour day, one sun, two moons, a 50/50 water-to-land ratio, a provisional total natural surface-habitability window of about six billion years for complex life, varied climate and geology, abundant but unevenly distributed mineral resources, extensive cave systems, and controlled environmental risk.
 
 The society is decentralized, moneyless and materially abundant, but not organized around endless technological acceleration. Settled people and time nomads coexist with mutual respect. Turnstiles provide effectively instantaneous temporal transitions. Temporal Exodus and planetary Exodus are separate: the former is a use of temporal technology; the latter is a voluntary, staggered departure associated with a long-term planetary event or recovery period. A planetary Exodus may leave the world with little or no human presence for centuries, while autonomous systems support ecological and infrastructural stewardship.
 
@@ -2447,3 +2487,7 @@ The wider world now supports multiple kinds of exploration:
 The next phase is to explore the world through multiple media while preserving one coherent canon. Still images, video, textual narratives and comics should each receive dedicated production specifications derived from this document.
 
 The Compound should remain recognizable as the same world across every future artifact. The goal is not merely to produce disconnected images or stories, but to gradually reveal a coherent place with believable systems, human-scale experiences and room for discovery.
+
+The visual direction may use eerie, cinematic atmosphere without fantasy: natural optical effects, scale, isolation and light create the uncanny quality. Large architecture and robots remain robust and utilitarian, while human-directed ornament and expressive clothing provide fine-grained variation. Robots are respected tools rather than social companions; stationary, non-expressive mannequins are a specific utilitarian exception for clothing display.
+
+Comparing different image generators on the same prompt has confirmed that wording alone does not guarantee a shared visual genre. The intended invariant is one connected, physically legible world with cinematic photographic treatment; each image prompt should specify its camera view, focal hierarchy and spatial continuity clearly enough to discourage accidental dioramas, detached cutaway panels or illustration-like rendering.
