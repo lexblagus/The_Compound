@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1800" viewBox="0 0 2400 1800" role="img" aria-labelledby="title desc">
+  <title id="title">The Compound — Planetary Railway System</title>
+  <desc id="desc">Technical infographic showing the micro-freight and mini-train corridor, 10-metre room modules, 10-metre-wide large carrier, eight-rail carrier arrangement, transfer speeds, rotary bogie pocket, and autonomous route control.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111a1d"/>
+      <stop offset="1" stop-color="#0a1012"/>
+    </linearGradient>
+    <linearGradient id="cave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#203035"/>
+      <stop offset="1" stop-color="#11191b"/>
+    </linearGradient>
+    <linearGradient id="module" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5e1d6"/>
+      <stop offset="1" stop-color="#bfc7bf"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#223035" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0 0L10 6L0 12" fill="none" stroke="#7ed2c3" stroke-width="2"/>
+    </marker>
+    <marker id="arrowAmber" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto">
+      <path d="M0 0L10 6L0 12" fill="none" stroke="#f4b257" stroke-width="2"/>
+    </marker>
+    <style>
+      text { font-family: Inter, "Avenir Next", Arial, sans-serif; fill: #edf0e9; }
+      .kicker { font-size: 20px; font-weight: 600; letter-spacing: 4px; fill: #8ad5c8; }
+      .title { font-size: 52px; font-weight: 600; letter-spacing: 1px; }
+      .subtitle { font-size: 23px; fill: #aab8b8; }
+      .panel-title { font-size: 25px; font-weight: 600; letter-spacing: 1px; }
+      .label { font-size: 20px; font-weight: 500; }
+      .body { font-size: 18px; fill: #c0cbca; }
+      .small { font-size: 16px; fill: #aab8b8; }
+      .micro { font-size: 14px; fill: #aab8b8; }
+      .metric { font-size: 30px; font-weight: 600; fill: #f1bd72; }
+      .teal { fill: #83d8c8; }
+      .amber { fill: #f1b45c; }
+      .muted { fill: #8c9c9e; }
+      .panel { fill: #111a1d; stroke: #2c3a3d; stroke-width: 2; }
+      .rule { stroke: #344447; stroke-width: 2; }
+      .heavy { stroke: #c4c9c0; stroke-width: 8; }
+      .light { stroke: #80d3c4; stroke-width: 5; }
+      .microline { stroke: #f0b65e; stroke-width: 4; }
+      .thin { stroke: #607175; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1800" fill="url(#bg)"/>
+  <rect width="2400" height="1800" fill="url(#grid)" opacity=".27"/>
+
+  <!-- Header -->
+  <text x="90" y="76" class="kicker">THE COMPOUND  /  INFRASTRUCTURE ATLAS</text>
+  <text x="90" y="142" class="title">PLANETARY RAILWAY SYSTEM</text>
+  <text x="92" y="184" class="subtitle">One interoperable network — from a 0.5 m delivery pod to a 10 m-wide mobile home.</text>
+  <text x="2305" y="96" text-anchor="end" class="small">DESIGN 07.03</text>
+  <text x="2305" y="130" text-anchor="end" class="small">METRIC UNITS</text>
+  <line x1="90" y1="207" x2="2310" y2="207" class="rule"/>
+
+  <!-- Hero carrier system -->
+  <rect x="80" y="230" width="2240" height="490" rx="18" fill="url(#cave)" stroke="#344447" stroke-width="2"/>
+  <path d="M90 487Q190 280 360 290Q485 215 640 290Q820 240 930 300Q1050 210 1210 280Q1350 230 1485 305Q1645 205 1790 310Q1940 235 2080 300Q2220 300 2310 410V720H90Z" fill="#0e1517" opacity=".63"/>
+  <path d="M90 530Q240 480 390 510T700 500T1010 510T1320 490T1630 505T1940 480T2310 510" fill="none" stroke="#395056" stroke-width="3"/>
+  <path d="M120 520Q155 450 190 520M205 520Q240 430 275 520M145 520V558M230 520V565" fill="none" stroke="#4a6d64" stroke-width="7" opacity=".65"/>
+  <path d="M1760 300Q1770 390 1765 470M1805 305Q1810 385 1810 440" fill="none" stroke="#72bfc0" stroke-width="5" opacity=".55"/>
+  <text x="118" y="274" class="kicker">01 / LARGE-CARRIER CONSIST</text>
+  <text x="118" y="309" class="small">One module per platform • platforms couple into a long train</text>
+
+  <!-- Carrier module platforms -->
+  <g>
+    <rect x="175" y="458" width="420" height="130" rx="8" fill="#263337" stroke="#788588" stroke-width="3"/>
+    <rect x="195" y="365" width="380" height="92" rx="6" fill="url(#module)" stroke="#f2f0e6" stroke-width="2"/>
+    <rect x="218" y="386" width="105" height="53" rx="3" fill="#27383b"/>
+    <rect x="338" y="386" width="76" height="53" rx="3" fill="#344548"/>
+    <rect x="432" y="386" width="120" height="53" rx="3" fill="#b78a59"/>
+    <text x="385" y="423" text-anchor="middle" font-size="18" fill="#182326">10 × 5 × 2.5 m</text>
+    <text x="385" y="555" text-anchor="middle" class="small">PLATFORM 01</text>
+
+    <rect x="625" y="458" width="420" height="130" rx="8" fill="#263337" stroke="#788588" stroke-width="3"/>
+    <rect x="645" y="365" width="380" height="92" rx="6" fill="url(#module)" stroke="#f2f0e6" stroke-width="2"/>
+    <rect x="668" y="386" width="105" height="53" rx="3" fill="#27383b"/>
+    <rect x="788" y="386" width="76" height="53" rx="3" fill="#344548"/>
+    <rect x="882" y="386" width="120" height="53" rx="3" fill="#b78a59"/>
+    <text x="835" y="423" text-anchor="middle" font-size="18" fill="#182326">10 × 5 × 2.5 m</text>
+    <text x="835" y="555" text-anchor="middle" class="small">PLATFORM 02</text>
+
+    <rect x="1075" y="458" width="420" height="130" rx="8" fill="#263337" stroke="#788588" stroke-width="3"/>
+    <rect x="1095" y="365" width="380" height="92" rx="6" fill="url(#module)" stroke="#f2f0e6" stroke-width="2"/>
+    <rect x="1118" y="386" width="105" height="53" rx="3" fill="#27383b"/>
+    <rect x="1238" y="386" width="76" height="53" rx="3" fill="#344548"/>
+    <rect x="1332" y="386" width="120" height="53" rx="3" fill="#b78a59"/>
+    <text x="1285" y="423" text-anchor="middle" font-size="18" fill="#182326">10 × 5 × 2.5 m</text>
+    <text x="1285" y="555" text-anchor="middle" class="small">PLATFORM 03</text>
+  </g>
+  <path d="M595 505H625M1045 505H1075" stroke="#f1b45c" stroke-width="7"/>
+  <circle cx="610" cy="505" r="7" fill="#f1b45c"/><circle cx="1060" cy="505" r="7" fill="#f1b45c"/>
+
+  <!-- Side mini-train guideways and small cars -->
+  <line x1="165" y1="606" x2="1510" y2="606" class="light"/>
+  <line x1="165" y1="618" x2="1510" y2="618" class="light"/>
+  <line x1="165" y1="627" x2="1510" y2="627" class="heavy"/>
+  <line x1="165" y1="639" x2="1510" y2="639" class="heavy"/>
+  <g transform="translate(340 555)">
+    <rect x="0" y="0" width="90" height="38" rx="12" fill="#83d8c8"/>
+    <path d="M14 8h24v13H14zM46 8h25v13H46z" fill="#1c3032"/>
+    <circle cx="20" cy="42" r="7" fill="#e6e6dd"/><circle cx="69" cy="42" r="7" fill="#e6e6dd"/>
+  </g>
+  <g transform="translate(1135 555)">
+    <rect x="0" y="0" width="90" height="38" rx="12" fill="#83d8c8"/>
+    <path d="M14 8h24v13H14zM46 8h25v13H46z" fill="#1c3032"/>
+    <circle cx="20" cy="42" r="7" fill="#e6e6dd"/><circle cx="69" cy="42" r="7" fill="#e6e6dd"/>
+  </g>
+  <text x="840" y="654" class="micro">5 m HEAVY-GAUGE SUPPORT PAIR</text>
+
+  <!-- Underframe micro channel -->
+  <line x1="260" y1="674" x2="1440" y2="674" class="microline"/>
+  <line x1="260" y1="686" x2="1440" y2="686" class="microline"/>
+  <g fill="#f1b45c">
+    <rect x="525" y="655" width="32" height="25" rx="4"/>
+    <rect x="970" y="655" width="32" height="25" rx="4"/>
+  </g>
+  <text x="280" y="710" class="micro amber">0.35 m MICRO PAIR UNDER MODULES · 0.8 m CLEAR CHANNEL</text>
+
+  <!-- Hero dimensions -->
+  <path d="M1575 366V589M1563 366H1587M1563 589H1587" fill="none" stroke="#f1b45c" stroke-width="3"/>
+  <text x="1600" y="474" class="metric">10 m</text>
+  <text x="1600" y="505" class="small">overall width</text>
+  <text x="1600" y="551" class="label">12 × 10 m platform</text>
+  <text x="1600" y="580" class="small">one 10 × 5 m module</text>
+  <text x="1600" y="609" class="small">per platform wagon</text>
+
+  <!-- Eight-rail cross-section -->
+  <rect x="1820" y="275" width="455" height="405" rx="14" fill="#111a1d" stroke="#435356" stroke-width="2"/>
+  <text x="1850" y="318" class="panel-title">8 RAILS / 3 SYSTEMS</text>
+  <text x="1850" y="350" class="small">Carrier cross-section · not to scale</text>
+  <rect x="1923" y="385" width="248" height="65" rx="7" fill="#c8cec4"/>
+  <text x="2047" y="425" text-anchor="middle" font-size="20" fill="#172124">5 m MODULE</text>
+  <line x1="1930" y1="460" x2="1930" y2="495" stroke="#e5e6dd" stroke-width="7"/>
+  <line x1="2164" y1="460" x2="2164" y2="495" stroke="#e5e6dd" stroke-width="7"/>
+  <line x1="1867" y1="473" x2="1896" y2="473" class="light"/>
+  <line x1="1867" y1="489" x2="1896" y2="489" class="light"/>
+  <line x1="2198" y1="473" x2="2227" y2="473" class="light"/>
+  <line x1="2198" y1="489" x2="2227" y2="489" class="light"/>
+  <line x1="1930" y1="505" x2="2164" y2="505" class="heavy"/>
+  <line x1="1980" y1="548" x2="2114" y2="548" class="microline"/>
+  <line x1="1980" y1="562" x2="2114" y2="562" class="microline"/>
+  <text x="1850" y="525" class="micro teal">MINI LEFT + RIGHT: 4 RAILS</text>
+  <text x="1850" y="590" class="micro">HEAVY SUPPORT: 2 RAILS · 5 m GAUGE</text>
+  <text x="1850" y="624" class="micro amber">UNDERBODY MICRO: 2 RAILS</text>
+  <text x="1850" y="658" class="small">2 + 4 + 2 = 8</text>
+
+  <!-- Panel 1: corridor -->
+  <rect x="80" y="750" width="1080" height="430" rx="16" class="panel"/>
+  <text x="115" y="797" class="kicker">02 / LIGHT-RAIL CORRIDOR</text>
+  <text x="115" y="835" class="panel-title">Four rails = two adjacent two-rail tracks</text>
+  <text x="115" y="868" class="small">Each pair: 0.35 m gauge  ·  track centre lines: 0.75 m apart</text>
+  <line x1="115" y1="890" x2="1125" y2="890" class="rule"/>
+  <text x="125" y="925" class="label teal">MICRO MODE</text>
+  <text x="125" y="953" class="small">Both tracks available</text>
+  <line x1="385" y1="919" x2="575" y2="919" class="light"/>
+  <line x1="385" y1="932" x2="575" y2="932" class="light"/>
+  <line x1="635" y1="919" x2="825" y2="919" class="light"/>
+  <line x1="635" y1="932" x2="825" y2="932" class="light"/>
+  <rect x="430" y="896" width="36" height="28" rx="4" fill="#f1b45c"/>
+  <rect x="682" y="896" width="36" height="28" rx="4" fill="#f1b45c"/>
+  <text x="865" y="929" class="small amber">two 0.5 m pods</text>
+  <line x1="115" y1="980" x2="1125" y2="980" class="rule"/>
+  <text x="125" y="1022" class="label teal">MINI MODE</text>
+  <text x="125" y="1050" class="small">outer track in use</text>
+  <line x1="385" y1="1016" x2="575" y2="1016" class="light"/>
+  <line x1="385" y1="1029" x2="575" y2="1029" class="light"/>
+  <line x1="635" y1="1016" x2="825" y2="1016" class="light" opacity=".35"/>
+  <line x1="635" y1="1029" x2="825" y2="1029" class="light" opacity=".35"/>
+  <g transform="translate(688 978)">
+    <rect x="0" y="0" width="102" height="42" rx="13" fill="#83d8c8"/>
+    <path d="M15 8h31v18H15zM54 8h32v18H54z" fill="#1b3031"/>
+    <circle cx="22" cy="44" r="7" fill="#e5e7df"/><circle cx="79" cy="44" r="7" fill="#e5e7df"/>
+  </g>
+  <text x="860" y="1018" class="small">inner track reserved by 1 m body width</text>
+  <text x="385" y="1100" class="small">Two micro pods may run side by side or in opposite directions.</text>
+  <text x="385" y="1133" class="small amber">A mini-train reserves both tracks; no passing in this section.</text>
+
+  <!-- Panel 2: vehicle scale -->
+  <rect x="1190" y="750" width="1130" height="430" rx="16" class="panel"/>
+  <text x="1225" y="797" class="kicker">03 / VEHICLE SCALE</text>
+  <text x="1225" y="835" class="panel-title">Shared routes, distinct envelopes</text>
+  <line x1="1225" y1="860" x2="2285" y2="860" class="rule"/>
+  <g>
+    <rect x="1245" y="912" width="72" height="72" rx="10" fill="#f1b45c"/>
+    <text x="1281" y="1008" text-anchor="middle" class="metric">0.5 m</text>
+    <text x="1281" y="1040" text-anchor="middle" class="small">micro pod</text>
+    <text x="1281" y="1070" text-anchor="middle" class="micro">0.5 × 0.5 × 0.5 m</text>
+
+    <rect x="1430" y="927" width="140" height="52" rx="17" fill="#83d8c8"/>
+    <circle cx="1460" cy="983" r="8" fill="#e5e7df"/><circle cx="1541" cy="983" r="8" fill="#e5e7df"/>
+    <text x="1500" y="1008" text-anchor="middle" class="metric">1 m</text>
+    <text x="1500" y="1040" text-anchor="middle" class="small">mini car width</text>
+    <text x="1500" y="1070" text-anchor="middle" class="micro">2 × 1 × 1.6 m · 4 wheels</text>
+
+    <rect x="1660" y="908" width="225" height="78" rx="7" fill="#d4d7cd"/>
+    <rect x="1680" y="926" width="48" height="42" fill="#26393b"/>
+    <rect x="1740" y="926" width="52" height="42" fill="#b88b5a"/>
+    <text x="1773" y="1008" text-anchor="middle" class="metric">5 m</text>
+    <text x="1773" y="1040" text-anchor="middle" class="small">module width / gauge</text>
+    <text x="1773" y="1070" text-anchor="middle" class="micro">module: 10 × 5 × 2.5 m</text>
+
+    <rect x="1980" y="895" width="250" height="100" rx="9" fill="#334347" stroke="#9ba8a7" stroke-width="2"/>
+    <rect x="2002" y="908" width="94" height="74" rx="5" fill="#cbd1c7"/>
+    <rect x="2110" y="908" width="94" height="74" rx="5" fill="#cbd1c7"/>
+    <text x="2105" y="1017" text-anchor="middle" class="metric">10 m</text>
+    <text x="2105" y="1047" text-anchor="middle" class="small">carrier overall width</text>
+    <text x="2105" y="1076" text-anchor="middle" class="micro">12 × 10 m platform · 1 module each</text>
+  </g>
+  <text x="1225" y="1138" class="small">Two wheel trains per wagon · eight wheels per wheel train · four wheels on each side.</text>
+
+  <!-- Panel 3: transfer mechanics -->
+  <rect x="80" y="1210" width="1460" height="475" rx="16" class="panel"/>
+  <text x="115" y="1258" class="kicker">04 / TRANSFER MECHANISMS</text>
+  <text x="115" y="1296" class="panel-title">Low-speed, interlocked handoffs</text>
+  <line x1="115" y1="1320" x2="1505" y2="1320" class="rule"/>
+  <line x1="565" y1="1345" x2="565" y2="1655" class="rule"/>
+  <line x1="1030" y1="1345" x2="1030" y2="1655" class="rule"/>
+
+  <!-- Transfer A -->
+  <text x="120" y="1364" class="label teal">A / MINI → CARRIER</text>
+  <path d="M140 1420H505" stroke="#607175" stroke-width="5"/>
+  <path d="M140 1432H505" stroke="#607175" stroke-width="5"/>
+  <rect x="225" y="1388" width="130" height="36" rx="13" fill="#83d8c8"/>
+  <rect x="370" y="1384" width="100" height="48" rx="8" fill="#9ba9a4"/>
+  <path d="M347 1448H380" stroke="#83d8c8" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="145" y="1490" class="metric">≤ 0.5 m/s</text>
+  <text x="145" y="1524" class="small">approach speed</text>
+  <text x="145" y="1565" class="label">Δv ≤ 0.05 m/s</text>
+  <text x="145" y="1598" class="small">lock before acceleration;</text>
+  <text x="145" y="1627" class="small">passengers stay seated.</text>
+
+  <!-- Transfer B -->
+  <text x="590" y="1364" class="label amber">B / MICRO DELIVERY</text>
+  <path d="M605 1420H990" stroke="#f1b45c" stroke-width="4"/>
+  <path d="M605 1432H990" stroke="#f1b45c" stroke-width="4"/>
+  <path d="M605 1468H990" stroke="#83d8c8" stroke-width="5"/>
+  <path d="M605 1480H990" stroke="#83d8c8" stroke-width="5"/>
+  <rect x="690" y="1394" width="33" height="28" rx="4" fill="#f1b45c"/>
+  <rect x="820" y="1439" width="120" height="30" rx="10" fill="#83d8c8"/>
+  <path d="M736 1408C775 1408 785 1452 816 1452" fill="none" stroke="#f1b45c" stroke-width="3" marker-end="url(#arrowAmber)"/>
+  <text x="605" y="1522" class="metric">≤ 1 m/s</text>
+  <text x="605" y="1554" class="small">dock section speed</text>
+  <text x="605" y="1595" class="label">Δv ≤ 0.05 m/s</text>
+  <text x="605" y="1627" class="small">pod aligns, locks and transfers.</text>
+
+  <!-- Transfer C -->
+  <text x="1055" y="1364" class="label">C / MODULE SLED</text>
+  <rect x="1080" y="1394" width="360" height="95" rx="7" fill="#283538"/>
+  <rect x="1105" y="1407" width="180" height="68" rx="5" fill="#d0d3c9"/>
+  <rect x="1300" y="1434" width="110" height="42" rx="5" fill="#3c514f"/>
+  <path d="M1195 1502H1365" fill="none" stroke="#83d8c8" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1080" y="1542" class="metric">≤ 0.1 m/s</text>
+  <text x="1080" y="1574" class="small">lateral transfer speed</text>
+  <text x="1080" y="1615" class="label">wagon stopped + locked</text>
+  <text x="1080" y="1645" class="small">sled remains with parked module</text>
+
+  <!-- Panel 4: rotary pocket and control -->
+  <rect x="1570" y="1210" width="750" height="475" rx="16" class="panel"/>
+  <text x="1605" y="1258" class="kicker">05 / 90° BOGIE POCKET</text>
+  <text x="1605" y="1296" class="panel-title">Rotate one wheel train at a time</text>
+  <line x1="1605" y1="1320" x2="2285" y2="1320" class="rule"/>
+  <line x1="1690" y1="1415" x2="2040" y2="1415" stroke="#c4c9c0" stroke-width="6"/>
+  <line x1="1690" y1="1428" x2="2040" y2="1428" stroke="#c4c9c0" stroke-width="6"/>
+  <line x1="1880" y1="1328" x2="1880" y2="1510" stroke="#c4c9c0" stroke-width="6"/>
+  <line x1="1893" y1="1328" x2="1893" y2="1510" stroke="#c4c9c0" stroke-width="6"/>
+  <rect x="1750" y="1382" width="105" height="80" rx="10" fill="#35464a" stroke="#83d8c8" stroke-width="3"/>
+  <rect x="1862" y="1377" width="90" height="90" rx="45" fill="#b98a4f" stroke="#f1c37e" stroke-width="4"/>
+  <circle cx="1907" cy="1422" r="25" fill="#273235"/>
+  <path d="M1907 1422V1392" stroke="#f1c37e" stroke-width="5" marker-end="url(#arrowAmber)"/>
+  <rect x="1955" y="1382" width="105" height="80" rx="10" fill="#35464a" stroke="#728285" stroke-width="3"/>
+  <text x="1605" y="1496" class="small">Near cassette indexes; far bogie stays locked.</text>
+  <text x="1605" y="1526" class="small">Translating frames reposition each bogie onto</text>
+  <text x="1605" y="1556" class="small">the perpendicular route. Wagon remains supported.</text>
+  <text x="1605" y="1600" class="label amber">Index: ≤ 0.25 rpm  ·  transfer: ≤ 0.1 m/s</text>
+  <text x="1605" y="1632" class="small">Approach / departure: ≤ 0.5 m/s · wagon stopped for indexing</text>
+
+  <!-- Operating system footer -->
+  <line x1="80" y1="1710" x2="2320" y2="1710" class="rule"/>
+  <text x="90" y="1750" class="small teal">PEOPLE</text>
+  <text x="176" y="1750" class="small">schedule trips + deliveries in one system</text>
+  <text x="690" y="1750" class="small amber">AUTONOMY</text>
+  <text x="820" y="1750" class="small">routes · switches · separation · docking</text>
+  <text x="1395" y="1750" class="small muted">POWER</text>
+  <text x="1478" y="1750" class="small">traction method intentionally unspecified</text>
+  <text x="2310" y="1750" text-anchor="end" class="micro">TERMINAL MOVEMENT ≤ 1.5 m/s</text>
+</svg>

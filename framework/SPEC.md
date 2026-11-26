@@ -191,14 +191,57 @@ The building has a **circulatory infrastructure** comparable to the internal log
 
 Railways are deeply integrated into life across the planet, connecting Compounds, cities, factories, wilderness destinations and underground environments. The system uses several interoperable gauges and vehicle scales, from micro-freight routes to very large carriers. It is both planetary infrastructure and a way to explore and inhabit the world. It also supports a nomadic culture: people can travel with mobile homes, visit one another while in transit, gather around shared carriers, and temporarily occupy scenic sidings or remote destinations. The railway is connective tissue for everyday life and social experience, not merely a means of moving freight.
 
-The rail hierarchy includes:
+#### Standard dimensions and gauges
 
-- **Micro-freight:** compact cargo units for food and other small goods, including refrigerated pods around 50 × 50 cm. Outside dense city networks, micro-freight units are commonly paired with or accompanied by mini-trains.
-- **Mini-trains:** small, amusement-park-like trains of single-person open or enclosed cars, also usable for cargo. They fit nearly all routes except micro-freight-only lines. They can couple with larger carriers and are a favored way to explore underground terminals, factories and the mechanisms of autonomous industry. Occasionally, a person may inspect a mechanism directly.
-- **Module trains:** personal or utility trains carrying standardized thematic rooms and other modules. They serve routes inside Compounds as well as long-distance connections between cities.
-- **Large carriers:** very wide carriers, approximately 12 m across, that transport several standard modules together. Loads may include bedrooms, home offices, shops, markets or a complete house. Carriers may serve utility logistics or personal travel.
+All railway dimensions use metres. Vehicle dimensions are nominal exterior envelopes; running gear, transfer decks and required clearances are additional unless specified.
 
-Large carriers use articulated interconnectors that allow up to 90 degrees of relative movement, helping long vehicles negotiate curved railways. Their width and articulation require generous clearances, broad curves and purpose-designed junctions; they should feel like consequential infrastructure rather than ordinary train cars.
+- **Micro-freight:** the standard pod is 0.5 m × 0.5 m × 0.5 m, including refrigerated delivery pods. It runs on a two-rail light track with a nominal 0.35 m gauge.
+- **Mini-trains:** each open or enclosed single-person car is approximately 2 m long × 1 m wide × 1.6 m high, with four wheels, and uses the same 0.35 m gauge as micro-freight. Cars may be coupled into short trains.
+- **Standard module:** one room module has an exterior envelope of 10 m long × 5 m wide × 2.5 m high. A module travels on its own support sled or module wagon.
+- **Heavy module and carrier gauge:** module wagons and large carriers use a 5 m gauge, with the running rails beneath the two long sides of a standard module.
+- **Large carrier:** the overall carrier platform is 10 m wide. A standard platform wagon is approximately 12 m long × 10 m wide and carries one module centered on it. Multiple platform wagons, each carrying one module, couple into a long consist. The 2.5 m side zones on either side of the 5 m-wide module provide room for structure, access and the mini-train side guideways.
+
+Each module or carrier wagon has two independently articulating wheel trains (bogies), one near each end. Each wheel train has four wheels on each side, eight wheels total. Platform wagons use articulated interconnectors; their joints can articulate up to 90 degrees at a dedicated rotary transfer pocket. This is the maximum mechanical articulation, not a normal track curve. Ordinary running curves remain continuous and broad enough for the complete vehicle envelope.
+
+#### Shared micro-freight and mini-train corridor
+
+The shared light-rail corridor has four rails arranged as two adjacent two-rail tracks. Each track has a 0.35 m gauge, and their centre lines are 0.75 m apart. The track farther from the corridor centre is the outer track.
+
+Micro-freight pods use either track. Two pods can travel side by side, or the tracks can be assigned to opposite directions. A mini-train runs on the outer pair. Its 1 m-wide car occupies the clearance envelope of the neighboring inner track, so the inner track is reserved while a mini-train passes. A mini-train cannot pass another mini-train in this four-rail section.
+
+An in-motion delivery to a mini-train uses a designated docking section with a separate micro-freight pair placed beyond the mini-train's swept envelope or on a protected lower level. The pod matches the mini-train's speed, locks to a delivery port, transfers its cargo, and returns to its route. The four-rail corridor by itself is not used for this handoff while occupied by a mini-train.
+
+#### Module trams, large carriers and transfers
+
+An autonomous module tram carries one standard module at a time on the 5 m heavy gauge. A 0.35 m-gauge micro-freight pair runs through a protected underframe channel with 0.8 m clear height. The 0.5 m pod can pass beneath the module and deliver through a secure lower module port. The channel is too small for a mini-train; people reach a module from a stopped mini-train at a passenger access platform.
+
+The large carrier uses eight rails in three vertically or laterally distinct systems:
+
+- two 5 m-gauge rails carry the carrier platform;
+- one 0.35 m-gauge mini-train pair runs along each side, allowing access from either side;
+- one 0.35 m-gauge micro-freight pair runs through a protected underbody channel.
+
+The side mini-train pairs connect to the planetary mini-train network at designated transfer docks. A mini-train boards or leaves a moving carrier only at a synchronized, interlocked docking section. Passengers remain seated during vehicle docking; no person crosses an open gap while the vehicles are moving. The micro-freight channel has protected delivery ports to the modules carried above it.
+
+Each module is secured to a standard transfer sled. At a destination, a powered transfer deck moves the sled sideways from the carrier onto a parking spur or engineered level pad. The wagon must be stopped and locked before the transfer begins. The sled then locks to the parking position and can connect to standardized utility interfaces for hydraulics, power, network and sewer. A carrier consist can leave while the module remains parked.
+
+#### Rotary bogie transfer pockets
+
+At selected junctions, a wagon can make a controlled 90-degree route change without placing the entire wagon on one rotating turntable. The wagon stops and locks. A dedicated rotary rail cassette receives one wheel train at a time and turns it through the required angle while the other wheel train remains supported and secured. Powered translating transfer carriages then reposition the two bogies in sequence along the quarter-turn route and align them with the outgoing guideway. The wagon stays supported and level as it changes heading. Fixed-pivot bogie turntables alone cannot reposition both bogies onto a perpendicular route; the translating frames and their coordinated movement are essential parts of this specialized transfer pocket. This is not a sharp 90-degree curve in ordinary track.
+
+The design has a real-world component-level precedent: rail maintenance specifications include 90-degree bogie turntables, and rolling-stock standards use turntables or traversers to test bogie rotation relative to a vehicle body. The Compound's sequential, load-bearing route-change system extends those workshop mechanisms into a specialized operating junction. [Metro Manila Subway Project bogie-turntable requirements](https://www.ps-philgeps.gov.ph/home/images/BAC/ForeignAssitedProjects/2019/PH-P267/CP106/08%20Maintenance%20Vehicle%20and%20Depot%20Equipment_12%20Dec%202019%20%28PA%29.pdf); [Transport for NSW bogie-swing standard](https://standards.transport.nsw.gov.au/_entity/annotation/e48193ab-a435-ed11-9db2-000d3ae019e0).
+
+#### Transfer speeds and autonomous operation
+
+Transfer speeds are deliberately low and apply only in designated, interlocked sections:
+
+- Terminal and yard movements: at most 1.5 m/s.
+- Mini-train docking to a large carrier: at most 0.5 m/s, with relative speed at the coupling point no greater than 0.05 m/s.
+- Micro-freight docking to a moving mini-train, module tram or carrier: at most 1 m/s through the docking section, with relative speed no greater than 0.05 m/s.
+- Module sled lateral transfer: at most 0.1 m/s, with the wagon stationary and locked.
+- Rotary bogie-pocket approach and departure: at most 0.5 m/s; the wagon is stationary during indexing. Rotary cassettes turn at no more than 0.25 revolutions per minute, and translating decks move at no more than 0.1 m/s.
+
+People schedule journeys, deliveries, destinations and timing through one shared software system. Route planning, traffic separation, switch operation, docking alignment and safety interlocks are autonomous. The traction and power-supply method for the railway fleet is intentionally undocumented.
 
 The railway transports:
 
@@ -212,7 +255,7 @@ The railway transports:
 - expedition equipment
 - complete modules
 
-Personal and utilitarian use are separate from vehicle scale: a carrier of any suitable class may serve a person or the shared logistics network. Large carriers can take a person's assembled home into the mountains or deep cave regions. On long-distance journeys, a carrier may send mini-trains or micro-freight scout units ahead—sometimes hundreds of meters or kilometers—to inspect the route and report conditions.
+Personal and utilitarian use are separate from vehicle scale: a carrier of any suitable class may serve a person or the shared logistics network. Large carriers can take a person's assembled home into the mountains or deep cave regions. On long-distance journeys, a carrier may send mini-trains or micro-freight scout units ahead—sometimes hundreds of metres or kilometres—to inspect the route and report conditions.
 
 Rail branches and scenic sidings provide places to stop, park and settle. Some destinations have dedicated landing or parking forks near waterfalls, beaches, mountain overlooks, jungle clearings and cave entrances. People may stay for weeks or months, then move on; temporary occupation does not make a place permanent private property. Unused claimed space eventually returns to public availability. Many such sites are near a railway.
 
@@ -226,7 +269,7 @@ There is no room in the owner's Compound for one enormous personal carrier. Inst
 
 The owner's home-base wagons include a wardrobe-shop, a home office with its own data servers, a bedroom and intimate spaces. While travelling, these spaces can be made opaque or transparent according to place and circumstance. Privacy systems allow the owner to sleep even beside a busy downtown street with windows and walls discreetly closed.
 
-Standard utility interfaces let parked wagons share hydraulics, power, network and sewer services. Some large carriers also have to bring their own water tanks or waste, sewage and garbage collection capacity. The system should show believable standardized connections without implying that every stop provides every service.
+Standard utility interfaces let parked wagons share hydraulics, power, network and sewer services. The railway's traction power remains unspecified. Some large carriers also have to bring their own water tanks or waste, sewage and garbage collection capacity. The system should show believable standardized connections without implying that every stop provides every service.
 
 The railway is not a single scenic train track.
 
@@ -1199,7 +1242,7 @@ The terminal should feel more like an underground logistics district than a stor
 
 ### Module movement
 
-Interchangeable modules are transported by autonomous industrial electric **module trams**.
+Interchangeable modules are transported by autonomous industrial **module trams** on the 5 m heavy gauge.
 
 These are specialized rail carriers rather than conventional locomotives.
 
@@ -1211,11 +1254,13 @@ They are:
 - quiet
 - highly maneuverable
 - designed to carry complete modules
+- built around the 10 m × 5 m × 2.5 m standard module envelope
+- fitted with a protected 0.8 m-high underframe channel for the 0.35 m-gauge micro-freight pair
 
 A tram can:
 
 - carry a complete module
-- move through narrow-gauge rail corridors
+- move through the 5 m module-gauge corridors
 - stop precisely at transfer points
 - negotiate rail junctions
 - change routes through transfer machinery
