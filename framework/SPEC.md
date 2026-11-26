@@ -195,13 +195,21 @@ Railways are deeply integrated into life across the planet, connecting Compounds
 
 All railway dimensions use metres. Vehicle dimensions are nominal exterior envelopes; running gear, transfer decks and required clearances are additional unless specified.
 
-- **Micro-freight:** the standard pod is 0.5 m × 0.5 m × 0.5 m, including refrigerated delivery pods. It runs on a two-rail light track with a nominal 0.35 m gauge.
-- **Mini-trains:** each open or enclosed single-person car is approximately 2 m long × 1 m wide × 1.6 m high, with four wheels, and uses the same 0.35 m gauge as micro-freight. Cars may be coupled into short trains.
-- **Standard module:** one room module has an exterior envelope of 10 m long × 5 m wide × 2.5 m high. A module travels on its own support sled or module wagon.
+- **Micro-freight:** the standard pod is 0.5 m × 0.5 m × 0.5 m, including refrigerated delivery pods. It runs on a two-rail light track with a nominal 0.35 m gauge. Specialized shells and cargo fittings remain within this standard envelope.
+- **Mini-trains:** each open or enclosed single-person car is approximately 2 m long × 1 m wide × 2 m high, with four wheels, and uses the same 0.35 m gauge as micro-freight. Passenger cars carry at most one person; freight-configured cars carry secured small goods within the same exterior envelope. Cars may be coupled into short trains; a two-car consist is approximately 4 m long.
+- **Standard module:** room modules are 5 m wide × 2.5 m high, with either a 10 m standard length or a 20 m double length. Each travels on its own support sled or a matching module wagon.
 - **Heavy module and carrier gauge:** module wagons and large carriers use a 5 m gauge, with the running rails beneath the two long sides of a standard module.
-- **Large carrier:** the overall carrier platform is 10 m wide. A standard platform wagon is approximately 12 m long × 10 m wide and carries one module centered on it. Multiple platform wagons, each carrying one module, couple into a long consist. The 2.5 m side zones on either side of the 5 m-wide module provide room for structure, access and the mini-train side guideways.
+- **Large carrier:** the standard large-carrier wagon is 20 m long × 10 m wide × 2.5 m high. Module-carrying wagons are available in 10 m and 20 m lengths to match the corresponding module length. Each platform level carries one module; two stacked 2.5 m module levels make a 5 m double-height configuration. Multiple wagons couple into a long consist. The 10 m-wide carrier platform leaves 2.5 m side zones on either side of a 5 m-wide module for structure, access and mini-train guideways.
 
 Each module or carrier wagon has two independently articulating wheel trains (bogies), one near each end. Each wheel train has four wheels on each side, eight wheels total. Platform wagons use articulated interconnectors; their joints can articulate up to 90 degrees at a dedicated rotary transfer pocket. This is the maximum mechanical articulation, not a normal track curve. Ordinary running curves remain continuous and broad enough for the complete vehicle envelope.
+
+#### Visual continuity for railway depictions
+
+Keep vehicle scale and rail topology consistent across images. Micro-freight pods remain compact 0.5 m cubes on their own 0.35 m-gauge pair, with rail-running wheels beneath the pod rather than road tires or legs. Different cargo types may change a pod's closure, panel or color, but not its standard exterior envelope. Mini-train cars remain 2 m × 1 m × 2 m; freight loads fit securely within that envelope. A passenger mini-train car has at most one seated person.
+
+Show track pairs as distinct and physically supported. Keep routes straight or parallel where possible. A same-level crossing or merge needs a visible, mechanically plausible switch; a grade-separated crossing needs clear vertical separation and structural support. Do not draw rails that simply overlap, branch without turnouts, or visually merge different gauges. At a docking point, show the correct dedicated approach pair, aligned interfaces and a flush transfer. Keep multi-route scenes sparse enough that each interaction can be followed.
+
+For large carriers, retain the 10 m width, 10 m or 20 m wagon length matched to its module, and 2.5 m single module height. A 5 m double-height configuration uses two distinct, structurally supported module levels, one module on each level.
 
 #### Shared micro-freight and mini-train corridor
 
@@ -213,7 +221,7 @@ An in-motion delivery to a mini-train uses a designated docking section with a s
 
 #### Module trams, large carriers and transfers
 
-An autonomous module tram carries one standard module at a time on the 5 m heavy gauge. A 0.35 m-gauge micro-freight pair runs through a protected underframe channel with 0.8 m clear height. The 0.5 m pod can pass beneath the module and deliver through a secure lower module port. The channel is too small for a mini-train; people reach a module from a stopped mini-train at a passenger access platform.
+An autonomous module tram carries one standard module at a time on the 5 m heavy gauge. It supports either the 10 m standard module or the 20 m double-length module on a correspondingly sized sled or wagon. A 0.35 m-gauge micro-freight pair runs through a protected underframe channel with 0.8 m clear height. The 0.5 m pod can pass beneath the module and deliver through a secure lower module port. The channel is too small for a mini-train; people reach a module from a stopped mini-train at a passenger access platform.
 
 The large carrier uses eight rails in three vertically or laterally distinct systems:
 
@@ -1254,7 +1262,7 @@ They are:
 - quiet
 - highly maneuverable
 - designed to carry complete modules
-- built around the 10 m × 5 m × 2.5 m standard module envelope
+- built around a 5 m-wide × 2.5 m-high module envelope, in 10 m standard or 20 m double lengths
 - fitted with a protected 0.8 m-high underframe channel for the 0.35 m-gauge micro-freight pair
 
 A tram can:
