@@ -2,9 +2,16 @@
 
 ## Prompt
 
-First-person photograph from inside my personal Compound on a quiet evening with my girlfriend. We are sharing a simple pause after the day: two cups or glasses, an open book, a half-finished conversation, and one of us reaching toward the other across a deep concrete window seat. The large brutalist room feels genuinely lived in, with soft lamps, personal objects, a few imperfectly arranged books, and a broad planted opening into misty cliffs and dense vegetation. A small personal train platform or the end of a bedroom wagon is visible far behind, integrated into the home rather than displayed as a novelty. The relationship should feel relaxed and affectionate, never posed; the camera is my viewpoint, with a hand, knee, sleeve, or reflection only if it occurs naturally. Warm interior light against cool outdoor air, realistic concrete, wood, glass, fabric, plants, and weather, intimate everyday photography, physically plausible architecture, no architectural-render polish.
+First-person photograph from inside my personal Compound on a quiet evening with Yasmin, my recurring partner. We are sharing a simple pause after the day: two cups or glasses, an open book, a half-finished conversation, and one of us reaching toward the other across a deep concrete window seat. The large brutalist room feels genuinely lived in, with soft lamps, personal objects, a few imperfectly arranged books, and a broad planted opening into misty cliffs and dense vegetation. A small personal train platform or the end of a bedroom wagon is visible far behind, integrated into the home rather than displayed as a novelty; if the track is visible, it belongs to a protected private railway block and remains a continuous paired alignment with a physically connected platform. The relationship should feel relaxed and affectionate, never posed; the camera is my viewpoint, with a hand, knee, sleeve, or reflection only if it occurs naturally. Warm interior light against cool outdoor air, realistic concrete, wood, glass, fabric, plants, and weather, intimate everyday photography, physically plausible architecture, no architectural-render polish. Generate three related variations or continuations that preserve the same room, relationship and cave or cliff geography while changing the book, drink, weather or small gesture.
 
-## Optional reference
+## Reference guidance
 
-Use `framework/references/` only if a visible protagonist needs identity continuity. The first-person viewpoint can carry the scene without showing either face.
+Use `framework/references/` only for broad identity continuity if a visible hand, reflection or partial figure requires it. Do not copy any reference pose, outfit or background; the first-person viewpoint can carry the scene without showing either face.
+
+For this scene, apply the following canon:
+
+- This is a shared moment in the owner's personal Compound, not a posed couple portrait. Yasmin is the recurring partner; preserve natural interaction, separate activity and lived-in evidence.
+- The personal Compound may be contiguous or distributed. The room should read as a real installed or parked domestic space connected to the wider system, not a generic apartment.
+- If the bedroom platform or wagon is visible, it belongs to a permission-controlled private railway block with a dedicated track and sliding deck. Make the boundary legible through geometry or a gate, not interface text; public trains cannot enter.
+- Keep the intimate foreground in contact with monumental cave, fjord or cliff context. Use believable concrete, timber, glass, plants, weather and localized warm light rather than luxury-resort polish.
 

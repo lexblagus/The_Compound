@@ -2,5 +2,17 @@
 
 ## Prompt
 
-First-person candid photograph from a bench in a shared Compound concourse. I am taking a quiet break and watching people arrive, leave, and continue with their own projects and dreams. In the middle distance, one person is dressed for a party, another carries a carefully packed case, and a small group in technical workwear is followed by an orderly cluster of maintenance robots. Others sit with drinks, check a train departure, repair a bag, or wait for someone. No one is posing for the camera; the scene should feel observed rather than staged. The architecture is a large, generous brutalist public interior inside a cave, with a personal train platform, planted edges, worn seating, indirect daylight, and a changing stream of residents. Use layered composition, believable scale, ordinary gestures, varied clothing, and subtle evidence of daily maintenance. Realistic documentary photography, natural exposure, human warmth, no dystopian mood, no futuristic spectacle, no fashion-catalog posing.
+First-person candid photograph from a bench in a shared Compound concourse. I am taking a quiet break and watching people arrive, leave, and continue with their own projects and dreams. In the middle distance, one person is dressed for a party, another carries a carefully packed case, and a small group in technical workwear is accompanied by an orderly cluster of boxy, purpose-built maintenance machines with sensors and tool interfaces, never faces, eyes or humanoid bodies. Others sit with drinks, check a mini-train or carrier departure, repair a bag, or wait for someone. No one is posing for the camera; the scene should feel observed rather than staged. The architecture is a large, generous brutalist public interior inside a cave, with a personal train platform, planted edges, worn seating, indirect daylight, and a changing stream of residents. Any visible track is a continuous paired rail alignment with a consistent gauge, supported bed and physically connected platform; turnouts or crossings are mechanically explicit. Use layered composition, believable scale, ordinary gestures, varied clothing, and subtle evidence of daily maintenance. Realistic documentary photography, natural exposure, human warmth, no dystopian mood, no futuristic spectacle, no fashion-catalog posing. Generate three related variations or continuations that preserve the same concourse and observational viewpoint while changing the passing residents, departure movement, lighting or small everyday action.
+
+## Reference guidance
+
+Use personal appearance references only if a hand, reflection or other visible protagonist detail requires broad identity continuity. Environmental references may guide the cave, public concourse, landscape and circulation without being copied literally.
+
+For this scene, apply the following canon:
+
+- This is Direct POV observation at human scale. People should be engaged in their own routines, not posing for the camera or forming a fashion catalogue.
+- The concourse is a generous brutalist public interior inside a cave, with planted edges, worn seating, indirect daylight, a personal platform and visible routes into the wider Compound.
+- The population is genuinely multicultural and varied in age, body, skin tone, hair, clothing and personal style. Avoid token stereotypes, uniform crowds and exaggerated dystopian mood.
+- Maintenance machines are respected utilitarian equipment, not characters: use sensors, cameras or tool interfaces without eyes, faces, mouths, humanoid anatomy or pet behavior.
+- Any visible railway uses continuous paired rails, consistent gauge, supported track beds and physically connected platforms. Turnouts and crossings must be mechanically explicit.
 

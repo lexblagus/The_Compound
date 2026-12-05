@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.10 — adds cross-generator image guidance, refines cinematic composition rules, and records a provisional total window for natural complex-life-compatible surface habitability.
+> **Specification revision:** v0.11 — adds Series 08 everyday-life canon, personal Compound topology, domestic railway rules, robot taxonomy, public shop-wagon life and long-duration autonomous industry.
 
 ---
 
@@ -200,6 +200,8 @@ All railway dimensions use metres. Vehicle dimensions are nominal exterior envel
 - **Standard module:** room modules are 5 m wide × 2.5 m high, with either a 10 m standard length or a 20 m double length. Each travels on its own support sled or a matching module wagon.
 - **Heavy module and carrier gauge:** module wagons and large carriers use a 5 m gauge, with the running rails beneath the two long sides of a standard module.
 - **Large carrier:** the standard large-carrier wagon is 20 m long × 10 m wide × 2.5 m high. Module-carrying wagons are available in 10 m and 20 m lengths to match the corresponding module length. Each platform level carries one module; two stacked 2.5 m module levels make a 5 m double-height configuration. Multiple wagons couple into a long consist. The 10 m-wide carrier platform leaves 2.5 m side zones on either side of a 5 m-wide module for structure, access and mini-train guideways.
+
+The 0.5 m micro-freight dimension above is the standard **rail pod** envelope. Series 08 also uses larger, floor-running or service-hatch micro-freight robots approximately 1 m × 1 m or 1 m × 2 m. These are distinct vehicle classes, not an expansion of the 0.35 m-gauge pod. A larger service robot must not be shown occupying the standard micro-freight rail pair unless a prompt explicitly establishes a dedicated compatible guideway.
 
 Each module or carrier wagon has two independently articulating wheel trains (bogies), one near each end. Each wheel train has four wheels on each side, eight wheels total. Platform wagons use articulated interconnectors; their joints can articulate up to 90 degrees at a dedicated rotary transfer pocket. This is the maximum mechanical articulation, not a normal track curve. Ordinary running curves remain continuous and broad enough for the complete vehicle envelope.
 
@@ -2544,3 +2546,109 @@ The Compound should remain recognizable as the same world across every future ar
 The visual direction may use eerie, cinematic atmosphere without fantasy: natural optical effects, scale, isolation and light create the uncanny quality. Large architecture and robots remain robust and utilitarian, while human-directed ornament and expressive clothing provide fine-grained variation. Robots are respected tools rather than social companions; stationary, non-expressive mannequins are a specific utilitarian exception for clothing display.
 
 Comparing different image generators on the same prompt has confirmed that wording alone does not guarantee a shared visual genre. The intended invariant is one connected, physically legible world with cinematic photographic treatment; each image prompt should specify its camera view, focal hierarchy and spatial continuity clearly enough to discourage accidental dioramas, detached cutaway panels or illustration-like rendering.
+
+# 38. Series 08 — Everyday Life in the Compound
+
+Series 08 documents the owner's life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
+
+## 38.1 Everyday extraordinary and visual register
+
+The Compound is recognizable through the collision of ordinary life with infrastructure that would be monumental anywhere else. Pair intimate human activity with an extraordinary context when appropriate: a bedroom opening onto a giant cave or tropical fjord, a workshop beside a waterfall and power plant, a person reading beside a rain-filled cliff while a construction spider works outside, or a small shop framing a city-scale structure.
+
+The preferred register is believable documentary photography rather than a polished architectural render or generic science-fiction concept image. Use real materials, physical scale, motivated light, atmospheric depth, maintenance, wear and evidence of use. Monumental geology, brutalist or Roman-like infrastructure, jungle, water, railways, platforms, suspended passages, robots and domestic objects can coexist as mundane parts of life.
+
+## 38.2 Personal Compound topology
+
+The owner's personal Compound has two compatible forms:
+
+- a contiguous, enormous territory containing a bedroom, workshop, library, laboratory, gardens, industry, transport links and shared places;
+- a distributed collection of connected spaces located throughout the world, such as a bedroom in a fjord, a workshop deeper inside a mountain, a nearby library and a temporary retreat elsewhere.
+
+Space is modular and reservable. The resident may rent one parking spot, a large area or several scattered areas. Reservations can be short, long, temporary or effectively locked for an extended period. Duration and size affect the permanence, customization and infrastructure around a place; they do not turn temporary occupation into permanent ownership or an abstract interface. Railways and passages make the dispersed home practical, consistent with the owner's distributed personal railway home in Section 4.1.
+
+## 38.3 Private domestic railway
+
+The bedroom has a railway platform immediately outside it. The platform is part of a private railway block with a dedicated track and sliding deck. Other people and public trains cannot enter this block without the owner's permission. Access control should be legible through protected geometry, gates or an empty approach rather than intrusive interface text.
+
+The bathing, wardrobe and makeup wagons form a permanent personal trainset assigned to the home. The railway brings the requested trainset to the bedroom platform. The bathing wagon includes a warm pool, sauna, shower and towels; the wardrobe wagon holds clothing, accessories, climbing gear and workshop garments; the makeup wagon includes a vanity, cosmetics and hand-care equipment. Couplers, service panels, drainage, safety hardware, windows, sliding decks, clearances and repeated wear should make these modules read as usable railway equipment rather than decorative capsules.
+
+A typical morning sequence is:
+
+1. A breakfast service robot delivers a proper breakfast after the resident orders it on a mobile device.
+2. The resident eats while looking across the fjord or cave and queues the day's train connections.
+3. The bathing wagon arrives with a warm pool, sauna, shower and towels.
+4. The trainset advances or the next module slides into place: wardrobe, then makeup.
+5. The resident chooses clothing and applies the signature eyeliner while ordinary batch trains and freight movements continue far beyond the private block.
+
+The detailed dimensions, rail topology and docking rules remain governed by Section 4.1. A Series 08 prompt should repeat only the scene-critical geometry needed to keep a visible track legible.
+
+## 38.4 Recurring people, companions and viewpoints
+
+The protagonist is an inhabitant of this world, not a generic visitor. First-person scenes document their routines, work, relationships, engineering, electronics, fashion, climbing, caving, trekking, trains and exploration.
+
+Yasmin is the recurring partner and may appear naturally in shared domestic, social, shopping, travel or outdoor moments. Do not make every image a couple portrait. The five cats—Choco, Frida, Téo, Nimona and Tony—are biological companions; where no photographic references exist, depict them generically. Cats and dogs are pets, not robots. Robots may be respected and admired as non-organic life forms, but they remain emotionally distinct from biological companions.
+
+Use one visual mode deliberately for each prompt:
+
+- **Direct POV:** the camera is the owner's viewpoint; hands, arms, clothing, shoes, belongings or an object in use may appear. Do not reveal the face accidentally.
+- **Protagonist observed externally:** a candid third-person view shows the owner in the world. Use personal appearance references only for broad identity continuity, never to copy a pose, outfit or background.
+- **Shared moment:** the owner and another person, especially Yasmin, appear in a natural interaction. Favor relationship and activity over posed portraiture.
+
+The camera should remain at human scale unless a wider industrial context is necessary. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
+
+The Compound's population is genuinely multicultural and varied in age, body, skin tone, hair, clothing, cultural influence and personal style. The energy is closer to Berlin and São Paulo—creative, mixed, contemporary and expressive, but less punk. Avoid token national stereotypes, uniform crowds, fashion-catalogue posing and diversity used as decoration. The protagonist's identity and style remain distinct inside this broader population.
+
+## 38.5 Robot taxonomy and anti-anthropomorphism
+
+Robots are engineered systems, admired for capability but never rendered as androids or people-shaped machines. They have sensors, not eyes: cameras, lidar, depth sensors, inspection optics, proximity sensors and restrained status indicators are acceptable. Faces, mouths, paired expressive eyes, humanoid heads, human hands, human torsos, smiles, pet behavior and implied facial emotion are not. The narrow, stationary and non-expressive display-mannequin exception in Section 12 remains a utilitarian exception, not a general robot design direction.
+
+The standard 0.5 m rail pod in Section 4.1 is distinct from the larger mobile service robots below. Do not place a 1 m × 1 m or 1 m × 2 m service robot on the standard 0.35 m-gauge pod track without explicitly establishing a compatible guideway.
+
+### Micro-freight service robots
+
+Small autonomous cargo and service units approximately 1 m × 1 m or 1 m × 2 m, vertical or horizontal, deliver breakfast and parcels, move ingredients, carry clothing, service domestic spaces and use compact freight corridors. They may use wheels, tracks, floor hatches, fold-out trays, drawers and tool interfaces. Their silhouettes vary with their job, but they remain boxy, practical and human-scale. A separate 0.5 m rail pod may use the standard light track.
+
+### Human auxiliaries
+
+Smaller than an adult human and designed for human workspaces, these units are entirely square and articulated: rectangular modules, hinged sections, manipulators, tool sockets and reconfigurable stances. Their visual language is a rugged interpretation of vintage Bang & Olufsen industrial design—precise, tactile, restrained and mechanical—not organic, cute or humanoid. They assist with cooking, laboratory work, makeup-making, hand care, handling, maintenance and inspection while humans retain judgment and responsibility.
+
+### Construction spiders
+
+Specialized multi-legged machines use angular housings, mechanical joints, hydraulic or electric actuators, replaceable tools, gripping or magnetic feet, cable reels, safety systems and task-specific bodies. Their engineering language may be inspired by DeWalt, Fluke and Caterpillar without copying logos or products. They range from maintenance units to enormous systems for dams, auto industries, shipyards and cave works. Spider-like morphology is functional, not a pet or animal identity.
+
+### Fixed and infrastructure-integrated machinery
+
+Robotic cookers, manufacturing cells, assembly arms, conveyors, inspection stations, rail-mounted manipulators, cranes, boring machines, batching plants and other equipment may be fixed, semi-mobile or integrated into infrastructure. Autonomous systems can operate for long periods and across large projects. A machine need not resemble a mobile robot to belong to the same non-organic ecology.
+
+Animal-like morphology is permitted only when it is functionally useful, such as a spider, mule or giraffe-like arrangement. It must never imply a pet. Cats and dogs remain biological companions.
+
+## 38.6 Public commercial life
+
+Public commercial spaces are built from sliding freight and shop wagons. A wagon can be a clothing atelier, electronics or tool shop, produce market, bookshop, repair service, café, restaurant, art or craft stall, or another small business. Wagons slide, couple, uncouple, reserve parking and compose new routes. Each retains freight logic—couplers, shutters, bogies, ventilation, drainage and service access—while its maker customizes the interior. Some businesses are highly automated; human makers and shopkeepers remain important where craft, care and social presence matter.
+
+Because the society is moneyless, “shopping” means browsing, choosing, making, sharing and allocating available goods and services; it does not imply monetary purchase. Human browsing, eating and socializing should remain legible.
+
+In monumental natural caves, wagons can form labyrinthine arrangements around gothic or Roman-like rock architecture, brutalist terraces, suspended paths and miniature railway platforms. Freight logistics, micro-freight corridors and passenger circulation coexist but are not collapsed into one unsafe route.
+
+## 38.7 Autonomous industry and long-duration civic works
+
+Compound industry can be complex and multi-level, with belts, micro-freight corridors, rail-integrated carriers, protected human inspection routes, fixed machinery, human auxiliaries and construction spiders working together. Automation supports human judgment; inspectors, maintainers and designers remain visible.
+
+Large civic works can last for years, generations or longer. Dam construction may be a civilization-scale undertaking across multiple seasons and generations of equipment: fresh work beside weathered older sections, changing water, maintenance shelters, temporary routes, vegetation returning to abandoned staging areas and long-duration autonomous work. Shipyards may combine spider robots, dry docks, rail freight, overhead handling systems, human weld inspectors and large industrial assembly. Use the engineering logic of the preserved shipyard reference without copying its composition, chassis or vessel. Do not use “Exodus” as a scale adjective here; the established temporal and planetary Exodus concepts remain distinct in Section 35.
+
+## 38.8 Prompt construction and source boundaries
+
+Series 08 prompts are derived artifacts. Each prompt must be independently usable and identify the visual mode, human activity, monumental context, key infrastructure, relevant robot types, scale cues, light and material logic, and anti-anthropomorphism constraints. When rails are visible, the prompt should include a compact scene-specific clause for continuous paired rails, consistent gauge, supported track bed, explicit turnouts or grade separation, and physically connected platforms or docking interfaces. The detailed reusable railway rules remain in Section 4.1 rather than being copied wholesale into every prompt.
+
+Each prompt is designed for three downstream variations or continuations: preserve the core geography, canon and recurring identity while changing a bounded element such as weather, light, task, route, object or construction phase. Avoid generic cyberpunk neon, sterile showrooms, fantasy megastructures without engineering logic, robots with faces or eyes, pet-like machines, tokenized multicultural crowds, readable fake signage, copied reference compositions and promotional poses.
+
+Personal appearance references are identity guidance only. Environmental references are architectural, landscape, material, circulation or robotics guidance only. The canonical source for Series 08 is this section of `framework/SPEC.md`; the addendum file is retained as a historical migration snapshot for provenance and future splitting, not as a second source of truth.
+
+## 38.9 Series 08 additions
+
+The new prompt files are serialized as individual entries `08-09-01` through `08-12-03`:
+
+- `08-09`: morning routine — cave bedroom, private train arrival, wardrobe and makeup wagons.
+- `08-10`: robot families — micro-freight, human auxiliaries, construction spiders and integrated machinery.
+- `08-11`: shopping — sliding shop wagons, a cave-market labyrinth and social browsing.
+- `08-12`: auto industry — multi-level automation, multi-year dam construction and a cavern shipyard.
