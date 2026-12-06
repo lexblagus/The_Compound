@@ -6,7 +6,7 @@
 > 
 > **Current reference image:** `The Compound 03-10` — the generation that most closely matches the original vision.
 > 
-> **Specification revision:** v0.11 — adds Series 08 everyday-life canon, personal Compound topology, domestic railway rules, robot taxonomy, public shop-wagon life and long-duration autonomous industry.
+> **Specification revision:** v0.12 — adds Series 08 identity pinning, wardrobe diversity, context-specific rail surfaces, private bath-wagon privacy, external daily-life scenes and world-specific manufacturing guidance.
 
 ---
 
@@ -210,6 +210,15 @@ Each module or carrier wagon has two independently articulating wheel trains (bo
 Keep vehicle scale and rail topology consistent across images. Micro-freight pods remain compact 0.5 m cubes on their own 0.35 m-gauge pair, with rail-running wheels beneath the pod rather than road tires or legs. Different cargo types may change a pod's closure, panel or color, but not its standard exterior envelope. Mini-train cars remain 2 m × 1 m × 2 m; freight loads fit securely within that envelope. A passenger mini-train car has at most one seated person.
 
 Show track pairs as distinct and physically supported. Keep routes straight or parallel where possible. A same-level crossing or merge needs a visible, mechanically plausible switch; a grade-separated crossing needs clear vertical separation and structural support. Do not draw rails that simply overlap, branch without turnouts, or visually merge different gauges. At a docking point, show the correct dedicated approach pair, aligned interfaces and a flush transfer. Keep multi-route scenes sparse enough that each interaction can be followed.
+
+#### Rail surface by context
+
+The railway has two deliberately different visual modes:
+
+- **Embedded tram-like rail:** In dense people-populated areas—downtown concourses, plazas, markets, cafés, shopping districts and malls—the light passenger or wagon rails are normally recessed into a level, walkable pavement. Use flush or near-flush rail heads, a continuous paved track bed, drainage and clear pedestrian priority so people can step across without catching a foot. Keep the paired rails and gauge legible without making the route a trip hazard.
+- **Conventional supported rail:** In private bedroom blocks, tunnels, remote landscapes, suspended routes, factory yards, dam works, shipyards, outback travel and other external or operational areas, use ordinary visibly supported track: paired rails, sleepers or a clear structural bed, ballast or a deck, guardrails where needed and physically connected platforms.
+
+This is a surface-treatment choice, not a change of gauge or vehicle class. A public tram-like route still needs continuous paired rails, consistent gauge, drainage and mechanically explicit turnouts. A private domestic platform uses conventional supported rails, never a downtown-style flush tram strip.
 
 For large carriers, retain the 10 m width, 10 m or 20 m wagon length matched to its module, and 2.5 m single module height. A 5 m double-height configuration uses two distinct, structurally supported module levels, one module on each level.
 
@@ -713,6 +722,10 @@ Includes:
 This department should feel warmer and softer than the metalworking areas.
 
 Clothing is freely available and maintained through autonomous production and laundering. Personal style is varied rather than tied to one historical period or a single futuristic uniform. People may choose elegant, vintage-influenced or otherwise expressive clothing for a social occasion; technical, modern and utilitarian clothing suits specialized work and outdoor activity. Dress should feel intentional and appropriate to what the person is doing.
+
+Crowds should not default to one hipster, brown-and-beige or "bicho grilo" look. Mix practical jeans and shirts, workwear, vintage garments, contemporary urban clothing, rural and expedition clothing, restrained formalwear, regional influences, grayscale outfits and brighter color accents. Include variation in age, body, hairstyle, hair color, face, silhouette and degree of formality. A crowd may contain simplicity, elegance and experimentation at the same time; people should look like individuals rather than a coordinated fashion editorial. Clothing should be culturally and functionally appropriate without turning into costume.
+
+Utilitarian jumpsuits and technical garments are contemporary, well-cut and engineered—closer to tailored corporate workwear or a practical superhero uniform than to a sci-fi catsuit. Use durable textiles, structured panels, useful closures, pockets, protective zones and restrained sensuality where appropriate. Avoid latex-like surfaces, hyper-sexualized bodysuits, transparent panels and impractical fashion armor unless a specific context justifies them.
 
 Shopping and wardrobe displays may use stationary, non-expressive humanoid mannequins. They are utilitarian display forms, not social robots: they respond only to direct operational commands and have no social training. Their forms represent a broad range of realistic body types and proportions. This narrow display function is an accepted exception to the general discomfort with humanlike robots.
 
@@ -2568,9 +2581,9 @@ Space is modular and reservable. The resident may rent one parking spot, a large
 
 ## 38.3 Private domestic railway
 
-The bedroom has a railway platform immediately outside it. The platform is part of a private railway block with a dedicated track and sliding deck. Other people and public trains cannot enter this block without the owner's permission. Access control should be legible through protected geometry, gates or an empty approach rather than intrusive interface text.
+The bedroom is part of a single large private hall, or a linked set of intimate halls, carved deep inside the mountain. Immediately outside it is a private railway platform resembling a small, cozy subway station: a conventional supported track enters from sealed tunnels, the bedroom platform has a sliding deck, and the entire block is permission-controlled. Other people, public trains and ordinary walkers cannot enter without the owner's permission; an unauthorized person on foot would trigger an alert. Show this through protected geometry, gates, boundary hardware or an empty guarded approach rather than intrusive interface text.
 
-The bathing, wardrobe and makeup wagons form a permanent personal trainset assigned to the home. The railway brings the requested trainset to the bedroom platform. The bathing wagon includes a warm pool, sauna, shower and towels; the wardrobe wagon holds clothing, accessories, climbing gear and workshop garments; the makeup wagon includes a vanity, cosmetics and hand-care equipment. Couplers, service panels, drainage, safety hardware, windows, sliding decks, clearances and repeated wear should make these modules read as usable railway equipment rather than decorative capsules.
+The bathing, wardrobe and makeup wagons form a permanent personal trainset assigned to the home. The wagons are normally stabled on private tracks in the underground caves around the bedroom, not circulating through the open public system. When requested, the relevant trainset travels through the locked private block and docks at the bedroom platform; it usually remains there or on the owner's adjacent private route rather than entering public traffic. The bathing wagon is intimate and private: it extends the bedroom, with a warm pool, sauna, shower and towels inside a closed, cozy, opaque or discreetly screened module. It must not open onto a public concourse, an exposed fjord, a jungle vista or an outdoor-facing platform while in use. The wardrobe wagon holds clothing, accessories, climbing gear and workshop garments; the makeup wagon includes a vanity, cosmetics and hand-care equipment. Couplers, service panels, drainage, safety hardware, sliding decks, clearances and repeated wear should make these modules read as usable railway equipment rather than decorative capsules. Windows in intimate wagons may be absent, frosted, curtained or oriented only toward the private hall and platform.
 
 A typical morning sequence is:
 
@@ -2596,7 +2609,15 @@ Use one visual mode deliberately for each prompt:
 
 The camera should remain at human scale unless a wider industrial context is necessary. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
 
-The Compound's population is genuinely multicultural and varied in age, body, skin tone, hair, clothing, cultural influence and personal style. The energy is closer to Berlin and São Paulo—creative, mixed, contemporary and expressive, but less punk. Avoid token national stereotypes, uniform crowds, fashion-catalogue posing and diversity used as decoration. The protagonist's identity and style remain distinct inside this broader population.
+#### Identity pinning and reference use
+
+The owner is red-haired. Do not substitute a generic male body, a recurring dark-haired Asian man or an unrelated face for him. When the owner is visible—even only through hands, forearms, hair, a reflection, shoes or a partial silhouette—use the designated personal appearance references as identity anchors and adapt clothing, pose and lighting to the scene. Direct POV normally belongs to the owner unless a prompt explicitly names another viewpoint; do not invent a different protagonist because the face is outside frame.
+
+Yasmin is a pinned recurring person. When she appears, use her designated personal references for broad identity continuity and keep her a natural participant in the activity, not a repeated stock character or posed couple. The personal references guide identity only: never copy their original pose, outfit, background, lighting or composition. For an environment-only image, an anonymous crowd or a Direct POV with no visible body cue, references are not required. For any named or recurring person who is visible, they are strongly preferred and should be attached or otherwise made available in the generation session; a filename mentioned in a prompt is not itself an image reference.
+
+In an open public space with several people, add a discreet recurring-character cameo when the composition allows it: the owner, Yasmin or both should appear naturally somewhere in the crowd, beside a wagon, crossing a concourse or absorbed in an ordinary task. They are hidden participants, not the focal subject, posed couple or identity portrait. In Direct POV, the owner remains the camera and must not be duplicated as a second body; use Yasmin as the discreet cameo or omit the cameo only when the scene is too intimate, private, remote or operational for it to make sense. In third-person public views, either person or both may be tucked into the background.
+
+The Compound's population is genuinely multicultural and varied in age, body, skin tone, hair, clothing, cultural influence and personal style. The energy is closer to Berlin and São Paulo—creative, mixed, contemporary and expressive, but less punk. Avoid token national stereotypes, uniform crowds, brown-and-beige hipster defaults, fashion-catalogue posing and diversity used as decoration. Mix urban and rural, vintage and modern, grayscale and colorful, simple and elegant, practical and expressive clothing according to each person's activity. The protagonist's red-haired identity and style remain distinct inside this broader population.
 
 ## 38.5 Robot taxonomy and anti-anthropomorphism
 
@@ -2630,9 +2651,15 @@ Because the society is moneyless, “shopping” means browsing, choosing, makin
 
 In monumental natural caves, wagons can form labyrinthine arrangements around gothic or Roman-like rock architecture, brutalist terraces, suspended paths and miniature railway platforms. Freight logistics, micro-freight corridors and passenger circulation coexist but are not collapsed into one unsafe route.
 
+People may walk directly beside thematic shop wagons while makers work inside them. This is a desired public-life composition: keep the pedestrian route safe and legible, and use embedded tram-like rails in the people-populated zone so the surface remains easy to cross. The wagons, workers and passersby should feel like an ordinary neighborhood assembled from movable infrastructure, not a theme park or fashion show.
+
+Elevated mini-train routes may pass above a commercial street or wagon district, making the railway visibly part of daily commerce. Keep the elevated line structurally supported, separated from pedestrian and loading clearances, and connected through believable stations, bridges or guideways. This overhead relationship is a favored visual possibility, not a requirement for every market.
+
 ## 38.7 Autonomous industry and long-duration civic works
 
 Compound industry can be complex and multi-level, with belts, micro-freight corridors, rail-integrated carriers, protected human inspection routes, fixed machinery, human auxiliaries and construction spiders working together. Automation supports human judgment; inspectors, maintainers and designers remain visible.
+
+The phrase “auto industry” means autonomous manufacture of transportation and useful machines, not a default conventional road-car factory. Unless a prompt specifically requests ordinary cars, prioritize world-relevant production: train and wagon assembly, rail components, spider robots, dam turbines and generators, garments and textiles, glass, home goods, tools, service machines and other Compound infrastructure. Avoid rows of standard automobile body shells and generic automotive assembly-line iconography.
 
 Large civic works can last for years, generations or longer. Dam construction may be a civilization-scale undertaking across multiple seasons and generations of equipment: fresh work beside weathered older sections, changing water, maintenance shelters, temporary routes, vegetation returning to abandoned staging areas and long-duration autonomous work. Shipyards may combine spider robots, dry docks, rail freight, overhead handling systems, human weld inspectors and large industrial assembly. Use the engineering logic of the preserved shipyard reference without copying its composition, chassis or vessel. Do not use “Exodus” as a scale adjective here; the established temporal and planetary Exodus concepts remain distinct in Section 35.
 
@@ -2644,6 +2671,8 @@ Each prompt is designed for three downstream variations or continuations: preser
 
 Personal appearance references are identity guidance only. Environmental references are architectural, landscape, material, circulation or robotics guidance only. The canonical source for Series 08 is this section of `framework/SPEC.md`; the addendum file is retained as a historical migration snapshot for provenance and future splitting, not as a second source of truth.
 
+For generation, attach the personal references whenever the owner or Yasmin is visibly depicted; use no personal reference for a purely environmental frame or an anonymous crowd. Prompt files must state the intended viewpoint and identity anchor explicitly. At least one or two Daily Closeups scenes should establish the world beyond the gigantic cave: surface fjords, suspended rail over open valleys, a cave mouth looking toward ocean or distant horizon, or another external landscape consistent with the planetary and railway rules. These scenes must remain part of the same Compound world rather than becoming generic travel photography.
+
 ## 38.9 Series 08 additions
 
 The new prompt files are serialized as individual entries `08-09-01` through `08-12-03`:
@@ -2652,3 +2681,5 @@ The new prompt files are serialized as individual entries `08-09-01` through `08
 - `08-10`: robot families — micro-freight, human auxiliaries, construction spiders and integrated machinery.
 - `08-11`: shopping — sliding shop wagons, a cave-market labyrinth and social browsing.
 - `08-12`: auto industry — multi-level automation, multi-year dam construction and a cavern shipyard.
+
+The Series 08 set deliberately includes external/surface views as well as cave interiors. The long mini-train journey and the cliffside retreat are the initial surface-oriented scenes: use open fjords, suspended routes, waterfalls, distant horizons and surface weather rather than defaulting to another enclosed cave chamber.

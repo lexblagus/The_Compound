@@ -10,8 +10,11 @@ The source image is preserved as `framework/references/series-08-shipyard-spider
 
 For this scene, apply the following canon:
 
-- The shipyard is a deep, layered coastal workplace partly inside a monumental sea cave, with a dry dock, incomplete hull, gantries, handling rigs, rail freight, material lifts, welding screens, water channels and human inspection platforms.
+- The shipyard is a deep, layered coastal workplace inside a huge monumental sea cave, with a dry dock, incomplete hull, gantries, handling rigs, rail freight, material lifts, welding screens, water channels and human inspection platforms. The cave remains visibly primary; do not turn the scene into an ordinary open-air port.
 - Construction spiders are angular task machines with magnetic or vacuum feet, safety tethers, replaceable tools, actuators, cable management and inspection optics. They have no eyes, faces, mouths, humanoid heads or animal personality.
 - Human shipbuilders remain visible and useful. Keep their routes separated from machine surfaces and freight corridors; admiration is for precise non-organic work alongside human craftsmanship, not robot worship.
 - Any visible rail-mounted platform uses continuous paired rails, consistent gauge, supported track bed and physically connected loading interfaces. Do not let rails float, overlap without a turnout or terminate arbitrarily.
+- This is an operational shipyard, so use conventional supported rails and clear structural beds, not flush downtown tram rails.
+- Human shipbuilders should vary in faces, hairstyles, hair colors, bodies and clothing. Use practical modern technical garments, older workwear, jeans and shirts, grayscale and color; avoid a uniform brownish hipster crowd and avoid hyper-sexualized sci-fi jumpsuits.
+- If the red-haired owner appears as an inspector, attach the owner's personal references; otherwise no personal reference is needed for anonymous shipbuilders.
 

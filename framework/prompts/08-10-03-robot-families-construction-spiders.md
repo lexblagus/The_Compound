@@ -12,6 +12,7 @@ For this scene, apply the following canon:
 
 - Construction spiders are task-specific machines at multiple scales, with angular housings, exposed actuators, replaceable tools, gripping or magnetic feet, cable reels and engineered anchoring. They are not a species of identical animal and never behave like pets.
 - Fixed cranes, conveyors, boring rigs and rail-mounted manipulators belong to the same non-organic ecology even when they are stationary or infrastructure-integrated.
-- The visible rail junction must show continuous paired rails, consistent gauge, supported sleepers or track bed, a mechanically explicit turnout and structurally supported grade changes. Human inspectors use separated safe routes and physical instruments.
+- The visible rail junction must show continuous paired rails, consistent gauge, supported sleepers or track bed, a mechanically explicit turnout and structurally supported grade changes. This is an operational work zone, so use conventional supported rails rather than flush downtown tram treatment. Human inspectors use separated safe routes and physical instruments.
 - The cave, waterfall, power infrastructure and planted ledges frame ordinary autonomous work. Avoid battle, robot spectacle, humanoid machines, faces or decorative animal imitation.
+- Human workers and inspectors should vary in face, age, body, hairstyle, hair color and clothing. Use practical technical garments, modern tailored jumpsuits, jeans and shirts, vintage workwear or restrained color rather than a uniform brownish hipster look; never default to hyper-sexualized sci-fi suits.
 

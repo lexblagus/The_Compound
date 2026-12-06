@@ -6,12 +6,14 @@ Intimate shared-moment documentary photograph during an ordinary shopping stop i
 
 ## Reference guidance
 
-Use the personal reference set only for broad identity continuity when either protagonist is visible; do not copy poses, outfits or backgrounds. Use the market and coastal images only as environmental/style guidance; do not copy their people, signage or compositions.
+Attach the designated personal references whenever the owner or Yasmin is visible; use them only for broad identity continuity and do not copy poses, outfits or backgrounds. The owner is red-haired. Use the market and coastal images only as environmental/style guidance; do not copy their people, signage or compositions.
 
 For this scene, apply the following canon:
 
 - This is a Shared Moment with Yasmin, a human maker and a practical object. Favor gesture, material knowledge and social choice over a posed couple portrait or retail advertisement.
 - The shop is a customized sliding freight wagon. Keep the open shutter, shelves, tools, samples, couplers and service access believable, with a railway platform beyond that remains physically connected.
 - Shopping is non-monetary browsing and allocation. A micro-freight unit may transfer a parcel along a separate lane, but it is boxy equipment with sensors and no face, eyes, hands or pet behavior. A cat remains biological.
-- Any visible platform track uses continuous paired rails, consistent gauge and supported beds. The monumental cave-city, bridges, arches, plants, waterfalls and wagons remain a lived public environment rather than advertising scenery.
+- This people-populated public district uses embedded tram-like rails: continuous paired rails with consistent gauge, drainage and a flush walkable bed. The monumental cave-city, bridges, arches, plants, waterfalls and wagons remain a lived public environment rather than advertising scenery.
+- Yasmin is a pinned recurring person: attach her designated personal references when she is visible, and attach the owner's references for any visible red-haired owner detail. Do not copy a reference pose, outfit or background.
+- Background people should show diversity in faces, hairstyles, hair colors, bodies and clothing, including simple practical outfits, technical workwear, vintage and modern styles, grayscale, color and occasional elegance rather than a brownish hipster default.
 

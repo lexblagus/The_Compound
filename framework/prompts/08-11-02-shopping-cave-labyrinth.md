@@ -11,7 +11,11 @@ Use the environmental market and coastal references in `framework/references/` f
 For this scene, apply the following canon:
 
 - Build a real natural cave district from sliding shop wagons, courtyards, terraces, suspended paths and miniature passenger routes. It is not a conventional mall and not an unstructured fantasy panorama.
-- Keep wagon tracks and platforms physically legible: continuous paired rails with consistent gauge, supported beds, explicit turnouts or grade separation and no arbitrary rail overlaps. Separate passenger circulation from micro-freight loading.
+- Keep wagon tracks and platforms physically legible: in this dense public market, use continuous paired rails with consistent gauge recessed flush or near-flush into a drained walkable surface, with explicit turnouts or grade separation and no arbitrary rail overlaps. Separate passenger circulation from micro-freight loading.
 - Public life remains central: browsing, food, repair, books, tools, handmade goods, conversation and shared tables. Human-run businesses coexist with automation.
 - Residents are culturally mixed in ordinary ways—varied ages, bodies, skin tones, clothing and personal styles—without national-costume caricature or uniform crowds. Robots use sensors and tools, never faces, eyes, mouths, humanoid bodies or pet behavior.
+- Vary hairstyles, faces, hair colors, silhouettes, epochs and functionality in clothing. Mix simple practical outfits, technical garments, vintage and modern pieces, grayscale and bright accents, rural and urban influence, and occasional formality; avoid a uniformly brownish hipster market.
+- An elevated mini-train may pass above the market lanes when its guideway is visibly supported and separated from pedestrians, wagons and loading routes.
+- If the owner's red-haired POV details appear, attach the owner's personal references for identity continuity only. Anonymous crowd scenes do not require personal references.
+- This is an open public crowd scene: place the red-haired owner, Yasmin or both discreetly in the background near a wagon, bridge or market route. They must be incidental participants, not a posed couple or focal portrait.
 
