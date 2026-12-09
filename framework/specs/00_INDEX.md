@@ -4,6 +4,8 @@
 
 **Authority:** Start here. The linked chapters are the canonical specification and its derived media rules.
 
+**Visual library:** [Generated image catalogs](../../generated/README.md) · [Visual references](../references/README.md) · [Prompt index](../prompts/README.md)
+
 The former monolithic specification has been split from its v0.12 source snapshot into a flat chapter set. The old [framework/SPEC.md](../SPEC.md) path remains as a compatibility page that points here; it contains no separate canon.
 
 ## How to use this index

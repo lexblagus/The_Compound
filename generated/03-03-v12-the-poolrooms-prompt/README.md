@@ -1,0 +1,14 @@
+# 03-03-v12-the-poolrooms-prompt — image catalog
+
+↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+
+**Inventory:** 6 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
+
+## 03-03 — V12 Poolrooms — prompt 03
+
+Prompt: [03-03 — V12 Poolrooms — prompt 03](../../framework/prompts/03-03-v12-the-poolrooms-prompt.md)
+
+| Preview | Preview | Preview |
+|---|---|---|
+| <a href="03-03-06-v12-the-poolrooms-prompt.png"><img src="03-03-06-v12-the-poolrooms-prompt.png" alt="V12 Poolrooms — prompt 03, variation 06" width="190"></a><br><small><a href="03-03-06-v12-the-poolrooms-prompt.png">03-03-06-v12-the-poolrooms-prompt.png</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> | <a href="03-03-07-v12-the-poolrooms-prompt.jpeg"><img src="03-03-07-v12-the-poolrooms-prompt.jpeg" alt="V12 Poolrooms — prompt 03, variation 07" width="190"></a><br><small><a href="03-03-07-v12-the-poolrooms-prompt.jpeg">03-03-07-v12-the-poolrooms-prompt.jpeg</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> | <a href="03-03-08-v12-the-poolrooms-prompt.png"><img src="03-03-08-v12-the-poolrooms-prompt.png" alt="V12 Poolrooms — prompt 03, variation 08" width="190"></a><br><small><a href="03-03-08-v12-the-poolrooms-prompt.png">03-03-08-v12-the-poolrooms-prompt.png</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> |
+| <a href="03-03-09-v12-the-poolrooms-prompt.png"><img src="03-03-09-v12-the-poolrooms-prompt.png" alt="V12 Poolrooms — prompt 03, variation 09" width="190"></a><br><small><a href="03-03-09-v12-the-poolrooms-prompt.png">03-03-09-v12-the-poolrooms-prompt.png</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> | <a href="03-03-10-v12-the-poolrooms-prompt.png"><img src="03-03-10-v12-the-poolrooms-prompt.png" alt="V12 Poolrooms — prompt 03, variation 10" width="190"></a><br><small><a href="03-03-10-v12-the-poolrooms-prompt.png">03-03-10-v12-the-poolrooms-prompt.png</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> | <a href="03-03-11-v12-the-poolrooms-prompt.jpeg"><img src="03-03-11-v12-the-poolrooms-prompt.jpeg" alt="V12 Poolrooms — prompt 03, variation 11" width="190"></a><br><small><a href="03-03-11-v12-the-poolrooms-prompt.jpeg">03-03-11-v12-the-poolrooms-prompt.jpeg</a></small><br><small>Filename title: v12-the-poolrooms-prompt.</small> |

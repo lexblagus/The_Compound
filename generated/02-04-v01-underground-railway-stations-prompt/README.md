@@ -1,0 +1,13 @@
+# 02-04-v01-underground-railway-stations-prompt — image catalog
+
+↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+
+**Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
+
+## 02-04 — V01 underground railway stations
+
+Prompt: [02-04 — V01 underground railway stations](../../framework/prompts/02-04-v01-underground-railway-stations-prompt.md)
+
+| Preview | Preview | Preview |
+|---|---|---|
+| <a href="02-04-01-v01-underground-railway-stations-prompt.png"><img src="02-04-01-v01-underground-railway-stations-prompt.png" alt="V01 underground railway stations, variation 01" width="190"></a><br><small><a href="02-04-01-v01-underground-railway-stations-prompt.png">02-04-01-v01-underground-railway-stations-prompt.png</a></small><br><small>Filename title: v01-underground-railway-stations-prompt.</small> | <a href="02-04-02-v01-underground-railway-stations-prompt.png"><img src="02-04-02-v01-underground-railway-stations-prompt.png" alt="V01 underground railway stations, variation 02" width="190"></a><br><small><a href="02-04-02-v01-underground-railway-stations-prompt.png">02-04-02-v01-underground-railway-stations-prompt.png</a></small><br><small>Filename title: v01-underground-railway-stations-prompt.</small> | <a href="02-04-03-v01-underground-railway-stations-prompt.jpeg"><img src="02-04-03-v01-underground-railway-stations-prompt.jpeg" alt="V01 underground railway stations, variation 03" width="190"></a><br><small><a href="02-04-03-v01-underground-railway-stations-prompt.jpeg">02-04-03-v01-underground-railway-stations-prompt.jpeg</a></small><br><small>Filename title: v01-underground-railway-stations-prompt.</small> |

@@ -1,0 +1,13 @@
+# 02-02-v01-modular-transfer-terminal-prompt — image catalog
+
+↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+
+**Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
+
+## 02-02 — V01 modular transfer terminal
+
+Prompt: [02-02 — V01 modular transfer terminal](../../framework/prompts/02-02-v01-modular-transfer-terminal-prompt.md)
+
+| Preview | Preview | Preview |
+|---|---|---|
+| <a href="02-02-07-v01-modular-transfer-terminal-prompt.png"><img src="02-02-07-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 07" width="190"></a><br><small><a href="02-02-07-v01-modular-transfer-terminal-prompt.png">02-02-07-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small> | <a href="02-02-08-v01-modular-transfer-terminal-prompt.png"><img src="02-02-08-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 08" width="190"></a><br><small><a href="02-02-08-v01-modular-transfer-terminal-prompt.png">02-02-08-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small> | <a href="02-02-09-v01-modular-transfer-terminal-prompt.png"><img src="02-02-09-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 09" width="190"></a><br><small><a href="02-02-09-v01-modular-transfer-terminal-prompt.png">02-02-09-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small> |

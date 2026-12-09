@@ -1,31 +1,33 @@
-# Daily Closeups user appearance references
+# Visual references
 
-These eight files are the personal visual-reference set for the user's appearance, presentation, and fashion sensibility in Daily Closeups. They were copied from the user's uploads in **The Compound chat 01 (web kick off)** and renamed with stable filenames. Governing character and scene rules are in [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md) and [Daily Closeups](../specs/07_DAILY_CLOSEUPS.md).
+↖ [Framework home](../README.md) · [Daily Closeups rules](../specs/07_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md)
 
-Daily Closeups remains primarily first-person: the protagonist may be outside the frame, represented only by the camera position, hands, belongings, or routines. When the protagonist or Yasmin is visible—including hands, arms, hair, a reflection or a partial silhouette—attach the relevant personal references and use them for broad identity continuity. Choose clothing and styling appropriate to the scene, and do not reproduce the source images' backgrounds, poses, lighting or outfits. For a purely environmental image, an anonymous crowd or a POV with no visible body cue, personal references are not required.
+This catalog keeps personal identity references separate from setting, landscape and robotics references. These images guide derived visual work; they do not establish new world canon.
 
-The user is red-haired. Do not replace him with a generic male body, a recurring dark-haired Asian man or an unrelated face. The reference set must eventually be labeled by role—owner and Yasmin—before the next identity-sensitive generation pass; filenames alone are not a reliable identity mapping.
+## Personal appearance references
+
+The eight images are the personal appearance-reference set copied from the user’s uploads in **The Compound chat 01 (web kick off)** and assigned neutral, stable filenames. The owner is red-haired. The owner/Yasmin mapping is not confirmed, so filenames remain neutral and roles are not guessed.
+
+| Reference | Reference | Reference | Reference |
+|---|---|---|---|
+| <a href="series-08-user-reference-01.png"><img src="series-08-user-reference-01.png" alt="Personal appearance reference 01; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-01.png">series-08-user-reference-01.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-02.png"><img src="series-08-user-reference-02.png" alt="Personal appearance reference 02; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-02.png">series-08-user-reference-02.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-03.png"><img src="series-08-user-reference-03.png" alt="Personal appearance reference 03; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-03.png">series-08-user-reference-03.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-04.png"><img src="series-08-user-reference-04.png" alt="Personal appearance reference 04; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-04.png">series-08-user-reference-04.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> |
+| <a href="series-08-user-reference-05.png"><img src="series-08-user-reference-05.png" alt="Personal appearance reference 05; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-05.png">series-08-user-reference-05.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-06.png"><img src="series-08-user-reference-06.png" alt="Personal appearance reference 06; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-06.png">series-08-user-reference-06.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-07.png"><img src="series-08-user-reference-07.png" alt="Personal appearance reference 07; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-07.png">series-08-user-reference-07.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> | <a href="series-08-user-reference-08.png"><img src="series-08-user-reference-08.png" alt="Personal appearance reference 08; identity role not assigned." width="170"></a><br><small><a href="series-08-user-reference-08.png">series-08-user-reference-08.png</a></small><br><small>Personal identity guidance; role mapping pending.</small> |
+
+Use these images only when the owner or Yasmin is visibly depicted, including hands, arms, hair, reflection or partial silhouette. Attach the relevant identity references when available; adapt clothing, pose, background, lighting and composition to the scene instead of reproducing them. A purely environmental frame, anonymous crowd or body-free POV does not require personal references.
 
 ## Environmental and robotics references
 
-These references are not identity references. Use them only for architecture, landscape, material, circulation or robotics guidance, and do not copy their people, exact locations, compositions or products.
+These files guide architecture, landscape, materials, circulation or robotics only. Do not copy their people, exact locations, compositions or products.
 
-- `series-08-market-public-space-reference.jpg` — open, layered public-market circulation and human-scale social density.
-- `series-08-tropical-bridge-landscape-reference.jpg` — tropical landscape, mist, elevated pedestrian infrastructure and distant terrain.
-- `series-08-shipyard-spider-robot-reference.jpg` — engineered surface-climbing, anchoring and tool-use logic for the shipyard prompt; not a literal visual template.
-
-## Files
-
-- `series-08-user-reference-01.png`
-- `series-08-user-reference-02.png`
-- `series-08-user-reference-03.png`
-- `series-08-user-reference-04.png`
-- `series-08-user-reference-05.png`
-- `series-08-user-reference-06.png`
-- `series-08-user-reference-07.png`
-- `series-08-user-reference-08.png`
+| Preview | File and scene-specific guidance |
+|---|---|
+| <a href="series-08-market-public-space-reference.jpg"><img src="series-08-market-public-space-reference.jpg" alt="Environmental reference: Open, layered public-market circulation and human-scale social density. Use circulation and spatial organization only. Do not copy people, exact location, composition or products." width="280"></a> | <small><a href="series-08-market-public-space-reference.jpg">series-08-market-public-space-reference.jpg</a></small><br>Open, layered public-market circulation and human-scale social density. Use circulation and spatial organization only. Do not copy people, exact location, composition or products. |
+| <a href="series-08-tropical-bridge-landscape-reference.jpg"><img src="series-08-tropical-bridge-landscape-reference.jpg" alt="Environmental reference: Tropical landscape, mist, elevated pedestrian infrastructure and distant terrain. Use landscape and infrastructure cues only. Do not copy people, exact location, composition or products." width="280"></a> | <small><a href="series-08-tropical-bridge-landscape-reference.jpg">series-08-tropical-bridge-landscape-reference.jpg</a></small><br>Tropical landscape, mist, elevated pedestrian infrastructure and distant terrain. Use landscape and infrastructure cues only. Do not copy people, exact location, composition or products. |
+| <a href="series-08-shipyard-spider-robot-reference.jpg"><img src="series-08-shipyard-spider-robot-reference.jpg" alt="Environmental reference: Engineered surface-climbing, anchoring and tool-use logic for the shipyard prompt. Use robotics and task cues only. Do not copy people, exact location, composition or products." width="280"></a> | <small><a href="series-08-shipyard-spider-robot-reference.jpg">series-08-shipyard-spider-robot-reference.jpg</a></small><br>Engineered surface-climbing, anchoring and tool-use logic for the shipyard prompt. Use robotics and task cues only. Do not copy people, exact location, composition or products. |
 
 ## Use boundaries
 
-The eight `series-08-user-reference-*.png` files are personal appearance references only. The three JPG files above are environmental/style references only. Do not use any environmental image to infer the protagonist's identity, and do not use a personal image as architectural or robotics guidance.
-
+- Personal references guide identity continuity only; they are not architectural or robotics references.
+- Environmental references guide setting, circulation, materials or machine task only; they do not identify the owner or Yasmin.
+- Do not reproduce the source images’ people, exact locations, poses, outfits, backgrounds, lighting, compositions or products.
+- When a prompt is environment-only, prefer the environmental references that directly apply and omit personal references.

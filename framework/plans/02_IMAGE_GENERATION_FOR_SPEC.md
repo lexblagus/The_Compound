@@ -71,7 +71,7 @@ An existing generated image may help assess visual continuity, but it is not a s
 - [x] Pilot Architecture and Sites with four images; inspect canon fit, usefulness, visual separation and repetition.
 - [x] Adjust the prompt structure based on the pilot, then generate the remaining chapter sets.
 - [x] Curate the results and embed the selected illustrations beside relevant sections.
-- [x] Index selected outputs in generated/10-specs/README.md; Plan 03 will link this catalog from the generated root index.
+- [x] Index selected outputs in generated/10-specs/README.md; Plan 03 links this catalog from the generated root index.
 - [x] Check paths, numbering, captions, alt text and consistency with the written specification.
 
 ## Completion criteria

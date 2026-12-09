@@ -2,7 +2,7 @@
 
 ↖ [Framework home](../README.md) → [Canonical specification](../specs/00_INDEX.md) · [Spool](../../Spool.md)
 
-Plans for framework documentation. These are proposals until their execution is explicitly started.
+Plans for framework documentation. Each plan records its scope, dependencies and execution status.
 
 ## Intended outcome
 
@@ -16,4 +16,4 @@ Together, the plans aim for agent-compatible source documents that also read as 
 
 ## Order and dependencies
 
-Plan 01 established the chapter map. Plan 02 is complete: 26 selected chapter illustrations are generated, embedded and indexed locally. Plan 03 is now the active phase and will standardize the full generated and reference catalogs.
+Plan 01 established the chapter map. Plan 02 is complete: 26 selected chapter illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs.

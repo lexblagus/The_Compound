@@ -2,15 +2,15 @@
 
 ↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Plan 02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Proposed; not started. This plan covers catalog documentation only; it does not create, move, rename or generate images.
+**Status:** Complete; executed 2026-12-08. The catalogs cover 481 images across 20 image-bearing folders, plus 11 visual references. No image files were created, moved or renamed.
 
 ## Purpose
 
 Give the existing visual library a human-friendly gallery, inspired by Global Megacity Panorama’s prompt-grouped thumbnail tables. A reader should be able to browse the generated folder by subject, see the images without opening files one by one, and understand what each image depicts. Give the reference library the same visual treatment while retaining its identity and usage boundaries. The catalogs are also the navigation layer for the future planetary encyclopedia/world manual: humans can browse the visual story, while agents can follow stable IDs, filenames, relative links and concise metadata.
 
-This is a separate workstream from reorganizing the specification and generating its new image series. It can catalog current assets independently, then include series 10 when those images exist.
+This workstream catalogs the current visual library separately from specification reorganization and image generation. The Specs series is now included in the same root index and its local folder catalog.
 
-## Proposed catalog locations
+## Catalog locations
 
 - **generated/README.md** — one landing index for all image-bearing folders, grouped by existing series/topic and linked to their catalogs.
 - **generated/[image-folder]/README.md** — one Markdown catalog in each image-bearing folder. For a parent that has both images and child folders, catalog only its direct images and link to each child catalog so nothing appears twice.
@@ -30,7 +30,7 @@ Use one root index, not parallel README and 00_INDEX files for generated/. READM
 
 ## Provenance and reference boundaries
 
-Inventory file origins before writing captions. In particular, do not assume every item under generated/99-etc is generated: that area includes an incoming subfolder and may contain collected visual references. Label known generated outputs, personal references, external inspiration and infographics accurately; leave unclear provenance explicitly unclassified until it can be resolved.
+Inventory file origins before writing captions. The mixed, numbered and descriptively named images under generated/99-etc have no reliable provenance in available project records, so the catalog leaves them explicitly unclassified. The nested incoming directory currently contains no image files. Label known generated outputs, personal references, external inspiration and infographics accurately; leave unclear provenance unclassified until it can be resolved.
 
 In framework/references/README.md:
 
@@ -43,18 +43,26 @@ Catalogs are navigation and discovery aids, not a new source of canon. They do n
 
 ## Relationship to the Specs image series
 
-Plan 02’s future outputs under generated/10-specs/ belong in the generated root index and their folder catalog after they exist. The spec chapters may link to those images, but the catalog remains the central browseable inventory. Do not duplicate large galleries in the specifications themselves.
+The 26 Plan 02 illustrations under generated/10-specs/ are included in both the generated root index and their folder catalog, and the relevant chapters link to the selected images. The catalog remains the central browseable inventory; the chapter pages use only contextual illustrations rather than duplicating the full gallery.
 
-## Future execution phases
+## Execution checklist
 
-- [ ] Inventory all image-bearing folders, nested folders and supported formats; classify provenance before labeling content.
-- [ ] Settle the shared catalog row format, image width and caption fields using one representative folder.
-- [ ] Create generated/README.md with links grouped by series and topic.
-- [ ] Add a README.md catalog to every image-bearing directory, including nested directories; ensure parent catalogs do not duplicate child assets.
-- [ ] Update framework/references/README.md with separate visual catalogs for personal and environmental references.
-- [ ] Link the generated and reference catalogs from the framework navigation where useful.
-- [ ] Add future Specs series outputs to the catalog as they are generated and selected.
-- [ ] Review every thumbnail and local link, verify captions against the prompt or known source, and confirm no image was moved or renamed.
+- [x] Inventory image-bearing folders, nested folders and file formats; label known provenance and leave unclear items explicitly unclassified.
+- [x] Settle the shared catalog grid, preview width, filename and caption pattern using representative folders.
+- [x] Create generated/README.md with links grouped by series and topic.
+- [x] Add a README.md catalog to all 20 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
+- [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
+- [x] Link generated, reference and prompt navigation from the framework indexes.
+- [x] Include all 26 Specs-series illustrations in the generated root and local catalog.
+- [x] Check all 481 previews and local links against the files on disk; confirm no image was moved or renamed.
+
+## Execution record
+
+- Created one root index and 20 per-folder catalogs, covering 481 images in PNG, JPEG/JPG and SVG formats.
+- Cataloged 8 personal appearance references using neutral IDs and 3 environmental/robotics references with scene-specific guidance and the existing do-not-copy boundary. The owner/Yasmin identity mapping remains unassigned.
+- Kept all 179 images in generated/99-etc explicitly unclassified because project records do not establish their origin; its `incoming/` subfolder currently contains no images. Listed the supplementary PDF separately.
+- Checked that each image-bearing folder has one preview per direct image, all root catalog links resolve, and all checked local links exist.
+- No image files were generated, edited, moved or renamed.
 
 ## Completion criteria
 

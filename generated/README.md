@@ -1,0 +1,40 @@
+# Image library
+
+↖ [Framework home](../framework/README.md) · [Prompt index](../framework/prompts/README.md) · [Visual references](../framework/references/README.md)
+
+This index links to the visual catalog in each of the **20 image-bearing folders**. The folders contain **481 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
+
+Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
+
+## Catalog index
+
+| Series / topic | Image folder catalog | Files |
+|---|---|---:|
+| 01 · Compound and planetary railway prompts | [01-01-the-compound-prompt/](<./01-01-the-compound-prompt/README.md>) | 3 |
+| 01 · Compound and planetary railway prompts | [01-02-the-compound-prompt/](<./01-02-the-compound-prompt/README.md>) | 4 |
+| 01 · Compound and planetary railway prompts | [01-03-the-compound-prompt/](<./01-03-the-compound-prompt/README.md>) | 4 |
+| 01 · Compound and planetary railway prompts | [01-04-the-compound-prompt/](<./01-04-the-compound-prompt/README.md>) | 3 |
+| 01 · Compound and planetary railway prompts | [01-05-the-planetary-railway-system-prompt/](<./01-05-the-planetary-railway-system-prompt/README.md>) | 7 |
+| 02 · Modular transfer and stations | [02-01-v01-modular-transfer-hall-prompt/](<./02-01-v01-modular-transfer-hall-prompt/README.md>) | 6 |
+| 02 · Modular transfer and stations | [02-02-v01-modular-transfer-terminal-prompt/](<./02-02-v01-modular-transfer-terminal-prompt/README.md>) | 3 |
+| 02 · Modular transfer and stations | [02-03-v01-modular-transfer-hall-prompt/](<./02-03-v01-modular-transfer-hall-prompt/README.md>) | 2 |
+| 02 · Modular transfer and stations | [02-04-v01-underground-railway-stations-prompt/](<./02-04-v01-underground-railway-stations-prompt/README.md>) | 3 |
+| 03 · Poolrooms | [03-01-v12-the-poolrooms-prompt/](<./03-01-v12-the-poolrooms-prompt/README.md>) | 2 |
+| 03 · Poolrooms | [03-02-v12-the-poolrooms-prompt/](<./03-02-v12-the-poolrooms-prompt/README.md>) | 3 |
+| 03 · Poolrooms | [03-03-v12-the-poolrooms-prompt/](<./03-03-v12-the-poolrooms-prompt/README.md>) | 6 |
+| 04 · World overview, rail nomads and canopy | [04/](<./04/README.md>) | 17 |
+| 05 · Planet, underground world and coastal cliffs | [05/](<./05/README.md>) | 56 |
+| 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 8 |
+| 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
+| Daily Closeups · file series 08 | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 120 |
+| 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 2 |
+| Specs · file series 10 | [10-specs/](<./10-specs/README.md>) | 26 |
+| 99 · Miscellaneous images (provenance partly unclassified) | [99-etc/](<./99-etc/README.md>) | 179 |
+
+## Inventory notes
+
+- Catalogs include PNG, JPEG/JPG and SVG files. The two robot-ecology infographics are both shown: one PNG and one SVG.
+- `99-etc/` contains mixed numbered and descriptively named images. Its catalog preserves filenames, uses filename-derived labels only, and leaves provenance unclassified where no project record identifies it.
+- `99-etc/incoming/` contains no image files at present; no separate catalog is needed.
+- `99-etc/` also contains a supplementary PDF listed separately from image assets.
+- No generated images were edited, moved or renamed for this catalog work.

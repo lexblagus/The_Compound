@@ -1,0 +1,13 @@
+# 02-03-v01-modular-transfer-hall-prompt — image catalog
+
+↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+
+**Inventory:** 2 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
+
+## 02-03 — V01 modular transfer hall
+
+Prompt: [02-03 — V01 modular transfer hall](../../framework/prompts/02-03-v01-modular-transfer-hall-prompt.md)
+
+| Preview | Preview | Preview |
+|---|---|---|
+| <a href="02-03-10-v01-modular-transfer-hall-prompt.png"><img src="02-03-10-v01-modular-transfer-hall-prompt.png" alt="V01 modular transfer hall, variation 10" width="190"></a><br><small><a href="02-03-10-v01-modular-transfer-hall-prompt.png">02-03-10-v01-modular-transfer-hall-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-hall-prompt.</small> | <a href="02-03-11-v01-modular-transfer-hall-prompt.png"><img src="02-03-11-v01-modular-transfer-hall-prompt.png" alt="V01 modular transfer hall, variation 11" width="190"></a><br><small><a href="02-03-11-v01-modular-transfer-hall-prompt.png">02-03-11-v01-modular-transfer-hall-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-hall-prompt.</small> |  |

@@ -20,14 +20,14 @@
 - ~~Commit Plan 01~~
 - ~~Execute Plan 02 — Specs illustration prompts and images~~
 - ~~Commit Plan 02~~
+- ~~Execute Plan 03 — generated-image and reference catalogs~~
+- ~~Commit Plan 03~~
 
 ## Current
 
-- Execute Plan 03 — generated-image and reference catalogs; commit the phase.
 - A freight ride, an in-movement event.
 - Plan a dedicated website for the comic later.
 - Create a fresh compiled Markdown document with all specification chapters merged into a long-scroll read, including image catalogs; renumber the headings and add a table of contents.
-- Decide whether to keep Spool tracked or add it to `.gitignore`; retain the local file either way.
 
 # Threads
 

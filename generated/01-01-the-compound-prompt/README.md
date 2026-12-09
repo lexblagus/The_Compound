@@ -1,0 +1,13 @@
+# 01-01-the-compound-prompt — image catalog
+
+↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+
+**Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
+
+## 01-01 — The Compound
+
+Prompt: [01-01 — The Compound](../../framework/prompts/01-01-the-compound-prompt.md)
+
+| Preview | Preview | Preview |
+|---|---|---|
+| <a href="01-01-01-the-compound-prompt.png"><img src="01-01-01-the-compound-prompt.png" alt="The Compound, variation 01" width="190"></a><br><small><a href="01-01-01-the-compound-prompt.png">01-01-01-the-compound-prompt.png</a></small><br><small>Filename title: the-compound-prompt.</small> | <a href="01-01-02-the-compound-prompt.png"><img src="01-01-02-the-compound-prompt.png" alt="The Compound, variation 02" width="190"></a><br><small><a href="01-01-02-the-compound-prompt.png">01-01-02-the-compound-prompt.png</a></small><br><small>Filename title: the-compound-prompt.</small> | <a href="01-01-03-the-compound-prompt.jpeg"><img src="01-01-03-the-compound-prompt.jpeg" alt="The Compound, variation 03" width="190"></a><br><small><a href="01-01-03-the-compound-prompt.jpeg">01-01-03-the-compound-prompt.jpeg</a></small><br><small>Filename title: the-compound-prompt.</small> |
