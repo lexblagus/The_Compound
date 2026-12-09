@@ -19,7 +19,24 @@ When a value is not settled:
 - identify which other parameters constrain it;
 - resolve it only when the narrative, visual or physical design requires greater precision.
 
-This is particularly relevant to exact lunar masses and orbital periods, the planet's star and age, the provisional total surface-habitability window, detailed climate maps, the duration and causes of individual planetary Exoduses, and the deeper operation of turnstiles.
+This is particularly relevant to exact lunar masses and orbital periods, the planet's star and age, the provisional total surface-habitability window, detailed climate maps, the duration and causes of individual planetary Exoduses, and the engineering and causal limits of turnstiles.
+
+---
+
+## Turnstile destination and time-rate map
+
+The rate examples in [Turnstiles and temporal travel](01_WORLD_AND_SOCIETY.md#turnstiles-and-temporal-travel) are illustrative only. No destination coordinates or source-to-destination clock ratios have been assigned.
+
+Before creating a canonical route map, determine:
+
+- the Compound's reference clock and each destination's mapped spatial coordinates;
+- the black hole's mass and spin, the destination's orbit or trajectory, and relative velocities;
+- the calculated proper-time ratio for a defined visit and return;
+- whether each destination is habitable, stable and safe from tidal forces, radiation and heating;
+- how paired turnstiles maintain their time relationship and avoid unintended past-directed arrivals;
+- how each receiving buffer handles atmosphere, pressure, temperature, radiation and gravity differences.
+
+Do not infer a specific time ratio from a destination's distance or black-hole proximity alone.
 
 ---
 

@@ -153,7 +153,7 @@ Both moons can sometimes be visible together with the sun, depending on orbital 
 
 Tidal effects are a design constraint. For comparable density, increasing a moon's apparent diameter substantially increases its tidal influence if other factors are unchanged. The primary moon's density, mass and orbital distance should therefore be selected together with the secondary moon's contribution to produce manageable tides. Do not infer exact tidal ranges from apparent size alone.
 
-The planet orbits in an astronomical setting that includes a black hole. The black hole is part of the wider setting, but it is not required to explain surface gravity, the temporal technology or planetary environmental cycles. Do not invent an extreme orbital configuration or claim that the black hole directly causes the time transitions.
+The planet orbits in an astronomical setting that includes a black hole. The black hole does not create the turnstile network or determine the planet's surface gravity, climate or environmental cycles. Its gravitational field may contribute to large clock-rate differences at separate, survivable destinations; do not imply that the Compound planet itself must orbit close to the black hole.
 
 ### Climate and environmental diversity
 
@@ -318,7 +318,7 @@ The society's defining feature is not technological acceleration or centralized 
 Two broad lifestyles coexist:
 
 - **Settled people** choose continuity in a particular period, place or community. They may remain with loved ones, develop a home, maintain relationships and experience the unfolding of ordinary life.
-- **Time nomads** choose to move between periods. Some travel occasionally; others minimize the time they spend in any one period and may be regarded as eccentric time jumpers.
+- **Time nomads** choose to spend time at spatial destinations where their local clocks accumulate less time than the clock on the Compound planet, then return after the home world has advanced further. Some do this occasionally; others spend very little of their subjective life in any one home-world period and may be regarded as eccentric time jumpers.
 
 These are not social classes, factions or competing ideologies. Neither is considered more advanced, courageous or enlightened. The choice is personal and is treated with deep respect, including when it means that loved ones spend different spans of time apart.
 
@@ -326,19 +326,45 @@ Do not assume that everyone wants to travel through time, that settled people ar
 
 ### Turnstiles and temporal travel
 
-The setting includes interstellar and temporal quantum technology. A turnstile provides an effectively instantaneous transition: a person crosses at one point and emerges at another point or period, with the transition taking approximately a second from the traveller's perspective.
+The setting's speculative spacetime premise is a stable, traversable wormhole network called **turnstiles**. Each connection links two mapped points in space, not a point and a chosen date. A traveller crosses one endpoint and emerges at the other; from the traveller's perspective, the crossing takes about one second. A threshold may be a small door or a large portal, but it admits one person per crossing. It does not pass a crowd or vehicle.
 
-This is a speculative technology and a poetic license of the setting. It is not ordinary relativistic time dilation, a long conventional space voyage or a consequence that must be derived from the planet's orbit around the black hole.
+A destination is selected by its spatial location. A turnstile is not dialed to a historical year or future date. The time difference arises from how much proper time accumulates along the traveller's path compared with a clock that remains on the Compound planet. The traveller experiences and ages according to their own clock. If a destination clock runs much slower than the Compound's reference clock, a person can spend a relatively short time there and return after the home world has advanced by days, years or much longer. The traveller does not locally feel time slow down.
 
-Turnstiles exist in the world. Their deeper engineering, infrastructure, operating procedures, limitations and governance are intentionally outside the scope of this specification unless a future narrative specifically requires them.
+#### Comparing destination and Compound time
 
-The wider setting allows interstellar connections, including the possibility of connections between Earth and habitable exoplanets. Such connections operate within strong societal guardrails and space-exploration rules. This fact does not establish an Earth-origin story for the planet or require Earth to appear in the narrative.
+Let R mean the elapsed time recorded at the Compound divided by the traveller's elapsed local time during a destination stay. The examples below are arithmetic scales for planning stories, not calculated rates for specific coordinates. They exclude the approximately one-second crossing.
+
+| Illustrative rate R | Destination stay | Approximate time elapsed on the Compound |
+|---|---:|---:|
+| 1:1 | 1 hour | 1 hour |
+| 24:1 | 1 hour | 1 day |
+| 8,766:1 | 1 hour | 1 year |
+| 8.77 million:1 | 1 hour | 1,000 years |
+| More extreme | 1 hour or less | Geological spans or eons; no route or ratio is assigned |
+
+The gravitational field and the relative motion of both clocks affect the comparison. A black hole can provide candidate locations outside its event horizon with strong relativistic differences, but proximity alone does not determine a rate or guarantee a survivable site. A real destination proposal must account for the black hole's mass and spin, the destination's orbit or trajectory, relative velocity, tidal forces, radiation, heating and long-term stability. A location on a map is not enough to calculate the clock ratio.
+
+#### Safe passage and receiving environments
+
+A turnstile does not open directly from one uncontrolled environment into another. Each endpoint has a controlled, one-person transfer buffer. The vestibule is sealed on one side while it prepares the traveller for the other: atmospheric composition and pressure, temperature, humidity, contaminants, radiation, lighting, orientation and necessary acclimation or protective equipment must be addressed.
+
+Gravity is a property of the destination environment; changing pressure does not equalize it. If gravity differs substantially, the destination system must provide appropriate support, a staged transition or a suitable artificial-gravity environment, or it must restrict unprepared travellers. Do not depict a conventional airlock as removing a gravity mismatch. The detailed engineering and thresholds remain open.
+
+#### Social and ceremonial meaning
+
+A turnstile crossing is the one ordinary event in this setting that may carry a faint religious or ceremonial meaning. This response is optional and varies by community; there is no universal doctrine or required rite. Some people may pause or mark a departure, while eccentric time nomads may use the same threshold casually as part of everyday travel.
+
+#### Scientific boundary
+
+Gravitational and motion-related differences in elapsed time are relativistic effects, not a second poetic license; gravitational clock-rate differences have been measured in experiments such as [Gravity Probe A](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19800011717.pdf). The traversable wormhole itself remains speculative: no method for creating and maintaining a macroscopic wormhole is established. Classic analysis also warns that time offsets between wormhole mouths can create causal problems; this specification treats destinations as spatially addressed and does not establish arbitrary or past-directed date selection ([Morris, Thorne and Yurtsever, 1988](https://doi.org/10.1103/PhysRevLett.61.1446)).
+
+The wider setting allows interstellar connections, including possible connections between Earth and habitable exoplanets. Such connections operate within strong societal guardrails and space-exploration rules. This does not establish an Earth-origin story for the planet or require Earth to appear in the narrative.
 
 ### Temporal Exodus
 
-Temporal Exodus refers to the use of turnstile technology to move between periods. It is a temporal phenomenon and a personal or social choice. It does not require a planetary evacuation, a period of environmental recovery or the departure of everyone.
+Temporal Exodus is a personal or collective choice to use spatially addressed turnstile routes whose clock-rate differences place a traveller and the Compound in different periods by the time they reunite. It is not a direct jump to a selected historical date. The traveller accumulates their own proper time while away; the Compound's reference clock may advance by much more.
 
-People may make temporal transitions at different times and for different reasons. The exact mechanics of how individuals experience elapsed time, aging, reunion or continuity across periods are not fixed here.
+People may make these journeys at different times and for different reasons. Their subjective aging follows the time they personally experience. The social consequences of separation, reunion and a later home-world date matter, but Temporal Exodus does not require a planetary evacuation, environmental recovery or the departure of everyone.
 
 ### Planetary Exodus
 
@@ -360,7 +386,7 @@ Do not invent a compulsory departure ritual, a universal Exodus schedule, a deta
 
 Temporal Exodus and planetary Exodus are separate concepts.
 
-- Temporal Exodus is enabled by turnstiles and concerns movement between periods.
+- Temporal Exodus uses spatially addressed turnstile routes; any period difference arises from elapsed-time differences, not a selected date.
 - Planetary Exodus is a voluntary collective departure associated with a secular planetary event or recovery period.
 - A planetary Exodus may involve temporal transitions, but it is not simply another name for temporal travel.
 - Temporal travel can occur without a planetary Exodus.
