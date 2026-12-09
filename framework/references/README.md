@@ -1,8 +1,8 @@
-# Series 08 user appearance references
+# Daily Closeups user appearance references
 
-These eight files are the personal visual-reference set for the user's appearance, presentation, and fashion sensibility in Series 08. They were copied from the user's uploads in **The Compound chat 01 (web kick off)** and renamed with stable filenames.
+These eight files are the personal visual-reference set for the user's appearance, presentation, and fashion sensibility in Daily Closeups. They were copied from the user's uploads in **The Compound chat 01 (web kick off)** and renamed with stable filenames. Governing character and scene rules are in [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md) and [Daily Closeups](../specs/07_DAILY_CLOSEUPS.md).
 
-Series 08 remains primarily first-person: the protagonist may be outside the frame, represented only by the camera position, hands, belongings, or routines. When the protagonist or Yasmin is visible—including hands, arms, hair, a reflection or a partial silhouette—attach the relevant personal references and use them for broad identity continuity. Choose clothing and styling appropriate to the scene, and do not reproduce the source images' backgrounds, poses, lighting or outfits. For a purely environmental image, an anonymous crowd or a POV with no visible body cue, personal references are not required.
+Daily Closeups remains primarily first-person: the protagonist may be outside the frame, represented only by the camera position, hands, belongings, or routines. When the protagonist or Yasmin is visible—including hands, arms, hair, a reflection or a partial silhouette—attach the relevant personal references and use them for broad identity continuity. Choose clothing and styling appropriate to the scene, and do not reproduce the source images' backgrounds, poses, lighting or outfits. For a purely environmental image, an anonymous crowd or a POV with no visible body cue, personal references are not required.
 
 The user is red-haired. Do not replace him with a generic male body, a recurring dark-haired Asian man or an unrelated face. The reference set must eventually be labeled by role—owner and Yasmin—before the next identity-sensitive generation pass; filenames alone are not a reliable identity mapping.
 

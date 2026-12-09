@@ -6,7 +6,7 @@ Candid photograph from the red-haired owner's engineering workshop showing a hum
 
 ## Reference guidance
 
-The robot taxonomy and design constraints are defined in Section 38 of `framework/SPEC.md`; apply these scene-specific rules directly:
+The robot taxonomy and design constraints are defined in [Robot ecology and design](../specs/04_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design); apply these scene-specific rules directly:
 
 - The auxiliary is smaller than an adult human and entirely square and articulated: rectangular blocks, hinged sections, manipulators, tool sockets and a stable base. “TARS-like” means rectangular articulation only, never a humanoid body.
 - Use a rugged vintage Bang & Olufsen interpretation—precise, tactile, restrained and mechanical—with sensors and inspection optics embedded in panels, never arranged as eyes. No face, mouth, human hands, pet behavior or android silhouette.

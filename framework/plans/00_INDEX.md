@@ -1,6 +1,6 @@
 # Framework plans
 
-↖ [Framework home](../README.md) → [Current specification](../SPEC.md) · [Spool](../../Spool.md)
+↖ [Framework home](../README.md) → [Canonical specification](../specs/00_INDEX.md) · [Spool](../../Spool.md)
 
 Plans for framework documentation. These are proposals until their execution is explicitly started.
 
@@ -16,4 +16,4 @@ Together, the plans aim for agent-compatible source documents that also read as 
 
 ## Order and dependencies
 
-Plan 01 establishes the chapter files. Plan 02 depends on that map so prompt subjects stay aligned with the resulting chapters. Plan 03 is independent: it can catalog existing files before or after Plans 01 and 02, then include the series-10 assets when they exist. None of the plans has started.
+Plan 01 is complete and establishes the chapter map. Plan 02 depends on that map and remains proposed; Plan 03 is independent and also remains proposed. Neither future plan has started.

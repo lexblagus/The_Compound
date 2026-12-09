@@ -6,7 +6,7 @@ Wide but human-scale industrial documentary photograph showing the full range of
 
 ## Reference guidance
 
-Use Section 38 of `framework/SPEC.md` for the construction-spider taxonomy. The shipyard image in `framework/references/` is a robotics reference for engineered anchoring and tool use only; do not reproduce its composition, chassis, colors or vessel.
+Use [Construction spiders](../specs/04_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) for the construction-spider taxonomy. The shipyard image in `framework/references/` is a robotics reference for engineered anchoring and tool use only; do not reproduce its composition, chassis, colors or vessel.
 
 For this scene, apply the following canon:
 

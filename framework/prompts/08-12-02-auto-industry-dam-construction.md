@@ -6,7 +6,7 @@ Wide documentary photograph of an autonomous dam construction project after year
 
 ## Reference guidance
 
-Use the construction-spider and infrastructure rules in Section 38 of `framework/SPEC.md`. The natural landscape references can guide humidity, vegetation and atmospheric depth without being copied.
+Use [Construction spiders](../specs/04_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology), [Architecture and Sites](../specs/02_ARCHITECTURE_AND_SITES.md), and [Transportation](../specs/03_TRANSPORTATION.md) for route and track context. The natural landscape references can guide humidity, vegetation and atmospheric depth without being copied.
 
 For this scene, apply the following canon:
 

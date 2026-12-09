@@ -1,8 +1,8 @@
 # 01 — Spec Reorganization
 
-↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Current monolith](../SPEC.md)
+↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Specification index](../specs/00_INDEX.md)
 
-**Status:** Proposed; not started. This document records the reorganization plan only.
+**Status:** Complete — executed 2026-12-08. The chapter set and navigation are in [the canonical specification index](../specs/00_INDEX.md).
 
 ## Purpose
 
@@ -21,7 +21,7 @@ Replace the single long framework/SPEC.md with a navigable framework/specs/ chap
 - Make chapters agent-first and human-readable: explicit canon/proposal status, precise rules, stable links and structured headings for reliable retrieval, with concise introductions, useful navigation and approachable prose for human readers.
 - The future illustrated manual may add chapter heroes and supporting visuals under Plans 02–03. Do not make an image the only place where a world rule is stated.
 
-## Proposed chapter map
+## Implemented chapter map
 
 - framework/specs/00_INDEX.md — index and navigation; label entries Canon, Media rules, Proposal, Status, or Open questions.
 - framework/specs/01_WORLD_AND_SOCIETY.md — planet, society, time and the Exoduses.
@@ -69,3 +69,8 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 - The old framework/SPEC.md path still leads readers to the new index.
 - “Daily Closeups” is the prose name; 08 remains in existing directories, prompt IDs and filenames.
 - No images are embedded, no 10-* prompts are created, and no generated images are made as part of Plan 01.
+
+
+## Execution record
+
+The canon now lives in the chapter set above. The former monolith is a compatibility page; section-number cross-references were replaced with file and heading links. Mixed railway, robotics, facility, people, visual, and Daily Closeups material was routed by subject. The archived addendum remains historical provenance with links to its new canon homes. The prompt index, relevant prompts, reference guide, framework navigation, and project skills point to the split source. Plan 02 and Plan 03 remain proposed. No images or Specs/10 prompts were created.

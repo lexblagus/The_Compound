@@ -1,0 +1,425 @@
+# 08 — Future Explorations
+
+↖ [Specification index](00_INDEX.md) · ← [07 — Daily Closeups](07_DAILY_CLOSEUPS.md) · → [09 — Project Status](09_STATUS.md)
+
+**Status:** Proposal; non-canonical
+
+**Purpose:** Potential environments and spaces to explore. These ideas remain proposals unless deliberately promoted to canon.
+
+**Related:** [Canon index](00_INDEX.md) · [Project status](09_STATUS.md)
+
+## Contents
+
+- [Future exploration map](#future-exploration-map)
+
+---
+
+## Future exploration map
+
+The next stage of the project is to break The Compound into **closer views of individual areas, modules, systems and places of interest**.
+
+The hero image establishes the world.
+
+Future images should establish the places within that world.
+
+Potential exploration subjects include:
+
+### A. The Modular Transfer Hall / Transfer Terminal
+
+V01 is the principal logistics environment of the modular architecture.
+
+It should be understood as a **mountain-embedded transfer terminal**, not as a conventional warehouse.
+
+The terminal does not consist of one giant rectangular hall filled with rows of permanent niches. Instead, the mountain contains an intricate three-dimensional labyrinth of:
+
+- corridors
+- module alleys
+- transfer passages
+- loading chambers
+- storage spurs
+- rail junctions
+- service galleries
+- vertical shafts
+- cave passages
+- level transfer courts
+- larger flat tram yards
+
+The visible image shows one exposed section of this larger subterranean logistics network.
+
+The terminal is simultaneously:
+
+- an industrial maintenance yard
+- a railway transfer system
+- a module-storage network
+- a pedestrian-access environment
+- a cave transportation gateway
+- an architectural labyrinth
+
+It should feel like a hidden underground district designed specifically to move rooms.
+
+#### Architectural organization
+
+The permanent structural system remains consistent with the Compound's general modular logic:
+
+- standardized structural bays
+- repeatable structural proportions
+- permanent concrete and steel infrastructure
+- level operational surfaces
+- rail guideways
+- transfer machinery
+- vertical shafts
+- service infrastructure
+- pedestrian circulation
+
+But the terminal is **not organized as one continuous warehouse floor**.
+
+Instead, the terrain and excavated mountain produce multiple interconnected spaces at different elevations.
+
+Several large, flat transfer courts act as local clearings within the labyrinth.
+
+These courts are connected by tunnels, corridors, rail lines, elevators and stairs.
+
+The overall organization may be asymmetrical and spatially complex, but the underlying module and infrastructure dimensions remain coherent.
+
+#### Flat transfer courts
+
+The operational surfaces used by module trams must remain flat and level.
+
+They should resemble real industrial maintenance yards for railway equipment:
+
+- smooth concrete slabs
+- embedded steel rails
+- switches
+- crossings
+- turntables
+- transfer tables
+- inspection points
+- drainage
+- service markings
+- safety edges
+- maintenance positions
+
+There should be several such courts rather than one giant floor.
+
+A court may be partially open to the jungle, partly enclosed by rock, or connected to a tunnel system.
+
+The mountain may rise or fall dramatically around them, but the actual tram surfaces remain level.
+
+#### Module corridors and storage labyrinth
+
+Modules are stored and staged throughout the mountain's internal network.
+
+Storage is therefore distributed rather than concentrated in one warehouse.
+
+Possible situations include:
+
+- modules parked along corridors
+- modules recessed into standardized positions
+- modules waiting on rail spurs
+- empty positions awaiting a module
+- temporary parking chambers
+- modules aligned for transfer
+- modules deep inside cave galleries
+- modules visible far down a passage
+
+The viewer should gain the impression that the Compound has a large hidden inventory of interchangeable rooms.
+
+The terminal should feel more like an underground logistics district than a storage warehouse.
+
+#### Module movement
+
+Interchangeable modules are transported by autonomous industrial **module trams** on the 5 m heavy gauge.
+
+These are specialized rail carriers rather than conventional locomotives.
+
+They are:
+
+- compact
+- low
+- precise
+- quiet
+- highly maneuverable
+- designed to carry complete modules
+- built around a 5 m-wide × 2.5 m-high module envelope, in 10 m standard or 20 m double lengths
+- fitted with a protected 0.8 m-high underframe channel for the 0.35 m-gauge micro-freight pair
+
+A tram can:
+
+- carry a complete module
+- move through the 5 m module-gauge corridors
+- stop precisely at transfer points
+- negotiate rail junctions
+- change routes through transfer machinery
+- deliver a module to a vertical transfer
+- position a module at an installation bay
+- return empty to another assignment
+
+The trams are autonomous but not robotic characters.
+
+Their design is industrial and functional.
+
+They should look like machines whose only purpose is moving things accurately through the terminal.
+
+Some may carry complete modules.
+
+Some may carry ordinary freight.
+
+Some may be empty and waiting.
+
+#### Visible reconfiguration
+
+A strong V01 scene should show the modular system operating at different stages:
+
+- a module fully installed
+- an empty standardized position
+- a module on a tram
+- a module waiting at a transfer table
+- a module entering or leaving a transfer elevator
+- a module parked temporarily
+- exposed mechanical interfaces
+- open locking mechanisms
+- visible utility connections
+
+The viewer should be able to infer:
+
+> **disconnect → engage carrier → move → transfer → align → lock → reconnect**
+
+The system should look mechanically understandable.
+
+#### Multidimensional elevator
+
+The terminal contains a major vertical-and-horizontal module transfer machine.
+
+This **multidimensional elevator** is larger than a normal freight elevator.
+
+It transfers complete modules between different levels and rail alignments.
+
+The elevator may connect:
+
+- separate tram courts
+- vertically stacked terminal levels
+- parallel rail systems
+- cave corridors at different elevations
+
+It should include:
+
+- a large transfer platform
+- vertical guide rails
+- heavy structural framing
+- rail interfaces
+- locking systems
+- mechanical drive or lift machinery
+- utility couplings
+- inspection platforms
+
+The elevator is one of the clearest expressions of the Compound's three-dimensional modularity.
+
+#### Pedestrian circulation
+
+The terminal is not storage-only.
+
+Installed modules remain directly accessible to people.
+
+The pedestrian system is deliberately integrated with the logistics infrastructure.
+
+Include:
+
+- stairs
+- landings
+- bridges
+- catwalks
+- visitor galleries
+- service doors
+- inspection platforms
+- local elevators
+- safe access paths beside modules
+
+A person should be able to reach an installed module to retrieve a laptop, tool, book or other object without moving the module.
+
+Pedestrian access should therefore coexist with module transport.
+
+The visual language should make the distinction clear:
+
+> **people walk through the terminal; trams move the rooms.**
+
+No people need to be visible in the image.
+
+#### Open portals to the jungle
+
+At several points the subterranean terminal opens directly to the exterior.
+
+These openings are large architectural portals carved into the mountain.
+
+They provide:
+
+- direct tropical sunlight
+- natural ventilation
+- views of jungle and mountain
+- visual relief from the underground environment
+- receiving/service access
+- an external connection for the tram system
+
+The contrast should be striking:
+
+> **dark cave corridor → concrete transfer court → bright jungle**
+
+The court should feel almost like an outdoor room carved into the mountain.
+
+Vegetation, mist and sunlight may enter the edges of the terminal.
+
+#### Cave and mountain logistics
+
+The cave network is an actual transportation route into the Compound.
+
+Modules can be delivered through tunnels excavated through the mountain.
+
+The spatial sequence may be:
+
+> **outside service access → open transfer court → engineered tunnel → module tram route → natural cave → deeper terminal corridor → transfer bay**
+
+The cave is therefore part of the logistics network itself.
+
+Rails should disappear naturally into rock.
+
+Concrete guideways should follow cave walls.
+
+Some tunnels should be completely engineered.
+
+Some should be natural.
+
+The most characteristic spaces are hybrids where industrial rail infrastructure has been installed directly inside natural rock.
+
+The viewer should sense that a much larger subterranean logistics network continues beyond the visible section.
+
+#### Movable technical pool module
+
+One specialized interchangeable module may be a **technical pool for equipment and gear testing**.
+
+It is not a fixed swimming facility.
+
+It is a self-contained module that can be:
+
+- drained
+- isolated
+- serviced
+- carried by a module tram
+- installed in a standardized bay
+
+When represented in V01, it should clearly share the same external structural envelope as other modules.
+
+This demonstrates that even a specialized environment can be made interchangeable.
+
+#### Architectural character
+
+The terminal should feel like a place that has developed the strange beauty of industrial infrastructure:
+
+- enormous concrete structures
+- steel rails
+- repeated standardized dimensions
+- deep perspectives
+- service stairs
+- suspended walkways
+- cave walls
+- bright openings
+- dark tunnels
+- machinery
+- water stains
+- vegetation at external edges
+
+The geometry should be asymmetrical but proportional.
+
+The mountain should prevent the terminal from feeling like a regular grid.
+
+The standardized module system should prevent it from feeling random.
+
+#### Visual purpose
+
+V01 should answer three questions:
+
+> **How does a room move?**
+
+> **How do I visit a room while it is not moving?**
+
+> **Where do the rooms come from and where do they go?**
+
+Purpose: establish the physical logistics system that allows The Compound's interchangeable architecture to function inside a mountain rather than inside a warehouse.
+
+### B. The Electronics Quarter
+
+Dense electronics laboratory plus vertically stacked component storage.
+
+Purpose: explore precision engineering and the obsessive organization of small parts.
+
+### C. The Metalworking / Fabrication Bay
+
+Lathes, milling, welding, tooling, extraction, material stock and rail logistics.
+
+Purpose: explore the heavy industrial heart of The Compound.
+
+### D. The Fashion / Sewing Module
+
+Large cutting table, machines, textiles, mannequins, garments and elevated fabric storage.
+
+Purpose: explore the contrast between industrial architecture and fashion/design.
+
+### E. The Adventure Base
+
+The expedition department with gear racks, climbing equipment, caving equipment, bicycles and maps.
+
+Purpose: establish the direct transition from domestic life to wilderness exploration.
+
+### F. The Caves
+
+Natural cave spaces merging with concrete tunnels and industrial infrastructure.
+
+Purpose: explore the subterranean world and its mysterious depth.
+
+### G. The Poolrooms
+
+Large technical testing pools deep within the mountain.
+
+Purpose: explore the uncanny beauty of geometric underwater spaces.
+
+### H. The Hydroelectric Cascades
+
+Waterfalls, channels, pressure pipes, turbines, generators and maintenance platforms.
+
+Purpose: show how the Compound generates power from the mountain.
+
+### I. The Library
+
+Books, technical catalogs, computers, drawing table, coffee, lounge and views over the Compound.
+
+Purpose: explore the intellectual side of the owner.
+
+### J. The Wardrobe / Makeup Room
+
+Clothing, shoes, mirrors, cosmetics, accessories and the famous wall of mirrors.
+
+Purpose: explore the intimate and feminine side of the Compound.
+
+### K. The Garage and Vehicle Deck
+
+Modern geometric vehicles, motorcycles, bicycles, tools and access to the main transport system.
+
+Purpose: establish personal mobility within the Compound.
+
+### L. The Deep Infrastructure
+
+Rail tunnels, service corridors, freight lifts, pipes, generators, water systems and dark passages.
+
+Purpose: explore the hidden machinery of the building.
+
+### M. The Exterior Geometric Playground
+
+Concrete stairs, terraces, platforms and structural shapes merging with rock and vegetation.
+
+Purpose: explore the parts of the building that exist simply because its architecture makes them possible.
+
+### N. The Private Mini-Cinema
+
+An intimate stadium-configured private cinema with a warm wooden floor, shallow stepped levels, luxurious individual chairs, shared puffs, screen, subtle technical projection and sound infrastructure, plus a small minibar with a compact always-stocked refrigerator.
+
+Purpose: explore the owner's passion for cinema and the quiet domestic character hidden inside the larger machine.
+
+---

@@ -1,0 +1,281 @@
+# 04 — Technology and Industry
+
+↖ [Specification index](00_INDEX.md) · ← [03 — Transportation](03_TRANSPORTATION.md) · → [05 — People and Daily Life](05_PEOPLE_AND_DAILY_LIFE.md)
+
+**Status:** Canon
+
+**Purpose:** Robotics, energy, production, facilities, industrial logistics, and civic-scale works.
+
+**Related:** [Transportation](03_TRANSPORTATION.md) · [People and Daily Life](05_PEOPLE_AND_DAILY_LIFE.md)
+
+## Contents
+
+- [Robot ecology and design](#robot-ecology-and-design)
+- [Robot taxonomy and anti-anthropomorphism](#robot-taxonomy-and-anti-anthropomorphism)
+- [Spider construction ecology](#spider-construction-ecology)
+- [The Autonomous Industrial World](#the-autonomous-industrial-world)
+- [Water and Hydroelectric System](#water-and-hydroelectric-system)
+- [Major Functional Areas](#major-functional-areas)
+- [Autonomous industry and long-duration civic works](#autonomous-industry-and-long-duration-civic-works)
+- [Display mannequins](#display-mannequins)
+
+---
+
+## Robot ecology and design
+
+Robots are numerous, specialized and utilitarian. They are machines and tools, not synthetic human companions. Their forms should be bulky or purpose-built rather than anthropomorphic; the general public tends to find humanlike robots unsettling. They are not forbidden, and individuals may request them, but their use is uncommon and socially discouraged.
+
+Humans respect robots and the work they perform, while social life and emotional companionship remain human-to-human. Robots accept direct commands and carry out assigned or autonomous tasks; they are not designed with social training or companion roles. Respect for a robot does not imply that people treat it as a person, and utilitarian design does not imply careless or contemptuous treatment.
+
+Some industrial robots may be finished partly or wholly in safety yellow. Yellow is a suitable recurring visual accent, but colors do not yet encode a universal robot taxonomy or function.
+
+Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; and domestic service robots that cook, wash and handle routine labor. Quadruped cargo carriers support human expeditions. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
+
+---
+
+## Robot taxonomy and anti-anthropomorphism
+
+They have sensors, not eyes: cameras, lidar, depth sensors, inspection optics, proximity sensors and restrained status indicators are acceptable. Faces, mouths, paired expressive eyes, humanoid heads, human hands, human torsos, smiles, pet behavior and implied facial emotion are not.
+
+The standard 0.5 m rail pod in the railway system is distinct from the larger mobile service robots below. Do not place a 1 m × 1 m or 1 m × 2 m service robot on the standard 0.35 m-gauge pod track without explicitly establishing a compatible guideway.
+
+### Micro-freight service robots
+
+Small autonomous cargo and service units approximately 1 m × 1 m or 1 m × 2 m, vertical or horizontal, deliver breakfast and parcels, move ingredients, carry clothing, service domestic spaces and use compact freight corridors. They may use wheels, tracks, floor hatches, fold-out trays, drawers and tool interfaces. Their silhouettes vary with their job, but they remain boxy, practical and human-scale. A separate 0.5 m rail pod may use the standard light track.
+
+### Human auxiliaries
+
+Smaller than an adult human and designed for human workspaces, these units are entirely square and articulated: rectangular modules, hinged sections, manipulators, tool sockets and reconfigurable stances. Their visual language is a rugged interpretation of vintage Bang & Olufsen industrial design—precise, tactile, restrained and mechanical—not organic, cute or humanoid. They assist with cooking, laboratory work, makeup-making, hand care, handling, maintenance and inspection while humans retain judgment and responsibility.
+
+### Construction spiders
+
+Specialized multi-legged machines use angular housings, mechanical joints, hydraulic or electric actuators, replaceable tools, gripping or magnetic feet, cable reels, safety systems and task-specific bodies. Their engineering language may be inspired by DeWalt, Fluke and Caterpillar without copying logos or products. They range from maintenance units to enormous systems for dams, auto industries, shipyards and cave works. Spider-like morphology is functional, not a pet or animal identity.
+
+### Fixed and infrastructure-integrated machinery
+
+Robotic cookers, manufacturing cells, assembly arms, conveyors, inspection stations, rail-mounted manipulators, cranes, boring machines, batching plants and other equipment may be fixed, semi-mobile or integrated into infrastructure. Autonomous systems can operate for long periods and across large projects. A machine need not resemble a mobile robot to belong to the same non-organic ecology.
+
+Animal-like morphology is permitted only when it is functionally useful, such as a spider, mule or giraffe-like arrangement. It must never imply a pet. Cats and dogs remain biological companions.
+
+---
+
+## Spider construction ecology
+
+Spider construction robots are central to the creation and maintenance of this environment. Their roles are specialized:
+
+- **Anchor-installation spiders** drill and install structural anchors in difficult rock surfaces.
+- **Cable-deployment spiders** carry or guide cable reels, route cables across chambers and secure them to prepared anchors.
+- **Structural-assembly spiders** assemble bridge sections, platform frames and railway supports.
+- **Material-handling spiders** transport components and tools across rough rock and suspended structures.
+- **Survey and climbing spiders** map geometry, inspect inaccessible surfaces and identify suitable construction locations.
+- **Maintenance spiders** inspect cable junctions, adjust tensioners and repair mechanical connections.
+
+Their forms should reflect their tasks. Some are large and robust, with heavy manipulators; others are compact and precise. Show articulated limbs, mechanical joints, actuators, gripping feet, tool interfaces and task-specific equipment.
+
+They are machines and tools, not creatures. Avoid biological faces, expressive animal behavior or generic humanoid robot forms.
+
+When shown working, make the operation understandable: a robot drilling an anchor, securing a cable, carrying a bridge component, inspecting a tensioner or assembling a platform.
+
+---
+
+## The Autonomous Industrial World
+
+The planet's autonomous industry is not merely a collection of factories. It is an immense, interconnected environment whose scale, organization and specialized machinery make it a destination for exploration.
+
+A journey through it may take hours or days. Mini-trains and pedestrian routes reveal different layers of production, logistics, maintenance and machine construction.
+
+### Industrial geography
+
+The industrial world contains distinct but interconnected production environments, potentially including:
+
+- metal production and fabrication
+- electronics and precision assembly
+- robotics manufacturing
+- construction machinery and structural components
+- chemical and materials processing
+- additive manufacturing and 3D printing
+- textiles and garment production
+- food production and processing
+- testing, calibration and maintenance
+- storage, inventory and distribution
+
+These are not necessarily departments inside one building. They may occupy enormous facilities, linked by railways, conveyors, freight elevators, service corridors and autonomous transport.
+
+The overall industrial landscape should feel coherent but not monotonous. Each production environment has a recognizable spatial and mechanical identity.
+
+### Production and logistics
+
+Production responds to social demand and maintains practical inventory buffers. Goods are freely available rather than purchased. The system is autonomous and self-sustaining, but not magical: materials, components, energy, storage, maintenance and transport remain real operational concerns.
+
+Show the physical relationship between:
+
+- raw materials
+- intermediate components
+- machine tools
+- assembly
+- inspection and testing
+- finished goods
+- storage
+- distribution
+- repair and recycling where appropriate
+
+Avoid portraying every factory as a single automated assembly line. Different processes require different machinery, spaces, handling methods and safety arrangements.
+
+### The robot ecology
+
+The industrial world contains many specialized machines, each designed for a particular task. Robot forms should be varied and functional.
+
+Possible examples include:
+
+- material-handling robots
+- assembly machines
+- machine-tending robots
+- inspection and measurement systems
+- autonomous maintenance units
+- construction robots
+- mobile delivery systems
+- specialized spider machines for difficult terrain and structural work
+
+Robots should be shown doing recognizable work. Their design should follow their function, not a single generic futuristic aesthetic.
+
+### Visual character
+
+Industrial images should emphasize depth, production scale, repeated machinery, branching logistics routes, elevated walkways, structural frames and the movement of materials.
+
+Avoid generic factory clichés. The strongest images show a specific production process and the infrastructure that makes it possible.
+
+The industrial world is a functioning part of the planet's social and material system — and an extraordinary place to explore.
+
+---
+
+## Water and Hydroelectric System
+
+Water is one of the project’s visual signatures.
+
+Mountain water moves through the architecture as a controlled cascade.
+
+The system combines:
+
+- natural waterfalls
+- engineered channels
+- pressure pipes
+- turbines
+- generators
+- lower pools
+- discharge channels
+- maintenance platforms
+
+The water provides a plausible source of continuous or near-continuous power for the Compound, subject to real-world hydrological constraints.
+
+The important image concept is the **cascade itself**:
+
+> jungle waterfall → engineered channel → turbine/generator → lower pool → next cascade
+
+The industrial machinery should remain visible.
+
+The beauty comes from seeing natural water and heavy engineering coexist.
+
+---
+
+## Major Functional Areas
+
+The Compound contains specialized areas whose identities should normally be communicated visually rather than by text.
+
+
+### Metalworking and fabrication
+
+Includes:
+
+- lathes with visible chucks
+- milling machines
+- drill presses
+- bandsaws
+- grinders
+- welding tables
+- MIG welding
+- TIG welding
+- arc welding
+- fixtures
+- clamps
+- tool cabinets
+- metal stock
+- extraction
+- machine clearances
+
+### Electronics
+
+Includes:
+
+- soldering stations
+- hot-air rework
+- microscopes
+- bench power supplies
+- oscilloscopes
+- function generators
+- logic analyzers
+- PCB assemblies
+- test fixtures
+- component drawers
+- cable storage
+- reels
+
+The electronics department may have a vertically stacked parts warehouse.
+
+### Chemical laboratory
+
+Includes:
+
+- fume hoods
+- benches
+- glassware
+- pumps
+- tubing
+- extraction
+- technical cabinets
+- separate chemical storage
+
+### 3D printing
+
+Includes:
+
+- many printers
+- printer racks
+- filament storage
+- drying cabinets
+- resin systems
+- washing and curing
+- post-processing
+- finished prints
+
+### Software / CAD
+
+Includes:
+
+- powerful workstations
+- multiple displays
+- mechanical keyboards
+- drawing tablets
+- trackballs
+- mice
+- servers
+- networking
+- CAD models
+- technical drawings
+
+Screens should show believable engineering/CAD software rather than generic futuristic interfaces.
+
+---
+
+## Autonomous industry and long-duration civic works
+
+Compound industry can be complex and multi-level, with belts, micro-freight corridors, rail-integrated carriers, protected human inspection routes, fixed machinery, human auxiliaries and construction spiders working together. Automation supports human judgment; inspectors, maintainers and designers remain visible.
+
+The phrase “auto industry” means autonomous manufacture of transportation and useful machines, not a default conventional road-car factory. Unless a prompt specifically requests ordinary cars, prioritize world-relevant production: train and wagon assembly, rail components, spider robots, dam turbines and generators, garments and textiles, glass, home goods, tools, service machines and other Compound infrastructure. Avoid rows of standard automobile body shells and generic automotive assembly-line iconography.
+
+Large civic works can last for years, generations or longer. Dam construction may be a civilization-scale undertaking across multiple seasons and generations of equipment: fresh work beside weathered older sections, changing water, maintenance shelters, temporary routes, vegetation returning to abandoned staging areas and long-duration autonomous work. Shipyards may combine spider robots, dry docks, rail freight, overhead handling systems, human weld inspectors and large industrial assembly. Use the engineering logic of the preserved shipyard reference without copying its composition, chassis or vessel. Do not use “Exodus” as a scale adjective here; the established temporal and planetary Exodus concepts remain distinct in [Society, Time and the Two Exoduses](01_WORLD_AND_SOCIETY.md#society-time-and-the-two-exoduses).
+
+---
+
+## Display mannequins
+
+Shopping and wardrobe displays may use stationary, non-expressive humanoid mannequins. They are utilitarian display forms, not social robots: they respond only to direct operational commands and have no social training. Their forms represent a broad range of realistic body types and proportions. This narrow display function is an accepted exception to the general discomfort with humanlike robots.

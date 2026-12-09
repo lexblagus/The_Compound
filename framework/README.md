@@ -2,7 +2,7 @@
 
 ## Navigation
 
-- **[Canonical world specification](SPEC.md)** — current rules for the world, society, technology, environments, infrastructure and visual language.
+- **[Canonical specification index](specs/00_INDEX.md)** — navigation to the world canon and its derived media rules.
 - **[Plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
 - **[Daily Closeups prompts](prompts/08-README.md)** — image prompts serialized with the 08 prefix.
 - **[References](references/README.md)** — personal and environmental visual references.
@@ -14,7 +14,7 @@ The framework should serve agents and people from the same source. Keep canon ex
 
 ## Source of truth
 
-`SPEC.md` is the canonical world specification for The Compound. Media specifications and individual artifacts derive from it. They may interpret or emphasize different aspects of the world, but must not silently redefine canonical facts.
+The chapters labeled Canon in [specs/00_INDEX.md](specs/00_INDEX.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon. SPEC.md remains as a compatibility page.
 
 Keep provisional values and unresolved questions explicitly marked. When an artifact introduces a promising new idea, treat it as a proposal until it is deliberately incorporated into the world canon.
 
@@ -30,7 +30,7 @@ Keep provisional values and unresolved questions explicitly marked. When an arti
    > Generate this image using the attached document as the complete image-generation
    > prompt. Do not summarize, reinterpret, shorten, or modify the prompt.
 
-The compiled prompt is an artifact, not a replacement for `SPEC.md`.
+The compiled prompt is an artifact, not a replacement for the canonical specification.
 
 ## Revision discipline
 

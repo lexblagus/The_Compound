@@ -1,12 +1,12 @@
-# Series 08 — Life in the Compound
+# Daily Closeups — Life in the Compound
 
 An additive set of independent image-generation prompts showing the user's first-person life as an inhabitant of The Compound: personal routines, work, relationships, travel, shared places, and quiet observation.
 
 ## Canon and use
 
-The Series 08 canon and prompt-writing rules are recorded in [Section 38 of the canonical `SPEC.md`](../SPEC.md#38-series-08--everyday-life-in-the-compound). The governing visual principle is everyday extraordinary: intimate domestic, social and working life framed by monumental geology, infrastructure and autonomous systems. The protagonist's personal Compound may be a contiguous enormous territory, a distributed network of connected spaces, or both; rented locations can be reserved for different durations, and the bedroom's private railway block is permission-controlled. [archived addendum](../archive/SPEC-v0.7-series-08-addendum.md) is retained as a historical migration snapshot, not a second source of truth.
+The canon is distributed across [World and Society](../specs/01_WORLD_AND_SOCIETY.md), [Architecture and Sites](../specs/02_ARCHITECTURE_AND_SITES.md), [Transportation](../specs/03_TRANSPORTATION.md), [Technology and Industry](../specs/04_TECHNOLOGY_AND_INDUSTRY.md), and [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md). General visual guidance is in [Visual Language](../specs/06_VISUAL_LANGUAGE.md); series-specific rules are in [Daily Closeups](../specs/07_DAILY_CLOSEUPS.md). The governing visual principle is everyday extraordinary: intimate domestic, social and working life framed by monumental geology, infrastructure and autonomous systems. The protagonist's personal Compound may be a contiguous enormous territory, a distributed network of connected spaces, or both; rented locations can be reserved for different durations, and the bedroom's private railway block is permission-controlled. [archived addendum](../archive/SPEC-v0.7-series-08-addendum.md) is retained as a historical migration snapshot, not a second source of truth.
 
-Personal references are identity anchors when the owner or Yasmin is visible; attach them in the generation session and use them only for broad identity continuity. The owner is red-haired. Environmental references are architectural, landscape or robotics guidance only. Prompts `08-01` through `08-08` are the original Series 08 set, now refreshed to the current canon; the sub-numbered prompts below extend that set.
+Personal references are identity anchors when the owner or Yasmin is visible; attach them in the generation session and use them only for broad identity continuity. The owner is red-haired. Environmental references are architectural, landscape or robotics guidance only. Prompts 08-01 through 08-08 are the original Daily Closeups set, now refreshed to the current canon; the sub-numbered prompts below extend that set.
 
 Rail surface is contextual: dense public areas use flush, walkable tram-like rails, while private bedroom blocks, remote routes, factories, civic works and shipyards use conventional supported rails. The private bathing, wardrobe and makeup trainset remains inside the closed underground bedroom-platform block and does not expose an intimate bathing wagon to a public or outdoor view. The long mini-train journey and cliffside retreat are the set's initial surface-oriented scenes, so they should open toward fjords, gorges, suspended routes and distant horizons rather than defaulting to another cave interior.
 
@@ -14,7 +14,7 @@ When a prompt shows an open public space with several people, include a discreet
 
 ## Prompts
 
-- `08-01` through `08-08` — original Series 08 prompts, refreshed to current canon
+- `08-01` through `08-08` — original Daily Closeups prompts, refreshed to current canon
 - `08-09-01-morning-cave-bedroom.md` — waking in the cave bedroom and receiving breakfast
 - `08-09-02-morning-train-arrival.md` — the private bathing, wardrobe and makeup trainset arrives
 - `08-09-03-morning-wardrobe-makeup-trains.md` — getting ready inside the personal wagons
