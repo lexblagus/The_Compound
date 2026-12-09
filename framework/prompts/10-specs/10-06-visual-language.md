@@ -13,7 +13,7 @@ Cinematic photographic realism, credible camera placement, tactile material resp
 ## 10-06-01 — The Compound as one machine for living
 
 - **Output:** generated/10-specs/10-06-01-compound-visual-hero.png
-- **Placement:** Canonical Hero Image.
+- **Placement:** Visual Language chapter opener; an illustrative overview, distinct from the canonical master hero.
 - **Alt text:** A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.
 - **Caption:** The visual flow moves from home through making and infrastructure toward wilderness.
 
@@ -23,7 +23,7 @@ Create one very wide, continuous cinematic photograph from a credible elevated t
 
 ### Reference guidance
 
-Apply **Composition of the Canonical Hero View**, **Materials**, **Lighting**, **Visual Density**, and **Canonical Hero Image**. The canonical view contains no people and follows home → making → infrastructure → wilderness. This is an illustrative view, not a replacement for the existing canonical image or a new exact floor plan.
+Apply **Composition of the Canonical Hero View**, **Materials**, **Lighting**, **Visual Density**, and **Canonical Hero Image**. The canonical view contains no people and follows home → making → infrastructure → wilderness. This chapter illustration is distinct from the canonical master hero and does not establish a second layout or an exact floor plan.
 
 ---
 
@@ -65,6 +65,6 @@ Apply **Structural scale and human detail**, **The Desired Emotional Quality**, 
 
 | ID | Subject | Source sections | Planned role |
 |---|---|---|---|
-| 10-06-01 | Canonical visual flow | Hero composition; density; materials | Chapter opener |
+| 10-06-01 | Compound visual flow | Hero composition; density; materials | Chapter opener |
 | 10-06-02 | Material/light gradient | Materials; lighting; cinematic rendering | Visual treatment |
 | 10-06-03 | Intimacy and scale | Structural scale; emotional quality | Human detail |

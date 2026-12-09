@@ -2,7 +2,7 @@
 
 ↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Plan 02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Complete; executed 2026-12-08. The catalogs cover 481 images across 20 image-bearing folders, plus 11 visual references. No image files were created, moved or renamed.
+**Status:** Complete; executed 2026-12-08 and extended 2026-12-09. The catalogs cover 482 images across 21 image-bearing folders, plus 11 visual references.
 
 ## Purpose
 
@@ -50,19 +50,20 @@ The 26 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - [x] Inventory image-bearing folders, nested folders and file formats; label known provenance and leave unclear items explicitly unclassified.
 - [x] Settle the shared catalog grid, preview width, filename and caption pattern using representative folders.
 - [x] Create generated/README.md with links grouped by series and topic.
-- [x] Add a README.md catalog to all 20 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
+- [x] Add a README.md catalog to all 21 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
 - [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
 - [x] Link generated, reference and prompt navigation from the framework indexes.
 - [x] Include all 26 Specs-series illustrations in the generated root and local catalog.
-- [x] Check all 481 previews and local links against the files on disk; confirm no image was moved or renamed.
+- [x] Check all 482 previews and local links against the files on disk; confirm no image was moved or renamed.
 
 ## Execution record
 
-- Created one root index and 20 per-folder catalogs, covering 481 images in PNG, JPEG/JPG and SVG formats.
+- Created one root index and 20 per-folder catalogs at initial completion, covering 481 images in PNG, JPEG/JPG and SVG formats.
+- Extended the index with a 21st folder catalog and the canonical master hero image, bringing the library total to 482 images.
 - Cataloged 8 personal appearance references using neutral IDs and 3 environmental/robotics references with scene-specific guidance and the existing do-not-copy boundary. The owner/Yasmin identity mapping remains unassigned.
 - Kept all 179 images in generated/99-etc explicitly unclassified because project records do not establish their origin; its `incoming/` subfolder currently contains no images. Listed the supplementary PDF separately.
 - Checked that each image-bearing folder has one preview per direct image, all root catalog links resolve, and all checked local links exist.
-- No image files were generated, edited, moved or renamed.
+- The catalog update did not edit, move or rename existing image files.
 
 ## Completion criteria
 

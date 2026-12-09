@@ -4,6 +4,10 @@
 
 Prompts are derived production artifacts. Use the canonical specification and media rules as the source of truth; each prompt set should cite the rules that apply to its scenes.
 
+## Canonical master hero
+
+- [The Compound — canonical master hero](canonical-master-hero.md) — the master image prompt, grounded in the Visual Language chapter and the established The Compound 03-10 composition.
+
 ## Prompt sets 01–07
 
 ### 01 · Earlier prompt sets

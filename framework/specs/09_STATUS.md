@@ -16,7 +16,7 @@ The world supports settled lives and time-nomadic lives, extensive cave explorat
 
 ## Spatial exploration and visual references
 
-The canonical hero view, The Compound 03-10, remains the project's primary visual reference. V01 — Modular Transfer Hall / Transfer Terminal — established a mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage. Its explored mechanisms include flat tram courts, module trams, pedestrian access to installed modules, a multidimensional transfer elevator, open portals to the tropical landscape, and cave-connected logistics.
+The current canonical hero is the [master image](../../generated/00-master-hero/the-compound-canonical-master-hero.png), which carries forward the composition established by The Compound 03-10. V01 — Modular Transfer Hall / Transfer Terminal — established a mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage. Its explored mechanisms include flat tram courts, module trams, pedestrian access to installed modules, a multidimensional transfer elevator, open portals to the tropical landscape, and cave-connected logistics.
 
 The wider visual vocabulary includes the central mountain Compound, the nomadic railway world, autonomous industry, rainforest and underground canopies, large natural caves, remote wilderness, plateaus, rivers, lakes, coastlines, settled life and temporal travel. These are different environments within one world, not separate redesigns. V01 images and all other generated works remain references for exploration, not sources of canon.
 
@@ -24,6 +24,6 @@ The continuing creative direction is to discover the world spatially—from outs
 
 ## Documentation and production status
 
-Plan 01 — Spec Reorganization — is complete. The canonical index and chapter files are in this folder; Plan 02 — Image Generation for Spec — and Plan 03 — Image Catalogs — remain proposed. Their status and dependencies are listed in the [plans index](../plans/00_INDEX.md).
+Plan 01 — Spec Reorganization, Plan 02 — Image Generation for Spec, and Plan 03 — Image Catalogs — are complete. Their execution records and dependencies are listed in the [plans index](../plans/00_INDEX.md).
 
 Daily Closeups use the 08 filename namespace; their prompt index and generated assets remain in the established folders. General visual rules are in [Visual Language](06_VISUAL_LANGUAGE.md), and series-specific production rules are in [Daily Closeups](07_DAILY_CLOSEUPS.md). Future images, videos, narratives and comics should derive from the same canon while using medium-specific guidance.

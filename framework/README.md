@@ -1,5 +1,7 @@
 # The Compound — Framework
 
+↖ [Project introduction](../README.md)
+
 ## Navigation
 
 - **[Canonical specification index](specs/00_INDEX.md)** — navigation to the world canon and its derived media rules.

@@ -192,11 +192,11 @@ The ideal result is a place that makes the viewer think:
 
 ## Canonical Hero Image
 
-![A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.](../../generated/10-specs/10-06-01-compound-visual-hero.png)
+![The Compound’s canonical master view runs from tropical landscape and domestic terraces through its concrete megastructure to workshops, railway infrastructure, waterfalls and deep caves.](../../generated/00-master-hero/the-compound-canonical-master-hero.png)
 
-*The visual flow moves from home through making and infrastructure toward wilderness.*
+*The canonical master hero carries the eye from home through making and infrastructure toward wilderness.*
 
-The current canonical visual reference is **The Compound 03-10**.
+The current canonical visual reference is the [master hero image](../../generated/00-master-hero/the-compound-canonical-master-hero.png). Its composition carries forward the successful reference established by **The Compound 03-10**, which remains in the image archive.
 
 Its particularly important successful characteristics are:
 

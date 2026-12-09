@@ -2,7 +2,7 @@
 
 ↖ [Framework home](../framework/README.md) · [Prompt index](../framework/prompts/README.md) · [Visual references](../framework/references/README.md)
 
-This index links to the visual catalog in each of the **20 image-bearing folders**. The folders contain **481 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
+This index links to the visual catalog in each of the **21 image-bearing folders**. The folders contain **482 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -10,6 +10,7 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
+| Canonical master hero | [00-master-hero/](<./00-master-hero/README.md>) | 1 |
 | 01 · Compound and planetary railway prompts | [01-01-the-compound-prompt/](<./01-01-the-compound-prompt/README.md>) | 3 |
 | 01 · Compound and planetary railway prompts | [01-02-the-compound-prompt/](<./01-02-the-compound-prompt/README.md>) | 4 |
 | 01 · Compound and planetary railway prompts | [01-03-the-compound-prompt/](<./01-03-the-compound-prompt/README.md>) | 4 |
