@@ -4,7 +4,7 @@
 
 **Status:** Media rules
 
-**Purpose:** Series-specific viewpoint, identity references, cameos, scene framing, and prompt construction. The 08 identifier remains in filenames.
+**Purpose:** Series-specific viewpoint, identity references, cameos, scene framing, and prompt construction. Label it **08 · Daily Closeups** in headings and table rows; filenames retain the `08` prefix.
 
 **Related:** [Transportation](03_TRANSPORTATION.md) · [Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md) · [People and Daily Life](05_PEOPLE_AND_DAILY_LIFE.md) · [Visual Language](06_VISUAL_LANGUAGE.md)
 

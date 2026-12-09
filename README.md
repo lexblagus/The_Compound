@@ -16,7 +16,7 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 
 - [Generated image library](generated/README.md) — catalogs by series and subject, including the canonical master hero.
 - [Image prompt index](framework/prompts/README.md) — prompts derived from the canon.
-- [Daily Closeups](framework/prompts/08-README.md) — the recurring daily-life image series, serialized as `08`.
+- [08 · Daily Closeups](framework/prompts/08-README.md) — the recurring daily-life image series.
 - [Visual references](framework/references/README.md) — personal identity references and separate environmental guidance.
 
 ## Project navigation

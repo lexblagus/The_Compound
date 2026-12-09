@@ -25,7 +25,7 @@ If a prompt or image disagrees with canon, canon takes precedence. A useful new 
 ## Visual canon and media rules
 
 - **Canon patterns and media rules — [06 · Visual Language](06_VISUAL_LANGUAGE.md)** — materials, light, composition, recurring patterns, and production guidance for still images, video, text, and comics.
-- **Media rules — [07 · Daily Closeups](07_DAILY_CLOSEUPS.md)** — series viewpoint, identity references, cameos, framing, and prompt construction. The image and prompt namespace remains 08.
+- **Media rules — [07 · Daily Closeups](07_DAILY_CLOSEUPS.md)** — series viewpoint, identity references, cameos, framing, and prompt construction. The associated image series is **08 · Daily Closeups**; its filenames retain the `08` prefix.
 
 ## Proposal, status, and open questions
 

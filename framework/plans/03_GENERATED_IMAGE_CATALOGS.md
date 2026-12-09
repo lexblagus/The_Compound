@@ -20,7 +20,7 @@ Use one root index, not parallel README and 00_INDEX files for generated/. READM
 
 ## Catalog layout
 
-- Group entries by prompt, scene or subject ID, in natural numeric order. Do not flatten the whole library into one giant table. Use “Daily Closeups” in prose and retain 08 only as its file-series identifier.
+- Group entries by prompt, scene or subject ID, in natural numeric order. Do not flatten the whole library into one giant table. In headings and table rows, write series labels with the number first: **08 · Daily Closeups** and **10 · Specs**. Use “Daily Closeups” in ordinary prose; retain 08 in filenames.
 - Use compact Markdown tables with a few thumbnail columns per row. Each thumbnail links to the full image and is accompanied by its stable filename and a short scene or purpose caption.
 - Include raster images and vector infographics, including PNG, JPEG and SVG files; add other image formats found during inventory.
 - Keep every existing variation. Mark an image as selected, alternate or reference only when the project record supports that label; otherwise show it neutrally.
@@ -41,7 +41,7 @@ In framework/references/README.md:
 
 Catalogs are navigation and discovery aids, not a new source of canon. They do not change which images are authoritative, selected or merely exploratory.
 
-## Relationship to the Specs image series
+## Relationship to 10 · Specs
 
 The 26 Plan 02 illustrations under generated/10-specs/ are included in both the generated root index and their folder catalog, and the relevant chapters link to the selected images. The catalog remains the central browseable inventory; the chapter pages use only contextual illustrations rather than duplicating the full gallery.
 
@@ -53,7 +53,7 @@ The 26 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - [x] Add a README.md catalog to all 21 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
 - [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
 - [x] Link generated, reference and prompt navigation from the framework indexes.
-- [x] Include all 26 Specs-series illustrations in the generated root and local catalog.
+- [x] Include all 26 illustrations from 10 · Specs in the generated root and local catalog.
 - [x] Check all 482 previews and local links against the files on disk; confirm no image was moved or renamed.
 
 ## Execution record

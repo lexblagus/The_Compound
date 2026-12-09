@@ -1,4 +1,4 @@
-# 08-daily-closeups — image catalog
+# 08 · Daily Closeups — image catalog
 
 ↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
 

@@ -61,13 +61,13 @@ Prompts are derived production artifacts. Use the canonical specification and me
 - [07-07 — Mini-Trains in Daily Life](07-07-mini-trains-in-daily-life.md)
 - [07-08 — A Mobile Home of Thematic Carriers](07-08-large-carrier-mobile-home.md)
 
-## Daily Closeups · 08
+## 08 · Daily Closeups
 
-[Daily Closeups prompt index](08-README.md) — original scenes 08-01 through 08-08 and later extensions, with prompt and canon guidance.
+[08 · Daily Closeups prompt index](08-README.md) — original scenes 08-01 through 08-08 and later extensions, with prompt and canon guidance.
 
-## Specs · 10
+## 10 · Specs
 
-[Specs prompt index](10-specs/README.md) — chapter illustrations for substantive spec chapters 01–07.
+[10 · Specs prompt index](10-specs/README.md) — chapter illustrations for substantive spec chapters 01–07.
 
 ## Use
 

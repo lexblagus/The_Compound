@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Create a new visual series named **Specs**, with 10 as its file and image namespace. It will produce original illustrations for the reorganized specification chapters and place selected results at chapter headers or beside the subsection they clarify. The intended destination is a digital planetary encyclopedia or world manual with graphic-novel storytelling: one coherent illustrated publication, not a gallery of unrelated concept images. Grant Morrison’s 18 Days is a user-named inspiration to revisit during art direction; translate the qualities the user identifies into The Compound’s own visual language.
+Create the **10 · Specs** visual series, using `10` as its file and image namespace. It will produce original illustrations for the reorganized specification chapters and place selected results at chapter headers or beside the subsection they clarify. The intended destination is a digital planetary encyclopedia or world manual with graphic-novel storytelling: one coherent illustrated publication, not a gallery of unrelated concept images. Grant Morrison’s 18 Days is a user-named inspiration to revisit during art direction; translate the qualities the user identifies into The Compound’s own visual language.
 
 Plan 02 depends on Plan 01, which established the chapter map and stable source chapters.
 
@@ -78,9 +78,9 @@ An existing generated image may help assess visual continuity, but it is not a s
 
 - Every prompt has one clear chapter source and a defined set of distinct image subjects.
 - Substantive, visually expressible chapters receive a useful image set, generally 3–5 images and never padded to meet a count.
-- The 26 selected images use the 10 namespace consistently and do not collide with Daily Closeups 08 or existing assets.
+- The 26 selected **10 · Specs** images use the `10` namespace consistently and do not collide with **08 · Daily Closeups** or existing assets.
 - Embedded images are relevant to their exact context and remain subordinate to the written canon.
-- Selected series-10 outputs are indexed in generated/10-specs/README.md and will be linked from the Plan 03 root catalog.
+- Selected **10 · Specs** outputs are indexed in generated/10-specs/README.md and linked from the Plan 03 root catalog.
 ### Execution record
 
 - The Architecture and Sites pilot used four distinct scenes: mountain-integrated architecture, modular transfer, the underground canopy, and technical poolrooms.

@@ -27,9 +27,9 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 05 · Planet, underground world and coastal cliffs | [05/](<./05/README.md>) | 56 |
 | 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 8 |
 | 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
-| Daily Closeups · file series 08 | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 120 |
+| 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 120 |
 | 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 2 |
-| Specs · file series 10 | [10-specs/](<./10-specs/README.md>) | 26 |
+| 10 · Specs | [10-specs/](<./10-specs/README.md>) | 26 |
 | 99 · Miscellaneous images (provenance partly unclassified) | [99-etc/](<./99-etc/README.md>) | 179 |
 
 ## Inventory notes

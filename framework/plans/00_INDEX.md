@@ -11,7 +11,7 @@ Together, the plans aim for agent-compatible source documents that also read as 
 ## Index
 
 - **[01 — Spec Reorganization](01_SPEC_REORGANIZATION.md)** — Folderize the current world and visual specification into numbered, linked chapter documents, following a simplified Stepjam spec-navigation pattern.
-- **[02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)** — Define a new “Specs” prompt series, serialized as 10, to create a curated illustration set for substantive spec chapters.
+- **[02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)** — Define the **10 · Specs** image series and create a curated illustration set for substantive spec chapters.
 - **[03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)** — Add a browseable Markdown catalog for each generated-image folder and turn the references README into a visual catalog.
 
 ## Order and dependencies

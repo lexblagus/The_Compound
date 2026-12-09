@@ -16,7 +16,7 @@ Use for cataloging existing generated or reference images. This skill changes do
 ## Catalog rules
 
 - Use `generated/README.md` as the landing index and a local `README.md` in each image-bearing folder, following Plan 03. Use portable relative links.
-- Group by stable prompt/subject ID in natural numeric order. Say “Daily Closeups” in prose and retain 08 as the file-series identifier.
+- Group by stable prompt/subject ID in natural numeric order. In headings and table rows, write **08 · Daily Closeups** and **10 · Specs** with the number first. Use “Daily Closeups” in ordinary prose; retain 08 in filenames.
 - Use compact thumbnail tables split by subject; link each thumbnail to the original, provide useful alt text, filename, and a factual short caption. Keep the layout readable at narrow widths.
 - Include all in-scope variations and relevant raster/vector formats, including PNG, JPEG and SVG when present.
 - Ground captions and provenance labels in prompts, metadata or reliable project notes. Mark selected/alternate/generated/reference only when supported; otherwise leave neutral or unknown.

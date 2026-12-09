@@ -26,4 +26,4 @@ The continuing creative direction is to discover the world spatially—from outs
 
 Plan 01 — Spec Reorganization, Plan 02 — Image Generation for Spec, and Plan 03 — Image Catalogs — are complete. Their execution records and dependencies are listed in the [plans index](../plans/00_INDEX.md).
 
-Daily Closeups use the 08 filename namespace; their prompt index and generated assets remain in the established folders. General visual rules are in [Visual Language](06_VISUAL_LANGUAGE.md), and series-specific production rules are in [Daily Closeups](07_DAILY_CLOSEUPS.md). Future images, videos, narratives and comics should derive from the same canon while using medium-specific guidance.
+The **08 · Daily Closeups** series uses the `08` filename prefix, and its prompts and images remain in the established folders. General visual rules are in [Visual Language](06_VISUAL_LANGUAGE.md), and series-specific production rules are in [Daily Closeups](07_DAILY_CLOSEUPS.md). Future images, videos, narratives and comics should derive from the same canon while using medium-specific guidance.

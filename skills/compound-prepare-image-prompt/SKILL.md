@@ -24,7 +24,7 @@ Use when asked to draft, update, or prepare a prompt. This skill prepares text o
 6. Name robot families by function and preserve their distinct forms. Where relevant, exclude eyes, expressive faces, humanoid bodies, and pet-like behavior.
 7. Follow identity-reference boundaries. The owner is red-haired; personal refs are identity guidance, not scenery. Do not assign neutral-numbered files to the owner or Yasmin without confirmed mapping. If that uncertainty affects a requested generation, surface it before generation.
 8. For variations, preserve geography, canon, scene identity and character identity; vary bounded details such as weather, light, task, route, object, or construction phase.
-9. Edit only requested prompt files, retaining established IDs and filenames. Say “Daily Closeups” in prose and keep 08 in its file namespace. Do not treat proposed Plan 02 or Specs/10 as executed unless the user starts it and dependencies are met.
+9. Edit only requested prompt files, retaining established IDs and filenames. Use **08 · Daily Closeups** in headings and table labels, “Daily Closeups” in ordinary prose, and retain 08 in filenames. Check a plan’s current status before describing its work as executed; use **10 · Specs** for that series label.
 
 ## Check before delivery
 

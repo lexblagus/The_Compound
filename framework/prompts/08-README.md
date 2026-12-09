@@ -1,4 +1,4 @@
-# Daily Closeups — Life in the Compound
+# 08 · Daily Closeups — Life in the Compound
 
 ↖ [Prompt index](README.md) · [Framework home](../README.md) · [Daily Closeups rules](../specs/07_DAILY_CLOSEUPS.md)
 
