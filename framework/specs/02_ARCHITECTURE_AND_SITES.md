@@ -147,7 +147,7 @@ These details establish that the modular system is real rather than decorative.
 
 The Compound is embedded in a steep tropical mountain with a strong Brazilian jungle character.
 
-The environment is intentionally **Brazilian in character but geographically anonymous**. It is part of a fictional planet with Earthlike natural diversity, not a literal Earth location. Preserve familiar ecology and physical realism while allowing unusually extensive caves and other carefully grounded natural possibilities.
+The environment is intentionally **Brazilian in character but geographically anonymous**. It is one region of a fictional planet, not a literal Earth location. Preserve familiar physical and ecological processes without limiting the planet to Earth's range of biomes or landform scale; other regions may be more visually and topographically dramatic when their causes are coherent. The Compound's extensive cave system belongs to this region; see [Planetary World — Geology and natural cave systems](01B_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
 
 ### Landscape character
 
@@ -276,7 +276,7 @@ The tunnels should invite exploration.
 
 They should disappear into darkness and imply an underground world extending far beyond the visible cutaway.
 
-The planet contains extensive natural cave systems with large tunnels and chambers that can take days or weeks to explore. Survey drones have mapped these systems over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury.
+The Compound's mountain region occupies one exceptional cave province within a planet of varied geologies. Its connected natural passages and large chambers can take days or weeks to explore; this is a regional network, not one planetwide cavern. Other regions may have smaller, absent or differently formed caves. Survey drones have mapped the Compound's cave network over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury. See [Planetary World — Geology and natural cave systems](01B_PLANETARY_WORLD.md#geology-and-natural-cave-systems) for the geological basis.
 
 The adventure/speleology section should connect directly to this system.
 

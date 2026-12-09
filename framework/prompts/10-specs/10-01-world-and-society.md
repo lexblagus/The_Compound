@@ -1,12 +1,12 @@
 # 10-01 — Specs: World and Society
 
-- **Source chapter:** [01 — World and Society](../../specs/01_WORLD_AND_SOCIETY.md)
+- **Source chapter group:** [01 — World and Society](../../specs/01_WORLD_AND_SOCIETY.md), comprising [01A — Concept](../../specs/01A_CONCEPT.md), [01B — Planetary World](../../specs/01B_PLANETARY_WORLD.md), and [01C — Society and Time](../../specs/01C_SOCIETY_AND_TIME.md).
 - **Prompt role:** Derived illustrations; canonical text remains authoritative.
 - **Set:** Four independent images. Generate each as a single continuous photograph, never a collage, contact sheet, map or infographic.
 
 ## Shared visual direction
 
-Cinematic documentary photography, physically legible natural environments and human-scale details within an unusually generous planetary setting. Keep the world broadly Earthlike and habitable; its Brazilian-character tropical region is local, not planetary shorthand. Show everyday competence and freely accessible shared infrastructure without utopian pageantry. Restrained natural colors, motivated light, real materials, atmospheric depth. Avoid text, labels, fake interfaces, recognizable real-world landmarks, supernatural effects and unsupported astronomy.
+Cinematic documentary photography, physically legible natural environments and human-scale details within an unusually generous planetary setting. Keep ordinary inhabited regions comfortable for unmodified humans, while allowing some localized biomes to be more visually dramatic than Earth analogues. The Brazilian-character tropical region is local, not planetary shorthand. Show one coherent region at a time, everyday competence and freely accessible shared infrastructure without utopian pageantry. Restrained natural colors, motivated light, real materials, atmospheric depth. Avoid text, labels, fake interfaces, recognizable real-world landmarks, supernatural effects and unsupported astronomy.
 
 ---
 
@@ -30,7 +30,7 @@ Apply **Planetary design philosophy**, **Climate and environmental diversity**, 
 ## 10-01-02 — Shared production in a moneyless society
 
 - **Output:** generated/10-specs/10-01-02-shared-autonomous-production.png
-- **Placement:** Concept, Society and Time, and Autonomous Industry.
+- **Placement:** 01A Concept and 01C Autonomous Industry.
 - **Alt text:** People collect useful finished goods beside an autonomous workshop and visible repair and logistics equipment.
 - **Caption:** Production responds to human needs and maintains practical inventories; goods are freely available without a sales scene.
 
@@ -47,7 +47,7 @@ Apply **Society and Time**, **Autonomous Industry**, and **Production responds t
 ## 10-01-03 — A spatially addressed turnstile
 
 - **Output:** generated/10-specs/10-01-03-turnstile-receiving-buffer.png
-- **Placement:** Society, Time and the Two Exoduses — Turnstiles and temporal travel.
+- **Placement:** 01C Society and Time — Turnstiles and temporal travel.
 - **Alt text:** One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.
 - **Caption:** A turnstile connects mapped points in space through a one-person buffer; it is not a dial-a-date machine.
 
@@ -64,7 +64,7 @@ Apply **Turnstiles and temporal travel**, **Comparing destination and Compound t
 ## 10-01-04 — A sky with two moons
 
 - **Output:** generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png
-- **Placement:** Planetary Specification — Astronomy and the sky.
+- **Placement:** 01B Planetary World — Astronomy and the sky.
 - **Alt text:** Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.
 - **Caption:** The planetary sky is distinctive but physically integrated into an otherwise familiar habitable landscape.
 

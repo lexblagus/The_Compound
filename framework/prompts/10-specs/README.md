@@ -6,7 +6,7 @@ This is the **10 · Specs** image series. Each file contains independent prompts
 
 | Prompt | Source chapter | Images |
 |---|---|---:|
-| [10-01 — World and Society](10-01-world-and-society.md) | [01](../../specs/01_WORLD_AND_SOCIETY.md) | 4 |
+| [10-01 — World and Society](10-01-world-and-society.md) | [01 chapter group](../../specs/01_WORLD_AND_SOCIETY.md) (01A–01C) | 4 |
 | [10-02 — Architecture and Sites](10-02-architecture-and-sites.md) | [02](../../specs/02_ARCHITECTURE_AND_SITES.md) | 4 |
 | [10-03 — Transportation](10-03-transportation.md) | [03](../../specs/03_TRANSPORTATION.md) | 4 |
 | [10-04 — Technology and Industry](10-04-technology-and-industry.md) | [04](../../specs/04_TECHNOLOGY_AND_INDUSTRY.md) | 4 |

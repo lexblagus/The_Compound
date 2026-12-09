@@ -57,7 +57,7 @@ Create a direct first-person documentary photograph from beneath a small practic
 
 ### Reference guidance
 
-Apply **Everyday extraordinary**, **External landscape requirement**, **The railway as landscape** in [Transportation](../../specs/03_TRANSPORTATION.md), and **Rainfall and monsoons** in [World and Society](../../specs/01_WORLD_AND_SOCIETY.md). This is a supported external route; keep the railway connection and grade believable.
+Apply **Everyday extraordinary**, **External landscape requirement**, **The railway as landscape** in [Transportation](../../specs/03_TRANSPORTATION.md), and **Rainfall and monsoons** in [Planetary World](../../specs/01B_PLANETARY_WORLD.md#rainfall-and-monsoons). This is a supported external route; keep the railway connection and grade believable.
 
 ---
 

@@ -16,7 +16,7 @@ If a prompt or image disagrees with canon, canon takes precedence. A useful new 
 
 ## Canon
 
-- **Canon — [01 · World and Society](01_WORLD_AND_SOCIETY.md)** — planetary setting, society, time, and the Exoduses.
+- **Canon — [01 · World and Society](01_WORLD_AND_SOCIETY.md)** — chapter index for [01A · Concept](01A_CONCEPT.md), [01B · Planetary World](01B_PLANETARY_WORLD.md), and [01C · Society and Time](01C_SOCIETY_AND_TIME.md).
 - **Canon — [02 · Architecture and Sites](02_ARCHITECTURE_AND_SITES.md)** — modular architecture, landscapes, mountains, caves, and canopies.
 - **Canon — [03 · Transportation](03_TRANSPORTATION.md)** — railway scales, vehicles, movement, and railway life.
 - **Canon — [04 · Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md)** — robotics, energy, facilities, production, and civic works.

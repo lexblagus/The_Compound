@@ -20,7 +20,7 @@ The proposed 3–7 images per chapter are a curated set, not 3–7 interchangeab
 
 - Chapter prompts: framework/prompts/10-specs/
 - Generated illustrations: generated/10-specs/
-- One prompt file per substantive spec chapter, for example 10-01-world-and-society.md for specs/01_WORLD_AND_SOCIETY.md.
+- One prompt file per substantive numbered chapter group. A chapter group may have several linked canon pages without needing separate prompt sets. The existing 10-01 set covers the 01 group pages 01A–01C; keep its current image IDs stable unless a distinct future image set is justified.
 - Outputs for that chapter use a stable subject prefix, for example 10-01-01-planetary-setting.png, 10-01-02-civic-life.png, and so on.
 - Keep subject IDs stable if chapter order or heading text changes. Do not rename or move existing 08-daily-closeups assets.
 
@@ -32,7 +32,7 @@ Use **3–5 distinct images per substantive chapter as the default**, within the
 
 | Planned chapter | Initial target | Possible visual coverage |
 |---|---:|---|
-| 01_WORLD_AND_SOCIETY | 3–4 | Planetary setting, settled/nomadic society, time or planetary Exodus |
+| 01 chapter group (01A–01C) | 3–4 | Planetary setting, society, time or either Exodus |
 | 02_ARCHITECTURE_AND_SITES | 4–7 | Modular spaces, mountain/cave architecture, canopy systems, inhabited landscapes |
 | 03_TRANSPORTATION | 3–5 | Railway scales, public tram-like track, private or remote railway context |
 | 04_TECHNOLOGY_AND_INDUSTRY | 4–7 | Robot families, world-specific production, energy/water works, long-duration construction |
@@ -46,7 +46,7 @@ These were initial planning estimates; the executed set uses 4, 4, 4, 4, 4, 3 an
 
 Each chapter prompt should:
 
-- Name and link its one source chapter, then identify the exact rules each proposed image is meant to clarify.
+- Name and link its source chapter or chapter group, then identify the exact rules each proposed image is meant to clarify.
 - Describe a small, varied image set. Each image makes a different visual point and is generated as its own image, not as a contact sheet or accidental collage.
 - State the relevant scale, environment, human presence, materials, machine design and exclusions from canon; avoid copying unrelated rules into the prompt.
 - Treat the written chapter as authoritative. An image may illustrate a rule but must not silently add a new fact.
@@ -76,7 +76,7 @@ An existing generated image may help assess visual continuity, but it is not a s
 
 ## Completion criteria
 
-- Every prompt has one clear chapter source and a defined set of distinct image subjects.
+- Every prompt has one clear chapter or chapter-group source and a defined set of distinct image subjects.
 - Substantive, visually expressible chapters receive a useful image set, generally 3–5 images and never padded to meet a count.
 - The 26 selected **10 · Specs** images use the `10` namespace consistently and do not collide with **08 · Daily Closeups** or existing assets.
 - Embedded images are relevant to their exact context and remain subordinate to the written canon.

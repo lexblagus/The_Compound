@@ -6,7 +6,7 @@
 
 **Purpose:** Items that remain provisional or unresolved; do not present them as settled facts.
 
-**Related:** [Planetary canon](01_WORLD_AND_SOCIETY.md#planetary-specification) · [Reference catalog](../references/README.md)
+**Related:** [Planetary canon](01B_PLANETARY_WORLD.md#planetary-specification) · [Reference catalog](../references/README.md)
 
 ## Open questions and provisional values
 
@@ -25,7 +25,7 @@ This is particularly relevant to exact lunar masses and orbital periods, the pla
 
 ## Turnstile destination and time-rate map
 
-The rate examples in [Turnstiles and temporal travel](01_WORLD_AND_SOCIETY.md#turnstiles-and-temporal-travel) are illustrative only. No destination coordinates or source-to-destination clock ratios have been assigned.
+The rate examples in [Turnstiles and temporal travel](01C_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel) are illustrative only. No destination coordinates or source-to-destination clock ratios have been assigned.
 
 Before creating a canonical route map, determine:
 
@@ -37,6 +37,19 @@ Before creating a canonical route map, determine:
 - how each receiving buffer handles atmosphere, pressure, temperature, radiation and gravity differences.
 
 Do not infer a specific time ratio from a destination's distance or black-hole proximity alone.
+
+---
+
+## Regional geology and biome map
+
+Canon establishes one exceptional cave province around the Compound and allows other regions to have more dramatic, geographically localized biomes. The detailed planetary map remains open. Before assigning exact locations or dimensions, determine:
+
+- the cave province's extent, carbonate layers, age, uplift and erosion history, groundwater routes and stable chamber areas;
+- which other regions host unusually dramatic biomes, and the atmospheric, geological, hydrological and ecological processes that sustain each one;
+- which large cave spaces are natural rooms, collapse features, connected passages or engineered galleries;
+- how local flooding, rockfall, seismic activity and cave ecology shape access and infrastructure.
+
+Do not infer a globally uniform cave system or a single planetwide biome pattern from the Compound's regional setting.
 
 ---
 

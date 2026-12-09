@@ -24,7 +24,10 @@ Replace the single long framework/SPEC.md with a navigable framework/specs/ chap
 ## Implemented chapter map
 
 - framework/specs/00_INDEX.md — index and navigation; label entries Canon, Media rules, Proposal, Status, or Open questions.
-- framework/specs/01_WORLD_AND_SOCIETY.md — planet, society, time and the Exoduses.
+- framework/specs/01_WORLD_AND_SOCIETY.md — chapter index for 01A–01C.
+- framework/specs/01A_CONCEPT.md — the Compound's concept.
+- framework/specs/01B_PLANETARY_WORLD.md — planetary and regional natural systems.
+- framework/specs/01C_SOCIETY_AND_TIME.md — society, temporal travel and the Exoduses.
 - framework/specs/02_ARCHITECTURE_AND_SITES.md — modularity, landscapes, geology, caves and canopy.
 - framework/specs/03_TRANSPORTATION.md — railways, vehicles, movement and railway life.
 - framework/specs/04_TECHNOLOGY_AND_INDUSTRY.md — energy, industry, robotics and civic works.
@@ -39,7 +42,7 @@ Replace the single long framework/SPEC.md with a navigable framework/specs/ chap
 
 | New chapter | Existing material to classify and move |
 |---|---|
-| 01_WORLD_AND_SOCIETY | §§1, 34 and 35 |
+| 01 chapter group: 01A_CONCEPT, 01B_PLANETARY_WORLD and 01C_SOCIETY_AND_TIME | §§1, 34 and 35 |
 | 02_ARCHITECTURE_AND_SITES | §§2–3, 5–9, 18 and 29–30 |
 | 03_TRANSPORTATION | §§4.1–4.3, 15 and 32; railway-related parts of §§29.5 and 38.3 |
 | 04_TECHNOLOGY_AND_INDUSTRY | §4.4, §10, relevant facility subsections of §12, industrial parts of §31, and robotics/industry rules from §§29.6, 38.5 and 38.7 |
@@ -73,4 +76,4 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 
 ## Execution record
 
-The canon now lives in the chapter set above. The former monolith is a compatibility page; section-number cross-references were replaced with file and heading links. Mixed railway, robotics, facility, people, visual, and Daily Closeups material was routed by subject. The archived addendum remains historical provenance with links to its new canon homes. The prompt index, relevant prompts, reference guide, framework navigation, and project skills point to the split source. At the end of Plan 01, Plans 02 and 03 remained proposed; no images or 10 · Specs prompts had yet been created.
+The initial migration placed the canon in the chapter set above. The former monolith is a compatibility page; section-number cross-references were replaced with file and heading links. A later refinement split the original 01 chapter into the linked 01A Concept, 01B Planetary World and 01C Society and Time pages while retaining the 01 group and all later chapter numbers. Mixed railway, robotics, facility, people, visual, and Daily Closeups material was routed by subject. The archived addendum remains historical provenance with links to its new canon homes. The prompt index, relevant prompts, reference guide, framework navigation, and project skills point to the split source. At the end of Plan 01, Plans 02 and 03 remained proposed; no images or 10 · Specs prompts had yet been created.

@@ -12,7 +12,7 @@ It is a visual explanation of an entire world.
 
 The objective is to communicate how this planet is configured for human habitation, how its geography and climate produce extraordinary environmental diversity, and how its natural systems connect across the surface and underground.
 
-The planet should remain broadly Earthlike in its daytime appearance. Its uniqueness should emerge from its planetary parameters, geography, two-moon sky, extraordinary natural environments, and carefully integrated infrastructure.
+The planet should remain physically legible and broadly habitable in daytime, but its biomes and landforms are not limited to Earth's familiar range or scale. Let some regions be more visually dramatic than Earth analogues when their geological, atmospheric and ecological causes are coherent. Its uniqueness also emerges from planetary parameters, geography, the two-moon sky and carefully integrated infrastructure.
 
 ---
 
@@ -92,7 +92,7 @@ Include a simple day/night orbital or rotational diagram.
 
 The astronomical illustration should feel physically coherent. Do not invent exact orbital distances, lunar masses, orbital periods, or precise tidal values.
 
-The wider astronomical setting includes a black hole, but it should not dominate the planetary illustration or be presented as the cause of the planet's gravity, climate, or the turnstile network. Its gravitational field may contribute to strong relativistic clock-rate differences at separate, survivable destinations; see [Turnstiles and temporal travel](../specs/01_WORLD_AND_SOCIETY.md#turnstiles-and-temporal-travel).
+The wider astronomical setting includes a black hole, but it should not dominate the planetary illustration or be presented as the cause of the planet's gravity, climate, or the turnstile network. Its gravitational field may contribute to strong relativistic clock-rate differences at separate, survivable destinations; see [Turnstiles and temporal travel](../specs/01C_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel).
 
 ## 4. ATMOSPHERE AND HABITABILITY
 
@@ -115,7 +115,7 @@ The atmosphere should look familiar and naturally beautiful.
 
 ## 5. CLIMATE AND BIOMES
 
-Around the central globe, illustrate a selection of the planet's major environmental regions.
+Around the central globe, illustrate a selection of the planet's major environmental regions. Include a few localized environments whose scale or character exceeds familiar Earth analogues, while keeping each vignette geographically and climatically coherent. The Compound's Brazilian-character tropical mountain region is only one province.
 
 Each environment should have a distinct visual identity.
 

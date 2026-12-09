@@ -57,7 +57,7 @@ Create one continuous, wide documentary photograph inside the mountain watershed
 
 ### Reference guidance
 
-Apply **Water and Hydroelectric System**, **Energy and autonomous production** in [World and Society](../../specs/01_WORLD_AND_SOCIETY.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/02_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
+Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/01B_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/01C_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/02_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
 
 ---
 
