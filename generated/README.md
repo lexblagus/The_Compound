@@ -23,8 +23,8 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 03 · Poolrooms | [03-01-v12-the-poolrooms-prompt/](<./03-01-v12-the-poolrooms-prompt/README.md>) | 2 |
 | 03 · Poolrooms | [03-02-v12-the-poolrooms-prompt/](<./03-02-v12-the-poolrooms-prompt/README.md>) | 3 |
 | 03 · Poolrooms | [03-03-v12-the-poolrooms-prompt/](<./03-03-v12-the-poolrooms-prompt/README.md>) | 6 |
-| 04 · World overview, rail nomads and canopy | [04/](<./04/README.md>) | 17 |
-| 05 · Planet, underground world and coastal cliffs | [05/](<./05/README.md>) | 56 |
+| 04 · World Overview, Rail Nomads and Canopy | [04 · World Overview, Rail Nomads and Canopy](<./04-world-overview-rail-nomads-and-canopy/README.md>) | 17 |
+| 05 · Planet, Underground World and Coastal Cliffs | [05 · Planet, Underground World and Coastal Cliffs](<./05-planet-underground-world-and-coastal-cliffs/README.md>) | 56 |
 | 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 8 |
 | 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
 | 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 120 |
@@ -48,4 +48,4 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 - `99-etc/` contains mixed numbered and descriptively named images. Its catalog preserves filenames, uses filename-derived labels only, and leaves provenance unclassified where no project record identifies it.
 - `99-etc/incoming/` contains no image files at present; no separate catalog is needed.
 - `99-etc/` also contains a supplementary PDF listed separately from image assets.
-- No generated images were edited, moved or renamed for this catalog work.
+- The 04 and 05 collection folders were renamed for clarity; their generated image files and filenames were preserved.

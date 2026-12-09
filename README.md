@@ -158,10 +158,10 @@ Every repository document is linked below, nested to match its folder structure.
     - [03-02-v12-the-poolrooms-prompt — image catalog](generated/03-02-v12-the-poolrooms-prompt/README.md)
   - 03-03-v12-the-poolrooms-prompt/
     - [03-03-v12-the-poolrooms-prompt — image catalog](generated/03-03-v12-the-poolrooms-prompt/README.md)
-  - 04/
-    - [04 — image catalog](generated/04/README.md)
-  - 05/
-    - [05 — image catalog](generated/05/README.md)
+  - 04-world-overview-rail-nomads-and-canopy/
+    - [04 · World Overview, Rail Nomads and Canopy](generated/04-world-overview-rail-nomads-and-canopy/README.md)
+  - 05-planet-underground-world-and-coastal-cliffs/
+    - [05 · Planet, Underground World and Coastal Cliffs](generated/05-planet-underground-world-and-coastal-cliffs/README.md)
   - 06-the-compound-prompt/
     - [06-the-compound-prompt — image catalog](generated/06-the-compound-prompt/README.md)
   - 07-railway-systems/

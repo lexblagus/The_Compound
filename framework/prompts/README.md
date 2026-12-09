@@ -29,18 +29,18 @@ Prompts are derived production artifacts. The canonical specification and media 
 - [03-03 — Poolrooms, prompt 03](03-03-v12-the-poolrooms-prompt.md) · [images](../../generated/03-03-v12-the-poolrooms-prompt/README.md#03-03)
 
 ### 04 · World, rail nomads and canopies
-- [04-01 — World overview](04-01-world-overview-prompt.md) · [images](../../generated/04/README.md#04-01)
-- [04-02 — Rail nomads](04-02-rail-nomads-prompt.md) · [images](../../generated/04/README.md#04-02)
-- [04-03 — Rail and autonomous-industry ride](04-03-rail-auto-industries-ride-prompt.md) · [images](../../generated/04/README.md#04-03)
-- [04-04 — The canopy](04-04-the-canopy-prompt.md) · [images](../../generated/04/README.md#04-04)
-- [04-05 — The underground canopy](04-05-underground-canopy-prompt.md) · [images](../../generated/04/README.md#04-05)
+- [04-01 — World overview](04-01-world-overview-prompt.md) · [images](../../generated/04-world-overview-rail-nomads-and-canopy/README.md#04-01)
+- [04-02 — Rail nomads](04-02-rail-nomads-prompt.md) · [images](../../generated/04-world-overview-rail-nomads-and-canopy/README.md#04-02)
+- [04-03 — Rail and autonomous-industry ride](04-03-rail-auto-industries-ride-prompt.md) · [images](../../generated/04-world-overview-rail-nomads-and-canopy/README.md#04-03)
+- [04-04 — The canopy](04-04-the-canopy-prompt.md) · [images](../../generated/04-world-overview-rail-nomads-and-canopy/README.md#04-04)
+- [04-05 — The underground canopy](04-05-underground-canopy-prompt.md) · [images](../../generated/04-world-overview-rail-nomads-and-canopy/README.md#04-05)
 
-### 05 · Planet, underground world and coastal cliffs
-- [05-01 — The planet](05-01-the-planet.md) · [images](../../generated/05/README.md#05-01)
-- [05-02 — The underground world](05-02-the-underground-world.md) · [images](../../generated/05/README.md#05-02)
-- [05-03-01 — Coastal cliff, view 01](05-03-01-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-01)
-- [05-03-02 — Coastal cliff, view 02](05-03-02-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-02)
-- [05-03-03 — Coastal cliff, view 03](05-03-03-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-03)
+### 05 · Planet, Underground World and Coastal Cliffs
+- [05-01 — The planet](05-01-the-planet.md) · [images](../../generated/05-planet-underground-world-and-coastal-cliffs/README.md#05-01)
+- [05-02 — The underground world](05-02-the-underground-world.md) · [images](../../generated/05-planet-underground-world-and-coastal-cliffs/README.md#05-02)
+- [05-03-01 — Coastal cliff, view 01](05-03-01-coastal-cliff.md) · [images](../../generated/05-planet-underground-world-and-coastal-cliffs/README.md#05-03-01)
+- [05-03-02 — Coastal cliff, view 02](05-03-02-coastal-cliff.md) · [images](../../generated/05-planet-underground-world-and-coastal-cliffs/README.md#05-03-02)
+- [05-03-03 — Coastal cliff, view 03](05-03-03-coastal-cliff.md) · [images](../../generated/05-planet-underground-world-and-coastal-cliffs/README.md#05-03-03)
 
 ### 06 · Compound atmospheric study
 - [06-01 — Atmospheric architectural study](06-01-the-compound-prompt.md) · [images](../../generated/06-the-compound-prompt/README.md#06-01)

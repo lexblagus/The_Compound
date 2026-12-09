@@ -1,6 +1,6 @@
 # 03-03-v12-the-poolrooms-prompt — image catalog
 
-↖ [Generated images](../README.md) · ← [Previous catalog](../03-02-v12-the-poolrooms-prompt/README.md) · → [Next catalog](../04/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../03-02-v12-the-poolrooms-prompt/README.md) · → [Next catalog](../04-world-overview-rail-nomads-and-canopy/README.md)
 
 **Inventory:** 6 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
