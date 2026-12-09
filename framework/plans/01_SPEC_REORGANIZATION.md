@@ -6,12 +6,12 @@
 
 ## Purpose
 
-Replace the single long framework/SPEC.md with a navigable framework/specs/ chapter set, using Stepjam’s 00_INDEX.md and numbered chapter pattern in a simplified form. Keep world canon authoritative, media guidance distinct from world facts, and links intact during migration.
+Replace the former monolithic specification with a navigable framework/specs/ chapter set, using Stepjam’s 00_INDEX.md and numbered chapter pattern in a simplified form. Keep world canon authoritative, media guidance distinct from world facts, and links intact during migration.
 
 ## Decisions and boundaries
 
 - framework/specs/00_INDEX.md becomes the canonical specification index.
-- framework/SPEC.md remains as a short compatibility page linking to the new index; it must not duplicate canon. Update existing links to point to the new chapter and heading anchors.
+- The former framework/SPEC.md compatibility page has been retired. The numbered chapter set and 00_INDEX.md are the only current specification entry points.
 - framework/README.md remains the framework landing page for the canon/media/artifact boundary and prompt workflow. It should link to the new specification index.
 - Start with a flat chapter set. Do not add nested chapter folders unless the split shows a real navigation or reading problem.
 - Use a two-digit prefix for reading order and meaningful, stable filenames. References should link to files and headings, not rely on section numbers in prose.
@@ -61,7 +61,7 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 1. Inventory headings, cross-references, image links and prompt references before moving content.
 2. Create specs/00_INDEX.md and the numbered chapter documents. Preserve each rule’s meaning and status during the move.
 3. Give every rule one canonical home. Replace repeated text with direct cross-links.
-4. Update links in framework/README.md, existing prompts, the Daily Closeups prompt index, references and the compatibility SPEC.md page.
+4. Update links in framework/README.md, prompts, references, skills and the root document index.
 5. Keep the v0.7 addendum as historical provenance, not a competing source. Update only its status note to name the new canon locations.
 6. Manually inspect navigation from the framework landing page through the index and chapter links.
 
@@ -69,7 +69,7 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 
 - The new index distinguishes canon, media guidance, proposals, status and open questions.
 - Every moved rule has one authoritative location and relevant links resolve.
-- The old framework/SPEC.md path still leads readers to the new index.
+- framework/specs/README.md opens the folder; 00_INDEX.md remains the single canonical index, with no parallel monolithic specification.
 - “Daily Closeups” is the prose name; 08 remains in existing directories, prompt IDs and filenames.
 - No images are embedded, no 10-* prompts are created, and no generated images are made as part of Plan 01.
 

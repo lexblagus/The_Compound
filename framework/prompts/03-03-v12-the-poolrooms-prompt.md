@@ -1,4 +1,4 @@
-# The Compound — V12: The Poolrooms — Prompt 02
+# 03-03 — V12 Poolrooms — Prompt 03
 
 Create a single wide cinematic architectural visualization of:
 

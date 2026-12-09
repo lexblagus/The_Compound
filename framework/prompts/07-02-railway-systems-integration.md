@@ -1,4 +1,4 @@
-# The Compound — Integrated Railway System
+# 07-02 — Integrated Railway System
 
 Generate one wide, cinematic architectural image showing The Compound's complete multi-scale railway working together in one continuous underground interchange. This is a physically coherent place viewed from one camera position, not a diagram, collage, cutaway or set of separate scenes.
 

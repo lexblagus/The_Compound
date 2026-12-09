@@ -9,7 +9,7 @@ Use when asked to draft, update, or prepare a prompt. This skill prepares text o
 
 ## Read first
 
-1. Start at the canonical [specification index](../../framework/specs/00_INDEX.md) and read the relevant canon chapters and media rules. [`framework/SPEC.md`](../../framework/SPEC.md) is a compatibility page only.
+1. Start at the canonical [specification index](../../framework/specs/00_INDEX.md), then read the relevant canon chapters and media rules. The numbered chapter set is the complete current specification.
 2. Read the relevant framework and prompt indexes, the current prompt and neighboring scenes.
 3. Read the named entries and use boundaries in [`framework/references/README.md`](../../framework/references/README.md). Inspect available files when useful; never infer their contents from filenames alone.
 4. Inspect status and preserve unrelated changes.

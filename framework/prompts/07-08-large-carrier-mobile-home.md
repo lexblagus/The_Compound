@@ -1,4 +1,4 @@
-# The Compound — A Mobile Home of Thematic Carriers
+# 07-08 — A Mobile Home of Thematic Carriers
 
 Create one wide 16:9 cinematic architectural still of a large personal home travelling as a connected railway consist across a high plateau. This is a single continuous landscape image, not a diagram, infographic, collage or set of isolated vehicle portraits. Show several different thematic large-carrier wagons joined into one extraordinary but mechanically credible mobile home, passing a separate privately occupied standard module on a scenic spur.
 

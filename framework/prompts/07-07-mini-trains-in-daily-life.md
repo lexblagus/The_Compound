@@ -1,4 +1,4 @@
-# The Compound — Mini-Trains in Daily Life
+# 07-07 — Mini-Trains in Daily Life
 
 Create one wide 16:9 cinematic architectural still showing the different everyday roles of The Compound's mini-trains. This is one continuous, physically coherent scene, not an infographic, diagram, collage or triptych. The main visual story is a luxurious double-length personal mini-train docking with a large-carrier home while commuter and industrial mini-trains continue their separate journeys nearby.
 

@@ -6,7 +6,7 @@
 
 **Visual library:** [Generated image catalogs](../../generated/README.md) · [Visual references](../references/README.md) · [Prompt index](../prompts/README.md)
 
-The former monolithic specification has been split from its v0.12 source snapshot into a flat chapter set. The old [framework/SPEC.md](../SPEC.md) path remains as a compatibility page that points here; it contains no separate canon.
+The former monolithic specification has been retired in favor of this numbered chapter set. This index is the single canonical entry point; the folder README provides a brief directory-level guide.
 
 ## How to use this index
 

@@ -1,4 +1,4 @@
-# The Compound — Railway Systems Integration: Four Scales, Five Transfers
+# 07-04 — Railway Integration: Four Scales and Five Transfers
 
 Create one wide, landscape technical infographic that explains how the four vehicle sizes in The Compound railway system work together. The image must communicate the physical arrangement and transfer mechanisms at a glance. Use one coherent illustrated railway environment as the main scene, with five clearly framed close-up callouts connected to the relevant parts of that scene. This is an infographic, not a collage of unrelated pictures.
 

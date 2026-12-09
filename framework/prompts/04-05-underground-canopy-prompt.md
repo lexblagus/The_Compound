@@ -1,4 +1,4 @@
-# THE COMPOUND — THE UNDERGROUND CANOPY
+# 04-05 — The Underground Canopy
 ## A Suspended Infrastructure Across an Immense Cave World
 
 Create an extraordinarily detailed, cinematic architectural environment depicting a vast underground cave system transformed into a three-dimensional network of suspended infrastructure.

@@ -1,4 +1,4 @@
-# The Compound — Atmospheric Architectural Study
+# 06-01 — Atmospheric Architectural Study
 
 Create one wide cinematic **photographic** image of **The Compound**, a private creative-industrial habitat embedded in a steep, lush Brazilian-character mountain on a habitable fictional planet. Treat it as a frame from a live-action architectural film, with believable camera perspective, natural material response, atmospheric depth and restrained film-like highlight roll-off—not as a polished illustration, concept-art plate or glossy architectural product render.
 

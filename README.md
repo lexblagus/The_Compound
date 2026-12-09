@@ -42,7 +42,7 @@ Every repository document is linked below, nested to match its folder structure.
     - [Skill: /compound-review](.claude/commands/compound-review.md)
 - framework/
   - archive/
-    - [README — Framework archive](framework/archive/README.md)
+    - [Framework archive](framework/archive/README.md)
     - [The Compound — SPEC v0.7 Series 08 addendum](framework/archive/SPEC-v0.7-series-08-addendum.md)
   - plans/
     - [Framework plans](framework/plans/00_INDEX.md)
@@ -50,36 +50,36 @@ Every repository document is linked below, nested to match its folder structure.
     - [02 — Image Generation for Spec](framework/plans/02_IMAGE_GENERATION_FOR_SPEC.md)
     - [03 — Image Catalogs for Generated and Reference Assets](framework/plans/03_GENERATED_IMAGE_CATALOGS.md)
   - prompts/
-    - [The Compound](framework/prompts/01-01-the-compound-prompt.md)
-    - [The Compound](framework/prompts/01-02-the-compound-prompt.md)
-    - [The Compound](framework/prompts/01-03-the-compound-prompt.md)
-    - [The Compound](framework/prompts/01-04-the-compound-prompt.md)
-    - [The Compound — Planetary Railway System](framework/prompts/01-05-the-planetary-railway-system-prompt.md)
-    - [The Compound — V01 Modular Transfer Hall](framework/prompts/02-01-v01-modular-transfer-hall-prompt.md)
-    - [The Compound — V01 Modular Transfer Terminal — Prompt 02](framework/prompts/02-02-v01-modular-transfer-terminal-prompt.md)
-    - [The Compound — V01 Modular Transfer Hall — Prompt 03](framework/prompts/02-03-v01-modular-transfer-hall-prompt.md)
-    - [The Compound — V01 Underground Railway Stations](framework/prompts/02-04-v01-underground-railway-stations-prompt.md)
-    - [03 01 v12 the poolrooms prompt](framework/prompts/03-01-v12-the-poolrooms-prompt.md)
-    - [The Compound — V12: The Poolrooms — Prompt 02](framework/prompts/03-02-v12-the-poolrooms-prompt.md)
-    - [The Compound — V12: The Poolrooms — Prompt 02](framework/prompts/03-03-v12-the-poolrooms-prompt.md)
-    - [THE COMPOUND](framework/prompts/04-01-world-overview-prompt.md)
-    - [THE COMPOUND](framework/prompts/04-02-rail-nomads-prompt.md)
-    - [THE COMPOUND](framework/prompts/04-03-rail-auto-industries-ride-prompt.md)
-    - [THE COMPOUND](framework/prompts/04-04-the-canopy-prompt.md)
-    - [THE COMPOUND — THE UNDERGROUND CANOPY](framework/prompts/04-05-underground-canopy-prompt.md)
-    - [THE COMPOUND](framework/prompts/05-01-the-planet.md)
-    - [THE COMPOUND](framework/prompts/05-02-the-underground-world.md)
-    - [THE COMPOUND](framework/prompts/05-03-01-coastal-cliff.md)
-    - [THE COMPOUND](framework/prompts/05-03-02-coastal-cliff.md)
-    - [THE COMPOUND](framework/prompts/05-03-03-coastal-cliff.md)
-    - [The Compound — Atmospheric Architectural Study](framework/prompts/06-01-the-compound-prompt.md)
-    - [The Compound — Railway Systems](framework/prompts/07-01-railway-systems.md)
-    - [The Compound — Integrated Railway System](framework/prompts/07-02-railway-systems-integration.md)
-    - [The Compound — Railway Systems Integration: Four Scales, Five Transfers](framework/prompts/07-04-railway-systems-integration.md)
-    - [The Compound — Railway Systems, Four Scales in Motion](framework/prompts/07-05-railway-systems-integration.md)
-    - [The Compound — Micro-Freight Delivery Network](framework/prompts/07-06-micro-freight-delivery-network.md)
-    - [The Compound — Mini-Trains in Daily Life](framework/prompts/07-07-mini-trains-in-daily-life.md)
-    - [The Compound — A Mobile Home of Thematic Carriers](framework/prompts/07-08-large-carrier-mobile-home.md)
+    - [01-01 — The Compound](framework/prompts/01-01-the-compound-prompt.md)
+    - [01-02 — The Compound](framework/prompts/01-02-the-compound-prompt.md)
+    - [01-03 — The Compound](framework/prompts/01-03-the-compound-prompt.md)
+    - [01-04 — The Compound](framework/prompts/01-04-the-compound-prompt.md)
+    - [01-05 — The Compound — Planetary Railway System](framework/prompts/01-05-the-planetary-railway-system-prompt.md)
+    - [02-01 — V01 Modular Transfer Hall](framework/prompts/02-01-v01-modular-transfer-hall-prompt.md)
+    - [02-02 — V01 Modular Transfer Terminal — Prompt 02](framework/prompts/02-02-v01-modular-transfer-terminal-prompt.md)
+    - [02-03 — V01 Modular Transfer Hall — Prompt 03](framework/prompts/02-03-v01-modular-transfer-hall-prompt.md)
+    - [02-04 — V01 Underground Railway Stations](framework/prompts/02-04-v01-underground-railway-stations-prompt.md)
+    - [03-01 — V12 Poolrooms — Prompt 01](framework/prompts/03-01-v12-the-poolrooms-prompt.md)
+    - [03-02 — V12 Poolrooms — Prompt 02](framework/prompts/03-02-v12-the-poolrooms-prompt.md)
+    - [03-03 — V12 Poolrooms — Prompt 03](framework/prompts/03-03-v12-the-poolrooms-prompt.md)
+    - [04-01 — World Overview](framework/prompts/04-01-world-overview-prompt.md)
+    - [04-02 — Rail Nomads](framework/prompts/04-02-rail-nomads-prompt.md)
+    - [04-03 — Rail and Autonomous Industries Ride](framework/prompts/04-03-rail-auto-industries-ride-prompt.md)
+    - [04-04 — The Canopy](framework/prompts/04-04-the-canopy-prompt.md)
+    - [04-05 — The Underground Canopy](framework/prompts/04-05-underground-canopy-prompt.md)
+    - [05-01 — The Planet](framework/prompts/05-01-the-planet.md)
+    - [05-02 — The Underground World](framework/prompts/05-02-the-underground-world.md)
+    - [05-03-01 — Coastal Cliff — View 01](framework/prompts/05-03-01-coastal-cliff.md)
+    - [05-03-02 — Coastal Cliff — View 02](framework/prompts/05-03-02-coastal-cliff.md)
+    - [05-03-03 — Coastal Cliff — View 03](framework/prompts/05-03-03-coastal-cliff.md)
+    - [06-01 — Atmospheric Architectural Study](framework/prompts/06-01-the-compound-prompt.md)
+    - [07-01 — Railway Systems](framework/prompts/07-01-railway-systems.md)
+    - [07-02 — Integrated Railway System](framework/prompts/07-02-railway-systems-integration.md)
+    - [07-04 — Railway Integration: Four Scales and Five Transfers](framework/prompts/07-04-railway-systems-integration.md)
+    - [07-05 — Railway Systems: Four Scales in Motion](framework/prompts/07-05-railway-systems-integration.md)
+    - [07-06 — Micro-Freight Delivery Network](framework/prompts/07-06-micro-freight-delivery-network.md)
+    - [07-07 — Mini-Trains in Daily Life](framework/prompts/07-07-mini-trains-in-daily-life.md)
+    - [07-08 — A Mobile Home of Thematic Carriers](framework/prompts/07-08-large-carrier-mobile-home.md)
     - [08-01 — Personal style in the downtown atelier](framework/prompts/08-01-personal-style.md)
     - [08-02 — An ordinary evening at home](framework/prompts/08-02-home-and-relationship.md)
     - [08-03 — The engineering lab](framework/prompts/08-03-engineering-lab.md)
@@ -109,13 +109,12 @@ Every repository document is linked below, nested to match its folder structure.
       - [10-05 — Specs: People and Daily Life](framework/prompts/10-specs/10-05-people-and-daily-life.md)
       - [10-06 — Specs: Visual Language](framework/prompts/10-specs/10-06-visual-language.md)
       - [10-07 — Specs: Daily Closeups](framework/prompts/10-specs/10-07-daily-closeups.md)
-      - [README — 10 · Specs image prompts](framework/prompts/10-specs/README.md)
+      - [10 · Specs image prompts](framework/prompts/10-specs/README.md)
     - [Canonical Master Hero — The Compound](framework/prompts/canonical-master-hero.md)
-    - [README — Framework prompts](framework/prompts/README.md)
-  - [README — The Compound — Framework](framework/README.md)
+    - [Framework prompts](framework/prompts/README.md)
+  - [The Compound — Framework](framework/README.md)
   - references/
-    - [README — Visual references](framework/references/README.md)
-  - [The Compound — Specification compatibility page](framework/SPEC.md)
+    - [Visual references](framework/references/README.md)
   - specs/
     - [00 — The Compound Specification](framework/specs/00_INDEX.md)
     - [01–03 · World and Society](framework/specs/01-03_WORLD_AND_SOCIETY.md)
@@ -131,51 +130,52 @@ Every repository document is linked below, nested to match its folder structure.
     - [10 · Future Explorations](framework/specs/10_FUTURE_EXPLORATIONS.md)
     - [11 · Project Status](framework/specs/11_STATUS.md)
     - [12 · Open Questions](framework/specs/12_OPEN_QUESTIONS.md)
+    - [Specification chapters](framework/specs/README.md)
 - generated/
   - 00-master-hero/
-    - [README — Canonical master hero](generated/00-master-hero/README.md)
+    - [Canonical master hero](generated/00-master-hero/README.md)
   - 01-01-the-compound-prompt/
-    - [README — 01-01-the-compound-prompt — image catalog](generated/01-01-the-compound-prompt/README.md)
+    - [01-01-the-compound-prompt — image catalog](generated/01-01-the-compound-prompt/README.md)
   - 01-02-the-compound-prompt/
-    - [README — 01-02-the-compound-prompt — image catalog](generated/01-02-the-compound-prompt/README.md)
+    - [01-02-the-compound-prompt — image catalog](generated/01-02-the-compound-prompt/README.md)
   - 01-03-the-compound-prompt/
-    - [README — 01-03-the-compound-prompt — image catalog](generated/01-03-the-compound-prompt/README.md)
+    - [01-03-the-compound-prompt — image catalog](generated/01-03-the-compound-prompt/README.md)
   - 01-04-the-compound-prompt/
-    - [README — 01-04-the-compound-prompt — image catalog](generated/01-04-the-compound-prompt/README.md)
+    - [01-04-the-compound-prompt — image catalog](generated/01-04-the-compound-prompt/README.md)
   - 01-05-the-planetary-railway-system-prompt/
-    - [README — 01-05-the-planetary-railway-system-prompt — image catalog](generated/01-05-the-planetary-railway-system-prompt/README.md)
+    - [01-05-the-planetary-railway-system-prompt — image catalog](generated/01-05-the-planetary-railway-system-prompt/README.md)
   - 02-01-v01-modular-transfer-hall-prompt/
-    - [README — 02-01-v01-modular-transfer-hall-prompt — image catalog](generated/02-01-v01-modular-transfer-hall-prompt/README.md)
+    - [02-01-v01-modular-transfer-hall-prompt — image catalog](generated/02-01-v01-modular-transfer-hall-prompt/README.md)
   - 02-02-v01-modular-transfer-terminal-prompt/
-    - [README — 02-02-v01-modular-transfer-terminal-prompt — image catalog](generated/02-02-v01-modular-transfer-terminal-prompt/README.md)
+    - [02-02-v01-modular-transfer-terminal-prompt — image catalog](generated/02-02-v01-modular-transfer-terminal-prompt/README.md)
   - 02-03-v01-modular-transfer-hall-prompt/
-    - [README — 02-03-v01-modular-transfer-hall-prompt — image catalog](generated/02-03-v01-modular-transfer-hall-prompt/README.md)
+    - [02-03-v01-modular-transfer-hall-prompt — image catalog](generated/02-03-v01-modular-transfer-hall-prompt/README.md)
   - 02-04-v01-underground-railway-stations-prompt/
-    - [README — 02-04-v01-underground-railway-stations-prompt — image catalog](generated/02-04-v01-underground-railway-stations-prompt/README.md)
+    - [02-04-v01-underground-railway-stations-prompt — image catalog](generated/02-04-v01-underground-railway-stations-prompt/README.md)
   - 03-01-v12-the-poolrooms-prompt/
-    - [README — 03-01-v12-the-poolrooms-prompt — image catalog](generated/03-01-v12-the-poolrooms-prompt/README.md)
+    - [03-01-v12-the-poolrooms-prompt — image catalog](generated/03-01-v12-the-poolrooms-prompt/README.md)
   - 03-02-v12-the-poolrooms-prompt/
-    - [README — 03-02-v12-the-poolrooms-prompt — image catalog](generated/03-02-v12-the-poolrooms-prompt/README.md)
+    - [03-02-v12-the-poolrooms-prompt — image catalog](generated/03-02-v12-the-poolrooms-prompt/README.md)
   - 03-03-v12-the-poolrooms-prompt/
-    - [README — 03-03-v12-the-poolrooms-prompt — image catalog](generated/03-03-v12-the-poolrooms-prompt/README.md)
+    - [03-03-v12-the-poolrooms-prompt — image catalog](generated/03-03-v12-the-poolrooms-prompt/README.md)
   - 04/
-    - [README — 04 — image catalog](generated/04/README.md)
+    - [04 — image catalog](generated/04/README.md)
   - 05/
-    - [README — 05 — image catalog](generated/05/README.md)
+    - [05 — image catalog](generated/05/README.md)
   - 06-the-compound-prompt/
-    - [README — 06-the-compound-prompt — image catalog](generated/06-the-compound-prompt/README.md)
+    - [06-the-compound-prompt — image catalog](generated/06-the-compound-prompt/README.md)
   - 07-railway-systems/
-    - [README — 07-railway-systems — image catalog](generated/07-railway-systems/README.md)
+    - [07-railway-systems — image catalog](generated/07-railway-systems/README.md)
   - 08-daily-closeups/
-    - [README — 08 · Daily Closeups — image catalog](generated/08-daily-closeups/README.md)
+    - [08 · Daily Closeups — image catalog](generated/08-daily-closeups/README.md)
   - 09-infographs/
-    - [README — 09-infographs — image catalog](generated/09-infographs/README.md)
+    - [09-infographs — image catalog](generated/09-infographs/README.md)
   - 10-specs/
-    - [README — 10 · Specs illustrations](generated/10-specs/README.md)
+    - [10 · Specs illustrations](generated/10-specs/README.md)
   - 99-etc/
-    - [README — 99-etc — image catalog](generated/99-etc/README.md)
+    - [99-etc — image catalog](generated/99-etc/README.md)
     - [TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf](<generated/99-etc/TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf>)
-  - [README — Generated images](generated/README.md)
+  - [Generated images](generated/README.md)
 - [Project introduction — README.md](README.md)
 - skills/
   - compound-image-catalog/
@@ -184,7 +184,7 @@ Every repository document is linked below, nested to match its folder structure.
     - [Prepare a canon-grounded image prompt](skills/compound-prepare-image-prompt/SKILL.md)
   - compound-review/
     - [Review The Compound's canon and visual artifacts](skills/compound-review/SKILL.md)
-  - [README — Project skills](skills/README.md)
+  - [Project skills](skills/README.md)
 - [🧵 Threads from the Spool](Spool.md)
 
 Written canon takes precedence. Prompts and generated images help explore and communicate the world; they do not establish new rules by themselves.

@@ -4,7 +4,7 @@
 
 ## Navigation
 
-- **[Canonical specification index](specs/00_INDEX.md)** — navigation to the world canon and its derived media rules.
+- **[Specifications](specs/README.md)** — enter the numbered world canon and its derived media rules.
 - **[Plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
 - **[Image prompt index](prompts/README.md)** — derived prompts grouped by series and source chapter.
 - **[Generated images](../generated/README.md)** — browse the image folders; this index separates Specs illustrations from other image collections.
@@ -17,7 +17,7 @@ The framework should serve agents and people from the same source. Keep canon ex
 
 ## Source of truth
 
-The chapters labeled Canon in [specs/00_INDEX.md](specs/00_INDEX.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon. SPEC.md remains as a compatibility page.
+The chapters labeled Canon in [specs/00_INDEX.md](specs/00_INDEX.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon.
 
 Keep provisional values and unresolved questions explicitly marked. When an artifact introduces a promising new idea, treat it as a proposal until it is deliberately incorporated into the world canon.
 

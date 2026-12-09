@@ -1,4 +1,4 @@
-# The Compound — Railway Systems, Four Scales in Motion
+# 07-05 — Railway Systems: Four Scales in Motion
 
 Create one wide 16:9 cinematic architectural still of The Compound's railway system in operation. This is a single continuous camera view of a real, buildable place—not an infographic, diagram, collage, cutaway, or collection of inset scenes. Show the four vehicle scales and their connections within one vast underground transfer district. Make the enormous large carrier at the exact visual center: it is midway through a specialized 90-degree bogie transfer.
 
