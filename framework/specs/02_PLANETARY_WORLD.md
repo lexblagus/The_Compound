@@ -1,12 +1,12 @@
-# 01B · Planetary World
+# 02 · Planetary World
 
-↖ [Specification index](00_INDEX.md) · ↖ [01 · World and Society](01_WORLD_AND_SOCIETY.md) · ← [01A · Concept](01A_CONCEPT.md) · → [01C · Society and Time](01C_SOCIETY_AND_TIME.md)
+↖ [Specification index](00_INDEX.md) · ↖ [01–03 · World and Society](01-03_WORLD_AND_SOCIETY.md) · ← [01 · Concept](01_CONCEPT.md) · → [03 · Society and Time](03_SOCIETY_AND_TIME.md)
 
 **Status:** Canon
 
 **Purpose:** The planet's astronomical context, human habitability, regional biomes, geology, hydrology and natural cave systems.
 
-**Related:** [Architecture and Sites — Caves and Tunnels](02_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) · [Society and Time](01C_SOCIETY_AND_TIME.md)
+**Related:** [Architecture and Sites — Caves and Tunnels](04_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) · [Society and Time](03_SOCIETY_AND_TIME.md)
 
 ## Contents
 
@@ -196,9 +196,11 @@ Uplift and river incision can lower local base levels and water tables, leaving 
 
 Cave dimensions depend on local rock structure, water history, depth and stress, not on planetary radius or gravity alone. The planet's global parameters do not need to change to support this regional cave province.
 
-Earth analogues calibrate the exceptional scale without setting a ceiling: the [UNESCO nomination dossier for Phong Nha–Kẻ Bàng](https://whc.unesco.org/uploads/nominations/951bis.pdf#page=225) reports a passage in Hang Sơn Đoòng roughly 150 metres wide and 200 metres high. The [USGS account of Mammoth Cave](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-mammoth-cave-national-park) describes a vast network whose scale reflects long development and a large drainage basin. These are exceptional regional systems, not typical cave dimensions.
+Cave length, depth and chamber size are different measurements. Surveyed system length is the cumulative mapped route through connected passages; it is not straight-line distance, vertical relief or the thickness of rock above a particular lake. Earth already has exceptional regional networks measured in hundreds of kilometres: the U.S. National Park Service reports more than 426 miles (about 686 km) of mapped passage in Mammoth Cave. That is a branching system, not one straight tunnel or one vast room. [NPS: Mammoth Cave frequently asked questions](https://www.nps.gov/maca/faqs.htm)
 
-Large natural rooms with dimensions of hundreds of metres are exceptional but geologically credible in favorable settings. A kilometre-long cave system can consist of connected passages and chambers; a single natural room with a kilometre-wide unsupported roof span is highly speculative and should not be treated as ordinary. Monumental scale can come from a network of chambers, vertical shafts, collapsed dolines, underground rivers and engineered galleries or separately supported structures.
+The [UNESCO nomination dossier for Phong Nha–Kẻ Bàng](https://whc.unesco.org/uploads/nominations/951bis.pdf#page=225) reports Hang Sơn Đoòng at roughly 150 metres wide and 200 metres high. These are exceptional measurements, not a typical cave profile. A chamber around 30 metres high and 100 metres across is a credible large hall. A 300-metre-high room can serve as a singular, extraordinary feature in this fictional region, but a fully roofed, unsupported chamber of that height is highly speculative. Make the exceptional scale legible through local rock structure, a collapse opening, a vertical shaft or engineered support; do not make 300-metre halls routine.
+
+Large natural rooms with dimensions of hundreds of metres are exceptional but geologically credible in favorable settings. A cave system can have hundreds of kilometres of cumulative passages while its individual routes, halls and vertical relief remain much smaller. A single natural room with a kilometre-wide unsupported roof span is highly speculative and should not be treated as ordinary. Monumental scale can come from a network of chambers, vertical shafts, collapse dolines, underground rivers and engineered galleries or separately supported structures.
 
 Autonomous survey drones map natural cave systems. Machines may install repeaters, infrastructure, railways, supports, lighting in designated built areas and engineered connections. They may also construct artificial galleries and monumental underground facilities. The distinction remains important:
 

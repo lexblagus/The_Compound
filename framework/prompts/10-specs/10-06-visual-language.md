@@ -1,6 +1,6 @@
 # 10-06 — Specs: Visual Language
 
-- **Source chapter:** [06 — Visual Language](../../specs/06_VISUAL_LANGUAGE.md)
+- **Source chapter:** [08 — Visual Language](../../specs/08_VISUAL_LANGUAGE.md)
 - **Prompt role:** Visual demonstrations of the chapter's image principles; not new world canon.
 - **Set:** Three independent photographs. These are deliberately distinct examples, not three versions of the canonical hero image.
 
@@ -12,7 +12,7 @@ Cinematic photographic realism, credible camera placement, tactile material resp
 
 ## 10-06-01 — The Compound as one machine for living
 
-- **Output:** generated/10-specs/10-06-01-compound-visual-hero.png
+- **Output:** [10-06-01-compound-visual-hero.png](../../../generated/10-specs/10-06-01-compound-visual-hero.png)
 - **Placement:** Visual Language chapter opener; an illustrative overview, distinct from the canonical master hero.
 - **Alt text:** A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.
 - **Caption:** The visual flow moves from home through making and infrastructure toward wilderness.
@@ -29,7 +29,7 @@ Apply **Composition of the Canonical Hero View**, **Materials**, **Lighting**, *
 
 ## 10-06-02 — The material and light gradient
 
-- **Output:** generated/10-specs/10-06-02-material-and-light-gradient.png
+- **Output:** [10-06-02-material-and-light-gradient.png](../../../generated/10-specs/10-06-02-material-and-light-gradient.png)
 - **Placement:** Visual Language — Materials and Lighting.
 - **Alt text:** A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.
 - **Caption:** The project’s visual gradient moves through motivated light and material changes, not artificial effects.
@@ -46,7 +46,7 @@ Apply **Materials**, **Lighting**, **Cinematic rendering**, and **Atmospheric mo
 
 ## 10-06-03 — Intimate human scale inside monumental space
 
-- **Output:** generated/10-specs/10-06-03-intimacy-and-scale.png
+- **Output:** [10-06-03-intimacy-and-scale.png](../../../generated/10-specs/10-06-03-intimacy-and-scale.png)
 - **Placement:** The Desired Emotional Quality; Structural Scale and Human Detail.
 - **Alt text:** A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.
 - **Caption:** Personal traces make an enormous engineered environment feel inhabited rather than corporate.

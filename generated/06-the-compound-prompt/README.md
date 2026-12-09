@@ -4,6 +4,7 @@
 
 **Inventory:** 8 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="06-01"></a>
 ## 06-01 — The Compound — atmospheric architectural study
 
 Prompt: [06-01 — The Compound — atmospheric architectural study](../../framework/prompts/06-01-the-compound-prompt.md)

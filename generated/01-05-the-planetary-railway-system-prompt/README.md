@@ -4,6 +4,7 @@
 
 **Inventory:** 7 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="01-05"></a>
 ## 01-05 — The Compound — planetary railway system
 
 Prompt: [01-05 — The Compound — planetary railway system](../../framework/prompts/01-05-the-planetary-railway-system-prompt.md)

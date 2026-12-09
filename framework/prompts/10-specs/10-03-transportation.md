@@ -1,6 +1,6 @@
 # 10-03 — Specs: Transportation
 
-- **Source chapter:** [03 — Transportation](../../specs/03_TRANSPORTATION.md)
+- **Source chapter:** [05 — Transportation](../../specs/05_TRANSPORTATION.md)
 - **Prompt role:** Derived illustrations; railway dimensions and topology in the source chapter remain authoritative.
 - **Set:** Four independent images, each focused on one legible transport situation. Generate no collages, diagrams or multi-panel layouts.
 
@@ -12,7 +12,7 @@ Documentary photographs of working infrastructure integrated into lived landscap
 
 ## 10-03-01 — Mini-train exploration across open country
 
-- **Output:** generated/10-specs/10-03-01-mini-train-open-landscape.png
+- **Output:** [10-03-01-mini-train-open-landscape.png](../../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
 - **Placement:** Transportation Network / Mini-train exploration.
 - **Alt text:** A single-person mini-train follows a supported railway through a green mountain valley toward a connected station.
 - **Caption:** The railway is both practical transport and a way to explore the planet.
@@ -29,7 +29,7 @@ Apply **Mini-train exploration**, **The railway as landscape**, **Standard dimen
 
 ## 10-03-02 — Flush tramway through a public district
 
-- **Output:** generated/10-specs/10-03-02-public-embedded-tramway.png
+- **Output:** [10-03-02-public-embedded-tramway.png](../../../generated/10-specs/10-03-02-public-embedded-tramway.png)
 - **Placement:** Rail surface by context; social railway life.
 - **Alt text:** A compact tram-like wagon train crosses a busy public plaza on flush rails set into level paving.
 - **Caption:** In people-populated places, embedded rails preserve easy pedestrian crossings while remaining continuous and mechanically legible.
@@ -40,13 +40,13 @@ Photograph a lively but orderly public plaza assembled around small movable shop
 
 ### Reference guidance
 
-Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../../specs/05_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
+Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
 
 ---
 
 ## 10-03-03 — Mobile homes at a scenic siding
 
-- **Output:** generated/10-specs/10-03-03-mobile-homes-scenic-siding.png
+- **Output:** [10-03-03-mobile-homes-scenic-siding.png](../../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
 - **Placement:** The Nomadic Railway World — Mobile living and destinations.
 - **Alt text:** A few distinct mobile homes stand on coupled carrier wagons beside a supported railway in a broad mountain landscape.
 - **Caption:** Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.
@@ -63,7 +63,7 @@ Apply **The Nomadic Railway World**, **Mobile living**, **Destinations and tempo
 
 ## 10-03-04 — Private bedroom platform and personal trainset
 
-- **Output:** generated/10-specs/10-03-04-private-domestic-railway.png
+- **Output:** [10-03-04-private-domestic-railway.png](../../../generated/10-specs/10-03-04-private-domestic-railway.png)
 - **Placement:** Private domestic railway.
 - **Alt text:** A cozy bedroom hall opens onto a protected underground platform where a personal service wagon docks on supported track.
 - **Caption:** Private domestic trains arrive through a permission-controlled tunnel block and extend the resident’s intimate home.

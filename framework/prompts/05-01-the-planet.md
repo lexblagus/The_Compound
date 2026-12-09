@@ -92,7 +92,7 @@ Include a simple day/night orbital or rotational diagram.
 
 The astronomical illustration should feel physically coherent. Do not invent exact orbital distances, lunar masses, orbital periods, or precise tidal values.
 
-The wider astronomical setting includes a black hole, but it should not dominate the planetary illustration or be presented as the cause of the planet's gravity, climate, or the turnstile network. Its gravitational field may contribute to strong relativistic clock-rate differences at separate, survivable destinations; see [Turnstiles and temporal travel](../specs/01C_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel).
+The wider astronomical setting includes a black hole, but it should not dominate the planetary illustration or be presented as the cause of the planet's gravity, climate, or the turnstile network. Its gravitational field may contribute to strong relativistic clock-rate differences at separate, survivable destinations; see [Turnstiles and temporal travel](../specs/03_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel).
 
 ## 4. ATMOSPHERE AND HABITABILITY
 

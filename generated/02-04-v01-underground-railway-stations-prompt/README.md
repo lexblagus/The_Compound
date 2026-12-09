@@ -4,6 +4,7 @@
 
 **Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="02-04"></a>
 ## 02-04 — V01 underground railway stations
 
 Prompt: [02-04 — V01 underground railway stations](../../framework/prompts/02-04-v01-underground-railway-stations-prompt.md)

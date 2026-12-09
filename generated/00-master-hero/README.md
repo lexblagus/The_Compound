@@ -2,7 +2,7 @@
 
 ↖ [Generated images](../README.md) · → [Next catalog](../01-01-the-compound-prompt/README.md)
 
-**Related:** [Visual Language](../../framework/specs/06_VISUAL_LANGUAGE.md) · [Master hero prompt](../../framework/prompts/canonical-master-hero.md).
+**Related:** [Visual Language](../../framework/specs/08_VISUAL_LANGUAGE.md) · [Master hero prompt](../../framework/prompts/canonical-master-hero.md).
 
 | Preview | Filename and role |
 |---|---|

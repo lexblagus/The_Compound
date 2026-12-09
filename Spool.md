@@ -27,54 +27,46 @@
 ## Current
 
 - A freight ride, an in-movement event.
+- A new series: The railroad nomads parked in different places of the planet.
 - Plan a dedicated website for the comic later.
 - Create a fresh compiled Markdown document with all specification chapters merged into a long-scroll read, including image catalogs; renumber the headings and add a table of contents.
 
 # Threads
+> 
+> I like the suggestion of a dedicate website for the comic, something in our zones of confort – we will plan this later; I have a rought idea on my mind already.
+> 
+> Do and commit: I think we could split the specs "World and Society" in two, maybe three with Concept into different files.
+> 
+> Question: validade the idea of the huge caves, so described so far. Are they possibly geologically? What characteristics the planet should have to have those caves? The caves are regional to a given part of the planet, and there are other parts, "biomas", much more dramatic than Earth. Anything worth adding to planet description and specs?
 
 ---
 
-Commit current work.
-
-Question: how people could "consume" the graphic novel/manual ? Is there some sort of "comic" digital format that is popular?
-
----
-
-Execute plan 01 (using new skills if needed)
-Commit.
-
----
-
-I got this thing:
-
-> A turnstile provides an effectively instantaneous transition: a person crosses at one point and emerges at another point or period, with the transition taking approximately a second from the traveller's perspective.
-
-Correction: _"a person crosses at one point and emerges at another point"_ – and tha is the only "poetic license" on the narration.
-
-That can be space stations or planets near the black hole, the time will pass much more agrresevelly and when the travel cross the brodge again, seconds or aeons can be passed – depending on the position of the other side of the bridge in the mapped universe. Therefore we need somewhere a relation of source (this planet) versus destination (a point in space (not time) to be there for a while time passes much more rapdly at the world of compound. – I want this Interstellar movie fact-based alike.
-
-Make sense? Can you fix this place and wherever fits this narration?
-
-Maybe somewhere we need a table comparing the relation of time from the pkanet to another point in space the galaxy. Gotchia! The interstellar travel is a wormhole, much much mcuh more simpler than ever depicted. Can be a small or a large door. One person at time, to enter a buffer zone, and then the destination. Much like we would have if we find ourselfes in the bottom of the ocean and suddently above the clouds; must match temperature, gravity, pressure etc, everything mattering to live people. Is the only event in the planet that can be a little bit religious or cerimonial. Well, not for the little excentric time jumpers.
+> New heroes: which page do have hero images? Draw a filesystem tree with the docs indicating which have or not. Later we'll discuss the generation of new ones.
+> 
+> Question: I've been curating this filesystem numbering for cross-references (specially prompt versus images) manually. Is it consistent and add actual, real inner references?
+> 
+> > less plausible reading would be one enormous, unsupported void stretching for kilometres
+> 
+> How "less plausible" for kilometres? Briefly describe why not. When I was caving the Lapa Doce and Lapa 2 systems in Chapada Diamantina they told me it was 4km deep. Are they somehow mistaken? I've actually been on the lake of Lapa 2; how far is that from surface?
+> 
+> > My inference from those Earth examples is that rooms hundreds of metres across can be credible in rare settings, while a kilometre-wide unsupported natural roof span is highly speculative. A network of chambers, shafts, collapse openings, rivers and engineered galleries can create the vastness you want.
+> 
+> You see, we do not need a huge cave all the way down for kilometers. There could have large halls and small entrances, in which a micro spider (25x25cm max each side) could reach, map and large spiders would break walls and create artificial connections, all mixed up with natural ambients. Is this more believable?
+> 
+> Caves tottally underground, this is one thing. But larger social compounds (cities, neighbourhoods and social areas) are build in caves that usually have a hole in the roof, cenote-like (current image generations are perfect depicting this).
+> 
+> Do: proper rename the prompts "Earlier prompt sets" from 1 to 7 accordingly, examples 01 = The Compound; 05 = Planet, underground world and coastal cliffs (maybe using generated image titles?). 
+> 
+> Also: missing navigation system in /frameworks/prompts/
 
 ---
 
-Execute plans 02 and 03 in sequence, commit each phase, using new skills if needed. Can include my threads on Spool, no need to shout about it, commit it together and silently. Or just even better, git-ignore the Spool (and commit this ingoration)
+Yes, hero opens the page and also we have the header heroes (a hero for a given section). We have to manage that.
+…
 
 ---
 
-In the image catalog at /generated/ the pages breadcrumbs navigation system is missing the sibling links (previous/next). Fix and commit.
+> cave passage or route length, not vertical depth
 
----
+Yeah, that is what the current shots are about: route length, not vertical depth. With this perspective, hundreds of kilometers became plausible? What is the coherent maximum halls and passageways inside height? About 300 meters? I Lapa I went to a huuge hall, like 30 meters tall, 100 meters horizontally in the ground. They can be dry or wet (running water, cascades etc).
 
-I like the suggestion of a dedicate website for the comic, something in our zones of confort – we will plan this later.
-
-Prompts folder should have index document (README.md ?) and be referenced in other pages  index.
-
-I think we could split the specs for World and Society, maybe Concept into different files.
-
-Validade the idea of the huge caves, so described so far. Are they possibly geologically? What characteristics the planet should have to have those caves? The caves are regional to a given part of the planet, and there are other parts, "biomas", much more dramatic than Earth. Anything worth adding to planet description and specs?
-
----
-
-We splited the specs into smaller files, and now I want a new fresh compiled markdown file with all the spec documents (including files and image catalogs) merged together (long scroll read). Fix the header numebering accordingly and TOC (if existent – I like that, same pattern).

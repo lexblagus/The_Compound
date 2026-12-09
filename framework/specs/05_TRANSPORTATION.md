@@ -1,12 +1,12 @@
-# 03 — Transportation
+# 05 · Transportation
 
-↖ [Specification index](00_INDEX.md) · ← [02 — Architecture and Sites](02_ARCHITECTURE_AND_SITES.md) · → [04 — Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md)
+↖ [Specification index](00_INDEX.md) · ← [04 · Architecture and Sites](04_ARCHITECTURE_AND_SITES.md) · → [06 · Technology and Industry](06_TECHNOLOGY_AND_INDUSTRY.md)
 
 **Status:** Canon
 
 **Purpose:** Railway systems, vehicles, movement, railway life, and private domestic rail infrastructure.
 
-**Related:** [Architecture and Sites](02_ARCHITECTURE_AND_SITES.md) · [Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md) · [Daily Closeups](07_DAILY_CLOSEUPS.md)
+**Related:** [Architecture and Sites](04_ARCHITECTURE_AND_SITES.md) · [Technology and Industry](06_TECHNOLOGY_AND_INDUSTRY.md) · [Daily Closeups](09_DAILY_CLOSEUPS.md)
 
 ## Contents
 
@@ -346,4 +346,4 @@ A typical morning sequence is:
 4. The trainset advances or the next module slides into place: wardrobe, then makeup.
 5. The resident chooses clothing and applies the signature eyeliner while ordinary batch trains and freight movements continue far beyond the private block.
 
-The detailed dimensions, rail topology and docking rules remain governed by [Railway](03_TRANSPORTATION.md#railway). A Daily Closeups prompt should repeat only the scene-critical geometry needed to keep a visible track legible.
+The detailed dimensions, rail topology and docking rules remain governed by [Railway](05_TRANSPORTATION.md#railway). A Daily Closeups prompt should repeat only the scene-critical geometry needed to keep a visible track legible.

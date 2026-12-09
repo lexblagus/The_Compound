@@ -1,6 +1,6 @@
 # 10-04 — Specs: Technology and Industry
 
-- **Source chapter:** [04 — Technology and Industry](../../specs/04_TECHNOLOGY_AND_INDUSTRY.md)
+- **Source chapter:** [06 — Technology and Industry](../../specs/06_TECHNOLOGY_AND_INDUSTRY.md)
 - **Prompt role:** Derived illustrations; robot ecology and industrial canon remain authoritative.
 - **Set:** Four independent images, each showing a specific task in a continuous space.
 
@@ -12,7 +12,7 @@ Grounded cinematic documentary photography of autonomous systems at work. Robots
 
 ## 10-04-01 — A construction spider secures a cave canopy
 
-- **Output:** generated/10-specs/10-04-01-construction-spider-cave-work.png
+- **Output:** [10-04-01-construction-spider-cave-work.png](../../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
 - **Placement:** Robot ecology / Spider construction ecology.
 - **Alt text:** A task-built spider robot installs a cable anchor into natural cave rock above a supported platform.
 - **Caption:** Spider morphology is a functional engineering choice for difficult terrain, with visible tools and an understandable task.
@@ -23,13 +23,13 @@ Create one wide documentary photograph inside a vast natural cave where a single
 
 ### Reference guidance
 
-Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../../specs/02_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
+Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../../specs/04_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
 
 ---
 
 ## 10-04-02 — Human auxiliary at a precision bench
 
-- **Output:** generated/10-specs/10-04-02-human-auxiliary-workbench.png
+- **Output:** [10-04-02-human-auxiliary-workbench.png](../../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
 - **Placement:** Robot ecology and design — Human auxiliaries.
 - **Alt text:** A compact square articulated robot positions a component beside a person working at a precision electronics bench.
 - **Caption:** Human auxiliaries support skilled work while the person retains judgment and responsibility.
@@ -40,13 +40,13 @@ Photograph a close, natural documentary scene at a carefully used electronics an
 
 ### Reference guidance
 
-Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../../specs/05_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
+Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
 
 ---
 
 ## 10-04-03 — The hydroelectric cascade at work
 
-- **Output:** generated/10-specs/10-04-03-hydroelectric-cascade.png
+- **Output:** [10-04-03-hydroelectric-cascade.png](../../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
 - **Placement:** Water and Hydroelectric System.
 - **Alt text:** A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.
 - **Caption:** Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.
@@ -57,13 +57,13 @@ Create one continuous, wide documentary photograph inside the mountain watershed
 
 ### Reference guidance
 
-Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/01B_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/01C_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/02_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
+Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/02_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/03_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/04_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
 
 ---
 
 ## 10-04-04 — Railway wagon production
 
-- **Output:** generated/10-specs/10-04-04-rail-wagon-assembly.png  \
+- **Output:** [10-04-04-rail-wagon-assembly.png](../../../generated/10-specs/10-04-04-rail-wagon-assembly.png)  \
 - **Placement:** The Autonomous Industrial World — Production and logistics.
 - **Alt text:** Non-humanoid industrial robots assemble a freight wagon body in a maintained factory bay while a technician inspects the work.
 - **Caption:** Autonomous production includes specialized railway equipment and visible inspection, maintenance and material handling.

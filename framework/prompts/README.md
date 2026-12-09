@@ -1,74 +1,70 @@
 # Framework prompts
 
-↖ [Framework home](../README.md)
+↖ [Framework home](../README.md) · → [Plans](../plans/00_INDEX.md) · → [Generated images](../../generated/README.md)
 
-Prompts are derived production artifacts. Use the canonical specification and media rules as the source of truth; each prompt set should cite the rules that apply to its scenes.
+Prompts are derived production artifacts. The canonical specification and media rules remain the source of truth. Each prompt set links to its governing material and generated image catalog.
 
 ## Canonical master hero
 
-- [The Compound — canonical master hero](canonical-master-hero.md) — the master image prompt, grounded in the Visual Language chapter and the established The Compound 03-10 composition.
+- [The Compound — canonical master hero](canonical-master-hero.md) · [image catalog](../../generated/00-master-hero/README.md)
 
 ## Prompt sets 01–07
 
-### 01 · Earlier prompt sets
+### 01 · The Compound
+- [01-01 — The Compound](01-01-the-compound-prompt.md) · [images](../../generated/01-01-the-compound-prompt/README.md#01-01)
+- [01-02 — The Compound](01-02-the-compound-prompt.md) · [images](../../generated/01-02-the-compound-prompt/README.md#01-02)
+- [01-03 — The Compound](01-03-the-compound-prompt.md) · [images](../../generated/01-03-the-compound-prompt/README.md#01-03)
+- [01-04 — The Compound](01-04-the-compound-prompt.md) · [images](../../generated/01-04-the-compound-prompt/README.md#01-04)
+- [01-05 — The Compound and planetary railway](01-05-the-planetary-railway-system-prompt.md) · [images](../../generated/01-05-the-planetary-railway-system-prompt/README.md#01-05)
 
-- [01-01 — The Compound](01-01-the-compound-prompt.md)
-- [01-02 — The Compound](01-02-the-compound-prompt.md)
-- [01-03 — The Compound](01-03-the-compound-prompt.md)
-- [01-04 — The Compound](01-04-the-compound-prompt.md)
-- [01-05 — The Compound — Planetary Railway System](01-05-the-planetary-railway-system-prompt.md)
+### 02 · Modular transfers and stations
+- [02-01 — Modular transfer hall](02-01-v01-modular-transfer-hall-prompt.md) · [images](../../generated/02-01-v01-modular-transfer-hall-prompt/README.md#02-01)
+- [02-02 — Modular transfer terminal](02-02-v01-modular-transfer-terminal-prompt.md) · [images](../../generated/02-02-v01-modular-transfer-terminal-prompt/README.md#02-02)
+- [02-03 — Modular transfer hall](02-03-v01-modular-transfer-hall-prompt.md) · [images](../../generated/02-03-v01-modular-transfer-hall-prompt/README.md#02-03)
+- [02-04 — Underground railway stations](02-04-v01-underground-railway-stations-prompt.md) · [images](../../generated/02-04-v01-underground-railway-stations-prompt/README.md#02-04)
 
-### 02 · Earlier prompt sets
+### 03 · Poolrooms
+- [03-01 — Poolrooms, prompt 01](03-01-v12-the-poolrooms-prompt.md) · [images](../../generated/03-01-v12-the-poolrooms-prompt/README.md#03-01)
+- [03-02 — Poolrooms, prompt 02](03-02-v12-the-poolrooms-prompt.md) · [images](../../generated/03-02-v12-the-poolrooms-prompt/README.md#03-02)
+- [03-03 — Poolrooms, prompt 03](03-03-v12-the-poolrooms-prompt.md) · [images](../../generated/03-03-v12-the-poolrooms-prompt/README.md#03-03)
 
-- [02-01 — V01 Modular Transfer Hall](02-01-v01-modular-transfer-hall-prompt.md)
-- [02-02 — V01 Modular Transfer Terminal](02-02-v01-modular-transfer-terminal-prompt.md)
-- [02-03 — V01 Modular Transfer Hall](02-03-v01-modular-transfer-hall-prompt.md)
-- [02-04 — V01 Underground Railway Stations](02-04-v01-underground-railway-stations-prompt.md)
+### 04 · World, rail nomads and canopies
+- [04-01 — World overview](04-01-world-overview-prompt.md) · [images](../../generated/04/README.md#04-01)
+- [04-02 — Rail nomads](04-02-rail-nomads-prompt.md) · [images](../../generated/04/README.md#04-02)
+- [04-03 — Rail and autonomous-industry ride](04-03-rail-auto-industries-ride-prompt.md) · [images](../../generated/04/README.md#04-03)
+- [04-04 — The canopy](04-04-the-canopy-prompt.md) · [images](../../generated/04/README.md#04-04)
+- [04-05 — The underground canopy](04-05-underground-canopy-prompt.md) · [images](../../generated/04/README.md#04-05)
 
-### 03 · Earlier prompt sets
+### 05 · Planet, underground world and coastal cliffs
+- [05-01 — The planet](05-01-the-planet.md) · [images](../../generated/05/README.md#05-01)
+- [05-02 — The underground world](05-02-the-underground-world.md) · [images](../../generated/05/README.md#05-02)
+- [05-03-01 — Coastal cliff, view 01](05-03-01-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-01)
+- [05-03-02 — Coastal cliff, view 02](05-03-02-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-02)
+- [05-03-03 — Coastal cliff, view 03](05-03-03-coastal-cliff.md) · [images](../../generated/05/README.md#05-03-03)
 
-- [03-01 — V12 Poolrooms — Prompt 01](03-01-v12-the-poolrooms-prompt.md)
-- [03-02 — V12 Poolrooms — Prompt 02](03-02-v12-the-poolrooms-prompt.md)
-- [03-03 — V12 Poolrooms — Prompt 03](03-03-v12-the-poolrooms-prompt.md)
+### 06 · Compound atmospheric study
+- [06-01 — Atmospheric architectural study](06-01-the-compound-prompt.md) · [images](../../generated/06-the-compound-prompt/README.md#06-01)
 
-### 04 · Earlier prompt sets
+<a id="prompt-set-07"></a>
+### 07 · Railway systems
+- [07-01 — Railway systems](07-01-railway-systems.md) · [images](../../generated/07-railway-systems/README.md#07-01)
+- [07-02 — Integrated railway system](07-02-railway-systems-integration.md) · [images](../../generated/07-railway-systems/README.md#07-02)
+- [07-04 — Railway integration: four scales and five transfers](07-04-railway-systems-integration.md) · [images](../../generated/07-railway-systems/README.md#07-04)
+- [07-05 — Railway systems: four scales in motion](07-05-railway-systems-integration.md) · [images](../../generated/07-railway-systems/README.md#07-05)
+- [07-06 — Micro-freight delivery network](07-06-micro-freight-delivery-network.md) · [images](../../generated/07-railway-systems/README.md#07-06)
+- [07-07 — Mini-trains in daily life](07-07-mini-trains-in-daily-life.md) · [images](../../generated/07-railway-systems/README.md#07-07)
+- [07-08 — Mobile home of thematic carriers](07-08-large-carrier-mobile-home.md) · [images](../../generated/07-railway-systems/README.md#07-08)
 
-- [04-01 — World Overview](04-01-world-overview-prompt.md)
-- [04-02 — Rail Nomads](04-02-rail-nomads-prompt.md)
-- [04-03 — Rail Auto-Industries Ride](04-03-rail-auto-industries-ride-prompt.md)
-- [04-04 — The Canopy](04-04-the-canopy-prompt.md)
-- [04-05 — Underground Canopy](04-05-underground-canopy-prompt.md)
-
-### 05 · Earlier prompt sets
-
-- [05-01 — The Planet](05-01-the-planet.md)
-- [05-02 — The Underground World](05-02-the-underground-world.md)
-- [05-03-01 — Coastal Cliff — View 01](05-03-01-coastal-cliff.md)
-- [05-03-02 — Coastal Cliff — View 02](05-03-02-coastal-cliff.md)
-- [05-03-03 — Coastal Cliff — View 03](05-03-03-coastal-cliff.md)
-
-### 06 · Earlier prompt sets
-
-- [06-01 — Atmospheric Architectural Study](06-01-the-compound-prompt.md)
-
-### 07 · Earlier prompt sets
-
-- [07-01 — Railway Systems](07-01-railway-systems.md)
-- [07-02 — Integrated Railway System](07-02-railway-systems-integration.md)
-- [07-04 — Railway Integration — Four Scales, Five Transfers](07-04-railway-systems-integration.md)
-- [07-05 — Railway Systems — Four Scales in Motion](07-05-railway-systems-integration.md)
-- [07-06 — Micro-Freight Delivery Network](07-06-micro-freight-delivery-network.md)
-- [07-07 — Mini-Trains in Daily Life](07-07-mini-trains-in-daily-life.md)
-- [07-08 — A Mobile Home of Thematic Carriers](07-08-large-carrier-mobile-home.md)
-
+<a id="prompt-set-08"></a>
 ## 08 · Daily Closeups
 
-[08 · Daily Closeups prompt index](08-README.md) — original scenes 08-01 through 08-08 and later extensions, with prompt and canon guidance.
+[08 · Daily Closeups prompt index](08-README.md) — scene prompts with canon and reference guidance.
 
+<a id="prompt-set-10"></a>
 ## 10 · Specs
 
-[10 · Specs prompt index](10-specs/README.md) — chapter illustrations for substantive spec chapters 01–07.
+[10 · Specs prompt index](10-specs/README.md) — illustrations for the current specification chapters. The 10-xx identifiers are stable image-set IDs, not chapter numbers.
 
 ## Use
 
-Each prompt set links to its source material. Personal appearance references are used only when recurring people are visible; environmental references guide setting, materials, circulation or robotics. The prompt index is a navigation aid; the source chapters remain authoritative.
+Personal appearance references are identity anchors only when recurring people are visible; environmental references guide setting, materials, circulation or robotics. The written specification remains authoritative.

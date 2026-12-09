@@ -1,6 +1,6 @@
 # Canonical Master Hero — The Compound
 
-- **Source chapter:** [06 — Visual Language](../specs/06_VISUAL_LANGUAGE.md)
+- **Source chapter:** [08 — Visual Language](../specs/08_VISUAL_LANGUAGE.md)
 - **Prompt role:** Canonical master image for the project introduction and visual-language chapter.
 - **Reference image:** `generated/01-03-the-compound-prompt/01-03-10-the-compound-prompt.png` — The Compound 03-10, the established canonical composition.
 - **Output:** `generated/00-master-hero/the-compound-canonical-master-hero.png`

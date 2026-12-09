@@ -4,6 +4,7 @@
 
 **Inventory:** 6 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="02-01"></a>
 ## 02-01 — V01 modular transfer hall
 
 Prompt: [02-01 — V01 modular transfer hall](../../framework/prompts/02-01-v01-modular-transfer-hall-prompt.md)

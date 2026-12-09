@@ -4,6 +4,7 @@
 
 **Inventory:** 56 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="05-01"></a>
 ## 05-01 — The planet
 
 Prompt: [05-01 — The planet](../../framework/prompts/05-01-the-planet.md)
@@ -13,6 +14,7 @@ Prompt: [05-01 — The planet](../../framework/prompts/05-01-the-planet.md)
 | <a href="05-01-01-The-Planet.png"><img src="05-01-01-The-Planet.png" alt="The planet, variation 01" width="190"></a><br><small><a href="05-01-01-The-Planet.png">05-01-01-The-Planet.png</a></small><br><small>Filename title: The-Planet.</small> | <a href="05-01-02-The-Planet.jpeg"><img src="05-01-02-The-Planet.jpeg" alt="The planet, variation 02" width="190"></a><br><small><a href="05-01-02-The-Planet.jpeg">05-01-02-The-Planet.jpeg</a></small><br><small>Filename title: The-Planet.</small> | <a href="05-01-03-from-spec.jpeg"><img src="05-01-03-from-spec.jpeg" alt="The planet, variation 03" width="190"></a><br><small><a href="05-01-03-from-spec.jpeg">05-01-03-from-spec.jpeg</a></small><br><small>Filename title: from-spec.</small> |
 | <a href="05-01-04-from-spec.png"><img src="05-01-04-from-spec.png" alt="The planet, variation 04" width="190"></a><br><small><a href="05-01-04-from-spec.png">05-01-04-from-spec.png</a></small><br><small>Filename title: from-spec.</small> |  |  |
 
+<a id="05-02"></a>
 ## 05-02 — The underground world
 
 Prompt: [05-02 — The underground world](../../framework/prompts/05-02-the-underground-world.md)
@@ -21,6 +23,7 @@ Prompt: [05-02 — The underground world](../../framework/prompts/05-02-the-unde
 |---|---|---|
 | <a href="05-02-01-the-underground-world.png"><img src="05-02-01-the-underground-world.png" alt="The underground world, variation 01" width="190"></a><br><small><a href="05-02-01-the-underground-world.png">05-02-01-the-underground-world.png</a></small><br><small>Filename title: the-underground-world.</small> | <a href="05-02-02-the-underground-world.jpeg"><img src="05-02-02-the-underground-world.jpeg" alt="The underground world, variation 02" width="190"></a><br><small><a href="05-02-02-the-underground-world.jpeg">05-02-02-the-underground-world.jpeg</a></small><br><small>Filename title: the-underground-world.</small> |  |
 
+<a id="05-03-01"></a>
 ## 05-03-01 — Coastal cliff — view 01
 
 Prompt: [05-03-01 — Coastal cliff — view 01](../../framework/prompts/05-03-01-coastal-cliff.md)
@@ -33,6 +36,7 @@ Prompt: [05-03-01 — Coastal cliff — view 01](../../framework/prompts/05-03-0
 | <a href="05-03-01-14-coastal-cliff.png"><img src="05-03-01-14-coastal-cliff.png" alt="Coastal cliff — view 01, variation 14" width="190"></a><br><small><a href="05-03-01-14-coastal-cliff.png">05-03-01-14-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-01-15-coastal-cliff.png"><img src="05-03-01-15-coastal-cliff.png" alt="Coastal cliff — view 01, variation 15" width="190"></a><br><small><a href="05-03-01-15-coastal-cliff.png">05-03-01-15-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-01-16-coastal-cliff.png"><img src="05-03-01-16-coastal-cliff.png" alt="Coastal cliff — view 01, variation 16" width="190"></a><br><small><a href="05-03-01-16-coastal-cliff.png">05-03-01-16-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> |
 | <a href="05-03-01-17-coastal-cliff.png"><img src="05-03-01-17-coastal-cliff.png" alt="Coastal cliff — view 01, variation 17" width="190"></a><br><small><a href="05-03-01-17-coastal-cliff.png">05-03-01-17-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> |  |  |
 
+<a id="05-03-02"></a>
 ## 05-03-02 — Coastal cliff — view 02
 
 Prompt: [05-03-02 — Coastal cliff — view 02](../../framework/prompts/05-03-02-coastal-cliff.md)
@@ -45,6 +49,7 @@ Prompt: [05-03-02 — Coastal cliff — view 02](../../framework/prompts/05-03-0
 | <a href="05-03-02-10-coastal-cliff.png"><img src="05-03-02-10-coastal-cliff.png" alt="Coastal cliff — view 02, variation 10" width="190"></a><br><small><a href="05-03-02-10-coastal-cliff.png">05-03-02-10-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-02-11-coastal-cliff.png"><img src="05-03-02-11-coastal-cliff.png" alt="Coastal cliff — view 02, variation 11" width="190"></a><br><small><a href="05-03-02-11-coastal-cliff.png">05-03-02-11-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-02-12-coastal-cliff.png"><img src="05-03-02-12-coastal-cliff.png" alt="Coastal cliff — view 02, variation 12" width="190"></a><br><small><a href="05-03-02-12-coastal-cliff.png">05-03-02-12-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> |
 | <a href="05-03-02-13-coastal-cliff.png"><img src="05-03-02-13-coastal-cliff.png" alt="Coastal cliff — view 02, variation 13" width="190"></a><br><small><a href="05-03-02-13-coastal-cliff.png">05-03-02-13-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-02-14-coastal-cliff.png"><img src="05-03-02-14-coastal-cliff.png" alt="Coastal cliff — view 02, variation 14" width="190"></a><br><small><a href="05-03-02-14-coastal-cliff.png">05-03-02-14-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> | <a href="05-03-02-15-coastal-cliff.png"><img src="05-03-02-15-coastal-cliff.png" alt="Coastal cliff — view 02, variation 15" width="190"></a><br><small><a href="05-03-02-15-coastal-cliff.png">05-03-02-15-coastal-cliff.png</a></small><br><small>Filename title: coastal-cliff.</small> |
 
+<a id="05-03-03"></a>
 ## 05-03-03 — Coastal cliff — view 03
 
 Prompt: [05-03-03 — Coastal cliff — view 03](../../framework/prompts/05-03-03-coastal-cliff.md)

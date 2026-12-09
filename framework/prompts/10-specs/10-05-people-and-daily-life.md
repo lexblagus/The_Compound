@@ -1,6 +1,6 @@
 # 10-05 — Specs: People and Daily Life
 
-- **Source chapter:** [05 — People and Daily Life](../../specs/05_PEOPLE_AND_DAILY_LIFE.md)
+- **Source chapter:** [07 — People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md)
 - **Prompt role:** Derived illustrations; canon on people, domestic spaces and public life remains authoritative.
 - **Set:** Four independent documentary photographs; no catalog collage or staged fashion portrait.
 
@@ -12,7 +12,7 @@ Show human activity as ordinary life inside an extraordinary but workable enviro
 
 ## 10-05-01 — The library overlooking the workshop
 
-- **Output:** generated/10-specs/10-05-01-library-overlooking-workshop.png
+- **Output:** [10-05-01-library-overlooking-workshop.png](../../../generated/10-specs/10-05-01-library-overlooking-workshop.png)
 - **Placement:** Library, Study and Lounge.
 - **Alt text:** A quiet personal library with books and drawing tables overlooks the railway and workshops below.
 - **Caption:** The library is a quiet intellectual space connected visually and physically to the working Compound.
@@ -29,7 +29,7 @@ Apply **Library, Study and Lounge** and **Personal Compound topology**. The libr
 
 ## 10-05-02 — A private mirror and wardrobe room
 
-- **Output:** generated/10-specs/10-05-02-private-mirror-wardrobe.png
+- **Output:** [10-05-02-private-mirror-wardrobe.png](../../../generated/10-specs/10-05-02-private-mirror-wardrobe.png)
 - **Placement:** Personal / Intimate Areas and Wall of Mirrors.
 - **Alt text:** A warm dressing room combines a full-height mirror wall, varied clothes and a private view toward tropical landscape.
 - **Caption:** Intimate personal rooms contrast with the enormous Compound while remaining tailored and lived-in.
@@ -46,7 +46,7 @@ Apply **Personal / Intimate Areas**, **Wall of mirrors**, and **Fashion / sewing
 
 ## 10-05-03 — The working textile atelier
 
-- **Output:** generated/10-specs/10-05-03-textile-atelier.png
+- **Output:** [10-05-03-textile-atelier.png](../../../generated/10-specs/10-05-03-textile-atelier.png)
 - **Placement:** Fashion / sewing.
 - **Alt text:** Makers work among cutting tables, sewing machines, dress forms and varied fabrics in a warm textile workshop.
 - **Caption:** Clothing is made and maintained in a practical atelier with craft tools and a broad range of personal styles.
@@ -63,7 +63,7 @@ Apply **Fashion / sewing**, **Population and personal style**, and the technical
 
 ## 10-05-04 — The cave market as an ordinary neighborhood
 
-- **Output:** generated/10-specs/10-05-04-cave-market-neighborhood.png
+- **Output:** [10-05-04-cave-market-neighborhood.png](../../../generated/10-specs/10-05-04-cave-market-neighborhood.png)
 - **Placement:** Public commercial life.
 - **Alt text:** Residents walk between movable shop wagons in a monumental cave district with safe pedestrian routes and supported terraces.
 - **Caption:** Public life combines human-scale commerce with movable infrastructure and monumental cave architecture.
@@ -74,7 +74,7 @@ Photograph a candid moment in a public neighborhood inside a vast natural cave. 
 
 ### Reference guidance
 
-Apply **Public commercial life**, **Population and personal style**, **Human Presence**, and **Rail surface by context** in [Transportation](../../specs/03_TRANSPORTATION.md). “Shopping” is browsing and choosing in a moneyless society. Keep the pedestrian route safe and the rails flush, continuous and sparse.
+Apply **Public commercial life**, **Population and personal style**, **Human Presence**, and **Rail surface by context** in [Transportation](../../specs/05_TRANSPORTATION.md). “Shopping” is browsing and choosing in a moneyless society. Keep the pedestrian route safe and the rails flush, continuous and sparse.
 
 ---
 

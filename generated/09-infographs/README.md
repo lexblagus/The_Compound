@@ -4,6 +4,7 @@
 
 **Inventory:** 2 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="09-01"></a>
 ## 09-01 — Robot ecology infographic (no prompt file found)
 
 | Preview | Preview | Preview |

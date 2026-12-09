@@ -1,12 +1,12 @@
-# 02 — Architecture and Sites
+# 04 · Architecture and Sites
 
-↖ [Specification index](00_INDEX.md) · ← [01 — World and Society](01_WORLD_AND_SOCIETY.md) · → [03 — Transportation](03_TRANSPORTATION.md)
+↖ [Specification index](00_INDEX.md) · ← [03 · Society and Time](03_SOCIETY_AND_TIME.md) · → [05 · Transportation](05_TRANSPORTATION.md)
 
 **Status:** Canon
 
 **Purpose:** The permanent megastructure, modular spaces, landscapes, mountains, caves, and canopies.
 
-**Related:** [Transportation](03_TRANSPORTATION.md) · [Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md)
+**Related:** [Transportation](05_TRANSPORTATION.md) · [Technology and Industry](06_TECHNOLOGY_AND_INDUSTRY.md)
 
 ## Contents
 
@@ -147,7 +147,7 @@ These details establish that the modular system is real rather than decorative.
 
 The Compound is embedded in a steep tropical mountain with a strong Brazilian jungle character.
 
-The environment is intentionally **Brazilian in character but geographically anonymous**. It is one region of a fictional planet, not a literal Earth location. Preserve familiar physical and ecological processes without limiting the planet to Earth's range of biomes or landform scale; other regions may be more visually and topographically dramatic when their causes are coherent. The Compound's extensive cave system belongs to this region; see [Planetary World — Geology and natural cave systems](01B_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
+The environment is intentionally **Brazilian in character but geographically anonymous**. It is one region of a fictional planet, not a literal Earth location. Preserve familiar physical and ecological processes without limiting the planet to Earth's range of biomes or landform scale; other regions may be more visually and topographically dramatic when their causes are coherent. The Compound's extensive cave system belongs to this region; see [Planetary World — Geology and natural cave systems](02_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
 
 ### Landscape character
 
@@ -276,7 +276,14 @@ The tunnels should invite exploration.
 
 They should disappear into darkness and imply an underground world extending far beyond the visible cutaway.
 
-The Compound's mountain region occupies one exceptional cave province within a planet of varied geologies. Its connected natural passages and large chambers can take days or weeks to explore; this is a regional network, not one planetwide cavern. Other regions may have smaller, absent or differently formed caves. Survey drones have mapped the Compound's cave network over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury. See [Planetary World — Geology and natural cave systems](01B_PLANETARY_WORLD.md#geology-and-natural-cave-systems) for the geological basis.
+
+### Roof-open chambers and inhabited districts
+
+The inhabited cave province includes both fully roofed underground passages and natural openings to the surface. A recurring settlement type places a plaza, neighborhood or civic space in or beside a large collapse chamber, doline or karst window. Some openings hold water and may read as cenote-like; others expose dry rock, vegetation and sky. Roof-open districts connect to enclosed cave passages rather than making the whole underground world one continuous open void.
+
+Treat the opening as geology, not as a perfectly cut architectural skylight. Its edges follow irregular rock and collapse forms; the surrounding settlement needs stable terraces, retaining structures and controlled drainage. Daylight, rain, airflow, runoff and occasional rockfall are part of the place's design conditions. The [Planetary World geology section](02_PLANETARY_WORLD.md#geology-and-natural-cave-systems) defines the regional cave formation and scale.
+
+The Compound's mountain region occupies one exceptional cave province within a planet of varied geologies. Its connected natural passages and large chambers can take days or weeks to explore; this is a regional network, not one planetwide cavern. Other regions may have smaller, absent or differently formed caves. Survey drones have mapped the Compound's cave network over long periods. A planetwide communications network, extended underground by drone-installed repeaters, provides internet access in caves and makes expeditions safer without eliminating uncertainty, physical danger or the possibility of injury. See [Planetary World — Geology and natural cave systems](02_PLANETARY_WORLD.md#geology-and-natural-cave-systems) for the geological basis.
 
 The adventure/speleology section should connect directly to this system.
 
@@ -284,7 +291,7 @@ Some rail-served cave entrances are integrated with the jungle landscape through
 
 The cave system includes both natural passages and artificial construction galleries made by robots as they build tunnels and infrastructure. Cave-diving and exploration of these robot-made spaces can become an extreme form of urbex: the human explorer moves through immense, functional spaces never intended as conventional public architecture. Keep the distinction between natural caves and construction passages understandable, while allowing them to connect.
 
-Some very large chambers may also support a distinct suspended infrastructure system: rock-anchored cable networks carrying bridges, platforms, corridors and railway guideways across open voids. This is an optional, specialized way of inhabiting selected cave spaces, not a default treatment for every cave. See **[Underground Canopy](02_ARCHITECTURE_AND_SITES.md)**.
+Some very large chambers may also support a distinct suspended infrastructure system: rock-anchored cable networks carrying bridges, platforms, corridors and railway guideways across open voids. This is an optional, specialized way of inhabiting selected cave spaces, not a default treatment for every cave. See **[Underground Canopy](04_ARCHITECTURE_AND_SITES.md)**.
 
 ---
 
@@ -586,7 +593,7 @@ Spider construction machines may climb trees, cliffs and difficult terrain while
 
 ### Underground canopy
 
-In cave environments, the same broad principle becomes the Underground Canopy described in [Underground Canopy](02_ARCHITECTURE_AND_SITES.md). The geological walls and ceilings replace the elevated natural supports of the forest, while rock anchors and structural cables create the supporting network.
+In cave environments, the same broad principle becomes the Underground Canopy described in [Underground Canopy](04_ARCHITECTURE_AND_SITES.md). The geological walls and ceilings replace the elevated natural supports of the forest, while rock anchors and structural cables create the supporting network.
 
 ### Shared principles
 

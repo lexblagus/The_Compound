@@ -1,12 +1,12 @@
-# 05 — People and Daily Life
+# 07 · People and Daily Life
 
-↖ [Specification index](00_INDEX.md) · ← [04 — Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md) · → [06 — Visual Language](06_VISUAL_LANGUAGE.md)
+↖ [Specification index](00_INDEX.md) · ← [06 · Technology and Industry](06_TECHNOLOGY_AND_INDUSTRY.md) · → [08 · Visual Language](08_VISUAL_LANGUAGE.md)
 
 **Status:** Canon
 
 **Purpose:** Human presence, personal and shared places, relationships, clothing, and social life.
 
-**Related:** [Transportation](03_TRANSPORTATION.md) · [Daily Closeups](07_DAILY_CLOSEUPS.md)
+**Related:** [Transportation](05_TRANSPORTATION.md) · [Daily Closeups](09_DAILY_CLOSEUPS.md)
 
 ## Contents
 
@@ -29,7 +29,7 @@ The owner's personal Compound can take either of two compatible forms:
 - a contiguous, enormous territory containing a bedroom, workshop, library, laboratory, gardens, industry, transport links and shared places;
 - a distributed collection of connected spaces located throughout the world, such as a bedroom in a fjord, a workshop deeper inside a mountain, a nearby library and a temporary retreat elsewhere.
 
-Space is modular and reservable. The resident may rent one parking spot, a large area or several scattered areas. Reservations can be short, long, temporary or effectively locked for an extended period. Duration and size affect a place's permanence, customization and infrastructure; temporary occupation does not imply permanent ownership. Railways and passages make this dispersed home practical; see [Transportation](03_TRANSPORTATION.md) for railway operation and private access.
+Space is modular and reservable. The resident may rent one parking spot, a large area or several scattered areas. Reservations can be short, long, temporary or effectively locked for an extended period. Duration and size affect a place's permanence, customization and infrastructure; temporary occupation does not imply permanent ownership. Railways and passages make this dispersed home practical; see [Transportation](05_TRANSPORTATION.md) for railway operation and private access.
 
 ---
 

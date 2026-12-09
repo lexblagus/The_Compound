@@ -1,12 +1,12 @@
-# 07 — Daily Closeups
+# 09 · Daily Closeups
 
-↖ [Specification index](00_INDEX.md) · ← [06 — Visual Language](06_VISUAL_LANGUAGE.md) · → [08 — Future Explorations](08_FUTURE_EXPLORATIONS.md)
+↖ [Specification index](00_INDEX.md) · ← [08 · Visual Language](08_VISUAL_LANGUAGE.md) · → [10 · Future Explorations](10_FUTURE_EXPLORATIONS.md)
 
 **Status:** Media rules
 
 **Purpose:** Series-specific viewpoint, identity references, cameos, scene framing, and prompt construction. Label it **08 · Daily Closeups** in headings and table rows; filenames retain the `08` prefix.
 
-**Related:** [Transportation](03_TRANSPORTATION.md) · [Technology and Industry](04_TECHNOLOGY_AND_INDUSTRY.md) · [People and Daily Life](05_PEOPLE_AND_DAILY_LIFE.md) · [Visual Language](06_VISUAL_LANGUAGE.md)
+**Related:** [Transportation](05_TRANSPORTATION.md) · [Technology and Industry](06_TECHNOLOGY_AND_INDUSTRY.md) · [People and Daily Life](07_PEOPLE_AND_DAILY_LIFE.md) · [Visual Language](08_VISUAL_LANGUAGE.md)
 
 ## Daily Closeups: scope and visual register
 
@@ -50,7 +50,7 @@ In an open public space with several people, add a discreet recurring-character 
 
 ## Prompt construction and source boundaries
 
-Daily Closeups prompts are derived artifacts. Each prompt must be independently usable and identify the visual mode, human activity, monumental context, key infrastructure, relevant robot types, scale cues, light and material logic, and anti-anthropomorphism constraints. When rails are visible, the prompt should include a compact scene-specific clause for continuous paired rails, consistent gauge, supported track bed, explicit turnouts or grade separation, and physically connected platforms or docking interfaces. The detailed reusable railway rules remain in [Railway](03_TRANSPORTATION.md#railway) rather than being copied wholesale into every prompt.
+Daily Closeups prompts are derived artifacts. Each prompt must be independently usable and identify the visual mode, human activity, monumental context, key infrastructure, relevant robot types, scale cues, light and material logic, and anti-anthropomorphism constraints. When rails are visible, the prompt should include a compact scene-specific clause for continuous paired rails, consistent gauge, supported track bed, explicit turnouts or grade separation, and physically connected platforms or docking interfaces. The detailed reusable railway rules remain in [Railway](05_TRANSPORTATION.md#railway) rather than being copied wholesale into every prompt.
 
 Each prompt is designed for three downstream variations or continuations: preserve the core geography, canon and recurring identity while changing a bounded element such as weather, light, task, route, object or construction phase. Avoid generic cyberpunk neon, sterile showrooms, fantasy megastructures without engineering logic, robots with faces or eyes, pet-like machines, tokenized multicultural crowds, readable fake signage, copied reference compositions and promotional poses.
 

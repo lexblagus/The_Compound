@@ -4,6 +4,7 @@
 
 **Inventory:** 2 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="03-01"></a>
 ## 03-01 — V12 Poolrooms — prompt 01
 
 Prompt: [03-01 — V12 Poolrooms — prompt 01](../../framework/prompts/03-01-v12-the-poolrooms-prompt.md)

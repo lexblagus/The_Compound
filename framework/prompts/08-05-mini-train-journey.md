@@ -6,7 +6,7 @@ Direct first-person documentary photograph from the red-haired owner's viewpoint
 
 ## Reference guidance
 
-This is Direct POV belonging to the red-haired owner; attach the owner's personal references if hands, arms, hair or a reflection are visible. Use [Railway](../specs/03_TRANSPORTATION.md#railway) as the governing railway reference, but keep the prompt's compact vehicle definition in force: one enclosed `2 m × 1 m × 2 m` car, at most one seated person, four wheels and a `0.35 m`-gauge light track. A second car is optional but the consist must not exceed two cars or approximately `4 m`.
+This is Direct POV belonging to the red-haired owner; attach the owner's personal references if hands, arms, hair or a reflection are visible. Use [Railway](../specs/05_TRANSPORTATION.md#railway) as the governing railway reference, but keep the prompt's compact vehicle definition in force: one enclosed `2 m × 1 m × 2 m` car, at most one seated person, four wheels and a `0.35 m`-gauge light track. A second car is optional but the consist must not exceed two cars or approximately `4 m`.
 
 For this scene, apply the following canon:
 

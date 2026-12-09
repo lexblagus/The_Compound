@@ -4,6 +4,7 @@
 
 **Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="02-02"></a>
 ## 02-02 — V01 modular transfer terminal
 
 Prompt: [02-02 — V01 modular transfer terminal](../../framework/prompts/02-02-v01-modular-transfer-terminal-prompt.md)

@@ -1,6 +1,6 @@
-# 01A · Concept
+# 01 · Concept
 
-↖ [Specification index](00_INDEX.md) · ↖ [01 · World and Society](01_WORLD_AND_SOCIETY.md) · → [01B · Planetary World](01B_PLANETARY_WORLD.md)
+↖ [Specification index](00_INDEX.md) · ↖ [01–03 · World and Society](01-03_WORLD_AND_SOCIETY.md) · → [02 · Planetary World](02_PLANETARY_WORLD.md)
 
 **Status:** Canon
 
@@ -38,4 +38,4 @@ The owner is intensely curious, technically capable, creative, practical, advent
 
 > **The Compound is a gigantic machine for living, making, exploring and thinking.**
 
-**Related:** [Planetary World](01B_PLANETARY_WORLD.md) · [Society and Time](01C_SOCIETY_AND_TIME.md)
+**Related:** [Planetary World](02_PLANETARY_WORLD.md) · [Society and Time](03_SOCIETY_AND_TIME.md)

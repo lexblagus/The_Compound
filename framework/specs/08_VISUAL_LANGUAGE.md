@@ -1,12 +1,12 @@
-# 06 — Visual Language
+# 08 · Visual Language
 
-↖ [Specification index](00_INDEX.md) · ← [05 — People and Daily Life](05_PEOPLE_AND_DAILY_LIFE.md) · → [07 — Daily Closeups](07_DAILY_CLOSEUPS.md)
+↖ [Specification index](00_INDEX.md) · ← [07 · People and Daily Life](07_PEOPLE_AND_DAILY_LIFE.md) · → [09 · Daily Closeups](09_DAILY_CLOSEUPS.md)
 
 **Status:** Canon patterns and media rules
 
 **Purpose:** The established visual identity and production rules for images and other media; this guidance derives from and does not override world canon.
 
-**Related:** [World and Society](01_WORLD_AND_SOCIETY.md) · [Daily Closeups](07_DAILY_CLOSEUPS.md)
+**Related:** [World and Society](01-03_WORLD_AND_SOCIETY.md) · [Daily Closeups](09_DAILY_CLOSEUPS.md)
 
 ## Contents
 

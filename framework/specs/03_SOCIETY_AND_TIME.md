@@ -1,12 +1,12 @@
-# 01C · Society and Time
+# 03 · Society and Time
 
-↖ [Specification index](00_INDEX.md) · ↖ [01 · World and Society](01_WORLD_AND_SOCIETY.md) · ← [01B · Planetary World](01B_PLANETARY_WORLD.md)
+↖ [Specification index](00_INDEX.md) · ↖ [01–03 · World and Society](01-03_WORLD_AND_SOCIETY.md) · ← [02 · Planetary World](02_PLANETARY_WORLD.md) · → [04 · Architecture and Sites](04_ARCHITECTURE_AND_SITES.md)
 
 **Status:** Canon
 
 **Purpose:** Social organization, shared production, temporal travel and the two Exoduses.
 
-**Related:** [Concept](01A_CONCEPT.md) · [Planetary World](01B_PLANETARY_WORLD.md)
+**Related:** [Concept](01_CONCEPT.md) · [Planetary World](02_PLANETARY_WORLD.md)
 
 ## Contents
 
@@ -23,7 +23,7 @@ The society is decentralized, moneyless, broadly equal and without a central gov
 
 The society is not organized around economic competition, arms races or endless technological acceleration. Technology is highly capable, but it advances selectively when it serves a meaningful purpose or captures people's curiosity. Human-scale life remains valuable: people can spend centuries exploring caves, making things, designing clothes, studying, travelling, caring for others or simply living.
 
-People may choose a settled life or a time-nomadic life. These are respected ways of living, not opposing factions. The temporal technology and the two distinct meanings of Exodus are defined in [Society, Time and the Two Exoduses](01C_SOCIETY_AND_TIME.md#society-time-and-the-two-exoduses).
+People may choose a settled life or a time-nomadic life. These are respected ways of living, not opposing factions. The temporal technology and the two distinct meanings of Exodus are defined in [Society, Time and the Two Exoduses](03_SOCIETY_AND_TIME.md#society-time-and-the-two-exoduses).
 
 ## Autonomous Industry
 

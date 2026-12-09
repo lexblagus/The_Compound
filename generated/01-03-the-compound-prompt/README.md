@@ -4,6 +4,7 @@
 
 **Inventory:** 4 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
+<a id="01-03"></a>
 ## 01-03 — The Compound
 
 Prompt: [01-03 — The Compound](../../framework/prompts/01-03-the-compound-prompt.md)

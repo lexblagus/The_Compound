@@ -1,6 +1,6 @@
 # 10-02 — Specs: Architecture and Sites
 
-- **Source chapter:** [02 — Architecture and Sites](../../specs/02_ARCHITECTURE_AND_SITES.md)
+- **Source chapter:** [04 — Architecture and Sites](../../specs/04_ARCHITECTURE_AND_SITES.md)
 - **Prompt role:** Derived image-generation instructions; the source chapter remains authoritative.
 - **Set:** Four separate illustrations for the digital planetary encyclopedia. Generate each prompt as its own image; never combine them into a contact sheet or multi-panel layout.
 
@@ -12,8 +12,8 @@ Use cinematic documentary photography for one coherent, physically legible place
 
 ## 10-02-01 — The mountain and the building are one system
 
-- **Output:** generated/10-specs/10-02-01-mountain-integrated-architecture.png
-- **Placement:** Chapter opener for 02_ARCHITECTURE_AND_SITES.md.
+- **Output:** [10-02-01-mountain-integrated-architecture.png](../../../generated/10-specs/10-02-01-mountain-integrated-architecture.png)
+- **Placement:** Chapter opener for 04_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A monumental concrete habitat grows from a steep tropical mountain, with level terraces, bridges, and jungle-covered rock.
 - **Caption:** The Compound’s permanent structure merges with the mountain; its terraces and routes follow engineered levels rather than the raw slope.
 
@@ -29,8 +29,8 @@ Apply The Mountain and the Building Are One System, Site & Landscape, and Floor 
 
 ## 10-02-02 — Interchangeable rooms inside the mountain
 
-- **Output:** generated/10-specs/10-02-02-interchangeable-module-transfer.png
-- **Placement:** Near Core Thesis and Modular Logic in 02_ARCHITECTURE_AND_SITES.md.
+- **Output:** [10-02-02-interchangeable-module-transfer.png](../../../generated/10-specs/10-02-02-interchangeable-module-transfer.png)
+- **Placement:** Near Core Thesis and Modular Logic in 04_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A low industrial module tram aligns a standardized room module with a bay in a concrete-and-rock transfer corridor.
 - **Caption:** The permanent structural grid stays in place while standardized rooms can be disconnected, moved, and installed elsewhere.
 
@@ -40,14 +40,14 @@ Create one wide documentary photograph inside The Compound’s mountain-embedded
 
 ### Reference guidance
 
-Apply Core Thesis, Modular Logic, Caves and Tunnels, and Floor and Terrain Realism. The frame must show a permanent structural skeleton plus one standardized module being aligned or transferred; it must not turn the architecture into a random cube pile or conventional warehouse. The railway layer is only the module carrier’s route; use [Transportation](../../specs/03_TRANSPORTATION.md) for gauge and visual continuity.
+Apply Core Thesis, Modular Logic, Caves and Tunnels, and Floor and Terrain Realism. The frame must show a permanent structural skeleton plus one standardized module being aligned or transferred; it must not turn the architecture into a random cube pile or conventional warehouse. The railway layer is only the module carrier’s route; use [Transportation](../../specs/05_TRANSPORTATION.md) for gauge and visual continuity.
 
 ---
 
 ## 10-02-03 — The underground canopy
 
-- **Output:** generated/10-specs/10-02-03-underground-canopy.png
-- **Placement:** Near The Underground Canopy — Suspended Cave Infrastructure in 02_ARCHITECTURE_AND_SITES.md.
+- **Output:** [10-02-03-underground-canopy.png](../../../generated/10-specs/10-02-03-underground-canopy.png)
+- **Placement:** Near The Underground Canopy — Suspended Cave Infrastructure in 04_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** Cable-supported bridges and level platforms cling to rock anchors across a vast natural cave chamber.
 - **Caption:** A selective suspended network makes one enormous cave chamber accessible while leaving the geology dominant.
 
@@ -63,8 +63,8 @@ Apply Caves and Tunnels, The Underground Canopy — Suspended Cave Infrastructur
 
 ## 10-02-04 — The technical poolrooms
 
-- **Output:** generated/10-specs/10-02-04-technical-poolrooms.png
-- **Placement:** Near Technical Aquatic Facilities / Poolrooms in 02_ARCHITECTURE_AND_SITES.md.
+- **Output:** [10-02-04-technical-poolrooms.png](../../../generated/10-specs/10-02-04-technical-poolrooms.png)
+- **Placement:** Near Technical Aquatic Facilities / Poolrooms in 04_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A deep rectangular engineering test pool sits within a quiet, maintained concrete chamber inside the mountain.
 - **Caption:** The Poolrooms are technical testing spaces with geometric water, service access and maintained equipment—not resort pools.
 
