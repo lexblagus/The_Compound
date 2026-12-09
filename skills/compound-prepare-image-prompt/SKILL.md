@@ -1,0 +1,33 @@
+---
+name: compound-prepare-image-prompt
+description: Draft or revise standalone image prompts for The Compound using current canon and scene-specific reference guidance. Does not generate images.
+---
+
+# Prepare a canon-grounded image prompt
+
+Use when asked to draft, update, or prepare a prompt. This skill prepares text only; it does not generate images.
+
+## Read first
+
+1. Read the current authority, [`framework/SPEC.md`](../../framework/SPEC.md), or the reorganized spec index if it exists.
+2. Read the relevant framework and prompt indexes, the current prompt and neighboring scenes.
+3. Read the named entries and use boundaries in [`framework/references/README.md`](../../framework/references/README.md). Inspect available files when useful; never infer their contents from filenames alone.
+4. Inspect status and preserve unrelated changes.
+
+## Draft
+
+1. Identify subject, action, viewpoint, place, scale, and whether the scene is public, private, industrial, or surface-oriented.
+2. Extract only applicable canon. Resolve dimensions and terminology from the source. Mark a new world idea as a proposal; do not silently canonize it.
+3. Write a concrete, standalone prompt with the visual mode, human activity, monumental context, scale, materials/light, infrastructure, machine types and relevant exclusions. State viewpoint and identity anchor when people appear.
+4. Include a scene-specific **Reference guidance** section. Explain how each relevant reference and canon passage applies, and reproduce or adapt the details the generator needs for this scene. A generic “follow the spec” or a bare filename list is insufficient.
+5. If rails appear, identify track class and include concise requirements for continuous paired rails, consistent gauge, supported or flush track bed as context requires, plausible switches/grade separation, and connected platforms or docks. Include only relevant vehicle dimensions.
+6. Name robot families by function and preserve their distinct forms. Where relevant, exclude eyes, expressive faces, humanoid bodies, and pet-like behavior.
+7. Follow identity-reference boundaries. The owner is red-haired; personal refs are identity guidance, not scenery. Do not assign neutral-numbered files to the owner or Yasmin without confirmed mapping. If that uncertainty affects a requested generation, surface it before generation.
+8. For variations, preserve geography, canon, scene identity and character identity; vary bounded details such as weather, light, task, route, object, or construction phase.
+9. Edit only requested prompt files, retaining established IDs and filenames. Say “Daily Closeups” in prose and keep 08 in its file namespace. Do not treat proposed Plan 02 or Specs/10 as executed unless the user starts it and dependencies are met.
+
+## Check before delivery
+
+Confirm the prompt is consistent with cited canon; context-specific constraints appear in both prompt and Reference guidance; references and identities are used correctly; dimensions, track class, robot family, viewpoint and variation count agree; and no general rule was silently added. Keep the prompt self-contained without copying unrelated sections wholesale. Do not rely on generated lettering or diagram-level mechanical precision where the image model is unreliable.
+
+Report changed files and unresolved decisions. Do not generate images or commit.

@@ -1,16 +1,20 @@
-# The Compound
+# The Compound — Framework
+
+## Navigation
+
+- **[Canonical world specification](SPEC.md)** — current rules for the world, society, technology, environments, infrastructure and visual language.
+- **[Plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
+- **[Daily Closeups prompts](prompts/08-README.md)** — image prompts serialized with the 08 prefix.
+- **[References](references/README.md)** — personal and environmental visual references.
+- **[Archive](archive/README.md)** — historical specification snapshots retained for provenance.
+
+## Documentation vision
+
+The framework should serve agents and people from the same source. Keep canon explicit, structured and linkable for reliable retrieval; use clear prose and navigation so people can explore the world comfortably. The long-term reading experience is an original digital planetary encyclopedia or world manual with graphic-novel storytelling: chapter openers, visual sequences, explanatory images, captions, tables and diagrams where each adds value. Grant Morrison’s 18 Days is an inspiration reference named by the owner; its particular visual qualities can be discussed during art direction and adapted to The Compound’s own identity. Written canon remains authoritative; images support it and do not carry rules by themselves.
 
 ## Source of truth
 
-`SPEC.md` is the canonical world specification for The Compound. It defines the planetary setting, society, technology, environments, architecture, infrastructure and established visual language.
-
-Individual media specifications and artifacts must be derived from this canon. They may interpret or emphasize different aspects of the world, but must not silently redefine canonical facts.
-
-## Specification architecture
-
-- **World canon — `SPEC.md`:** what exists and how the world works.
-- **Media specifications:** production rules for still images, video, text narratives, comics and other media.
-- **Individual artifacts:** image prompts, shot lists, scripts, stories, comic pages and other outputs derived from the canon.
+`SPEC.md` is the canonical world specification for The Compound. Media specifications and individual artifacts derive from it. They may interpret or emphasize different aspects of the world, but must not silently redefine canonical facts.
 
 Keep provisional values and unresolved questions explicitly marked. When an artifact introduces a promising new idea, treat it as a proposal until it is deliberately incorporated into the world canon.
 
