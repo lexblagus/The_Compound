@@ -1,6 +1,6 @@
 # 10-03 — Specs: Transportation
 
-- **Source chapter:** [05 — Transportation](../../specs/05_TRANSPORTATION.md)
+- **Source chapter:** [06 — Transportation](../../specs/06_TRANSPORTATION.md)
 - **Prompt role:** Derived illustrations; railway dimensions and topology in the source chapter remain authoritative.
 - **Set:** Four independent images, each focused on one legible transport situation. Generate no collages, diagrams or multi-panel layouts.
 
@@ -40,7 +40,7 @@ Photograph a lively but orderly public plaza assembled around small movable shop
 
 ### Reference guidance
 
-Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
+Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../../specs/08_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
 
 ---
 

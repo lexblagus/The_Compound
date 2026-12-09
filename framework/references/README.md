@@ -4,7 +4,7 @@
 
 This catalog keeps personal identity references separate from setting, landscape and robotics references. These images guide derived visual work; they do not establish new world canon.
 
-**Governing guidance:** [Daily Closeups](../specs/09_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/07_PEOPLE_AND_DAILY_LIFE.md).
+**Governing guidance:** [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md).
 
 ## Personal appearance references
 

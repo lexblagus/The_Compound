@@ -1,12 +1,12 @@
-# 06 · Technology and Industry
+# 07 · Technology and Industry
 
-↖ [Specification index](00_INDEX.md) · ← [05 · Transportation](05_TRANSPORTATION.md) · → [07 · People and Daily Life](07_PEOPLE_AND_DAILY_LIFE.md)
+↖ [Specification index](00_INDEX.md) · ← [06 · Transportation](06_TRANSPORTATION.md) · → [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
 
 **Status:** Canon
 
 **Purpose:** Robotics, energy, production, facilities, industrial logistics, and civic-scale works.
 
-**Related:** [Transportation](05_TRANSPORTATION.md) · [People and Daily Life](07_PEOPLE_AND_DAILY_LIFE.md)
+**Related:** [Transportation](06_TRANSPORTATION.md) · [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
 
 ## Contents
 
@@ -89,7 +89,7 @@ When shown working, make the operation understandable: a robot drilling an ancho
 
 Micro-survey spiders have a working maximum envelope of about 25 cm in each dimension. They enter narrow passages to map geometry, cracks, water movement and local stability using compact sensors, lidar and inspection optics. Their small size does not mean they fit every fissure, and a mapped route may remain too narrow or unsafe for people.
 
-Larger construction spiders use survey results to open selected artificial connections between natural chambers and existing infrastructure. They assess rock structure and water paths before cutting; then use controlled excavation, temporary stabilization, anchors or lining where required, drainage and spoil removal. The resulting gallery remains visibly engineered even when it joins a natural cave. Natural passages are not retroactively described as machine-built. See [Caves and Tunnels](04_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) for how these routes meet inhabited cave districts.
+Larger construction spiders use survey results to open selected artificial connections between natural chambers and existing infrastructure. They assess rock structure and water paths before cutting; then use controlled excavation, temporary stabilization, anchors or lining where required, drainage and spoil removal. The resulting gallery remains visibly engineered even when it joins a natural cave. Natural passages are not retroactively described as machine-built. See [Caves and Tunnels](05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) for how these routes meet inhabited cave districts.
 
 ---
 
@@ -296,7 +296,7 @@ Compound industry can be complex and multi-level, with belts, micro-freight corr
 
 The phrase “auto industry” means autonomous manufacture of transportation and useful machines, not a default conventional road-car factory. Unless a prompt specifically requests ordinary cars, prioritize world-relevant production: train and wagon assembly, rail components, spider robots, dam turbines and generators, garments and textiles, glass, home goods, tools, service machines and other Compound infrastructure. Avoid rows of standard automobile body shells and generic automotive assembly-line iconography.
 
-Large civic works can last for years, generations or longer. Dam construction may be a civilization-scale undertaking across multiple seasons and generations of equipment: fresh work beside weathered older sections, changing water, maintenance shelters, temporary routes, vegetation returning to abandoned staging areas and long-duration autonomous work. Shipyards may combine spider robots, dry docks, rail freight, overhead handling systems, human weld inspectors and large industrial assembly. Use the engineering logic of the preserved shipyard reference without copying its composition, chassis or vessel. Do not use “Exodus” as a scale adjective here; the established temporal and planetary Exodus concepts remain distinct in [Society, Time and the Two Exoduses](03_SOCIETY_AND_TIME.md#society-time-and-the-two-exoduses).
+Large civic works can last for years, generations or longer. Dam construction may be a civilization-scale undertaking across multiple seasons and generations of equipment: fresh work beside weathered older sections, changing water, maintenance shelters, temporary routes, vegetation returning to abandoned staging areas and long-duration autonomous work. Shipyards may combine spider robots, dry docks, rail freight, overhead handling systems, human weld inspectors and large industrial assembly. Use the engineering logic of the preserved shipyard reference without copying its composition, chassis or vessel. Do not use “Exodus” as a scale adjective here; the established temporal and planetary Exodus concepts remain distinct in [Society, Time and the Two Exoduses](04_SOCIETY_AND_TIME.md#society-time-and-the-two-exoduses).
 
 ---
 

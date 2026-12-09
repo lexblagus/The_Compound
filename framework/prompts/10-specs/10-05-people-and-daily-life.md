@@ -1,6 +1,6 @@
 # 10-05 — Specs: People and Daily Life
 
-- **Source chapter:** [07 — People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md)
+- **Source chapter:** [08 — People and Daily Life](../../specs/08_PEOPLE_AND_DAILY_LIFE.md)
 - **Prompt role:** Derived illustrations; canon on people, domestic spaces and public life remains authoritative.
 - **Set:** Four independent documentary photographs; no catalog collage or staged fashion portrait.
 
@@ -74,7 +74,7 @@ Photograph a candid moment in a public neighborhood inside a vast natural cave. 
 
 ### Reference guidance
 
-Apply **Public commercial life**, **Population and personal style**, **Human Presence**, and **Rail surface by context** in [Transportation](../../specs/05_TRANSPORTATION.md). “Shopping” is browsing and choosing in a moneyless society. Keep the pedestrian route safe and the rails flush, continuous and sparse.
+Apply **Public commercial life**, **Population and personal style**, **Human Presence**, and **Rail surface by context** in [Transportation](../../specs/06_TRANSPORTATION.md). “Shopping” is browsing and choosing in a moneyless society. Keep the pedestrian route safe and the rails flush, continuous and sparse.
 
 ---
 

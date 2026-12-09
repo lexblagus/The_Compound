@@ -1,6 +1,6 @@
 # 10-04 — Specs: Technology and Industry
 
-- **Source chapter:** [06 — Technology and Industry](../../specs/06_TECHNOLOGY_AND_INDUSTRY.md)
+- **Source chapter:** [07 — Technology and Industry](../../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
 - **Prompt role:** Derived illustrations; robot ecology and industrial canon remain authoritative.
 - **Set:** Four independent images, each showing a specific task in a continuous space.
 
@@ -23,7 +23,7 @@ Create one wide documentary photograph inside a vast natural cave where a single
 
 ### Reference guidance
 
-Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../../specs/04_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
+Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../../specs/05_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
 
 ---
 
@@ -40,7 +40,7 @@ Photograph a close, natural documentary scene at a carefully used electronics an
 
 ### Reference guidance
 
-Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../../specs/07_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
+Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../../specs/08_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
 
 ---
 
@@ -57,7 +57,7 @@ Create one continuous, wide documentary photograph inside the mountain watershed
 
 ### Reference guidance
 
-Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/02_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/03_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/04_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
+Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/03_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/04_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/05_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
 
 ---
 

@@ -1,12 +1,12 @@
-# 10 · Future Explorations
+# 11 · Future Explorations
 
-↖ [Specification index](00_INDEX.md) · ← [09 · Daily Closeups](09_DAILY_CLOSEUPS.md) · → [11 · Project Status](11_STATUS.md)
+↖ [Specification index](00_INDEX.md) · ← [10 · Daily Closeups](10_DAILY_CLOSEUPS.md) · → [12 · Project Status](12_STATUS.md)
 
 **Status:** Proposal; non-canonical
 
 **Purpose:** Potential environments and spaces to explore. These ideas remain proposals unless deliberately promoted to canon.
 
-**Related:** [Canon index](00_INDEX.md) · [Project status](11_STATUS.md)
+**Related:** [Canon index](00_INDEX.md) · [Project status](12_STATUS.md)
 
 ## Contents
 

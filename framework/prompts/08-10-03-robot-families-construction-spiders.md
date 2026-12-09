@@ -6,7 +6,7 @@ Wide but human-scale industrial documentary photograph showing the full range of
 
 ## Reference guidance
 
-Use [Construction spiders](../specs/06_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) and [Micro-survey spiders and controlled cave connections](../specs/06_TECHNOLOGY_AND_INDUSTRY.md#micro-survey-spiders-and-controlled-cave-connections) for the survey/excavation roles and scale. The shipyard image in `framework/references/` is a robotics reference for engineered anchoring and tool use only; do not reproduce its composition, chassis, colors or vessel.
+Use [Construction spiders](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) and [Micro-survey spiders and controlled cave connections](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#micro-survey-spiders-and-controlled-cave-connections) for the survey/excavation roles and scale. The shipyard image in `framework/references/` is a robotics reference for engineered anchoring and tool use only; do not reproduce its composition, chassis, colors or vessel.
 
 For this scene, apply the following canon:
 

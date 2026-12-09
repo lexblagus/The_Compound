@@ -1,6 +1,6 @@
 # 10-06 — Specs: Visual Language
 
-- **Source chapter:** [08 — Visual Language](../../specs/08_VISUAL_LANGUAGE.md)
+- **Source chapter:** [09 — Visual Language](../../specs/09_VISUAL_LANGUAGE.md)
 - **Prompt role:** Visual demonstrations of the chapter's image principles; not new world canon.
 - **Set:** Three independent photographs. These are deliberately distinct examples, not three versions of the canonical hero image.
 

@@ -24,37 +24,36 @@ Replace the former monolithic specification with a navigable framework/specs/ ch
 ## Implemented chapter map
 
 - framework/specs/00_INDEX.md — canonical index and navigation.
-- framework/specs/01-03_WORLD_AND_SOCIETY.md — group index for chapters 01–03.
 - framework/specs/01_CONCEPT.md — The Compound's concept.
-- framework/specs/02_PLANETARY_WORLD.md — planetary and regional natural systems.
-- framework/specs/03_SOCIETY_AND_TIME.md — society, temporal travel and the Exoduses.
-- framework/specs/04_ARCHITECTURE_AND_SITES.md — modularity, landscapes, geology, caves and canopy.
-- framework/specs/05_TRANSPORTATION.md — railways, vehicles, movement and railway life.
-- framework/specs/06_TECHNOLOGY_AND_INDUSTRY.md — energy, industry, robotics and civic works.
-- framework/specs/07_PEOPLE_AND_DAILY_LIFE.md — people, personal spaces, relationships and public life.
-- framework/specs/08_VISUAL_LANGUAGE.md — general visual and media guidance.
-- framework/specs/09_DAILY_CLOSEUPS.md — Daily Closeups production rules; the image namespace remains 08.
-- framework/specs/10_FUTURE_EXPLORATIONS.md — proposals and future concepts, explicitly non-canonical.
-- framework/specs/11_STATUS.md — current project state.
-- framework/specs/12_OPEN_QUESTIONS.md — unresolved and provisional decisions.
-
+- framework/specs/02_WORLD_AND_SOCIETY.md — group index linking chapters 01, 03 and 04.
+- framework/specs/03_PLANETARY_WORLD.md — planetary and regional natural systems.
+- framework/specs/04_SOCIETY_AND_TIME.md — society, temporal travel and the Exoduses.
+- framework/specs/05_ARCHITECTURE_AND_SITES.md — modularity, landscapes, geology, caves and canopy.
+- framework/specs/06_TRANSPORTATION.md — railways, vehicles, movement and railway life.
+- framework/specs/07_TECHNOLOGY_AND_INDUSTRY.md — energy, industry, robotics and civic works.
+- framework/specs/08_PEOPLE_AND_DAILY_LIFE.md — people, personal spaces, relationships and public life.
+- framework/specs/09_VISUAL_LANGUAGE.md — general visual and media guidance.
+- framework/specs/10_DAILY_CLOSEUPS.md — Daily Closeups production rules; the image namespace remains 08.
+- framework/specs/11_FUTURE_EXPLORATIONS.md — proposals and future concepts, explicitly non-canonical.
+- framework/specs/12_STATUS.md — current project state.
+- framework/specs/13_OPEN_QUESTIONS.md — unresolved and provisional decisions.
 ## Content map
 
-| New chapter | Existing material to classify and move |
+| New chapter or group | Existing material to classify and move |
 |---|---|
-| 01–03 chapter group: concept, planetary world and society/time | §§1, 34 and 35 |
-| 04 · Architecture and Sites | §§2–3, 5–9, 18 and 29–30 |
-| 05 · Transportation | §§4.1–4.3, 15 and 32; railway-related parts of §§29.5 and 38.3 |
-| 06 · Technology and Industry | §4.4, §10, relevant facility subsections of §12, industrial parts of §31, and robotics/industry rules from §§29.6, 38.5 and 38.7 |
-| 07 · People and Daily Life | §§13–17, human-scale facility descriptions from §12, and settled personal/public-life rules from §§38.2, 38.4 and 38.6 |
-| 08 · Visual Language | §§19–27, visual/prompt guidance from §33, and media rules in §§36.2–36.3 |
-| 09 · Daily Closeups | Daily Closeups viewpoint, identity-reference, cameo, variation and prompt-construction rules from §38.8 and relevant parts of §38.4 |
-| 10 · Future Explorations | §24, retaining its exploratory status |
-| 11 · Project Status | Combine §§28 and 37 |
-| 12 · Open Questions | §36.5 and other explicitly unresolved items |
+| 01 · Concept; 03 · Planetary World; 04 · Society and Time (navigated through group index 02) | §§1, 34 and 35 |
+| 05 · Architecture and Sites | §§2–3, 5–9, 18 and 29–30 |
+| 06 · Transportation | §§4.1–4.3, 15 and 32; railway-related parts of §§29.5 and 38.3 |
+| 07 · Technology and Industry | §4.4, §10, relevant facility subsections of §12, industrial parts of §31, and robotics/industry rules from §§29.6, 38.5 and 38.7 |
+| 08 · People and Daily Life | §§13–17, human-scale facility descriptions from §12, and settled personal/public-life rules from §§38.2, 38.4 and 38.6 |
+| 09 · Visual Language | §§19–27, visual/prompt guidance from §33, and media rules in §§36.2–36.3 |
+| 10 · Daily Closeups | Daily Closeups viewpoint, identity-reference, cameo, variation and prompt-construction rules from §38.8 and relevant parts of §38.4 |
+| 11 · Future Explorations | §24, retaining its exploratory status |
+| 12 · Project Status | Combine §§28 and 37 |
+| 13 · Open Questions | §36.5 and other explicitly unresolved items |
 | 00 · Specification index | Source-of-truth and media-scope rules from §§36.1 and 36.4; move the §38.9 prompt listing to the Daily Closeups prompt index |
 
-Split mixed sections by meaning, not by arbitrary line ranges. For example, keep §29’s cave architecture together but move its spider-construction ecology into the robotics chapter. Distribute §§12 and 33 subsection by subsection where they cross domains. Move settled facts from §38 to their world-canon homes; keep production instructions in 09_DAILY_CLOSEUPS.md.
+Split mixed sections by meaning, not by arbitrary line ranges. For example, keep §29’s cave architecture together but move its spider-construction ecology into the robotics chapter. Distribute §§12 and 33 subsection by subsection where they cross domains. Move settled facts from §38 to their world-canon homes; keep production instructions in 10_DAILY_CLOSEUPS.md.
 
 ## Navigation and migration
 
@@ -76,4 +75,4 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 
 ## Execution record
 
-The initial migration placed world canon and media guidance in the chapter set above. A later split turned the original World and Society chapter into chapters 01 · Concept, 02 · Planetary World and 03 · Society and Time. To keep one unique sequential chapter number per file, Architecture and Sites now begins at 04 and the later chapters continue through 12. Stable prompt and image namespaces such as 08 · Daily Closeups and 10 · Specs remain unchanged; their indexes link to the current chapter files. The archived addendum records provenance and points to the current canon homes. Plans 02 and 03, prompts, references, framework navigation and project skills now connect to the split source.
+The chapter set now uses 01 · Concept, 02 · World and Society as a navigation group, 03 · Planetary World and 04 · Society and Time. The group page links its related canon chapters; the substantive sequence then continues with Architecture and Sites at 05 through Open Questions at 13. Stable prompt and image namespaces such as 08 · Daily Closeups and 10 · Specs remain unchanged; their indexes link to the current chapter files. The archived addendum records provenance and points to the current canon homes. Plans 02 and 03, prompts, references, framework navigation and project skills connect to the current source.

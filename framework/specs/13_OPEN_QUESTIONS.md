@@ -1,12 +1,12 @@
-# 12 · Open Questions
+# 13 · Open Questions
 
-↖ [Specification index](00_INDEX.md) · ← [11 · Project Status](11_STATUS.md)
+↖ [Specification index](00_INDEX.md) · ← [12 · Project Status](12_STATUS.md)
 
 **Status:** Open questions and provisional values
 
 **Purpose:** Items that remain provisional or unresolved; do not present them as settled facts.
 
-**Related:** [Planetary canon](02_PLANETARY_WORLD.md#planetary-specification) · [Reference catalog](../references/README.md)
+**Related:** [Planetary canon](03_PLANETARY_WORLD.md#planetary-specification) · [Reference catalog](../references/README.md)
 
 ## Open questions and provisional values
 
@@ -25,7 +25,7 @@ This is particularly relevant to exact lunar masses and orbital periods, the pla
 
 ## Turnstile destination and time-rate map
 
-The rate examples in [Turnstiles and temporal travel](03_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel) are illustrative only. No destination coordinates or source-to-destination clock ratios have been assigned.
+The rate examples in [Turnstiles and temporal travel](04_SOCIETY_AND_TIME.md#turnstiles-and-temporal-travel) are illustrative only. No destination coordinates or source-to-destination clock ratios have been assigned.
 
 Before creating a canonical route map, determine:
 

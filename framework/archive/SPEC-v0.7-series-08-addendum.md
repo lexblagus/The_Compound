@@ -2,7 +2,7 @@
 
 ## Status and provenance
 
-This file records the settled Daily Closeups canon and image-generation rules from **The Compound chat 01 (web kick off)**. The material has since been distributed among the canonical chapters: private railway details in [Transportation](../specs/05_TRANSPORTATION.md), robotics and industrial rules in [Technology and Industry](../specs/06_TECHNOLOGY_AND_INDUSTRY.md), personal and social facts in [People and Daily Life](../specs/07_PEOPLE_AND_DAILY_LIFE.md), and series-specific production rules in [Daily Closeups](../specs/09_DAILY_CLOSEUPS.md). This archived copy is retained for provenance, not as a second source of truth; prompt files remain derived artifacts.
+This file records the settled Daily Closeups canon and image-generation rules from **The Compound chat 01 (web kick off)**. The material has since been distributed among the canonical chapters: private railway details in [Transportation](../specs/06_TRANSPORTATION.md), robotics and industrial rules in [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), personal and social facts in [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), and series-specific production rules in [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md). This archived copy is retained for provenance, not as a second source of truth; prompt files remain derived artifacts.
 
 ## Everyday extraordinary
 

@@ -1,6 +1,6 @@
 # 10-07 — Specs: Daily Closeups
 
-- **Source chapter:** [09 — Daily Closeups](../../specs/09_DAILY_CLOSEUPS.md)
+- **Source chapter:** [10 — Daily Closeups](../../specs/10_DAILY_CLOSEUPS.md)
 - **Prompt role:** Derived examples of the series' framing and scene logic; canonical people, place and transport rules remain authoritative.
 - **Set:** Three independent documentary photographs. The series number remains in filenames; prose calls it Daily Closeups.
 
@@ -23,7 +23,7 @@ Create one direct first-person photograph from the owner's eye level inside a co
 
 ### Reference guidance
 
-Apply **Everyday extraordinary**, **Direct POV**, **Identity pinning and reference use**, and **Private domestic railway** in [Transportation](../../specs/05_TRANSPORTATION.md). Direct POV belongs to the owner, but no body is visible here, so the image does not invent appearance. Private rails are conventional supported track, not flush public tramway.
+Apply **Everyday extraordinary**, **Direct POV**, **Identity pinning and reference use**, and **Private domestic railway** in [Transportation](../../specs/06_TRANSPORTATION.md). Direct POV belongs to the owner, but no body is visible here, so the image does not invent appearance. Private rails are conventional supported track, not flush public tramway.
 
 ---
 
@@ -40,7 +40,7 @@ Photograph a direct first-person view from seated eye level at a personal workbe
 
 ### Reference guidance
 
-Apply **Everyday extraordinary**, **Direct POV**, and **Water and Hydroelectric System** in [Technology and Industry](../../specs/06_TECHNOLOGY_AND_INDUSTRY.md). This is an environment-only POV with no visible owner; keep the water route and maintenance access physically legible.
+Apply **Everyday extraordinary**, **Direct POV**, and **Water and Hydroelectric System** in [Technology and Industry](../../specs/07_TECHNOLOGY_AND_INDUSTRY.md). This is an environment-only POV with no visible owner; keep the water route and maintenance access physically legible.
 
 ---
 
@@ -57,7 +57,7 @@ Create a direct first-person documentary photograph from beneath a small practic
 
 ### Reference guidance
 
-Apply **Everyday extraordinary**, **External landscape requirement**, **The railway as landscape** in [Transportation](../../specs/05_TRANSPORTATION.md), and **Rainfall and monsoons** in [Planetary World](../../specs/02_PLANETARY_WORLD.md#rainfall-and-monsoons). This is a supported external route; keep the railway connection and grade believable.
+Apply **Everyday extraordinary**, **External landscape requirement**, **The railway as landscape** in [Transportation](../../specs/06_TRANSPORTATION.md), and **Rainfall and monsoons** in [Planetary World](../../specs/03_PLANETARY_WORLD.md#rainfall-and-monsoons). This is a supported external route; keep the railway connection and grade believable.
 
 ---
 

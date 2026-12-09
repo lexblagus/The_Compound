@@ -1,6 +1,6 @@
 # 10-01 — Specs: World and Society
 
-- **Source chapter group:** [01–03 — World and Society](../../specs/01-03_WORLD_AND_SOCIETY.md), comprising [01 — Concept](../../specs/01_CONCEPT.md), [02 — Planetary World](../../specs/02_PLANETARY_WORLD.md), and [03 — Society and Time](../../specs/03_SOCIETY_AND_TIME.md).
+- **Source chapter group:** [02 — World and Society](../../specs/02_WORLD_AND_SOCIETY.md), comprising [01 — Concept](../../specs/01_CONCEPT.md), [03 — Planetary World](../../specs/03_PLANETARY_WORLD.md), and [04 — Society and Time](../../specs/04_SOCIETY_AND_TIME.md).
 - **Prompt role:** Derived illustrations; canonical text remains authoritative.
 - **Set:** Four independent images. Generate each as a single continuous photograph, never a collage, contact sheet, map or infographic.
 
@@ -30,7 +30,7 @@ Apply **Planetary design philosophy**, **Climate and environmental diversity**, 
 ## 10-01-02 — Shared production in a moneyless society
 
 - **Output:** [10-01-02-shared-autonomous-production.png](../../../generated/10-specs/10-01-02-shared-autonomous-production.png)
-- **Placement:** 01 Concept and 03 Autonomous Industry.
+- **Placement:** 01 Concept and 04 Autonomous Industry.
 - **Alt text:** People collect useful finished goods beside an autonomous workshop and visible repair and logistics equipment.
 - **Caption:** Production responds to human needs and maintains practical inventories; goods are freely available without a sales scene.
 
@@ -47,7 +47,7 @@ Apply **Society and Time**, **Autonomous Industry**, and **Production responds t
 ## 10-01-03 — A spatially addressed turnstile
 
 - **Output:** [10-01-03-turnstile-receiving-buffer.png](../../../generated/10-specs/10-01-03-turnstile-receiving-buffer.png)
-- **Placement:** 03 Society and Time — Turnstiles and temporal travel.
+- **Placement:** 04 Society and Time — Turnstiles and temporal travel.
 - **Alt text:** One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.
 - **Caption:** A turnstile connects mapped points in space through a one-person buffer; it is not a dial-a-date machine.
 
@@ -64,7 +64,7 @@ Apply **Turnstiles and temporal travel**, **Comparing destination and Compound t
 ## 10-01-04 — A sky with two moons
 
 - **Output:** [10-01-04-two-moons-over-the-habitable-world.png](../../../generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png)
-- **Placement:** 02 Planetary World — Astronomy and the sky.
+- **Placement:** 03 Planetary World — Astronomy and the sky.
 - **Alt text:** Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.
 - **Caption:** The planetary sky is distinctive but physically integrated into an otherwise familiar habitable landscape.
 

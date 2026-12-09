@@ -1,6 +1,6 @@
-# 01–03 · World and Society
+# 02 · World and Society
 
-↖ [Specification index](00_INDEX.md) · → [04 · Architecture and Sites](04_ARCHITECTURE_AND_SITES.md)
+↖ [Specification index](00_INDEX.md) · → [03 · Planetary World](03_PLANETARY_WORLD.md)
 
 **Status:** Canonical chapter group index
 
@@ -9,8 +9,8 @@
 ## Chapter pages
 
 - **[01 · Concept](01_CONCEPT.md)** — what the Compound is and the ideas that shape it.
-- **[02 · Planetary World](02_PLANETARY_WORLD.md)** — astronomical setting, climate, geography, geology, cave regions and ecological scope.
-- **[03 · Society and Time](03_SOCIETY_AND_TIME.md)** — social life, autonomous production, turnstiles, time nomads and the two Exoduses.
+- **[03 · Planetary World](03_PLANETARY_WORLD.md)** — astronomical setting, climate, geography, geology, cave regions and ecological scope.
+- **[04 · Society and Time](04_SOCIETY_AND_TIME.md)** — social life, autonomous production, turnstiles, time nomads and the two Exoduses.
 
 Cite the linked numbered chapter pages for specific canon. The established **10-01 · Specs** visual set illustrates this group; its image IDs remain stable and do not mirror chapter numbers.
 
