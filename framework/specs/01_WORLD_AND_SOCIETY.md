@@ -66,6 +66,10 @@ People may choose a settled life or a time-nomadic life. These are respected way
 
 ### Autonomous Industry
 
+![People collect finished goods beside an autonomous workshop and its repair and logistics equipment.](../../generated/10-specs/10-01-02-shared-autonomous-production.png)
+
+*Production responds to human needs and maintains practical inventories; goods are freely available without a sales scene.*
+
 The planet's industry is autonomous and self-sustaining: machines build and maintain machines, and construct places and objects from human designs. This ranges from highways, railways and whole cities to the architecture of a building, the contents of small shops and furniture for a home.
 
 Goods are freely available rather than purchased with money. Factories produce close to social demand and maintain practical buffers in shops and inventories; supply is responsive, not perfectly or magically exact. A person can take an available item, such as a laptop, and that demand can prompt production of replacements.
@@ -77,6 +81,10 @@ People may commission or request exceptional architectural environments through 
 ---
 
 ## Planetary Specification
+
+![A humid tropical mountain watershed descends through forest, waterfalls and rivers toward a broad coast.](../../generated/10-specs/10-01-01-habitable-tropical-mountain-world.png)
+
+*The planet is habitable and environmentally varied; this tropical watershed is one regional landscape.*
 
 This section defines the planetary environment as world canon. It is not an image prompt and should not be treated as a requirement to show every planetary feature in every visual artifact.
 
@@ -140,6 +148,10 @@ The atmosphere may differ in detailed composition, humidity and trace gases, but
 Atmospheric optical character is a visual design opportunity, not yet a fixed chemical specification. Subtle shifts in scattering, absorption, humidity, aerosols or vertical temperature structure may produce the world's distinctive hazy and softly uncanny light while preserving ordinary human habitability. Avoid assigning strong refraction to ozone alone or specifying ozone concentrations without a complete atmospheric model.
 
 ### Astronomy and the sky
+
+![Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.](../../generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png)
+
+*The planetary sky is distinctive but physically integrated into an otherwise familiar habitable landscape.*
 
 The planet has one sun and two natural moons.
 
@@ -325,6 +337,10 @@ These are not social classes, factions or competing ideologies. Neither is consi
 Do not assume that everyone wants to travel through time, that settled people are left behind against their will, or that time nomads are socially detached. The emotional consequences of separation matter, but the society does not frame the two lifestyles as a conflict.
 
 ### Turnstiles and temporal travel
+
+![One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.](../../generated/10-specs/10-01-03-turnstile-receiving-buffer.png)
+
+*A turnstile connects mapped points in space through a one-person buffer; it is not a dial-a-date machine.*
 
 The setting's speculative spacetime premise is a stable, traversable wormhole network called **turnstiles**. Each connection links two mapped points in space, not a point and a chosen date. A traveller crosses one endpoint and emerges at the other; from the traveller's perspective, the crossing takes about one second. A threshold may be a small door or a large portal, but it admits one person per crossing. It does not pass a crowd or vehicle.
 

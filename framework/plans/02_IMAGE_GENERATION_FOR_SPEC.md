@@ -2,13 +2,13 @@
 
 ↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Plan 01 — Spec Reorganization](01_SPEC_REORGANIZATION.md)
 
-**Status:** Proposed; not started. This plan defines a future prompt and image workflow only.
+**Status:** Complete; executed 2026-12-09. The initial set contains 26 original illustrations across substantive chapters 01–07.
 
 ## Purpose
 
 Create a new visual series named **Specs**, with 10 as its file and image namespace. It will produce original illustrations for the reorganized specification chapters and place selected results at chapter headers or beside the subsection they clarify. The intended destination is a digital planetary encyclopedia or world manual with graphic-novel storytelling: one coherent illustrated publication, not a gallery of unrelated concept images. Grant Morrison’s 18 Days is a user-named inspiration to revisit during art direction; translate the qualities the user identifies into The Compound’s own visual language.
 
-Plan 02 depends on Plan 01: settle the chapter map first so each prompt has one stable chapter source.
+Plan 02 depends on Plan 01, which established the chapter map and stable source chapters.
 
 ## Editorial direction
 
@@ -16,7 +16,7 @@ Treat each substantive chapter as a human-and-agent reading experience. Preserve
 
 The proposed 3–7 images per chapter are a curated set, not 3–7 interchangeable heroes. One may serve as the chapter opener; the others should explain distinct places, systems or experiences, and should be placed near the relevant subsection.
 
-## Proposed locations and numbering
+## Locations and numbering
 
 - Chapter prompts: framework/prompts/10-specs/
 - Generated illustrations: generated/10-specs/
@@ -40,7 +40,7 @@ Use **3–5 distinct images per substantive chapter as the default**, within the
 | 06_VISUAL_LANGUAGE | 3–4 | Materials, light, scale, color and photographic treatment in one coherent world |
 | 07_DAILY_CLOSEUPS | 3–4 | Direct POV, recurring-person continuity, discreet public cameos and scene framing |
 
-These are planning estimates, not a locked asset count. Rebalance them after Plan 01 settles the chapter boundaries. No image set is planned for indexes, project-status pages, open questions, historical snapshots or speculative material that has not been promoted to canon.
+These were initial planning estimates; the executed set uses 4, 4, 4, 4, 4, 3 and 3 images for chapters 01–07. No image set was created for indexes, project-status pages, open questions, historical snapshots or speculative material that has not been promoted to canon.
 
 ## Chapter prompt design
 
@@ -63,22 +63,29 @@ An existing generated image may help assess visual continuity, but it is not a s
 - If an image contradicts the text or depends on ambiguous model artifacts, do not embed it. Revise the prompt or choose another result.
 - Keep selected images in generated/10-specs/; chapter documents link to them. Filenames identify the image subject, not the document’s current location.
 
-## Future execution phases
+## Execution checklist
 
-- [ ] Finalize Plan 01 and the numbered chapter map.
-- [ ] Draft one 10-* prompt per eligible chapter and map each planned image to a specific chapter rule.
-- [ ] Review the prompt set against the canon and planned image count before generation.
-- [ ] Pilot one visually rich chapter with 3–4 images; inspect the results for canon fit, usefulness and repetition.
-- [ ] Adjust the prompt structure based on the pilot, then generate the remaining chapter sets.
-- [ ] Curate the results and embed only images that clarify their chapter or subsection.
-- [ ] Add selected outputs to the generated-image catalogs described in Plan 03.
-- [ ] Check paths, numbering, captions, alt text and consistency with the written specification.
+- [x] Finalize Plan 01 and the numbered chapter map.
+- [x] Draft one 10-* prompt per eligible chapter and map each planned image to a specific chapter rule.
+- [x] Review the prompt set against the canon and planned image count before generation.
+- [x] Pilot Architecture and Sites with four images; inspect canon fit, usefulness, visual separation and repetition.
+- [x] Adjust the prompt structure based on the pilot, then generate the remaining chapter sets.
+- [x] Curate the results and embed the selected illustrations beside relevant sections.
+- [x] Index selected outputs in generated/10-specs/README.md; Plan 03 will link this catalog from the generated root index.
+- [x] Check paths, numbering, captions, alt text and consistency with the written specification.
 
 ## Completion criteria
 
 - Every prompt has one clear chapter source and a defined set of distinct image subjects.
 - Substantive, visually expressible chapters receive a useful image set, generally 3–5 images and never padded to meet a count.
-- The generated series uses 10 consistently and does not collide with Daily Closeups 08 or existing generated assets.
+- The 26 selected images use the 10 namespace consistently and do not collide with Daily Closeups 08 or existing assets.
 - Embedded images are relevant to their exact context and remain subordinate to the written canon.
-- Selected series-10 outputs are listed in the generated-image catalog under Plan 03.
-- No prompts or images are produced until this plan is separately taken up for execution.
+- Selected series-10 outputs are indexed in generated/10-specs/README.md and will be linked from the Plan 03 root catalog.
+### Execution record
+
+- The Architecture and Sites pilot used four distinct scenes: mountain-integrated architecture, modular transfer, the underground canopy, and technical poolrooms.
+- The pilot established a shared documentary-photo direction, while each image retained scene-specific material, reference and anti-misinterpretation guidance.
+- The completed set covers chapters 01–07 with 26 images: four each for chapters 01–05 and three each for chapters 06–07.
+- A mobile-home siding image was regenerated after review found an ambiguous track merge. A human-auxiliary image was regenerated after the first result looked too humanoid.
+- Images are illustrations, not new canon. Rail-specific dimensions and topology remain in the Transportation chapter; chapter prompts specify simple, scene-appropriate geometry, and the generated image model may still render small mechanical details imperfectly.
+- Plan 03 will incorporate the new 10-series catalog into the complete image-library index.

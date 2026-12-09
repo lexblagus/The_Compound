@@ -1,5 +1,7 @@
 # Daily Closeups — Life in the Compound
 
+↖ [Prompt index](README.md) · [Framework home](../README.md) · [Daily Closeups rules](../specs/07_DAILY_CLOSEUPS.md)
+
 An additive set of independent image-generation prompts showing the user's first-person life as an inhabitant of The Compound: personal routines, work, relationships, travel, shared places, and quiet observation.
 
 ## Canon and use

@@ -4,6 +4,8 @@
 
 - **[Canonical specification index](specs/00_INDEX.md)** — navigation to the world canon and its derived media rules.
 - **[Plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
+- **[Image prompt index](prompts/README.md)** — derived prompt series, including Daily Closeups (08) and Specs (10).
+- **[Specs illustration catalog](../generated/10-specs/README.md)** — the chapter-linked visual set.
 - **[Daily Closeups prompts](prompts/08-README.md)** — image prompts serialized with the 08 prefix.
 - **[References](references/README.md)** — personal and environmental visual references.
 - **[Archive](archive/README.md)** — historical specification snapshots retained for provenance.

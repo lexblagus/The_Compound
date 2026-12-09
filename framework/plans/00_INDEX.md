@@ -16,4 +16,4 @@ Together, the plans aim for agent-compatible source documents that also read as 
 
 ## Order and dependencies
 
-Plan 01 is complete and establishes the chapter map. Plan 02 depends on that map and remains proposed; Plan 03 is independent and also remains proposed. Neither future plan has started.
+Plan 01 established the chapter map. Plan 02 is complete: 26 selected chapter illustrations are generated, embedded and indexed locally. Plan 03 is now the active phase and will standardize the full generated and reference catalogs.

@@ -26,6 +26,10 @@
 
 ## Core Thesis
 
+![A monumental concrete habitat grows from a steep tropical mountain, with level terraces, bridges, and jungle-covered rock.](../../generated/10-specs/10-02-01-mountain-integrated-architecture.png)
+
+*The Compound’s permanent structure merges with the mountain; its terraces and routes follow engineered levels rather than the raw slope.*
+
 The defining idea is the coexistence of two architectural systems:
 
 ### Permanent megastructure
@@ -51,6 +55,10 @@ It provides:
 This skeleton is permanent.
 
 ### Interchangeable modules
+
+![A low industrial module tram aligns a standardized room module with a bay in a concrete-and-rock transfer corridor.](../../generated/10-specs/10-02-02-interchangeable-module-transfer.png)
+
+*The permanent structural grid stays in place while standardized rooms can be disconnected, moved, and installed elsewhere.*
 
 Inside that permanent framework are standardized, interchangeable modules.
 
@@ -332,6 +340,10 @@ The built environment should visibly dissolve into the geological environment.
 
 ## Technical Aquatic Facilities / Poolrooms
 
+![A deep rectangular engineering test pool sits within a quiet, maintained concrete chamber inside the mountain.](../../generated/10-specs/10-02-04-technical-poolrooms.png)
+
+*The Poolrooms are technical testing spaces with geometric water, service access and maintained equipment—not resort pools.*
+
 The Compound contains deep technical pools for testing equipment and experimental creations.
 
 These are not luxury swimming pools.
@@ -413,6 +425,10 @@ Avoid giant continuous inclined floors where objects would realistically slide d
 ---
 
 ## The Underground Canopy — Suspended Cave Infrastructure
+
+![Cable-supported bridges and level platforms cling to rock anchors across a vast natural cave chamber.](../../generated/10-specs/10-02-03-underground-canopy.png)
+
+*A selective suspended network makes one enormous cave chamber accessible while leaving the geology dominant.*
 
 The **Underground Canopy** is a specialized architectural and transportation system developed inside selected enormous natural cave chambers.
 

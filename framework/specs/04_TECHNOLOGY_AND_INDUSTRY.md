@@ -45,9 +45,17 @@ Small autonomous cargo and service units approximately 1 m × 1 m or 1 m × 2 m,
 
 ### Human auxiliaries
 
+![A compact square articulated robot positions a component beside a person working at a precision electronics bench.](../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
+
+*Human auxiliaries support skilled work while the person retains judgment and responsibility.*
+
 Smaller than an adult human and designed for human workspaces, these units are entirely square and articulated: rectangular modules, hinged sections, manipulators, tool sockets and reconfigurable stances. Their visual language is a rugged interpretation of vintage Bang & Olufsen industrial design—precise, tactile, restrained and mechanical—not organic, cute or humanoid. They assist with cooking, laboratory work, makeup-making, hand care, handling, maintenance and inspection while humans retain judgment and responsibility.
 
 ### Construction spiders
+
+![A task-built spider robot installs a cable anchor into natural cave rock above a supported platform.](../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
+
+*Spider morphology is a functional engineering choice for difficult terrain, with visible tools and an understandable task.*
 
 Specialized multi-legged machines use angular housings, mechanical joints, hydraulic or electric actuators, replaceable tools, gripping or magnetic feet, cable reels, safety systems and task-specific bodies. Their engineering language may be inspired by DeWalt, Fluke and Caterpillar without copying logos or products. They range from maintenance units to enormous systems for dams, auto industries, shipyards and cave works. Spider-like morphology is functional, not a pet or animal identity.
 
@@ -105,6 +113,11 @@ The overall industrial landscape should feel coherent but not monotonous. Each p
 
 ### Production and logistics
 
+![Non-humanoid industrial robots assemble a freight wagon body in a maintained factory bay while a technician inspects the work.](../../generated/10-specs/10-04-04-rail-wagon-assembly.png)
+
+*Autonomous production includes specialized railway equipment and visible inspection, maintenance and material handling.*
+
+
 Production responds to social demand and maintains practical inventory buffers. Goods are freely available rather than purchased. The system is autonomous and self-sustaining, but not magical: materials, components, energy, storage, maintenance and transport remain real operational concerns.
 
 Show the physical relationship between:
@@ -149,6 +162,10 @@ The industrial world is a functioning part of the planet's social and material s
 ---
 
 ## Water and Hydroelectric System
+
+![A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.](../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
+
+*Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.*
 
 Water is one of the project’s visual signatures.
 

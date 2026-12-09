@@ -43,6 +43,10 @@ The strongest established visual language is:
 
 ### Lighting
 
+![A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.](../../generated/10-specs/10-06-02-material-and-light-gradient.png)
+
+*The project’s visual gradient moves through motivated light and material changes, not artificial effects.*
+
 The preferred hero lighting is late afternoon / early evening.
 
 A visual gradient is desirable:
@@ -66,6 +70,10 @@ The world may produce a subtly eerie, almost mystical atmosphere while remaining
 The planet's atmospheric optics may be tuned to create a distinctive but modest quality of daylight: gentle wavelength-dependent color shifts, layered haze, and occasional subtle distortion near the horizon under suitable conditions. Keep the sky and landscape recognizable and habitable. Do not imply that the ozone layer acts as a strong refractive lens; the exact atmospheric composition and optical mechanism remain open pending a physically coherent planetary profile.
 
 ### Structural scale and human detail
+
+![A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.](../../generated/10-specs/10-06-03-intimacy-and-scale.png)
+
+*Personal traces make an enormous engineered environment feel inhabited rather than corporate.*
 
 At the largest scale, architecture and infrastructure remain bold, legible and predominantly brutalist: clear structural masses, rational load paths, robust concrete and steel, and purposeful machinery. Intricate craft belongs primarily to human-scale elements and places people encounter at close range.
 
@@ -183,6 +191,10 @@ The ideal result is a place that makes the viewer think:
 ---
 
 ## Canonical Hero Image
+
+![A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.](../../generated/10-specs/10-06-01-compound-visual-hero.png)
+
+*The visual flow moves from home through making and infrastructure toward wilderness.*
 
 The current canonical visual reference is **The Compound 03-10**.
 

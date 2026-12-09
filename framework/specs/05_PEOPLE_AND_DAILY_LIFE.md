@@ -35,6 +35,10 @@ Space is modular and reservable. The resident may rent one parking spot, a large
 
 ## Library, Study and Lounge
 
+![A quiet personal library with books and drawing tables overlooks the railway and workshops below.](../../generated/10-specs/10-05-01-library-overlooking-workshop.png)
+
+*The library is a quiet intellectual space connected visually and physically to the working Compound.*
+
 The library is the intellectual counterpoint to the machinery.
 
 It contains:
@@ -88,6 +92,10 @@ The room should be visually quieter than the workshops while still belonging unm
 
 ## Personal / Intimate Areas
 
+![A warm dressing room combines a full-height mirror wall, varied clothes and a private view toward tropical landscape.](../../generated/10-specs/10-05-02-private-mirror-wardrobe.png)
+
+*Intimate personal rooms contrast with the enormous Compound while remaining tailored and lived-in.*
+
 These areas are deliberately small compared with the industrial spaces.
 
 They contain:
@@ -123,6 +131,10 @@ Personal intimacy also extends to the owner's mobile home distributed among larg
 ---
 
 ## Fashion / sewing
+
+![Makers work among cutting tables, sewing machines, dress forms and varied fabrics in a warm textile workshop.](../../generated/10-specs/10-05-03-textile-atelier.png)
+
+*Clothing is made and maintained in a practical atelier with craft tools and a broad range of personal styles.*
 
 Includes:
 
@@ -223,6 +235,10 @@ The Compound's population is genuinely multicultural and varied in age, body, sk
 ---
 
 ## Public commercial life
+
+![Residents walk between movable shop wagons in a monumental cave district with safe pedestrian routes and supported terraces.](../../generated/10-specs/10-05-04-cave-market-neighborhood.png)
+
+*Public life combines human-scale commerce with movable infrastructure and monumental cave architecture.*
 
 Public commercial spaces are built from sliding freight and shop wagons. A wagon can be a clothing atelier, electronics or tool shop, produce market, bookshop, repair service, café, restaurant, art or craft stall, or another small business. Wagons slide, couple, uncouple, reserve parking and compose new routes. Each retains freight logic—couplers, shutters, bogies, ventilation, drainage and service access—while its maker customizes the interior. Some businesses are highly automated; human makers and shopkeepers remain important where craft, care and social presence matter.
 

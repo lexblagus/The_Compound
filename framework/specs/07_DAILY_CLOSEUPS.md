@@ -10,6 +10,10 @@
 
 ## Daily Closeups: scope and visual register
 
+![From an inhabitant’s eye level, a quiet bedroom opens into a vast engineered cave with a private railway platform.](../../generated/10-specs/10-07-01-bedroom-cave-pov.png)
+
+*A familiar morning interior can coexist with monumental cave infrastructure while keeping the view private.*
+
 Daily Closeups documents the owner's life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
 
 ### Everyday extraordinary and visual register
@@ -30,6 +34,10 @@ Use one visual mode deliberately for each prompt:
 
 The camera should remain at human scale unless a wider industrial context is necessary. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
 
+![From a workbench, tools and a half-finished project share a view with a mountain waterfall feeding a turbine hall.](../../generated/10-specs/10-07-02-workshop-waterfall-pov.png)
+
+*An ordinary task is framed by a functioning hydroelectric cascade and the mountain that contains it.*
+
 ### Identity pinning and reference use
 
 The owner is red-haired. Do not substitute a generic male body, a recurring dark-haired Asian man or an unrelated face for him. When the owner is visible—even only through hands, forearms, hair, a reflection, shoes or a partial silhouette—use the designated personal appearance references as identity anchors and adapt clothing, pose and lighting to the scene. Direct POV normally belongs to the owner unless a prompt explicitly names another viewpoint; do not invent a different protagonist because the face is outside frame.
@@ -49,3 +57,7 @@ Each prompt is designed for three downstream variations or continuations: preser
 Personal appearance references are identity guidance only. Environmental references are architectural, landscape, material, circulation or robotics guidance only. This chapter is the canonical source for Daily Closeups production rules. The [archived addendum](../archive/SPEC-v0.7-series-08-addendum.md) is retained for provenance, not as a second source of truth.
 
 For generation, attach the personal references whenever the owner or Yasmin is visibly depicted; use no personal reference for a purely environmental frame or an anonymous crowd. Prompt files must state the intended viewpoint and identity anchor explicitly. Include one or two Daily Closeups scenes that establish the world beyond the gigantic cave: surface fjords, suspended rail over open valleys, a cave mouth looking toward ocean or distant horizon, or another external landscape consistent with the planetary and railway rules. These scenes must remain part of the same Compound world rather than becoming generic travel photography.
+
+![From a sheltered ledge, a supported railway crosses a misty fjord while rain moves over open water and distant cliffs.](../../generated/10-specs/10-07-03-fjord-railway-rain-pov.png)
+
+*Daily Closeups sometimes leave the gigantic cave and place an ordinary pause in the exposed planetary landscape.*

@@ -51,6 +51,10 @@ Show track pairs as distinct and physically supported. Keep routes straight or p
 
 #### Rail surface by context
 
+![A compact tram-like wagon route crosses a public cave district on rails set into level paving.](../../generated/10-specs/10-03-02-public-embedded-tramway.png)
+
+*In people-populated places, embedded rails preserve easy pedestrian crossings while remaining continuous and mechanically legible.*
+
 The railway has two deliberately different visual modes:
 
 - **Embedded tram-like rail:** In dense people-populated areas—downtown concourses, plazas, markets, cafés, shopping districts and malls—the light passenger or wagon rails are normally recessed into a level, walkable pavement. Use flush or near-flush rail heads, a continuous paved track bed, drainage and clear pedestrian priority so people can step across without catching a foot. Keep the paired rails and gauge legible without making the route a trip hazard.
@@ -241,6 +245,10 @@ These spaces allow people to stop, explore and temporarily occupy the cave rathe
 
 ## Mini-train exploration
 
+![A single-person mini-train follows a supported railway through a green mountain valley toward a connected station.](../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
+
+*The railway is both practical transport and a way to explore the planet.*
+
 Mini-trains are a natural way to experience the industrial world. They can travel through factory corridors, pass machinery, stop at inspection platforms and explore spaces that are not intended as ordinary pedestrian routes.
 
 Provide believable rail clearances, sidings, platforms, switches, crossings and safe places to stop. Some routes may pass close enough to machinery for a visitor to inspect mechanisms, while other areas remain separated for operational reasons.
@@ -256,6 +264,10 @@ The planetary railway is also a way of life. It allows people to move their home
 This is not simply a railway with passenger trains. It is a mobile culture supported by interoperable railway scales and standardized infrastructure.
 
 ### Mobile living
+
+![A mobile home is secured to a carrier wagon on one straight supported railway beside a mountain valley.](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
+
+*Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.*
 
 People may travel in standardized modules and large carriers configured as:
 
@@ -317,6 +329,10 @@ The essential idea is freedom of movement: people can carry meaningful parts of 
 ---
 
 ## Private domestic railway
+
+![A cozy bedroom hall opens onto a protected underground platform where a personal service wagon docks on supported track.](../../generated/10-specs/10-03-04-private-domestic-railway.png)
+
+*Private domestic trains arrive through a permission-controlled tunnel block and extend the resident’s intimate home.*
 
 The bedroom is part of a single large private hall, or a linked set of intimate halls, carved deep inside the mountain. Immediately outside it is a private railway platform resembling a small, cozy subway station: a conventional supported track enters from sealed tunnels, the bedroom platform has a sliding deck, and the entire block is permission-controlled. Other people, public trains and ordinary walkers cannot enter without the owner's permission; an unauthorized person on foot would trigger an alert. Show this through protected geometry, gates, boundary hardware or an empty guarded approach rather than intrusive interface text.
 
