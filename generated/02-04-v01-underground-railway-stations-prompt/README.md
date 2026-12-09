@@ -1,6 +1,6 @@
 # 02-04-v01-underground-railway-stations-prompt — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../02-03-v01-modular-transfer-hall-prompt/README.md) · → [Next catalog](../03-01-v12-the-poolrooms-prompt/README.md)
 
 **Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

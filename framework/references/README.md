@@ -1,8 +1,10 @@
 # Visual references
 
-↖ [Framework home](../README.md) · [Daily Closeups rules](../specs/07_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md)
+↖ [Framework home](../README.md)
 
 This catalog keeps personal identity references separate from setting, landscape and robotics references. These images guide derived visual work; they do not establish new world canon.
+
+**Governing guidance:** [Daily Closeups](../specs/07_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/05_PEOPLE_AND_DAILY_LIFE.md).
 
 ## Personal appearance references
 

@@ -10,13 +10,11 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 
 - [Canonical specification](framework/specs/00_INDEX.md) — the source of truth for the world, its people, places and systems.
 - [Framework overview](framework/README.md) — how the documentation, visual rules and production workflow fit together.
-- [Visual Language](framework/specs/06_VISUAL_LANGUAGE.md) — the current canonical hero, composition, materials, light and media guidance.
 
 ## Browse images and prompts
 
-- [Generated image library](generated/README.md) — catalogs by series and subject, including the canonical master hero.
+- [Generated images](generated/README.md) — the folder index for the image collections and Specs illustrations.
 - [Image prompt index](framework/prompts/README.md) — prompts derived from the canon.
-- [08 · Daily Closeups](framework/prompts/08-README.md) — the recurring daily-life image series.
 - [Visual references](framework/references/README.md) — personal identity references and separate environmental guidance.
 
 ## Project navigation

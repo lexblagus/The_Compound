@@ -22,6 +22,7 @@
 - ~~Commit Plan 02~~
 - ~~Execute Plan 03 — generated-image and reference catalogs~~
 - ~~Commit Plan 03~~
+- ~~Add previous/next links to generated image-catalog breadcrumbs~~
 
 ## Current
 
@@ -59,6 +60,10 @@ Maybe somewhere we need a table comparing the relation of time from the pkanet t
 ---
 
 Execute plans 02 and 03 in sequence, commit each phase, using new skills if needed. Can include my threads on Spool, no need to shout about it, commit it together and silently. Or just even better, git-ignore the Spool (and commit this ingoration)
+
+---
+
+In the image catalog at /generated/ the pages breadcrumbs navigation system is missing the sibling links (previous/next). Fix and commit.
 
 ---
 

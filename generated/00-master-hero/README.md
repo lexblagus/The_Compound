@@ -1,6 +1,8 @@
 # Canonical master hero
 
-↖ [Image library](../README.md) · [Project introduction](../../README.md) · [Visual Language](../../framework/specs/06_VISUAL_LANGUAGE.md) · [Prompt](../../framework/prompts/canonical-master-hero.md)
+↖ [Generated images](../README.md) · → [Next catalog](../01-01-the-compound-prompt/README.md)
+
+**Related:** [Visual Language](../../framework/specs/06_VISUAL_LANGUAGE.md) · [Master hero prompt](../../framework/prompts/canonical-master-hero.md).
 
 | Preview | Filename and role |
 |---|---|

@@ -1,6 +1,6 @@
 # 00 — The Compound Specification
 
-↖ [Framework home](../README.md) · [Plans](../plans/00_INDEX.md) · [Spool](../../Spool.md)
+↖ [Framework home](../README.md)
 
 **Authority:** Start here. The linked chapters are the canonical specification and its derived media rules.
 

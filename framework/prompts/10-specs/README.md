@@ -1,6 +1,6 @@
 # 10 · Specs image prompts
 
-↖ [Prompt index](../README.md) · [Framework home](../../README.md) · [Spec index](../../specs/00_INDEX.md)
+↖ [Prompt index](../README.md)
 
 This is the **10 · Specs** image series. Each file contains independent prompts for original illustrations of one substantive chapter. Generated images are filed in [generated/10-specs](../../../generated/10-specs/README.md). The written specification remains authoritative; images illustrate rather than define canon.
 

@@ -1,6 +1,6 @@
 # 09-infographs — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../08-daily-closeups/README.md) · → [Next catalog](../10-specs/README.md)
 
 **Inventory:** 2 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

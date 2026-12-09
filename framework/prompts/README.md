@@ -1,6 +1,6 @@
 # Framework prompts
 
-↖ [Framework home](../README.md) · [Canonical specification](../specs/00_INDEX.md) · [Generated image catalogs](../../generated/README.md) · [Visual references](../references/README.md)
+↖ [Framework home](../README.md)
 
 Prompts are derived production artifacts. Use the canonical specification and media rules as the source of truth; each prompt set should cite the rules that apply to its scenes.
 

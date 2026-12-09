@@ -1,6 +1,6 @@
 # 05 — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../04/README.md) · → [Next catalog](../06-the-compound-prompt/README.md)
 
 **Inventory:** 56 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

@@ -1,6 +1,6 @@
 # 10 · Specs illustrations
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md) · [Prompt index](../../framework/prompts/10-specs/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../09-infographs/README.md) · → [Next catalog](../99-etc/README.md)
 
 Original illustrations from **10 · Specs**. Each preview links to the full image. Captions describe the intended scene; the corresponding specification chapter remains the source of truth.
 

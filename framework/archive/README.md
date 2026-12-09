@@ -1,6 +1,6 @@
 # Framework archive
 
-↖ [Framework home](../README.md) → [Plans](../plans/00_INDEX.md)
+↖ [Framework home](../README.md)
 
 This folder holds historical snapshots retained for provenance. Archived files explain earlier revisions; they are not current source material.
 

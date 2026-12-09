@@ -1,6 +1,6 @@
 # 08 · Daily Closeups — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../07-railway-systems/README.md) · → [Next catalog](../09-infographs/README.md)
 
 **Inventory:** 120 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

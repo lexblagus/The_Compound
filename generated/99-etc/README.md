@@ -1,6 +1,6 @@
 # 99-etc — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../10-specs/README.md)
 
 **Inventory:** 179 image files. A separate PDF is listed below. The folder mixes numbered assets and files with descriptive source-title names; available provenance is incomplete. Captions below come from filenames where possible. Items remain **unclassified** and are not presumed to be generated or canonical.
 

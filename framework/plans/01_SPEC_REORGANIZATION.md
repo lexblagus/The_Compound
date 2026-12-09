@@ -1,6 +1,6 @@
 # 01 — Spec Reorganization
 
-↖ [Plans](00_INDEX.md) → [Framework home](../README.md) · [Specification index](../specs/00_INDEX.md)
+↖ [Plans](00_INDEX.md) · → [Plan 02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
 **Status:** Complete — executed 2026-12-08. The chapter set and navigation are in [the canonical specification index](../specs/00_INDEX.md).
 

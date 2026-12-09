@@ -1,12 +1,12 @@
-# Image library
+# Generated images
 
-↖ [Framework home](../framework/README.md) · [Prompt index](../framework/prompts/README.md) · [Visual references](../framework/references/README.md)
+↖ [Project introduction](../README.md)
 
 This index links to the visual catalog in each of the **21 image-bearing folders**. The folders contain **482 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
-## Catalog index
+## Generated image collections
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
@@ -29,7 +29,17 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
 | 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 120 |
 | 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 2 |
+
+## Specs illustrations
+
+| Series / topic | Image folder catalog | Files |
+|---|---|---:|
 | 10 · Specs | [10-specs/](<./10-specs/README.md>) | 26 |
+
+## Other image folders
+
+| Series / topic | Image folder catalog | Files |
+|---|---|---:|
 | 99 · Miscellaneous images (provenance partly unclassified) | [99-etc/](<./99-etc/README.md>) | 179 |
 
 ## Inventory notes

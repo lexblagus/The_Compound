@@ -1,6 +1,6 @@
 # 04 — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../03-03-v12-the-poolrooms-prompt/README.md) · → [Next catalog](../05/README.md)
 
 **Inventory:** 17 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

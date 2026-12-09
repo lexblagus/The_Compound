@@ -1,6 +1,6 @@
 # Framework plans
 
-↖ [Framework home](../README.md) → [Canonical specification](../specs/00_INDEX.md) · [Spool](../../Spool.md)
+↖ [Framework home](../README.md)
 
 Plans for framework documentation. Each plan records its scope, dependencies and execution status.
 

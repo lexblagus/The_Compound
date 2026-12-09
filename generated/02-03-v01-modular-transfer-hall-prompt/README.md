@@ -1,6 +1,6 @@
 # 02-03-v01-modular-transfer-hall-prompt — image catalog
 
-↖ [Generated image index](../README.md) · [Framework home](../../framework/README.md)
+↖ [Generated images](../README.md) · ← [Previous catalog](../02-02-v01-modular-transfer-terminal-prompt/README.md) · → [Next catalog](../02-04-v01-underground-railway-stations-prompt/README.md)
 
 **Inventory:** 2 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 
