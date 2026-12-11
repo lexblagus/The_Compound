@@ -222,15 +222,15 @@ Avoid large departmental signs such as “ELECTRONICS,” “METALWORKING,” et
 
 ## Recurring people and companions
 
-The protagonist is an inhabitant of this world, not a generic visitor. First-person scenes document their routines, work, relationships, engineering, electronics, fashion, climbing, caving, trekking, trains and exploration.
+I inhabit this world; I am not a generic visitor. First-person scenes document my routines, work, relationships, engineering, electronics, fashion, climbing, caving, trekking, trains and exploration.
 
-Yasmin is the recurring partner and may appear naturally in shared domestic, social, shopping, travel or outdoor moments. Do not make every image a couple portrait. The five cats—Choco, Frida, Téo, Nimona and Tony—are biological companions; where no photographic references exist, depict them generically. Cats and dogs are pets, not robots. Robots may be respected and admired as non-organic life forms, but they remain emotionally distinct from biological companions.
+She is my recurring partner and may appear naturally in shared domestic, social, shopping, travel or outdoor moments. Do not make every image a couple portrait. In project prose and prompts, refer to me in first person and to her with pronouns; never use our personal names. The five cats—Choco, Frida, Téo, Nimona and Tony—are biological companions; where no photographic references exist, depict them generically. Cats and dogs are pets, not robots. Robots may be respected and admired as non-organic life forms, but they remain emotionally distinct from biological companions.
 
 ---
 
 ## Population and personal style
 
-The Compound's population is genuinely multicultural and varied in age, body, skin tone, hair, clothing, cultural influence and personal style. The energy is closer to Berlin and São Paulo—creative, mixed, contemporary and expressive, but less punk. Avoid token national stereotypes, uniform crowds, brown-and-beige hipster defaults, fashion-catalogue posing and diversity used as decoration. Mix urban and rural, vintage and modern, grayscale and colorful, simple and elegant, practical and expressive clothing according to each person's activity. The protagonist's red-haired identity and style remain distinct inside this broader population.
+The Compound's population is genuinely multicultural and varied in age, body, skin tone, hair, clothing, cultural influence and personal style. The energy is closer to Berlin and São Paulo—creative, mixed, contemporary and expressive, but less punk. Avoid token national stereotypes, uniform crowds, brown-and-beige hipster defaults, fashion-catalogue posing and diversity used as decoration. Mix urban and rural, vintage and modern, grayscale and colorful, simple and elegant, practical and expressive clothing according to each person's activity. My red-haired identity and style remain distinct inside this broader population.
 
 ---
 

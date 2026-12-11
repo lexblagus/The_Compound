@@ -55,4 +55,4 @@ Do not infer a globally uniform cave system or a single planetwide biome pattern
 
 ## Personal reference mapping
 
-The owner/Yasmin roles for the neutral-numbered personal reference files have not been confirmed. Keep filenames neutral and do not assign identities by order or appearance. Confirm the mapping before the next identity-sensitive generation pass; see the [reference catalog](../references/README.md).
+The identities represented by the neutral-numbered personal-reference files have not been confirmed. Keep filenames neutral and do not assign identities by order or appearance. Confirm the mapping before the next identity-sensitive generation pass; see the [reference catalog](../references/README.md).

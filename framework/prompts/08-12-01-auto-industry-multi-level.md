@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Any visible carrier track is a continuous supported pair with consistent gauge; crossings, turnouts, grade transitions and loading interfaces are structurally explicit and physically connected.
 - “Auto industry” here means transportation and useful-machine manufacture, not generic road-car assembly. Prefer train and wagon factories, spider robots, dam turbines, garments, glass, tools and home goods; conventional car body lines are out of scope unless explicitly requested.
 - Workers should vary in faces, hairstyles, hair colors, bodies and clothing. Use modern tailored technical garments, practical workwear, jeans and shirts, vintage pieces, grayscale and color; avoid a brownish hipster default and avoid hyper-sexualized sci-fi jumpsuits.
-- If the red-haired owner is visible on the inspection route, attach the owner's personal references. Otherwise use no personal reference for anonymous workers.
+- If I am visible on the inspection route, attach my personal references. Otherwise use no personal reference for anonymous workers.
 

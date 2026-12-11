@@ -21,7 +21,7 @@ Space is modular and reservable. The resident can rent one parking spot, a large
 
 ## Private domestic railway
 
-The bedroom has a railway platform immediately outside it. The platform is part of a private railway block with a dedicated track and a sliding deck. No one else may enter that block without the owner's permission. The visual language should make the access control legible through gates, boundary geometry or an empty protected approach, not through intrusive UI text.
+The bedroom has a railway platform immediately outside it. The platform is part of a private railway block with a dedicated track and a sliding deck. No one else may enter that block without my permission. The visual language should make the access control legible through gates, boundary geometry or an empty protected approach, not through intrusive UI text.
 
 The bathing, wardrobe and makeup wagons form a permanent personal trainset assigned to the home. The railway brings the requested trainset to the bedroom platform. A typical morning sequence is:
 
@@ -37,7 +37,7 @@ The trainset is a usable railway system, not a decorative capsule. Show couplers
 
 The protagonist is an inhabitant of this world, not a generic visitor. First-person scenes document their routines, work, relationships, engineering, electronics, fashion, climbing, caving, trekking, trains and exploration.
 
-Yasmin is the recurring partner and may appear naturally in shared domestic, social, shopping, travel or outdoor moments. Do not make every image a couple portrait. When no photographic reference is available for the cats, depict them generically as biological companions: Choco, Frida, Téo, Nimona and Tony. Cats and dogs are pets, not robots. Robots may be respected and admired as non-organic life forms, but they remain emotionally distinct from biological companions.
+She is my recurring partner and may appear naturally in shared domestic, social, shopping, travel or outdoor moments. Do not make every image a couple portrait. When no photographic reference is available for the cats, depict them generically as biological companions: Choco, Frida, Téo, Nimona and Tony. Cats and dogs are pets, not robots. Robots may be respected and admired as non-organic life forms, but they remain emotionally distinct from biological companions.
 
 ## First-person visual modes
 
@@ -45,7 +45,7 @@ Use one mode deliberately for each prompt:
 
 - **Direct POV:** the camera is the protagonist's viewpoint; hands, arms, clothing, shoes, belongings or an object in use may appear. Do not reveal the face accidentally.
 - **Protagonist observed externally:** a candid third-person view shows the protagonist in the world. Use the personal reference set only for broad identity continuity, never to copy a pose, outfit or background.
-- **Shared moment:** the protagonist and another person, especially Yasmin, appear together in a natural interaction. Favor relationship and activity over posed portraiture.
+- **Shared moment:** the protagonist and another person, especially her, appear together in a natural interaction. Favor relationship and activity over posed portraiture.
 
 The camera should remain at human scale unless the prompt explicitly needs a wider industrial context. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
 

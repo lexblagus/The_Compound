@@ -14,7 +14,7 @@
 
 *A familiar morning interior can coexist with monumental cave infrastructure while keeping the view private.*
 
-Daily Closeups documents the owner's life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
+Daily Closeups documents my life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
 
 ### Everyday extraordinary and visual register
 
@@ -28,9 +28,9 @@ The preferred register is believable documentary photography rather than a polis
 
 Use one visual mode deliberately for each prompt:
 
-- **Direct POV:** the camera is the owner's viewpoint; hands, arms, clothing, shoes, belongings or an object in use may appear. Do not reveal the face accidentally.
-- **Protagonist observed externally:** a candid third-person view shows the owner in the world. Use personal appearance references only for broad identity continuity, never to copy a pose, outfit or background.
-- **Shared moment:** the owner and another person, especially Yasmin, appear in a natural interaction. Favor relationship and activity over posed portraiture.
+- **Direct POV:** the camera is my viewpoint; hands, arms, clothing, shoes, belongings or an object in use may appear. Do not reveal my face accidentally.
+- **Protagonist observed externally:** a candid third-person view shows me in the world. Use personal appearance references only for broad identity continuity, never to copy a pose, outfit or background.
+- **Shared moment:** I share a natural interaction with another person, especially her. Favor relationship and activity over posed portraiture.
 
 The camera should remain at human scale unless a wider industrial context is necessary. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
 
@@ -40,11 +40,11 @@ The camera should remain at human scale unless a wider industrial context is nec
 
 ### Identity pinning and reference use
 
-The owner is red-haired. Do not substitute a generic male body, a recurring dark-haired Asian man or an unrelated face for him. When the owner is visible—even only through hands, forearms, hair, a reflection, shoes or a partial silhouette—use the designated personal appearance references as identity anchors and adapt clothing, pose and lighting to the scene. Direct POV normally belongs to the owner unless a prompt explicitly names another viewpoint; do not invent a different protagonist because the face is outside frame.
+I am red-haired. Do not substitute an unrelated generic body, a recurring dark-haired Asian man or an unrelated face for me. Whenever I am visible—even through hands, forearms, hair, a reflection, shoes or a partial silhouette—use my designated personal appearance references as identity anchors and adapt clothing, pose and lighting to the scene. Direct POV normally uses my perspective unless a prompt explicitly names another viewpoint; do not invent a different protagonist because my face is outside the frame.
 
-Yasmin is a pinned recurring person. When she appears, use her designated personal references for broad identity continuity and keep her a natural participant in the activity, not a repeated stock character or posed couple. The personal references guide identity only: never copy their original pose, outfit, background, lighting or composition. For an environment-only image, an anonymous crowd or a Direct POV with no visible body cue, references are not required. For any named or recurring person who is visible, they are strongly preferred and should be attached or otherwise made available in the generation session; a filename mentioned in a prompt is not itself an image reference.
+She is my pinned recurring partner. When she appears, use her designated personal references for broad identity continuity and keep her a natural participant in the activity, not a repeated stock character or posed couple. Personal references guide identity only: never copy original poses, outfits, backgrounds, lighting or compositions. For an environment-only image, anonymous crowd or Direct POV with no visible body cue, references are not required. For any recurring person who is visible, references are strongly preferred and should be attached or otherwise available in the generation session; mentioning a filename in a prompt is not the same as supplying the image. Refer to me in first person and to her with pronouns; never use our personal names.
 
-In an open public space with several people, add a discreet recurring-character cameo when the composition allows it: the owner, Yasmin or both should appear naturally somewhere in the crowd, beside a wagon, crossing a concourse or absorbed in an ordinary task. They are hidden participants, not the focal subject, posed couple or identity portrait. In Direct POV, the owner remains the camera and must not be duplicated as a second body; use Yasmin as the discreet cameo or omit the cameo only when the scene is too intimate, private, remote or operational for it to make sense. In third-person public views, either person or both may be tucked into the background.
+In an open public space with several people, include a discreet cameo of me, her, or both of us when composition allows. We should be incidental participants in the crowd, beside a wagon, crossing a concourse or absorbed in an ordinary task—not the focal subject, posed couple or identity portrait. In Direct POV, I remain behind the camera and must not be duplicated as a second body; use her for the discreet cameo or omit it only when the scene is too intimate, private, remote or operational for a cameo to make sense. In third-person public views, either of us may appear in the background.
 
 ---
 
@@ -56,7 +56,7 @@ Each prompt is designed for three downstream variations or continuations: preser
 
 Personal appearance references are identity guidance only. Environmental references are architectural, landscape, material, circulation or robotics guidance only. This chapter is the canonical source for Daily Closeups production rules. The [archived addendum](../archive/SPEC-v0.7-series-08-addendum.md) is retained for provenance, not as a second source of truth.
 
-For generation, attach the personal references whenever the owner or Yasmin is visibly depicted; use no personal reference for a purely environmental frame or an anonymous crowd. Prompt files must state the intended viewpoint and identity anchor explicitly. Include one or two Daily Closeups scenes that establish the world beyond the gigantic cave: surface fjords, suspended rail over open valleys, a cave mouth looking toward ocean or distant horizon, or another external landscape consistent with the planetary and railway rules. These scenes must remain part of the same Compound world rather than becoming generic travel photography.
+For generation, attach the personal references whenever either of us is visibly depicted; use no personal reference for a purely environmental frame or an anonymous crowd. Prompt files must state the intended viewpoint and identity anchor explicitly. Include one or two Daily Closeups scenes that establish the world beyond the gigantic cave: surface fjords, suspended rail over open valleys, a cave mouth looking toward ocean or distant horizon, or another external landscape consistent with the planetary and railway rules. These scenes must remain part of the same Compound world rather than becoming generic travel photography.
 
 ![From a sheltered ledge, a supported railway crosses a misty fjord while rain moves over open water and distant cliffs.](../../generated/10-specs/10-07-03-fjord-railway-rain-pov.png)
 

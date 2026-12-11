@@ -35,7 +35,7 @@ Inventory file origins before writing captions. The mixed, numbered and descript
 In framework/references/README.md:
 
 - Keep personal appearance references separate from environmental and robotics references.
-- Show the personal files by neutral stable number until the owner/Yasmin mapping has been confirmed; do not assign identities from filenames alone.
+- Show the personal files by neutral stable number until the identities represented by the personal references have been confirmed; do not assign identities from filenames alone.
 - For each environmental reference, show a thumbnail, filename, intended guidance and the existing “do not copy” boundary.
 - Preserve the distinction between identity guidance and architecture, landscape, circulation or robotics guidance.
 
@@ -60,7 +60,7 @@ The 26 Plan 02 illustrations under generated/10-specs/ are included in both the 
 
 - Created one root index and 20 per-folder catalogs at initial completion, covering 481 images in PNG, JPEG/JPG and SVG formats.
 - Extended the index with a 21st folder catalog and the canonical master hero image, bringing the library total to 482 images.
-- Cataloged 8 personal appearance references using neutral IDs and 3 environmental/robotics references with scene-specific guidance and the existing do-not-copy boundary. The owner/Yasmin identity mapping remains unassigned.
+- Cataloged 8 personal appearance references using neutral IDs and 3 environmental/robotics references with scene-specific guidance and the existing do-not-copy boundary. The personal-reference identity mapping remains unassigned.
 - Kept all 179 images in generated/99-etc explicitly unclassified because project records do not establish their origin; its `incoming/` subfolder currently contains no images. Listed the supplementary PDF separately.
 - Checked that each image-bearing folder has one preview per direct image, all root catalog links resolve, and all checked local links exist.
 - The catalog update did not edit, move or rename existing image files.
