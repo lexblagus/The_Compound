@@ -6,7 +6,7 @@ Direct first-person candid photograph from a bench in a shared Compound concours
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach my personal appearance references if a hand, reflection or other visible protagonist detail requires identity continuity. Environmental references may guide the cave, public concourse, landscape and circulation without being copied literally.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Environmental references may guide the cave, public concourse, landscape and circulation without being copied literally.
 
 For this scene, apply the following canon:
 
@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Maintenance machines are respected utilitarian equipment, not characters: use sensors, cameras or tool interfaces without eyes, faces, mouths, humanoid anatomy or pet behavior.
 - In this people-populated concourse, public rails are embedded tram-like rails that people can step across safely. Keep continuous paired rails, consistent gauge, drainage, physically connected platforms and explicit turnouts or crossings.
 - Make the crowd genuinely varied in hairstyles, faces, hair colors, ages, bodies and clothing: simple practical outfits, technical garments, vintage pieces, grayscale, color and occasional formality can coexist without a brownish hipster default.
-- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image.
+- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. Attach her appearance references from [the visual-reference catalog](../references/README.md#yasmin-her).
 

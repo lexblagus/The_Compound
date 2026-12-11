@@ -6,7 +6,7 @@ Original industrial documentary photograph inside a coastal Compound shipyard bu
 
 ## Reference guidance
 
-The source image is preserved as `framework/references/series-08-shipyard-spider-robot-reference.jpg`. It is an engineering and robotics reference only: use it for surface-climbing, anchoring and tool-use logic, never for composition, exact machine, colors, chassis or vessel.
+The source image is preserved as `framework/references/shipyard-spider-robot-00.jpg`. It is an engineering and robotics reference only: use it for surface-climbing, anchoring and tool-use logic, never for composition, exact machine, colors, chassis or vessel.
 
 For this scene, apply the following canon:
 
@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Any visible rail-mounted platform uses continuous paired rails, consistent gauge, supported track bed and physically connected loading interfaces. Do not let rails float, overlap without a turnout or terminate arbitrarily.
 - This is an operational shipyard, so use conventional supported rails and clear structural beds, not flush downtown tram rails.
 - Human shipbuilders should vary in faces, hairstyles, hair colors, bodies and clothing. Use practical modern technical garments, older workwear, jeans and shirts, grayscale and color; avoid a uniform brownish hipster crowd and avoid hyper-sexualized sci-fi jumpsuits.
-- If I appear as an inspector, attach my personal references; otherwise no personal reference is needed for anonymous shipbuilders.
+- If I appear as an inspector, attach [my personal appearance references](../references/README.md#personal-appearance-references); otherwise no personal reference is needed for anonymous shipbuilders.
 

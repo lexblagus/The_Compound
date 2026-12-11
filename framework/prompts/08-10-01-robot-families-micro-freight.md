@@ -13,6 +13,6 @@ Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecol
 - Keep people in control of domestic, shop and laboratory decisions. Micro-freight corridors, hatches and loading lanes should be visible but separated from human walking routes.
 - The monumental cave concourse, planted terraces, rails and waterfalls are ordinary infrastructure around the service work, not a robot showroom or spectacle.
 - People are not a uniform brownish hipster crowd: vary faces, ages, bodies, hairstyles, hair colors and practical clothing, including simple shirts and jeans, technical garments, vintage pieces, grayscale and color.
-- If I am visible in a POV or partial figure, attach my personal references; otherwise no personal reference is needed for anonymous workers or a purely machine-focused frame.
+- If I am visible in a POV or partial figure, attach [my personal appearance references](../references/README.md#personal-appearance-references); otherwise no personal reference is needed for anonymous workers or a purely machine-focused frame.
 - In crowded public areas use flush, walkable tram-like rails; in separated service lanes use conventional supported guideways with continuous paired rails and explicit interfaces.
 

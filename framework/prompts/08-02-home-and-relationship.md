@@ -6,7 +6,7 @@ Direct first-person photograph from my viewpoint inside my personal Compound on 
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach my personal references whenever a hand, arm, reflection or partial figure is visible. Attach her designated references whenever she is visible. Use them for broad identity continuity only; do not copy any reference pose, outfit or background. The first-person viewpoint can carry the scene without showing either face.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever a hand, arm, reflection or partial figure is visible. Attach her designated appearance references from [the visual-reference catalog](../references/README.md#yasmin-her) whenever she is visible. Use them for broad identity continuity only; do not copy any reference pose, outfit or background. The first-person viewpoint can carry the scene without showing either face.
 
 For this scene, apply the following canon:
 

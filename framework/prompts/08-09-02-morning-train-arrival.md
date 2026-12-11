@@ -6,7 +6,7 @@ Third-person observational photograph from the private bedroom platform immediat
 
 ## Reference guidance
 
-Attach the designated personal appearance references whenever either of us is visible; use them for broad identity continuity only and never copy a pose, outfit or background. I am red-haired. The environmental references may guide cave materials and infrastructure, not a literal location. Do not substitute a generic male body or a recurring dark-haired Asian man.
+Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#yasmin-her) when she is visible. Use them for broad identity continuity only; never copy a pose, outfit or background. I am red-haired. The environmental references may guide cave materials and infrastructure, not a literal location. Do not substitute a generic male body or a recurring dark-haired Asian man.
 
 For this scene, apply the following canon:
 

@@ -6,6 +6,8 @@ This index links to the visual catalog in each of the **21 image-bearing folders
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
+**Retention rule:** Treat `generated/` as append-only. Never delete, replace or overwrite an existing generated image. Save every generated result, including unused variations, under a unique filename; changing which image is featured does not remove earlier files.
+
 ## Generated image collections
 
 | Series / topic | Image folder catalog | Files |

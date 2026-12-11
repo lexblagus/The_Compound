@@ -1,6 +1,6 @@
 # Framework prompts
 
-↖ [Framework home](../README.md) · → [Plans](../plans/00_INDEX.md) · → [Generated images](../../generated/README.md)
+↖ [Framework home](../README.md) · → [Visual references](../references/README.md) · → [Plans](../plans/00_INDEX.md) · → [Generated images](../../generated/README.md)
 
 Prompts are derived production artifacts. The canonical specification and media rules remain the source of truth. Each prompt set links to its governing material and generated image catalog.
 

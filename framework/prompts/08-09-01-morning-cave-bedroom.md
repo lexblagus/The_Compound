@@ -6,7 +6,7 @@ Direct first-person documentary photograph from my bed in my personal Compound, 
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach my personal appearance references whenever a reflection, hand or arm is visible; they provide broad identity continuity and must not be copied as a pose, outfit or background. Do not substitute a generic male body or a recurring dark-haired Asian man. Do not use the tropical bridge reference as an excuse to open this private bedroom onto an outdoor view.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever a reflection, hand or arm is visible; they provide broad identity continuity and must not be copied as a pose, outfit or background. Do not substitute a generic male body or a recurring dark-haired Asian man. Do not use the tropical bridge reference as an excuse to open this private bedroom onto an outdoor view.
 
 For this scene, apply the following canon:
 

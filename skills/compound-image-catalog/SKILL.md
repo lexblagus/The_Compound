@@ -20,7 +20,8 @@ Use for cataloging existing generated or reference images. This skill changes do
 - Use compact thumbnail tables split by subject; link each thumbnail to the original, provide useful alt text, filename, and a factual short caption. Keep the layout readable at narrow widths.
 - Include all in-scope variations and relevant raster/vector formats, including PNG, JPEG and SVG when present.
 - Ground captions and provenance labels in prompts, metadata or reliable project notes. Mark selected/alternate/generated/reference only when supported; otherwise leave neutral or unknown.
-- Separate personal appearance references from environmental, architecture, landscape, circulation and robotics references. Keep neutral filenames until personal-reference roles are confirmed. Preserve each reference's intended guidance and “do not copy” boundary.
+- Separate personal appearance references from environmental, architecture, landscape, circulation and robotics references. The current identity mapping is documented in `framework/references/README.md`; retain stable filenames and preserve each reference’s intended guidance and “do not copy” boundary.
+- Keep `generated/` append-only. Never delete, replace or overwrite a generated image; include unused generated variations in the relevant catalog under unique filenames.
 - Treat catalogs as navigation, not canon; do not infer world facts or authority from an image.
 - Check `generated/99-etc/incoming` individually for provenance.
 

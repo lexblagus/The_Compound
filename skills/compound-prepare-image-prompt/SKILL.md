@@ -22,9 +22,10 @@ Use when asked to draft, update, or prepare a prompt. This skill prepares text o
 4. Include a scene-specific **Reference guidance** section. Explain how each relevant reference and canon passage applies, and reproduce or adapt the details the generator needs for this scene. A generic “follow the spec” or a bare filename list is insufficient.
 5. If rails appear, identify track class and include concise requirements for continuous paired rails, consistent gauge, supported or flush track bed as context requires, plausible switches/grade separation, and connected platforms or docks. Include only relevant vehicle dimensions.
 6. Name robot families by function and preserve their distinct forms. Where relevant, exclude eyes, expressive faces, humanoid bodies, and pet-like behavior.
-7. Follow identity-reference boundaries. I am red-haired; my personal references guide identity, not scenery. Do not assign neutral-numbered files to me or her until we confirm the mapping. If that uncertainty affects a requested generation, surface it before generation.
+7. Follow the assigned identity-reference mapping in [`framework/references/README.md`](../../framework/references/README.md): the `me-##` set identifies me and the `her-##` set identifies her. Attach the relevant images themselves whenever either is visible; the catalog link alone is not an image attachment. Use references for identity continuity only, never as scenery or instructions to copy a pose, outfit, lighting or background.
 8. For variations, preserve geography, canon, scene identity and character identity; vary bounded details such as weather, light, task, route, object, or construction phase.
 9. Edit only requested prompt files, retaining established IDs and filenames. Use **08 · Daily Closeups** in headings and table labels, “Daily Closeups” in ordinary prose, and retain 08 in filenames. Check a plan’s current status before describing its work as executed; use **10 · Specs** for that series label.
+10. Preserve generated outputs. Treat `generated/` as append-only: never delete, replace or overwrite an image. If generation follows, save every result—including unused variations—with a unique filename and keep the earlier outputs cataloged.
 
 ## Check before delivery
 

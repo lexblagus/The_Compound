@@ -6,7 +6,7 @@ Direct first-person view from my viewpoint at my electronics and engineering wor
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. If hands, arms or a reflection are visible, attach my personal references for broad identity continuity; do not substitute a generic male body or copy a reference pose, outfit or background.
+This is Direct POV from my viewpoint. If hands, arms or a reflection are visible, attach [my personal appearance references](../references/README.md#personal-appearance-references) for broad identity continuity; do not substitute a generic male body or copy a reference pose, outfit or background.
 
 For this scene, apply the following canon:
 

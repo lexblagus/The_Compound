@@ -6,7 +6,7 @@ Direct first-person documentary photograph from my viewpoint inside a small, hum
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach the relevant personal appearance references in `framework/references/` whenever hands, arms, a reflection or the edge of the outfit is visible; do not substitute a generic male body or a recurring dark-haired Asian man. Use references only for identity continuity, never by copying a pose, outfit, lighting or background.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever hands, arms, a reflection or the edge of the outfit is visible; do not substitute a generic male body or a recurring dark-haired Asian man. Use references only for identity continuity, never by copying a pose, outfit, lighting or background.
 
 For this scene, apply the following canon:
 

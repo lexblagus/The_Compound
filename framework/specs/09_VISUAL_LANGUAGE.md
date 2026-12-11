@@ -17,6 +17,7 @@
 - [Canonical Hero Image](#canonical-hero-image)
 - [Prompt Generation Principles](#prompt-generation-principles)
 - [Non-Negotiable Rules for Future Images](#non-negotiable-rules-for-future-images)
+- [Generated image preservation](#generated-image-preservation)
 - [Project Tagline](#project-tagline)
 - [Canon, Patterns and Image-Specific Choices](#canon-patterns-and-image-specific-choices)
 - [Media-specific specifications](#media-specific-specifications)
@@ -297,6 +298,12 @@ Avoid:
 - toy-like railway systems
 - futuristic magic technology
 - sterile corporate laboratories
+
+---
+
+## Generated image preservation
+
+Treat `generated/` as append-only. Never delete, replace or overwrite an image there. Save every generated result, including unused variations, under `generated/` with a unique filename. Choosing a new preferred image changes presentation or selection only; retain the earlier files and include them in the appropriate catalog as alternate or unselected outputs.
 
 ---
 
