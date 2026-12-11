@@ -1,6 +1,6 @@
 # 05 · Architecture and Sites
 
-↖ [Specification index](00_INDEX.md) · ← [04 · Society and Time](04_SOCIETY_AND_TIME.md) · → [06 · Transportation](06_TRANSPORTATION.md)
+↖ [Specification index](README.md) · ← [04 · Society and Time](04_SOCIETY_AND_TIME.md) · → [06 · Transportation](06_TRANSPORTATION.md)
 
 **Status:** Canon
 

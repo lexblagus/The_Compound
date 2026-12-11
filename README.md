@@ -9,7 +9,7 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 ## Start with the world
 
 - [**Framework overview**](framework/README.md) — how the documentation, visual rules and production workflow fit together.
-- [Canonical specification](framework/specs/00_INDEX.md) — the source of truth for the world, its people, places and systems.
+- [Canonical specification](framework/specs/README.md) — the source of truth for the world, its people, places and systems.
 
 ## Browse images and prompts
 
@@ -22,6 +22,18 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 - [**Plans**](framework/plans/00_INDEX.md) — the documentation and illustration work, with execution status.
 - [**Project skills**](skills/README.md) — agent-compatible procedures for reviewing canon, preparing prompts and maintaining image catalogs.
 - [Spool](Spool.md) — ideas and work to return to.
+
+## Local reading site
+
+Build and preview the static website from the repository root:
+
+```sh
+npm ci
+npm run site:build
+npm run site:preview
+```
+
+Then open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). The build creates `web/public/` from all tracked Markdown documents and static assets; serve or publish that directory as the site root. The preview server listens on this computer only.
 
 ## Full index
 
@@ -117,7 +129,7 @@ Every repository document is linked below, nested to match its folder structure.
   - references/
     - [Visual references](framework/references/README.md)
   - specs/
-    - [00 — The Compound Specification](framework/specs/00_INDEX.md)
+    - [The Compound Specification](framework/specs/README.md)
     - [01 · Concept](framework/specs/01_CONCEPT.md)
     - [02 · World and Society](framework/specs/02_WORLD_AND_SOCIETY.md)
     - [03 · Planetary World](framework/specs/03_PLANETARY_WORLD.md)
@@ -131,7 +143,6 @@ Every repository document is linked below, nested to match its folder structure.
     - [11 · Future Explorations](framework/specs/11_FUTURE_EXPLORATIONS.md)
     - [12 · Project Status](framework/specs/12_STATUS.md)
     - [13 · Open Questions](framework/specs/13_OPEN_QUESTIONS.md)
-    - [Specification chapters](framework/specs/README.md)
 - generated/
   - 00-master-hero/
     - [Canonical master hero](generated/00-master-hero/README.md)

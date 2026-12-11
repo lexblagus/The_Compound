@@ -2,7 +2,7 @@
 
 ↖ [Plans](00_INDEX.md) · ← [Plan 01 — Spec Reorganization](01_SPEC_REORGANIZATION.md) · → [Plan 03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)
 
-**Status:** Complete; executed 2026-12-09. The initial set contains 26 original illustrations across one chapter group 02 (chapters 01, 03 and 04) and chapters 05–10.
+**Status:** Complete; executed 2026-12-09. The initial set contains 26 original illustrations: four for 02 · World and Society and its subject chapters 01, 03 and 04; four each for chapters 05–08; and three each for chapters 09–10.
 
 ## Purpose
 
@@ -20,7 +20,7 @@ The proposed 3–7 images per chapter are a curated set, not 3–7 interchangeab
 
 - Chapter prompts: framework/prompts/10-specs/
 - Generated illustrations: generated/10-specs/
-- One prompt file per substantive numbered chapter group. A chapter group may have several linked canon pages without needing separate prompt sets. The existing 10-01 set illustrates chapters 01, 03 and 04 as one group. Stable image-set IDs 10-02 through 10-07 map to current chapters 05–10; they are not chapter numbers.
+- One prompt file per substantive numbered chapter group. A chapter group may have several linked canon pages without needing separate prompt sets. The existing 10-01 set illustrates 02 · World and Society, the overview of subjects detailed in chapters 01, 03 and 04. Stable image-set IDs 10-02 through 10-07 map to current chapters 05–10; they are not chapter numbers.
 - Outputs for that chapter use a stable subject prefix, for example 10-01-01-planetary-setting.png, 10-01-02-civic-life.png, and so on.
 - Keep subject IDs stable if chapter order or heading text changes. Do not rename or move existing 08-daily-closeups assets.
 
@@ -32,7 +32,7 @@ Use **3–5 distinct images per substantive chapter as the default**, within the
 
 | Planned chapter | Initial target | Possible visual coverage |
 |---|---:|---|
-| 02 · World and Society chapter group (image set 10-01) | 3–4 | Planetary setting, society, time or either Exodus |
+| 02 · World and Society overview (image set 10-01) | 3–4 | Planetary setting, society, time or either Exodus |
 | 05 · Architecture and Sites | 4–7 | Modular spaces, mountain/cave architecture, canopy systems, inhabited landscapes |
 | 06 · Transportation | 3–5 | Railway scales, public tram-like track, private or remote railway context |
 | 07 · Technology and Industry | 4–7 | Robot families, world-specific production, energy/water works, long-duration construction |
@@ -40,7 +40,7 @@ Use **3–5 distinct images per substantive chapter as the default**, within the
 | 09 · Visual Language | 3–4 | Materials, light, scale, color and photographic treatment in one coherent world |
 | 10 · Daily Closeups | 3–4 | Direct POV, recurring-person continuity, discreet public cameos and scene framing |
 
-These were initial planning estimates; the executed set uses four images for group 02 (chapters 01, 03 and 04) and chapters 05–08, then three images for chapters 09–10. No image set was created for indexes, project-status pages, open questions, historical snapshots or speculative material that has not been promoted to canon.
+These were initial planning estimates; the executed set uses four images for 02 · World and Society and its subject chapters 01, 03 and 04, four each for chapters 05–08, then three each for chapters 09–10. No image set was created for indexes, project-status pages, open questions, historical snapshots or speculative material that has not been promoted to canon.
 
 ## Chapter prompt design
 
@@ -85,7 +85,7 @@ An existing generated image may help assess visual continuity, but it is not a s
 
 - The Architecture and Sites pilot used four distinct scenes: mountain-integrated architecture, modular transfer, the underground canopy, and technical poolrooms.
 - The pilot established a shared documentary-photo direction, while each image retained scene-specific material, reference and anti-misinterpretation guidance.
-- The completed set covers image set 10-01 for chapters 01, 03 and 04, then image sets 10-02 through 10-07 for chapters 05–10, with 26 images total.
+- The completed set has four images in 10-01 for 02 · World and Society and its subject chapters 01, 03 and 04, then image sets 10-02 through 10-07 for chapters 05–10, with 26 images total.
 - A mobile-home siding image was regenerated after review found an ambiguous track merge. A human-auxiliary image was regenerated after the first result looked too humanoid.
 - Images are illustrations, not new canon. Rail-specific dimensions and topology remain in the Transportation chapter; chapter prompts specify simple, scene-appropriate geometry, and the generated image model may still render small mechanical details imperfectly.
 - Plan 03 will incorporate the new 10-series catalog into the complete image-library index.

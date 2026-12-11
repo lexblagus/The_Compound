@@ -1,13 +1,13 @@
 # 10 · Specs illustrations
 
-↖ [Generated images](../README.md) · ← [Previous catalog](../09-infographs/README.md) · → [Next catalog](../99-etc/README.md)
+↖ [Generated images](../README.md) · ← [09-infographs — image catalog](../09-infographs/README.md) · → [99-etc — image catalog](../99-etc/README.md)
 
 Original illustrations from **10 · Specs**. Each preview links to the full image. Captions describe the intended scene; the corresponding specification chapter remains the source of truth.
 
 <a id="10-01"></a>
 ## 10-01 — World and Society
 
-Prompt: [10-01](../../framework/prompts/10-specs/10-01-world-and-society.md)
+Canon: [02 · World and Society](../../framework/specs/02_WORLD_AND_SOCIETY.md) · Prompt: [10-01](../../framework/prompts/10-specs/10-01-world-and-society.md)
 
 | Preview | Preview | Preview |
 |---|---|---|

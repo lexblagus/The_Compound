@@ -1,6 +1,6 @@
 # 06 · Transportation
 
-↖ [Specification index](00_INDEX.md) · ← [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md) · → [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
+↖ [Specification index](README.md) · ← [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md) · → [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
 
 **Status:** Canon
 

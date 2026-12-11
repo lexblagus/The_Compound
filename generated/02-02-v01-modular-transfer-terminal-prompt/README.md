@@ -1,6 +1,6 @@
 # 02-02-v01-modular-transfer-terminal-prompt — image catalog
 
-↖ [Generated images](../README.md) · ← [Previous catalog](../02-01-v01-modular-transfer-hall-prompt/README.md) · → [Next catalog](../02-03-v01-modular-transfer-hall-prompt/README.md)
+↖ [Generated images](../README.md) · ← [02-01-v01-modular-transfer-hall-prompt — image catalog](../02-01-v01-modular-transfer-hall-prompt/README.md) · → [02-03-v01-modular-transfer-hall-prompt — image catalog](../02-03-v01-modular-transfer-hall-prompt/README.md)
 
 **Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

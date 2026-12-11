@@ -1,0 +1,721 @@
+/* --------------------------------------------------------------------------
+Constants
+-------------------------------------------------------------------------- */
+
+:root {
+  color-scheme: light dark;
+  /* Common */
+  --font-family-body: "Noto Sans", system-ui, sans-serif;
+  --font-family-heading: "Noto Sans", "Arial Narrow", sans-serif;
+  --font-family-fancy: "Noto Serif", ui-serif, serif;
+  --font-family-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --font-stretch-heading: 62.5%;
+
+  --font-size-body: 14px;
+  --font-size-fancy: 125%; /* In MacOS, the serif is smaller than sans-serif */
+  --spacing: 4px;
+  --radius: 3px;
+
+  --site-content-width: 1320px;
+  --site-shadow: 0 0.8rem 2.5rem rgb(0 0 0 / 0.2);
+}
+
+:root {
+  /* Default light */
+  --color-foreground: hsl(0, 0%, 25%);
+  --color-foreground-alternate: hsl(0, 0%, 0%);
+  --color-foreground-mono: hsl(0, 0%, 12.5%);
+
+  --color-background: hsl(0, 0%, 85%);
+  --color-background-alternate: hsl(0, 0%, 75%);
+  --color-background-code: hsla(0, 0%, 100%, 0.5);
+  --color-background-ins: hsl(150, 100%, 25%);
+  --color-background-mark: hsl(60, 100%, 90%);
+
+  --color-border: hsl(0, 0%, 60%);
+  --color-border-heading: hsl(0, 0%, 70%);
+  --color-border-blockquote: hsl(0, 0%, 70%);
+  --color-border-del: hsla(0, 100%, 50%, 0.75);
+
+  --link-color: hsl(210, 100%, 51%);
+  --link-color-hover: hsl(210, 95%, 25%);
+  --link-color-focus: hsl(0, 0%, 100%);
+  --link-background-focus: hsl(210, 100%, 51%);
+  --link-border-focus: hsl(210, 100%, 51%);
+  --link-color-active: hsl(0, 0%, 100%);
+  --link-background-active: hsl(210, 100%, 51%);
+}
+
+@media (prefers-color-scheme: dark) {
+  /* Dark */
+  :root {
+    --color-foreground: hsl(0, 0%, 50%);
+    --color-foreground-alternate: hsl(0, 0%, 100%);
+    --color-foreground-mono: hsl(0, 0%, 75%);
+
+    --color-background: hsl(0, 0%, 7.5%);
+    --color-background-alternate: hsl(0, 0%, 15%);
+    --color-background-code: hsla(0, 0%, 0%, 1);
+    --color-background-ins: hsl(150, 100%, 25%);
+    --color-background-mark: hsl(60, 100%, 10%);
+
+    --color-border: hsl(0, 0%, 45%);
+    --color-border-heading: hsl(0, 0%, 20%);
+    --color-border-blockquote: hsl(0, 0%, 25%);
+    --color-border-del: hsla(0, 100%, 50%, 0.75);
+
+    --link-color: hsl(210, 100%, 64%);
+    --link-color-hover: hsl(210, 100%, 77%);
+    --link-color-focus: hsl(0, 0%, 0%);
+    --link-background-focus: hsl(210, 100%, 64%);
+    --link-border-focus: hsl(210, 100%, 64%);
+    --link-color-active: hsl(0, 0%, 0%);
+    --link-background-active: hsl(210, 100%, 38%);
+  }
+}
+
+/* --------------------------------------------------------------------------
+Reset and base HTML styles
+-------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+Root
+-------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  line-height: 1.25;
+}
+
+*:first-child {
+  /* forces first element to not have top margin, usefull for first heading */
+  margin-top: 0;
+}
+
+/* --------------------------------------------------------------------------
+Headings
+-------------------------------------------------------------------------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  line-height: 1.25;
+  color: var(--color-foreground-alternate);
+  font-family: var(--font-family-heading);
+  font-stretch: var(--font-stretch-heading);
+
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-border-heading);
+  text-decoration-style: solid;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 4px;
+}
+
+h1 {
+  font-size: 68px;
+  font-weight: 100;
+  margin-top: calc(var(--spacing) * 6);
+}
+h2 {
+  font-size: 59px;
+  font-weight: 300;
+  margin-top: calc(var(--spacing) * 5);
+}
+h3 {
+  font-size: 50px;
+  font-weight: 400;
+  margin-top: calc(var(--spacing) * 4);
+}
+h4 {
+  font-size: 41px;
+  font-weight: 600;
+  margin-top: calc(var(--spacing) * 3);
+}
+h5 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: calc(var(--spacing) * 2);
+}
+h6 {
+  font-size: 23px;
+  font-weight: 900;
+  margin-top: calc(var(--spacing) * 1);
+}
+
+h1,
+h1 * {
+  font-stretch: 50%;
+}
+h2,
+h2 * {
+  font-stretch: 60%;
+}
+h3,
+h3 * {
+  font-stretch: 70%;
+}
+h4,
+h4 * {
+  font-stretch: 80%;
+}
+h5,
+h5 * {
+  font-stretch: 90%;
+}
+h6,
+h6 * {
+  font-stretch: 100%;
+}
+
+h1 code,
+h2 code,
+h3 code,
+h4 code,
+h5 code,
+h6 code {
+  font-family: var(--font-family-mono); /* monospaced fonts does not allow `font-stretch` */
+  padding: 0;
+  color: var(--color-foreground);
+  background-color: transparent;
+}
+
+h1 em,
+h2 em,
+h3 em,
+h4 em,
+h5 em,
+h6 em {
+  font-size: 100%;
+  font-family: var(
+    --font-family-body
+  ); /* serifed fonts does not allow `font-stretch` */
+}
+
+/* --------------------------------------------------------------------------
+Block
+-------------------------------------------------------------------------- */
+
+p {
+  margin: 0;
+}
+
+p + p {
+  margin-top: calc(var(--spacing) * 2);
+}
+
+p > img {
+  max-width: 100%;
+}
+
+a > img {
+  width: 100%;
+}
+
+code {
+  padding: calc(var(--spacing) / 4) calc(var(--spacing) / 2);
+
+  color: var(--color-foreground-mono);
+  background-color: var(--color-background-code);
+  border-radius: var(--radius);
+}
+
+pre,
+code,
+kbd {
+  font-family: var(--font-family-mono);
+}
+
+hr {
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: var(--spacing);
+  margin-bottom: var(--spacing);
+  border: none;
+  border-top: 1px solid var(--color-border);
+}
+
+pre:has(> code) {
+  margin-top: var(--spacing);
+  margin-bottom: var(--spacing);
+  padding-top: var(--spacing);
+  padding-bottom: var(--spacing);
+  padding-left: calc(var(--spacing) * 1);
+  padding-right: calc(var(--spacing) * 1);
+
+  background-color: var(--color-background-code);
+  border-radius: var(--radius);
+}
+
+/* -------------------------------------------------------------------------- */
+
+blockquote {
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: var(--spacing);
+  margin-bottom: var(--spacing);
+  padding-top: var(--spacing);
+  padding-bottom: var(--spacing);
+  padding-left: calc(var(--spacing) * 2);
+  padding-right: 0;
+
+  margin-block-start: 0;
+  margin-block-end: 0;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+
+  border-left: var(--spacing) solid var(--color-border-blockquote);
+  color: var(--color-foreground-alternate);
+
+  font-family: var(--font-family-fancy);
+  font-size: var(--font-size-fancy);
+  font-style: italic;
+}
+
+blockquote blockquote {
+  font-size: inherit;
+}
+
+/* --------------------------------------------------------------------------
+Lists
+-------------------------------------------------------------------------- */
+
+ol,
+ul {
+  margin: 0;
+  padding-left: 0em;
+  list-style-position: inside;
+}
+
+ol > li,
+ul > li {
+  padding-left: 0em;
+}
+
+ol > li li,
+ul > li li {
+  padding-left: 1em;
+}
+
+ol > li > p,
+ul > li > p {
+  display: inline;
+}
+
+ol > li > p + p,
+ul > li > p + p {
+  display: block;
+}
+
+/* Better spacing for UL bullets */
+/* Real kludge that may break in the future, but just fine for now */
+
+ul li::before {
+  content: "";
+  margin-left: -0.5em;
+}
+
+/* -------------------------------------------------------------------------- */
+
+dl {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+dt {
+  font-weight: bold;
+}
+dd {
+  margin-left: 2em;
+}
+
+/* --------------------------------------------------------------------------
+Table
+-------------------------------------------------------------------------- */
+
+table {
+  margin-top: var(--spacing);
+  margin-bottom: var(--spacing);
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+table caption {
+  caption-side: bottom;
+  border-style: none solid solid;
+  border-width: 0 1px 1px;
+  border-color: var(--color-border);
+  padding: 0;
+}
+
+table thead th {
+}
+table tbody th {
+  text-align: left;
+}
+
+table th,
+table td {
+  border-style: solid;
+  border-width: 1px;
+  border-color: var(--color-border);
+  padding: var(--spacing);
+}
+
+table th {
+  font-weight: bold;
+}
+
+table td {
+}
+
+/* --------------------------------------------------------------------------
+Inline
+-------------------------------------------------------------------------- */
+strong {
+  font-weight: 900;
+}
+b {
+}
+em {
+  font-family: var(--font-family-fancy);
+  font-size: var(--font-size-fancy);
+}
+i {
+}
+ins {
+  text-decoration-style: wavy;
+  text-underline-offset: 0px;
+  text-decoration-color: var(--color-background-ins);
+}
+del {
+  text-decoration-style: solid;
+  text-decoration-thickness: 3px;
+  text-decoration-color: var(--color-border-del);
+}
+abbr {
+  color: var(--color-foreground-alternate);
+}
+dfn {
+  color: var(--color-foreground-alternate);
+}
+mark {
+  color: var(--color-foreground-alternate);
+  background-color: var(--color-background-mark);
+}
+
+/* --------------------------------------------------------------------------
+Links
+-------------------------------------------------------------------------- */
+
+a,
+a:link {
+  color: var(--link-color);
+}
+a:hover {
+  color: var(--link-color-hover);
+}
+a:focus,
+a:focus-visible {
+  color: var(--link-color-focus);
+  background-color: var(--link-background-focus);
+  outline-color: var(--link-border-focus);
+  outline-style: solid;
+  outline-width: 1px;
+}
+a:active {
+  color: var(--link-color-active);
+  background-color: var(--link-background-active);
+  outline-width: 2px;
+  outline-style: solid;
+  outline-color: var(--link-background-active);
+  outline-offset: 0px;
+}
+
+/* --------------------------------------------------------------------------
+Components
+-------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+Markdown content
+-------------------------------------------------------------------------- */
+
+code[class*="language-"],
+pre[class*="language-"] {
+  color: var(--color-foreground-mono);
+  font-family: var(--font-family-mono);
+}
+
+section.footnotes {
+  margin-top: 1em;
+  border-top-style: solid;
+  border-top-width: 1px;
+  border-top-color: var(--color-border);
+}
+
+section.footnotes::before {
+  content: "Foot notes";
+  display: block;
+  font-weight: bold;
+  margin-bottom: calc(var(--spacing) * 1);
+}
+
+/* -------------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+Document layout
+-------------------------------------------------------------------------- */
+
+.skip-link {
+  position: absolute;
+  z-index: 20;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  transform: translateY(-160%);
+  color: var(--color-background) !important;
+  background: var(--color-foreground-alternate);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-content {
+  width: min(100%, var(--site-content-width));
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.markdown-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+  overflow-wrap: anywhere;
+  scroll-margin-top: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+Document navigation
+-------------------------------------------------------------------------- */
+
+.document-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.65rem;
+  margin-block: 0 1.1rem;
+  line-height: 1.5;
+}
+
+.document-navigation a {
+  white-space: normal;
+}
+
+/* --------------------------------------------------------------------------
+Scrollable tables and catalog images
+-------------------------------------------------------------------------- */
+
+.markdown-content img,
+.markdown-content video,
+.markdown-content iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+.table-scroll {
+  max-width: 100%;
+  margin-block: 1rem;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+
+.table-scroll:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 3px;
+}
+
+.table-scroll table {
+  margin-block: 0;
+}
+
+.image-catalog-table table {
+  width: 100%;
+  min-width: 40rem;
+}
+
+.image-catalog-table th,
+.image-catalog-table td {
+  min-width: 10rem;
+}
+
+.markdown-content table img {
+  display: block;
+  max-width: min(100%, 20rem);
+  height: auto;
+}
+
+/* --------------------------------------------------------------------------
+Site footer
+-------------------------------------------------------------------------- */
+
+.site-footer {
+  padding: 1rem clamp(0.9rem, 3vw, 2rem) 1.75rem;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-foreground);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+Image lightbox
+-------------------------------------------------------------------------- */
+
+.lightbox {
+  width: min(96vw, 1440px);
+  max-width: 96vw;
+  max-height: 94dvh;
+  padding: clamp(0.75rem, 2vw, 1.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-foreground-alternate);
+  background: var(--color-background);
+  box-shadow: var(--site-shadow);
+}
+
+.lightbox::backdrop {
+  background: rgb(0 0 0 / 0.82);
+  backdrop-filter: blur(3px);
+}
+
+.lightbox-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.lightbox-toolbar button,
+.lightbox-direct-link {
+  min-height: 2.5rem;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-foreground-alternate);
+  background: var(--color-background-alternate);
+  font: inherit;
+  cursor: pointer;
+}
+
+.lightbox-toolbar button:focus-visible,
+.lightbox-direct-link:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+.lightbox-count {
+  min-width: 4.5rem;
+  text-align: center;
+}
+
+.lightbox-figure {
+  display: grid;
+  place-items: center;
+  margin: 0;
+}
+
+.lightbox-image {
+  display: block;
+  max-width: 100%;
+  max-height: min(76dvh, 1000px);
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+.lightbox-direct-link {
+  display: table;
+  margin: 0.75rem auto 0;
+  text-decoration: none;
+}
+
+/* --------------------------------------------------------------------------
+Responsive layout
+-------------------------------------------------------------------------- */
+
+@media (max-width: 700px) {
+  .site-content {
+    padding: 1rem 0.8rem 1.5rem;
+  }
+
+  .lightbox-toolbar {
+    gap: 0.4rem;
+  }
+
+  .lightbox-toolbar button {
+    padding-inline: 0.55rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+Reduced motion and print
+-------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .site-footer,
+  .skip-link,
+  .lightbox {
+    display: none !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+
+  .site-content {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+  }
+}

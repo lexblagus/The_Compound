@@ -1,0 +1,16 @@
+{
+  "name": "the-compound-reading-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "site:build": "node web/support/build-site.mjs",
+    "site:preview": "node web/support/serve-site.mjs"
+  },
+  "devDependencies": {
+    "markdown-it": "15.0.3",
+    "parse5": "8.0.1"
+  }
+}

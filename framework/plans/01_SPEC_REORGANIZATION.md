@@ -2,7 +2,7 @@
 
 ↖ [Plans](00_INDEX.md) · → [Plan 02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Complete — executed 2026-12-08. The chapter set and navigation are in [the canonical specification index](../specs/00_INDEX.md).
+**Status:** Complete — executed 2026-12-08. The chapter set and navigation are in [the canonical specification index](../specs/README.md).
 
 ## Purpose
 
@@ -10,8 +10,8 @@ Replace the former monolithic specification with a navigable framework/specs/ ch
 
 ## Decisions and boundaries
 
-- framework/specs/00_INDEX.md becomes the canonical specification index.
-- The former framework/SPEC.md compatibility page has been retired. The numbered chapter set and 00_INDEX.md are the only current specification entry points.
+- framework/specs/README.md is the canonical specification index and folder entry point.
+- The former framework/SPEC.md compatibility page has been retired. The numbered chapter set is current, with README.md as its canonical entry point.
 - framework/README.md remains the framework landing page for the canon/media/artifact boundary and prompt workflow. It should link to the new specification index.
 - Start with a flat chapter set. Do not add nested chapter folders unless the split shows a real navigation or reading problem.
 - Use a two-digit prefix for reading order and meaningful, stable filenames. References should link to files and headings, not rely on section numbers in prose.
@@ -23,9 +23,9 @@ Replace the former monolithic specification with a navigable framework/specs/ ch
 
 ## Implemented chapter map
 
-- framework/specs/00_INDEX.md — canonical index and navigation.
+- framework/specs/README.md — canonical index and navigation.
 - framework/specs/01_CONCEPT.md — The Compound's concept.
-- framework/specs/02_WORLD_AND_SOCIETY.md — group index linking chapters 01, 03 and 04.
+- framework/specs/02_WORLD_AND_SOCIETY.md — cross-cutting canonical overview and chapter guide, linking chapters 01, 03 and 04.
 - framework/specs/03_PLANETARY_WORLD.md — planetary and regional natural systems.
 - framework/specs/04_SOCIETY_AND_TIME.md — society, temporal travel and the Exoduses.
 - framework/specs/05_ARCHITECTURE_AND_SITES.md — modularity, landscapes, geology, caves and canopy.
@@ -68,11 +68,11 @@ Split mixed sections by meaning, not by arbitrary line ranges. For example, keep
 
 - The new index distinguishes canon, media guidance, proposals, status and open questions.
 - Every moved rule has one authoritative location and relevant links resolve.
-- framework/specs/README.md opens the folder; 00_INDEX.md remains the single canonical index, with no parallel monolithic specification.
+- framework/specs/README.md is both the folder entry point and canonical index; no separate 00_INDEX.md or monolithic specification remains.
 - “Daily Closeups” is the prose name; 08 remains in existing directories, prompt IDs and filenames.
 - No images are embedded, no 10-* prompts are created, and no generated images are made as part of Plan 01.
 
 
 ## Execution record
 
-The chapter set now uses 01 · Concept, 02 · World and Society as a navigation group, 03 · Planetary World and 04 · Society and Time. The group page links its related canon chapters; the substantive sequence then continues with Architecture and Sites at 05 through Open Questions at 13. Stable prompt and image namespaces such as 08 · Daily Closeups and 10 · Specs remain unchanged; their indexes link to the current chapter files. The archived addendum records provenance and points to the current canon homes. Plans 02 and 03, prompts, references, framework navigation and project skills connect to the current source.
+The chapter set uses 01 · Concept, 02 · World and Society as the cross-cutting canonical overview, 03 · Planetary World and 04 · Society and Time. Chapter 02 links its related canon chapters; the substantive sequence then continues with Architecture and Sites at 05 through Open Questions at 13. Stable prompt and image namespaces such as 08 · Daily Closeups and 10 · Specs remain unchanged; their indexes link to the current chapter files. The archived addendum records provenance and points to the current canon homes. Plans 02 and 03, prompts, references, framework navigation and project skills connect to the current source.

@@ -1,6 +1,6 @@
 # 13 · Open Questions
 
-↖ [Specification index](00_INDEX.md) · ← [12 · Project Status](12_STATUS.md)
+↖ [Specification index](README.md) · ← [12 · Project Status](12_STATUS.md)
 
 **Status:** Open questions and provisional values
 

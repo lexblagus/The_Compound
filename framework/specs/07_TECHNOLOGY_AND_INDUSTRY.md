@@ -1,6 +1,6 @@
 # 07 · Technology and Industry
 
-↖ [Specification index](00_INDEX.md) · ← [06 · Transportation](06_TRANSPORTATION.md) · → [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
+↖ [Specification index](README.md) · ← [06 · Transportation](06_TRANSPORTATION.md) · → [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
 
 **Status:** Canon
 

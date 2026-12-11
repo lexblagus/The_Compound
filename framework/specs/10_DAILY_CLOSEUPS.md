@@ -1,6 +1,6 @@
 # 10 · Daily Closeups
 
-↖ [Specification index](00_INDEX.md) · ← [09 · Visual Language](09_VISUAL_LANGUAGE.md) · → [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md)
+↖ [Specification index](README.md) · ← [09 · Visual Language](09_VISUAL_LANGUAGE.md) · → [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md)
 
 **Status:** Media rules
 

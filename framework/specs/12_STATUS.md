@@ -1,6 +1,6 @@
 # 12 · Project Status
 
-↖ [Specification index](00_INDEX.md) · ← [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md) · → [13 · Open Questions](13_OPEN_QUESTIONS.md)
+↖ [Specification index](README.md) · ← [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md) · → [13 · Open Questions](13_OPEN_QUESTIONS.md)
 
 **Status:** Project status; non-canonical summary
 
@@ -10,9 +10,9 @@
 
 ## World scope and canon
 
-The Compound has grown from a mountain-integrated creative-industrial habitat into a wider world with planetary geography, autonomous industry, a multi-scale railway culture, natural and engineered subterranean environments, and multiple ways of living and travelling. The established planetary, social, transportation, architectural, industrial and visual rules now have one linked home in the [specification index](00_INDEX.md).
+The Compound has grown from a mountain-integrated creative-industrial habitat into a wider world with planetary geography, autonomous industry, a multi-scale railway culture, natural and engineered subterranean environments, and multiple ways of living and travelling. The established planetary, social, transportation, architectural, industrial and visual rules now have one linked home in the [specification index](README.md).
 
-The world supports settled lives and time-nomadic lives, extensive cave exploration, remote wilderness, autonomous civic works, and everyday domestic and social experience. These topics are developed in [World and Society](02_WORLD_AND_SOCIETY.md), [Architecture and Sites](05_ARCHITECTURE_AND_SITES.md), [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md), and [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md).
+The world supports settled lives and time-nomadic lives, extensive cave exploration, remote wilderness, autonomous civic works, and everyday domestic and social experience. These topics are developed in [02 · World and Society](02_WORLD_AND_SOCIETY.md), [Architecture and Sites](05_ARCHITECTURE_AND_SITES.md), [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md), and [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md).
 
 ## Spatial exploration and visual references
 

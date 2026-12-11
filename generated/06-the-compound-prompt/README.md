@@ -1,6 +1,6 @@
 # 06-the-compound-prompt — image catalog
 
-↖ [Generated images](../README.md) · ← [Previous catalog](../05-planet-underground-world-and-coastal-cliffs/README.md) · → [Next catalog](../07-railway-systems/README.md)
+↖ [Generated images](../README.md) · ← [05 · Planet, Underground World and Coastal Cliffs](../05-planet-underground-world-and-coastal-cliffs/README.md) · → [07-railway-systems — image catalog](../07-railway-systems/README.md)
 
 **Inventory:** 8 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

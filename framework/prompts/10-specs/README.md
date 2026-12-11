@@ -4,7 +4,7 @@
 
 This is the **10 · Specs** image series. Each file contains independent prompts for a substantive chapter or chapter group. The written specification remains authoritative; images illustrate rather than define canon.
 
-The 10-xx IDs are stable visual-set identifiers. They do not equal the current chapter number: **10-01** illustrates chapters 01, 03 and 04 as a group, and **10-02** through **10-07** illustrate chapters 05–10. Links below point to both the canonical source and its catalog section.
+The 10-xx IDs are stable visual-set identifiers. They do not equal the current chapter number: **10-01** illustrates the **02 · World and Society** overview of subjects detailed in chapters 01, 03 and 04; **10-02** through **10-07** illustrate chapters 05–10. Links below point to both the canonical source and its catalog section.
 
 | Prompt | Canon source | Matching image set |
 |---|---|---|

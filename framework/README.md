@@ -17,7 +17,7 @@ The framework should serve agents and people from the same source. Keep canon ex
 
 ## Source of truth
 
-The chapters labeled Canon in [specs/00_INDEX.md](specs/00_INDEX.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon.
+The chapters labeled Canon in [specs/README.md](specs/README.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon.
 
 Keep provisional values and unresolved questions explicitly marked. When an artifact introduces a promising new idea, treat it as a proposal until it is deliberately incorporated into the world canon.
 

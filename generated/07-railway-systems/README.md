@@ -1,6 +1,6 @@
 # 07-railway-systems — image catalog
 
-↖ [Generated images](../README.md) · ← [Previous catalog](../06-the-compound-prompt/README.md) · → [Next catalog](../08-daily-closeups/README.md)
+↖ [Generated images](../README.md) · ← [06-the-compound-prompt — image catalog](../06-the-compound-prompt/README.md) · → [08 · Daily Closeups — image catalog](../08-daily-closeups/README.md)
 
 **Inventory:** 27 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

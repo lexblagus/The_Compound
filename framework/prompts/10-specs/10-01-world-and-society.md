@@ -1,6 +1,6 @@
 # 10-01 — Specs: World and Society
 
-- **Source chapter group:** [02 — World and Society](../../specs/02_WORLD_AND_SOCIETY.md), comprising [01 — Concept](../../specs/01_CONCEPT.md), [03 — Planetary World](../../specs/03_PLANETARY_WORLD.md), and [04 — Society and Time](../../specs/04_SOCIETY_AND_TIME.md).
+- **Canon source:** [02 · World and Society](../../specs/02_WORLD_AND_SOCIETY.md), a cross-cutting overview linking [01 · Concept](../../specs/01_CONCEPT.md), [03 · Planetary World](../../specs/03_PLANETARY_WORLD.md), and [04 · Society and Time](../../specs/04_SOCIETY_AND_TIME.md).
 - **Prompt role:** Derived illustrations; canonical text remains authoritative.
 - **Set:** Four independent images. Generate each as a single continuous photograph, never a collage, contact sheet, map or infographic.
 

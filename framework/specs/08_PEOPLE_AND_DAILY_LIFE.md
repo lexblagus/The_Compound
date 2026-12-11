@@ -1,6 +1,6 @@
 # 08 · People and Daily Life
 
-↖ [Specification index](00_INDEX.md) · ← [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) · → [09 · Visual Language](09_VISUAL_LANGUAGE.md)
+↖ [Specification index](README.md) · ← [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) · → [09 · Visual Language](09_VISUAL_LANGUAGE.md)
 
 **Status:** Canon
 

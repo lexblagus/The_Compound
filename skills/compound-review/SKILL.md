@@ -9,7 +9,7 @@ Review the requested scope without editing files or generating images.
 
 ## Source order
 
-1. Start at the canonical [specification index](../../framework/specs/00_INDEX.md). Follow its labels to the relevant canon chapter or derived media rules.
+1. Start at the canonical [specification index](../../framework/specs/README.md). Follow its labels to the relevant canon chapter or derived media rules.
 2. Prompts and media rules derive from canon; they may emphasize it but must not silently add world facts.
 3. Plans are proposals until their status changes and the user starts them. See [the plan index](../../framework/plans/00_INDEX.md).
 4. The [archived Series 08 addendum](../../framework/archive/SPEC-v0.7-series-08-addendum.md) is provenance, not a second source of truth.

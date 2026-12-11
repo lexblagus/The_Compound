@@ -1,12 +1,12 @@
 # 04 · Society and Time
 
-↖ [Specification index](00_INDEX.md) · ↖ [02 · World and Society](02_WORLD_AND_SOCIETY.md) · ← [03 · Planetary World](03_PLANETARY_WORLD.md) · → [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md)
+↖ [Specification index](README.md) · ← [03 · Planetary World](03_PLANETARY_WORLD.md) · → [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md)
 
 **Status:** Canon
 
 **Purpose:** Social organization, shared production, temporal travel and the two Exoduses.
 
-**Related:** [Concept](01_CONCEPT.md) · [Planetary World](03_PLANETARY_WORLD.md)
+**Related:** [02 · World and Society](02_WORLD_AND_SOCIETY.md) · [01 · Concept](01_CONCEPT.md) · [03 · Planetary World](03_PLANETARY_WORLD.md)
 
 ## Contents
 
