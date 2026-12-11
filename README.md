@@ -49,6 +49,7 @@ Every repository document is linked below, nested to match its folder structure.
     - [01 — Spec Reorganization](framework/plans/01_SPEC_REORGANIZATION.md)
     - [02 — Image Generation for Spec](framework/plans/02_IMAGE_GENERATION_FOR_SPEC.md)
     - [03 — Image Catalogs for Generated and Reference Assets](framework/plans/03_GENERATED_IMAGE_CATALOGS.md)
+    - [04 — Static Reading Website](framework/plans/04_READING_WEBSITE.md)
   - prompts/
     - [01-01 — The Compound](framework/prompts/01-01-the-compound-prompt.md)
     - [01-02 — The Compound](framework/prompts/01-02-the-compound-prompt.md)

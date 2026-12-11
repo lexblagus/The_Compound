@@ -2,17 +2,18 @@
 
 ↖ [Framework home](../README.md)
 
-Plans for framework documentation. Each plan records its scope, dependencies and execution status.
+Plans for the project's documentation, illustrations, image catalogs and reading website. Each plan records its scope, dependencies and execution status.
 
 ## Intended outcome
 
-Together, the plans aim for agent-compatible source documents that also read as a visually rich, human-friendly planetary encyclopedia or world manual. Plan 01 organizes the knowledge; Plan 02 develops its chapter illustrations; Plan 03 makes the visual library easy to browse.
+Together, the plans aim for agent-compatible source documents that also read as a visually rich, human-friendly planetary encyclopedia or world manual. Plans 01–03 organize the knowledge and its visual library; Plan 04 proposes a static website for reading and publishing that material.
 
 ## Index
 
 - **[01 — Spec Reorganization](01_SPEC_REORGANIZATION.md)** — Folderize the current world and visual specification into numbered, linked chapter documents, following a simplified Stepjam spec-navigation pattern.
 - **[02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)** — Define the **10 · Specs** image series and create a curated illustration set for substantive spec chapters.
 - **[03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)** — Add a browseable Markdown catalog for each generated-image folder and turn the references README into a visual catalog.
+- **[04 — Static Reading Website](04_READING_WEBSITE.md)** — Build a locally previewable static site from approved Markdown and media, preserving the folder-based navigation and adding image-catalog lightboxes.
 
 ## Order and dependencies
 

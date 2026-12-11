@@ -12,10 +12,10 @@
 
 ## Ideas
 
-- A freight ride, an in-movement event.
-- A new series: The railroad nomads parked in different places of the planet.
+- Add her image references when available; use me and her in project text, never our personal names.
 - Plan a dedicated website for the comic later.
-- Create a fresh compiled Markdown document with all specification chapters merged into a long-scroll read, including image catalogs; renumber the headings and add a table of contents.
+- A new series: The railroad nomads parked in different places of the planet.
+- A freight ride, an in-movement event. People arriving in mini trains propperly dreesd to the running party / encounter.
 
 # Threads
 
