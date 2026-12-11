@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Nearby robots are boxy, purpose-built tools with sensors and interfaces, never faces, eyes, mouths, humanoid bodies or pet behavior. Human conversation and browsing remain central.
 - In this dense public district, visible passenger or wagon rails are embedded tram-like rails: flush or near-flush, drained, walkable and still a continuous paired alignment with a consistent gauge. Keep passenger and freight circulation related but separate.
 - People beside the wagons should have genuinely varied practical, vintage, modern, rural, urban, grayscale and colorful clothing; avoid a uniformly brown hipster crowd.
-- Because this is Direct POV, keep me behind the camera and place her discreetly among the café customers or passing residents, absorbed in an ordinary activity rather than posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#yasmin-her).
+- Because this is Direct POV, keep me behind the camera and place her discreetly among the café customers or passing residents, absorbed in an ordinary activity rather than posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
 

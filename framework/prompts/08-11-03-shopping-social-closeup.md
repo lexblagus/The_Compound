@@ -6,7 +6,7 @@ Intimate shared-moment documentary photograph during an ordinary shopping stop i
 
 ## Reference guidance
 
-Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#yasmin-her) when she is visible. Use them only for broad identity continuity; do not copy poses, outfits or backgrounds. I am red-haired. Use the market and coastal images only as environmental/style guidance; do not copy their people, signage or compositions.
+Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#her) when she is visible. Use them only for broad identity continuity; do not copy poses, outfits or backgrounds. I am red-haired. Use the market and coastal images only as environmental/style guidance; do not copy their people, signage or compositions.
 
 For this scene, apply the following canon:
 
@@ -14,6 +14,6 @@ For this scene, apply the following canon:
 - The shop is a customized sliding freight wagon. Keep the open shutter, shelves, tools, samples, couplers and service access believable, with a railway platform beyond that remains physically connected.
 - Shopping is non-monetary browsing and allocation. A micro-freight unit may transfer a parcel along a separate lane, but it is boxy equipment with sensors and no face, eyes, hands or pet behavior. A cat remains biological.
 - This people-populated public district uses embedded tram-like rails: continuous paired rails with consistent gauge, drainage and a flush walkable bed. The monumental cave-city, bridges, arches, plants, waterfalls and wagons remain a lived public environment rather than advertising scenery.
-- She is my pinned recurring partner: attach her designated personal references from [the visual-reference catalog](../references/README.md#yasmin-her) when she is visible, and attach [my personal appearance references](../references/README.md#personal-appearance-references) for any visible red-haired detail of mine. Do not copy a reference pose, outfit or background.
+- She is my pinned recurring partner: attach her designated personal references from [the visual-reference catalog](../references/README.md#her) when she is visible, and attach [my personal appearance references](../references/README.md#personal-appearance-references) for any visible red-haired detail of mine. Do not copy a reference pose, outfit or background.
 - Background people should show diversity in faces, hairstyles, hair colors, bodies and clothing, including simple practical outfits, technical workwear, vintage and modern styles, grayscale, color and occasional elegance rather than a brownish hipster default.
 

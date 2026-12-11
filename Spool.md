@@ -20,6 +20,51 @@
 
 # Threads
 
+---
+
+The generated sheet is simply great! I love them!
+
+You see, you have generated 3 sheets of me, but I only see one in the filesystem. The second one is slightly better and is the one I'll choose as canon reference. Can you save in the filesystem the 3 generated images withou generate a new one or will I have to do it manually here in the UI?
+
+Now, base on body types, generate the same sheet reference images for our body types: tow images, one for her, another for me.
+
+And then, a third one, with us together. I am slightly taller than her (slightly) and we have almost the same body type. References of we together follows (no need to add this uploads to the references; only the sheet).
+
+And with that I am wondering in delete the persoal photos and keep only the sheets as references; what do you think?
+
+---
+
+Good news! I have found ALL images you generated in `/Users/blagus/.codex/generated_images/`
+The three sheets of me are in `01a24426-6238-7722-ac13-6507045d9dc6/`:
+- `exec-219e24ea-3f21-4186-9809-1d8524f2880a.png`
+- `exec-232b222c-5583-4fa8-83c6-f0a804fcd1e9.png`
+- `exec-0631414a-c3bd-49b9-b067-65099ec1f28b.png`
+
+By the way, scan `generated_images` and let me know if I missed any generated image in the repo. Just let me know the images, do not add them to the "codebase" yet.
+
+I am quite happy with the reference sheets. Lets remove the personal photos and keep only the reference sheets (3 of me – `me-13` is the favorite one to use, keep other two as archive; 1 of her, one for us). Reset file numbering of these sheets (starting by 00 like others). I see no big deal that figuring in the Git history.
+
+By the way 2, I don't think we need the "Environmental and robotics references", robots are pretty well defined and, if needed, we make new reference sheets.
+
+---
+
+"found three Compound images": can you guess where they fit in the generated image names and serial number? If you are confident, please copy to the repo!
+
+---
+
+The "Project introduction" in navigation links must be rename to "Home". The only exception where the link text does not match the page title.
+
+Also, add breadcrumbs to the navigation system. 02 · World and Society spec navigation would become:
+
+`↖ Home ↖ Framework ↖ Specification ← 01 · Concept → 03 · Planetary World`
+
+Also rename "Framework home" to simply "Framework".
+"Specification index" to simply "Specification".
+
+Also remove "·" as links (tokens) separator (as above). Use that character only as _number · title_  separator
+
+---
+
 I would like to add more spec images, just like we generated in series 10:
 - We'll continue series 10 by 08 following the series numbering.
 - Extract `framework/prompts/10-specs` folder and add its files into `framework/prompts`.

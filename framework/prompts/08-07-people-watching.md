@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Maintenance machines are respected utilitarian equipment, not characters: use sensors, cameras or tool interfaces without eyes, faces, mouths, humanoid anatomy or pet behavior.
 - In this people-populated concourse, public rails are embedded tram-like rails that people can step across safely. Keep continuous paired rails, consistent gauge, drainage, physically connected platforms and explicit turnouts or crossings.
 - Make the crowd genuinely varied in hairstyles, faces, hair colors, ages, bodies and clothing: simple practical outfits, technical garments, vintage pieces, grayscale, color and occasional formality can coexist without a brownish hipster default.
-- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. Attach her appearance references from [the visual-reference catalog](../references/README.md#yasmin-her).
+- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
 

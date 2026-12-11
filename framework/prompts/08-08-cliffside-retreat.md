@@ -6,7 +6,7 @@ Direct first-person photograph during a quiet winter stay in a rented house on a
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, arm, reflection or partial figure is visible, and attach her designated appearance references from [the visual-reference catalog](../references/README.md#yasmin-her) whenever she appears. Environmental references may guide the open cliff, fjord, tropical or cold-weather landscape and elevated circulation without being copied literally.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, arm, reflection or partial figure is visible, and attach her designated appearance references from [the visual-reference catalog](../references/README.md#her) whenever she appears. Environmental references may guide the open cliff, fjord, tropical or cold-weather landscape and elevated circulation without being copied literally.
 
 For this scene, apply the following canon:
 

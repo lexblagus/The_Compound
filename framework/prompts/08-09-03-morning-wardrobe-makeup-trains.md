@@ -6,7 +6,7 @@ Direct first-person close-up from my viewpoint inside my permanent personal trai
 
 ## Reference guidance
 
-Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever my hand or partial reflection is visible. I am red-haired; do not substitute an unrelated generic body or a recurring dark-haired Asian person for me. Use references for broad identity continuity only and do not reproduce any reference pose, outfit or background. Attach her designated appearance references from [the visual-reference catalog](../references/README.md#yasmin-her) if she appears. Railway and environmental references guide construction, circulation and atmosphere only.
+Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever my hand or partial reflection is visible. I am red-haired; do not substitute an unrelated generic body or a recurring dark-haired Asian person for me. Use references for broad identity continuity only and do not reproduce any reference pose, outfit or background. Attach her designated appearance references from [the visual-reference catalog](../references/README.md#her) if she appears. Railway and environmental references guide construction, circulation and atmosphere only.
 
 For this scene, apply the following canon:
 

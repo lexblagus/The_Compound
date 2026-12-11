@@ -18,5 +18,5 @@ For this scene, apply the following canon:
 - An elevated mini-train route may pass above the shop street or wagon district, with clearly supported guideway, safe separation and believable connections. Treat the overhead railway as ordinary daily infrastructure, not spectacle.
 - Keep the people diverse in faces, hairstyles, hair colors, bodies and clothing: practical shirts and jeans, technical workwear, vintage pieces, rural and urban styles, grayscale, color and occasional elegance. Avoid a uniformly brown hipster crowd.
 - Attach [my personal appearance references](../references/README.md#personal-appearance-references) if I am visible in Direct POV details; do not copy reference poses, outfits or backgrounds.
-- Because this is Direct POV, keep me behind the camera and place her discreetly in the market crowd, walking beside a thematic wagon or browsing without looking posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#yasmin-her).
+- Because this is Direct POV, keep me behind the camera and place her discreetly in the market crowd, walking beside a thematic wagon or browsing without looking posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
 
