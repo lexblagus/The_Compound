@@ -1,1 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc"><title id="title">The Compound visual production workflow</title><desc id="desc">Specs establish the world and are edited as text. Prompts derive scene instructions from the specs. Reference images attach as inputs during prompt generation. Images are generated outputs linked back to the relevant specs.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6 1 11" fill="none" stroke="#34434a" stroke-width="2"/></marker><style>.box{fill:#f7f5ef;stroke:#24363d;stroke-width:3;rx:20}.ref{fill:#edf3ed;stroke:#536e58;stroke-width:3;rx:20}.title{font:700 30px sans-serif;fill:#14262d}.copy{font:20px sans-serif;fill:#34434a}.small{font:17px sans-serif;fill:#506168}.arrow{stroke:#34434a;stroke-width:3;marker-end:url(#arrow)}.refarrow{stroke:#536e58;stroke-width:3;marker-end:url(#arrow)}</style></defs><rect x="45" y="110" width="245" height="210" class="box"/><text x="167" y="165" text-anchor="middle" class="title">Specs</text><text x="167" y="210" text-anchor="middle" class="copy"><tspan x="167">World creation</tspan><tspan x="167" dy="30">and text editing</tspan></text><text x="167" y="285" text-anchor="middle" class="small">Canonical source of truth</text><line x1="300" y1="215" x2="418" y2="215" class="arrow"/><rect x="430" y="110" width="300" height="210" class="box"/><text x="580" y="165" text-anchor="middle" class="title">Prompts</text><text x="580" y="210" text-anchor="middle" class="copy"><tspan x="580">Derived instructions</tspan><tspan x="580" dy="30">for scenes or illustrations</tspan></text><text x="580" y="285" text-anchor="middle" class="small">Grounded in selected specs</text><line x1="740" y1="215" x2="868" y2="215" class="arrow"/><rect x="880" y="110" width="275" height="210" class="box"/><text x="1017" y="165" text-anchor="middle" class="title">Images</text><text x="1017" y="210" text-anchor="middle" class="copy"><tspan x="1017">Generated</tspan><tspan x="1017" dy="30">illustrations</tspan></text><text x="1017" y="285" text-anchor="middle" class="small">Cataloged outputs</text><rect x="430" y="375" width="300" height="100" class="ref"/><text x="580" y="415" text-anchor="middle" class="title">References</text><text x="580" y="450" text-anchor="middle" class="small">Attached during prompt generation</text><path d="M580 370 L580 332" class="refarrow"/><text x="600" y="505" text-anchor="middle" class="small">Images help people explore the world; canon remains in the written specification.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc"><title id="title">The Compound visual production workflow</title><desc id="desc">Specs establish the world and are edited as text. Prompts derive scene instructions from the specs. Reference images attach as inputs during prompt generation. Images are generated outputs linked back to the relevant specs.</desc><defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6 1 11" fill="none" stroke-width="2"/></marker><style>
+:root {
+  /* Tokens copied from web/support/site.css; an external SVG needs its own values. */
+  --font-family-body: "Noto Sans", system-ui, sans-serif;
+  --font-family-heading: "Noto Sans", "Arial Narrow", sans-serif;
+  --font-stretch-heading: 62.5%;
+  --font-size-body: 14px;
+  --color-foreground-alternate: hsl(0, 0%, 0%);
+  --color-foreground-mono: hsl(0, 0%, 12.5%);
+  --color-background: hsl(0, 0%, 85%);
+  --color-background-alternate: hsl(0, 0%, 75%);
+  --color-border: hsl(0, 0%, 60%);
+  --link-color: hsl(210, 100%, 51%);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-foreground-alternate: hsl(0, 0%, 100%);
+    --color-foreground-mono: hsl(0, 0%, 75%);
+    --color-background: hsl(0, 0%, 7.5%);
+    --color-background-alternate: hsl(0, 0%, 15%);
+    --color-border: hsl(0, 0%, 45%);
+    --link-color: hsl(210, 100%, 64%);
+  }
+}
+.box { fill: var(--color-background-alternate); stroke: var(--color-border); stroke-width: 3; rx: 20; }
+.ref { fill: var(--color-background); stroke: var(--link-color); stroke-width: 3; rx: 20; }
+.title { font-family: var(--font-family-heading); font-size: 23px; font-weight: 900; font-stretch: var(--font-stretch-heading); fill: var(--color-foreground-alternate); }
+.copy { font-family: var(--font-family-body); font-size: var(--font-size-body); font-weight: 400; fill: var(--color-foreground-mono); }
+.small { font-family: var(--font-family-body); font-size: var(--font-size-body); font-weight: 400; fill: var(--color-foreground-mono); }
+.arrow { stroke: var(--link-color); stroke-width: 3; marker-end: url(#arrow); }
+.refarrow { stroke: var(--link-color); stroke-width: 3; marker-end: url(#arrow); }
+#arrow path { stroke: var(--link-color); }
+</style></defs><rect x="45" y="110" width="245" height="210" class="box"/><text x="167" y="165" text-anchor="middle" class="title">Specs</text><text x="167" y="210" text-anchor="middle" class="copy"><tspan x="167">World creation</tspan><tspan x="167" dy="30">and text editing</tspan></text><text x="167" y="285" text-anchor="middle" class="small">Canonical source of truth</text><line x1="300" y1="215" x2="418" y2="215" class="arrow"/><rect x="430" y="110" width="300" height="210" class="box"/><text x="580" y="165" text-anchor="middle" class="title">Prompts</text><text x="580" y="210" text-anchor="middle" class="copy"><tspan x="580">Derived instructions</tspan><tspan x="580" dy="30">for scenes or illustrations</tspan></text><text x="580" y="285" text-anchor="middle" class="small">Grounded in selected specs</text><line x1="740" y1="215" x2="868" y2="215" class="arrow"/><rect x="880" y="110" width="275" height="210" class="box"/><text x="1017" y="165" text-anchor="middle" class="title">Images</text><text x="1017" y="210" text-anchor="middle" class="copy"><tspan x="1017">Generated</tspan><tspan x="1017" dy="30">illustrations</tspan></text><text x="1017" y="285" text-anchor="middle" class="small">Cataloged outputs</text><rect x="430" y="375" width="300" height="100" class="ref"/><text x="580" y="415" text-anchor="middle" class="title">References</text><text x="580" y="450" text-anchor="middle" class="small">Attached during prompt generation</text><path d="M580 370 L580 332" class="refarrow"/><text x="600" y="505" text-anchor="middle" class="small">Images help people explore the world; canon remains in the written specification.</text></svg>

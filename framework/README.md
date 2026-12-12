@@ -11,7 +11,13 @@
 - **[Visual references](references/README.md)** — personal and environmental visual references.
 - **[Framework archive](archive/README.md)** — historical specification snapshots retained for provenance.
 
-![Workflow from canonical specs through derived prompts and attached references to generated images; written canon remains the source of truth.](authoring-workflow.svg)
+<figure class="workflow-diagram" aria-label="Interactive authoring workflow. Select a box to open its index.">
+  <img src="authoring-workflow.svg" alt="Workflow from canonical specs through derived prompts and attached references to generated images; written canon remains the source of truth.">
+  <a class="workflow-diagram__link workflow-diagram__link--specs" href="specs/README.md" aria-label="Open the Specification index"></a>
+  <a class="workflow-diagram__link workflow-diagram__link--prompts" href="prompts/README.md" aria-label="Open the Framework prompts index"></a>
+  <a class="workflow-diagram__link workflow-diagram__link--images" href="../generated/README.md" aria-label="Open the Generated images index"></a>
+  <a class="workflow-diagram__link workflow-diagram__link--references" href="references/README.md" aria-label="Open the Visual references index"></a>
+</figure>
 
 ## Documentation vision
 

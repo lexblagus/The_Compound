@@ -538,6 +538,67 @@ Document navigation
 }
 
 /* --------------------------------------------------------------------------
+Interactive workflow diagram
+-------------------------------------------------------------------------- */
+
+.workflow-diagram {
+  position: relative;
+  width: min(100%, 1200px);
+  margin: calc(var(--spacing) * 4) auto;
+}
+
+.workflow-diagram > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.workflow-diagram__link {
+  position: absolute;
+  z-index: 1;
+  display: block;
+  border-radius: 2%;
+}
+
+.workflow-diagram__link:hover,
+.workflow-diagram__link:focus-visible {
+  background-color: color-mix(in srgb, var(--link-color) 12%, transparent);
+}
+
+.workflow-diagram__link:focus-visible {
+  outline: 3px solid var(--link-color);
+  outline-offset: 2px;
+}
+
+.workflow-diagram__link--specs {
+  top: 21.154%;
+  left: 3.75%;
+  width: 20.417%;
+  height: 40.385%;
+}
+
+.workflow-diagram__link--prompts {
+  top: 21.154%;
+  left: 35.833%;
+  width: 25%;
+  height: 40.385%;
+}
+
+.workflow-diagram__link--images {
+  top: 21.154%;
+  left: 73.333%;
+  width: 22.917%;
+  height: 40.385%;
+}
+
+.workflow-diagram__link--references {
+  top: 72.115%;
+  left: 35.833%;
+  width: 25%;
+  height: 19.231%;
+}
+
+/* --------------------------------------------------------------------------
 Scrollable tables and catalog images
 -------------------------------------------------------------------------- */
 
