@@ -66,6 +66,22 @@ Prompts are derived production artifacts. The canonical specification and media 
 [10 · Specs prompt index](10-00-README.md) — illustrations for the current specification chapters. The 10-xx identifiers are stable image-set IDs, not chapter numbers.
 - [10-08 — Future Explorations](10-08-future-explorations.md) — one exploratory image for each top-level chapter 11 section.
 
+
+<a id="prompt-set-11"></a>
+## 11 · Rail Nomad Gatherings
+
+- [11-01 — Fjord-side rendezvous](11-01-fjord-rail-nomad-rendezvous.md) → [images](../../generated/11-rail-nomad-gatherings/README.md#11-01)
+- [11-02 — A gathering in motion](11-02-steppe-gathering-in-motion.md) → [images](../../generated/11-rail-nomad-gatherings/README.md#11-02)
+- [11-03 — Portrait inside the moving saloon](11-03-saloon-portrait-in-motion.md) → [images](../../generated/11-rail-nomad-gatherings/README.md#11-03)
+
+<a id="prompt-set-12"></a>
+## 12 · Spider-Suspended Canopy
+
+- [12-01 — Web of suspended cave platforms](12-01-spider-suspended-canopy-network.md) → [images](../../generated/12-spider-suspended-canopy/README.md#12-01)
+- [12-02 — Mini-train crossing the canopy](12-02-suspended-mini-train-crossing.md) → [images](../../generated/12-spider-suspended-canopy/README.md#12-02)
+- [12-03 — Spider cable maintenance](12-03-spider-cable-maintenance.md) → [images](../../generated/12-spider-suspended-canopy/README.md#12-03)
+
+
 ## Use
 
 Personal appearance references are identity anchors only when recurring people are visible. The reference catalog also contains one coastal-cliff environment reference; use written specifications for all setting, materials, circulation and machine rules.

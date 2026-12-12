@@ -88,6 +88,12 @@ Every repository document is linked below, nested to match its folder structure.
     - [10-06 — Specs: Visual Language](framework/prompts/10-06-visual-language.md)
     - [10-07 — Specs: Daily Closeups](framework/prompts/10-07-daily-closeups.md)
     - [10-08 — Future Explorations](framework/prompts/10-08-future-explorations.md)
+    - [11-01 — A Fjord-Side Rail Nomad Rendezvous](framework/prompts/11-01-fjord-rail-nomad-rendezvous.md)
+    - [11-02 — A Gathering in Motion Across the Highland Steppe](framework/prompts/11-02-steppe-gathering-in-motion.md)
+    - [11-03 — A Portrait Inside the Moving Saloon](framework/prompts/11-03-saloon-portrait-in-motion.md)
+    - [12-01 — A Web of Suspended Cave Platforms](framework/prompts/12-01-spider-suspended-canopy-network.md)
+    - [12-02 — A Mini-Train Crossing the Suspended Canopy](framework/prompts/12-02-suspended-mini-train-crossing.md)
+    - [12-03 — A Spider Maintains the Suspended Canopy](framework/prompts/12-03-spider-cable-maintenance.md)
     - [10 · Specs image prompts](framework/prompts/10-00-README.md)
     - [Canonical Master Hero — The Compound](framework/prompts/canonical-master-hero.md)
     - [Framework prompts](framework/prompts/README.md)
@@ -152,6 +158,10 @@ Every repository document is linked below, nested to match its folder structure.
     - [09-infographs — image catalog](generated/09-infographs/README.md)
   - 10-specs/
     - [10 · Specs illustrations](generated/10-specs/README.md)
+  - 11-rail-nomad-gatherings/
+    - [11 · Rail Nomad Gatherings](generated/11-rail-nomad-gatherings/README.md)
+  - 12-spider-suspended-canopy/
+    - [12 · Spider-Suspended Canopy](generated/12-spider-suspended-canopy/README.md)
   - 99-etc/
     - [99-etc — image catalog](generated/99-etc/README.md)
     - [TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf](<generated/99-etc/TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf>)

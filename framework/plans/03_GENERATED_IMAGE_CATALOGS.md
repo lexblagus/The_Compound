@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md) ← [02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Complete; catalog work executed 2026-12-08 and extended through 2026-12-11. The current library contains 511 generated images across 21 image-bearing folders and 8 visual references (7 personal identity/body sheets and 1 coastal-cliff environment reference).
+**Status:** Complete; catalog work executed 2026-12-08 and extended through 2026-12-12. The current library contains 517 generated images across 23 image-bearing folders and 8 visual references (7 personal identity/body sheets and 1 coastal-cliff environment reference).
 
 ## Purpose
 
@@ -50,11 +50,11 @@ The 52 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - [x] Inventory image-bearing folders, nested folders and file formats; label known provenance and leave unclear items explicitly unclassified.
 - [x] Settle the shared catalog grid, preview width, filename and caption pattern using representative folders.
 - [x] Create generated/README.md with links grouped by series and topic.
-- [x] Add a README.md catalog to all 21 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
+- [x] Add a README.md catalog to all 23 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
 - [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
 - [x] Link generated, reference and prompt navigation from the framework indexes.
 - [x] Include all 52 illustrations from 10 · Specs in the generated root and local catalog.
-- [x] Check all 482 previews and local links against the files on disk; confirm no image was moved or renamed.
+- [x] Check all 517 previews and local links against the files on disk; confirm existing images were not moved or renamed.
 
 ## Execution record
 
@@ -64,6 +64,7 @@ The 52 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - Kept all 179 images in generated/99-etc explicitly unclassified because project records do not establish their origin; its `incoming/` subfolder currently contains no images. Listed the supplementary PDF separately.
 - Checked that each image-bearing folder has one preview per direct image, all root catalog links resolve, and all checked local links exist.
 - The catalog update did not edit, move or rename existing image files.
+- Added the 11 · Rail Nomad Gatherings and 12 · Spider-Suspended Canopy collections, each with three new generated images, prompt-linked catalogs, prompt index entries, and Future Explorations links. The six generation originals remain in the local generated-image archive.
 
 ## Completion criteria
 
