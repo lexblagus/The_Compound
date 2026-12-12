@@ -1,6 +1,6 @@
 # 04 — Static Reading Website
 
-↖ [Framework plans](00_INDEX.md) · [Project introduction](../../README.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
 **Status:** Implemented and locally validated. External publication has not been performed.
 

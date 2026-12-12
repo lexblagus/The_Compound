@@ -1,6 +1,6 @@
 # 05 · Planet, Underground World and Coastal Cliffs
 
-↖ [Generated images](../README.md) · ← [04 · World Overview, Rail Nomads and Canopy](../04-world-overview-rail-nomads-and-canopy/README.md) · → [06-the-compound-prompt — image catalog](../06-the-compound-prompt/README.md)
+↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [04 · World Overview, Rail Nomads and Canopy](../04-world-overview-rail-nomads-and-canopy/README.md) → [06-the-compound-prompt — image catalog](../06-the-compound-prompt/README.md)
 
 **Inventory:** 56 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

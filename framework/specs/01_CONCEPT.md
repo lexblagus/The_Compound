@@ -1,6 +1,6 @@
 # 01 · Concept
 
-↖ [Specification index](README.md) · → [02 · World and Society](02_WORLD_AND_SOCIETY.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) → [02 · World and Society](02_WORLD_AND_SOCIETY.md)
 
 **Status:** Canon
 
@@ -38,4 +38,4 @@ The owner is intensely curious, technically capable, creative, practical, advent
 
 > **The Compound is a gigantic machine for living, making, exploring and thinking.**
 
-**Related:** [03 · Planetary World](03_PLANETARY_WORLD.md) · [04 · Society and Time](04_SOCIETY_AND_TIME.md)
+**Related:** [03 · Planetary World](03_PLANETARY_WORLD.md), [04 · Society and Time](04_SOCIETY_AND_TIME.md)

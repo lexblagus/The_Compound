@@ -6,7 +6,7 @@ Documentary photograph in a lived-in Compound service corridor showing the micro
 
 ## Reference guidance
 
-Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the robot taxonomy, but apply the following scene-specific boundaries. Environmental reference images may guide materials, cave circulation and public architecture but must not be copied literally.
+Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the robot taxonomy, but apply the following scene-specific boundaries. Use the written canon in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave materials, circulation and public architecture.
 
 - These visible service robots are approximately `1 m × 1 m` or `1 m × 2 m`, vertical or horizontal, and use floors, hatches, trays, drawers or dedicated loading interfaces. They are not the separate `0.5 m` standard rail pods.
 - Their family resemblance comes from practical industrial purpose, not identical shells or personality. Vary housings and tools by task while keeping every unit boxy, sensor-equipped and non-anthropomorphic: no eyes, faces, mouths, human limbs or expressive behavior.

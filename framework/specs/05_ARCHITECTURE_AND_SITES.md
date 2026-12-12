@@ -1,12 +1,12 @@
 # 05 · Architecture and Sites
 
-↖ [Specification index](README.md) · ← [04 · Society and Time](04_SOCIETY_AND_TIME.md) · → [06 · Transportation](06_TRANSPORTATION.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [04 · Society and Time](04_SOCIETY_AND_TIME.md) → [06 · Transportation](06_TRANSPORTATION.md)
 
 **Status:** Canon
 
 **Purpose:** The permanent megastructure, modular spaces, landscapes, mountains, caves, and canopies.
 
-**Related:** [Transportation](06_TRANSPORTATION.md) · [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
+**Related:** [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
 
 ## Contents
 

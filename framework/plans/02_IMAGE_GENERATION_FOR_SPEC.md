@@ -1,6 +1,6 @@
 # 02 — Image Generation for Spec
 
-↖ [Plans](00_INDEX.md) · ← [Plan 01 — Spec Reorganization](01_SPEC_REORGANIZATION.md) · → [Plan 03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md) ← [01 — Spec Reorganization](01_SPEC_REORGANIZATION.md) → [03 — Image Catalogs for Generated and Reference Assets](03_GENERATED_IMAGE_CATALOGS.md)
 
 **Status:** Complete; executed 2026-12-09. The initial set contains 26 original illustrations: four for 02 · World and Society and its subject chapters 01, 03 and 04; four each for chapters 05–08; and three each for chapters 09–10.
 

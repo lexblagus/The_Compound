@@ -6,7 +6,7 @@ Direct first-person candid photograph from a bench in a shared Compound concours
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Environmental references may guide the cave, public concourse, landscape and circulation without being copied literally.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below for the cave, public concourse, landscape and circulation.
 
 For this scene, apply the following canon:
 

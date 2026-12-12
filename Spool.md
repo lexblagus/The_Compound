@@ -2,7 +2,7 @@
 
 ---
 
-↖ [Framework](framework/README.md) → [Plans](framework/plans/00_INDEX.md)
+↖ [Home](README.md) ↖ [Framework](framework/README.md) → [Framework plans](framework/plans/00_INDEX.md)
 
 ---
 
@@ -50,7 +50,13 @@ By the way 2, I don't think we need the "Environmental and robotics references",
 
 "found three Compound images": can you guess where they fit in the generated image names and serial number? If you are confident, please copy to the repo!
 
+Please check if the prompts doesn't refer a deleted image of references. Fix accordingly.
+
 ---
+
+Reference sheets were great work! Thanks for that!
+
+Now, lets go back to the documents.
 
 The "Project introduction" in navigation links must be rename to "Home". The only exception where the link text does not match the page title.
 
@@ -65,8 +71,17 @@ Also remove "·" as links (tokens) separator (as above). Use that character only
 
 ---
 
+Today we have changed the project to be more human-consumable. Did our work make the agentic-readility worse?
+
+---
+
 I would like to add more spec images, just like we generated in series 10:
 - We'll continue series 10 by 08 following the series numbering.
+- Framework index could have a diagram (as image, not as markdown diagram code) that shows the workflow:
+	- **Specs**: World creation and text edition
+	- **Promps**: Derived prompt text from spect to create scenes or illustrations
+	- **References**: Reference images attached to the prompt generation
+	- **Images**: Generated images
 - Extract `framework/prompts/10-specs` folder and add its files into `framework/prompts`.
 	- `README.md` can become `10-00-README.md`.
 	- Rename `08-README.md` to `08-00-README.md`

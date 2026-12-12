@@ -1,6 +1,6 @@
 # 03-02-v12-the-poolrooms-prompt — image catalog
 
-↖ [Generated images](../README.md) · ← [03-01-v12-the-poolrooms-prompt — image catalog](../03-01-v12-the-poolrooms-prompt/README.md) · → [03-03-v12-the-poolrooms-prompt — image catalog](../03-03-v12-the-poolrooms-prompt/README.md)
+↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [03-01-v12-the-poolrooms-prompt — image catalog](../03-01-v12-the-poolrooms-prompt/README.md) → [03-03-v12-the-poolrooms-prompt — image catalog](../03-03-v12-the-poolrooms-prompt/README.md)
 
 **Inventory:** 3 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

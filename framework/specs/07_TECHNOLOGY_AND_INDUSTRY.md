@@ -1,12 +1,12 @@
 # 07 · Technology and Industry
 
-↖ [Specification index](README.md) · ← [06 · Transportation](06_TRANSPORTATION.md) · → [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [06 · Transportation](06_TRANSPORTATION.md) → [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
 
 **Status:** Canon
 
 **Purpose:** Robotics, energy, production, facilities, industrial logistics, and civic-scale works.
 
-**Related:** [Transportation](06_TRANSPORTATION.md) · [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
+**Related:** [Transportation](06_TRANSPORTATION.md), [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)
 
 ## Contents
 

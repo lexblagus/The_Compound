@@ -1,6 +1,6 @@
 # 02 · World and Society
 
-↖ [Specification index](README.md) · ← [01 · Concept](01_CONCEPT.md) · → [03 · Planetary World](03_PLANETARY_WORLD.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [01 · Concept](01_CONCEPT.md) → [03 · Planetary World](03_PLANETARY_WORLD.md)
 
 **Status:** Canon — cross-cutting overview and chapter guide
 
@@ -16,4 +16,4 @@ The canon joins three scales: the personal Compound; a habitable, environmentall
 
 Cite the topical chapters for specific rules and values. The **10-01 · Specs** image set illustrates this overview’s subjects; its image IDs remain stable and do not mirror chapter numbers.
 
-**Illustrations:** [10 · Specs image catalog](../../generated/10-specs/README.md#10-01) · [10-01 prompt set](../prompts/10-specs/10-01-world-and-society.md)
+**Illustrations:** [10 · Specs image catalog](../../generated/10-specs/README.md#10-01), [10-01 prompt set](../prompts/10-specs/10-01-world-and-society.md)

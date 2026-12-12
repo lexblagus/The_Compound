@@ -8,20 +8,20 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 
 ## Start with the world
 
-- [**Framework overview**](framework/README.md) — how the documentation, visual rules and production workflow fit together.
-- [Canonical specification](framework/specs/README.md) — the source of truth for the world, its people, places and systems.
+- [**Framework**](framework/README.md) — how the documentation, visual rules and production workflow fit together.
+- [Specification](framework/specs/README.md) — the source of truth for the world, its people, places and systems.
 
 ## Browse images and prompts
 
 - [**Generated images**](generated/README.md) — the folder index for the image collections and Specs illustrations.
-- [Image prompt index](framework/prompts/README.md) — prompts derived from the canon.
+- [Framework prompts](framework/prompts/README.md) — prompts derived from the canon.
 - [Visual references](framework/references/README.md) — personal identity references and separate environmental guidance.
 
 ## Project navigation
 
-- [**Plans**](framework/plans/00_INDEX.md) — the documentation and illustration work, with execution status.
+- [**Framework plans**](framework/plans/00_INDEX.md) — the documentation and illustration work, with execution status.
 - [**Project skills**](skills/README.md) — agent-compatible procedures for reviewing canon, preparing prompts and maintaining image catalogs.
-- [Spool](Spool.md) — ideas and work to return to.
+- [🧵 Threads from the Spool](Spool.md) — ideas and work to return to.
 
 ## Local reading site
 
@@ -125,11 +125,11 @@ Every repository document is linked below, nested to match its folder structure.
       - [10 · Specs image prompts](framework/prompts/10-specs/README.md)
     - [Canonical Master Hero — The Compound](framework/prompts/canonical-master-hero.md)
     - [Framework prompts](framework/prompts/README.md)
-  - [The Compound — Framework](framework/README.md)
+  - [Framework](framework/README.md)
   - references/
     - [Visual references](framework/references/README.md)
   - specs/
-    - [The Compound Specification](framework/specs/README.md)
+    - [Specification](framework/specs/README.md)
     - [01 · Concept](framework/specs/01_CONCEPT.md)
     - [02 · World and Society](framework/specs/02_WORLD_AND_SOCIETY.md)
     - [03 · Planetary World](framework/specs/03_PLANETARY_WORLD.md)
@@ -188,7 +188,7 @@ Every repository document is linked below, nested to match its folder structure.
     - [99-etc — image catalog](generated/99-etc/README.md)
     - [TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf](<generated/99-etc/TS 04054_0.00_RSU 200 Series - Minimum Operating Standards for Rolling Stock - Common Interface Requirements.pdf>)
   - [Generated images](generated/README.md)
-- [Project introduction — README.md](README.md)
+- [Home](README.md)
 - skills/
   - compound-image-catalog/
     - [Maintain image catalogs](skills/compound-image-catalog/SKILL.md)

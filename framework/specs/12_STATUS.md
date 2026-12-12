@@ -1,12 +1,12 @@
 # 12 · Project Status
 
-↖ [Specification index](README.md) · ← [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md) · → [13 · Open Questions](13_OPEN_QUESTIONS.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md) → [13 · Open Questions](13_OPEN_QUESTIONS.md)
 
 **Status:** Project status; non-canonical summary
 
 **Purpose:** The current state of the project and its documentation, not a source of world rules.
 
-**Related:** [Plans](../plans/00_INDEX.md) · [Spool](../../Spool.md)
+**Related:** [Framework plans](../plans/00_INDEX.md), [Spool](../../Spool.md)
 
 ## World scope and canon
 

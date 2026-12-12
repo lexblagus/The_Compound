@@ -211,15 +211,9 @@ It occupies an elevated position among the inhabited cave entrances and architec
 
 Its most distinctive feature is a monumental glass façade composed of large, flat, planar glass panels.
 
-## Exact glass geometry — follow the second reference image
+## Exact glass geometry
 
-The second uploaded image is the authoritative reference for the direction of the glass façade.
-
-The first uploaded image shows the recurring incorrect interpretation. **Do not reproduce that inclination.**
-
-The intended structure resembles an enormous version of the inclined observation-deck glazing in the second reference.
-
-It consists of large, flat glass panels held by substantial diagonal structural ribs.
+The façade consists of large, flat glass panels held by substantial diagonal structural ribs. Its written geometry below is authoritative and self-contained.
 
 **The physical geometry is as follows:**
 - The upper edge of the glass is recessed inward, toward the cliff and the building interior.
@@ -227,13 +221,9 @@ It consists of large, flat glass panels held by substantial diagonal structural 
 - The glass plane therefore leans outward as it descends.
 - The supporting structural ribs follow the same direction.
 
-**The projected geometry must also match the reference:**
+**The projected geometry must also remain consistent:**
 
-When viewed from the same general orientation as the second reference, the structural ribs descend diagonally from upper-left to lower-right.
-
-Their lower endpoints are visibly farther to the right than their upper endpoints in the image.
-
-This is the required visual direction. Do not mirror or reverse it.
+In the intended camera composition, the structural ribs descend diagonally from upper-left to lower-right. Their lower endpoints are visibly farther to the right than their upper endpoints. Preserve this direction; do not mirror or reverse it.
 
 Use:
 - Large transparent flat glass panels.
@@ -267,7 +257,7 @@ Its elevated position provides views over the ocean and the lower coastal settle
 
 Inside is an enormous multilevel open shopping and distribution environment belonging to The Compound.
 
-Use the third previously supplied shopping-interior reference as the primary guide for the interior's spatial organization and atmosphere.
+Give the interior an open, multilevel spatial organization with distinct galleries, deep sightlines and comfortable browsing areas, connected to cave entrances, bridges, tunnels and transfer platforms.
 
 This is not a conventional shopping mall.
 
@@ -393,7 +383,7 @@ The railway infrastructure should follow the brutalist architectural language: s
 
 # 8. THE BEACHES — A SEQUENCE OF DISTINCT COASTAL PLACES
 
-Use the fifth previously supplied coastal reference as the primary guide for the beach composition.
+Compose the coastline as several distinct small beaches and coves shaped by local geography, not one continuous resort beach.
 
 Do not create one continuous, uniform resort beach.
 
@@ -473,7 +463,7 @@ Some beaches have a small cave entrance connecting directly to the mountain's in
 
 # 9. THE OCCASIONAL CLIFFSIDE HARBOR
 
-Use the fourth previously supplied coastal reference as a guide for the occasional harbor integrated into the cliff.
+If a harbor appears, keep it compact and functional, tucked into a natural recess at the foot of the cliff.
 
 A small harbor is tucked into a natural coastal recess at the foot of the mountain.
 
@@ -533,7 +523,7 @@ They should not dominate the image.
 
 # 11. COLOR, LIGHTING AND ATMOSPHERE
 
-Use the second previously supplied coastal reference as the primary guide for the overall color palette, lighting and atmospheric treatment.
+Use a naturally rich, cinematic palette without excessive saturation; soft daylight, warm interior light and distant haze should preserve geological detail.
 
 The image should be colorful, naturally rich and cinematic, without excessive saturation.
 
@@ -555,7 +545,7 @@ The concrete should remain warm and textured rather than cold, sterile gray.
 
 ### Lighting
 
-Prefer the atmospheric conditions of the second reference:
+Use the following lighting conditions:
 - Soft, diffused daylight.
 - A partly cloudy sky.
 - Subtle sunlight illuminating portions of the cliff.
@@ -630,7 +620,7 @@ The monumental flat, outward-inclined glass façade reveals the open shopping en
 
 Its upper edge is recessed toward the cliff, while its lower edge projects outward.
 
-**In the projected image, the structural ribs must descend diagonally from upper-left to lower-right, matching the second glass reference.**
+**In the projected image, the structural ribs must descend diagonally from upper-left to lower-right.**
 
 The glass is planar, with straight structural ribs and visible mechanical supports.
 
@@ -689,7 +679,7 @@ Do not:
 - Place the shopping structure at beach level.
 - Make the shopping structure a vertical glass skyscraper.
 - Reverse the glass inclination.
-- Make the structural ribs descend diagonally from upper-right to lower-left in the intended reference orientation.
+- Do not reverse the structural ribs so they descend from upper-right to lower-left.
 - Make the glass structure curved, domed or airship-shaped.
 - Make the glass structure a slanted roof.
 - Make the glass structure a generic greenhouse or airport terminal.

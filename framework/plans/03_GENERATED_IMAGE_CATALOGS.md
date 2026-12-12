@@ -1,6 +1,6 @@
 # 03 — Image Catalogs for Generated and Reference Assets
 
-↖ [Plans](00_INDEX.md) · ← [Plan 02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md) ← [02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
 **Status:** Complete; executed 2026-12-08 and extended 2026-12-09. The catalogs cover 482 images across 21 image-bearing folders, plus 11 visual references.
 

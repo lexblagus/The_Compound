@@ -1,12 +1,12 @@
 # 08 · People and Daily Life
 
-↖ [Specification index](README.md) · ← [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) · → [09 · Visual Language](09_VISUAL_LANGUAGE.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) → [09 · Visual Language](09_VISUAL_LANGUAGE.md)
 
 **Status:** Canon
 
 **Purpose:** Human presence, personal and shared places, relationships, clothing, and social life.
 
-**Related:** [Transportation](06_TRANSPORTATION.md) · [Daily Closeups](10_DAILY_CLOSEUPS.md)
+**Related:** [Transportation](06_TRANSPORTATION.md), [Daily Closeups](10_DAILY_CLOSEUPS.md)
 
 ## Contents
 

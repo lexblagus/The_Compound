@@ -1,10 +1,10 @@
 # Visual references
 
-↖ [Framework home](../README.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md)
 
 This catalog contains the generated identity and body sheets for recurring people. Use them for appearance and body continuity only; the neutral studio clothing and backgrounds are not scene canon.
 
-**Governing guidance:** [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md).
+**Governing guidance:** [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md).
 
 ## Personal appearance references
 

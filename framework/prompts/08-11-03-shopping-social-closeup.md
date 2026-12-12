@@ -6,7 +6,7 @@ Intimate shared-moment documentary photograph during an ordinary shopping stop i
 
 ## Reference guidance
 
-Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#her) when she is visible. Use them only for broad identity continuity; do not copy poses, outfits or backgrounds. I am red-haired. Use the market and coastal images only as environmental/style guidance; do not copy their people, signage or compositions.
+Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#her) when she is visible. Use them only for broad identity continuity; do not copy poses, outfits or backgrounds. I am red-haired. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the market, people and rail setting; follow the scene-specific canon below.
 
 For this scene, apply the following canon:
 

@@ -6,7 +6,7 @@ Wide documentary photograph of an autonomous dam construction project after year
 
 ## Reference guidance
 
-Use [Construction spiders](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), and [Transportation](../specs/06_TRANSPORTATION.md) for route and track context. The natural landscape references can guide humidity, vegetation and atmospheric depth without being copied.
+Use [Construction spiders](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), and [Transportation](../specs/06_TRANSPORTATION.md) for route and track context. Use [Planetary World](../specs/03_PLANETARY_WORLD.md) and [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) for humidity, vegetation, terrain and atmospheric depth.
 
 For this scene, apply the following canon:
 

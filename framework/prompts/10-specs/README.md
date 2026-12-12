@@ -1,6 +1,6 @@
 # 10 · Specs image prompts
 
-↖ [Prompt index](../README.md) · ← [08 · Daily Closeups prompts](../08-README.md) · ↗ [10 · Specs image catalog](../../../generated/10-specs/README.md)
+↖ [Home](../../../README.md) ↖ [Framework](../../README.md) ↖ [Framework prompts](../README.md) ← [08 · Daily Closeups — Life in the Compound](../08-README.md) ↗ [10 · Specs illustrations](../../../generated/10-specs/README.md)
 
 This is the **10 · Specs** image series. Each file contains independent prompts for a substantive chapter or chapter group. The written specification remains authoritative; images illustrate rather than define canon.
 

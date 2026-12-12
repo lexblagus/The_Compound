@@ -1,12 +1,12 @@
 # 06 · Transportation
 
-↖ [Specification index](README.md) · ← [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md) · → [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [05 · Architecture and Sites](05_ARCHITECTURE_AND_SITES.md) → [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
 
 **Status:** Canon
 
 **Purpose:** Railway systems, vehicles, movement, railway life, and private domestic rail infrastructure.
 
-**Related:** [Architecture and Sites](05_ARCHITECTURE_AND_SITES.md) · [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) · [Daily Closeups](10_DAILY_CLOSEUPS.md)
+**Related:** [Architecture and Sites](05_ARCHITECTURE_AND_SITES.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md), [Daily Closeups](10_DAILY_CLOSEUPS.md)
 
 ## Contents
 

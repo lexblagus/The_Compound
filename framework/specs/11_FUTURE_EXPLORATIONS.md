@@ -1,12 +1,12 @@
 # 11 · Future Explorations
 
-↖ [Specification index](README.md) · ← [10 · Daily Closeups](10_DAILY_CLOSEUPS.md) · → [12 · Project Status](12_STATUS.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [10 · Daily Closeups](10_DAILY_CLOSEUPS.md) → [12 · Project Status](12_STATUS.md)
 
 **Status:** Proposal; non-canonical
 
 **Purpose:** Potential environments and spaces to explore. These ideas remain proposals unless deliberately promoted to canon.
 
-**Related:** [Canon index](README.md) · [Project status](12_STATUS.md)
+**Related:** [Canon index](README.md), [Project status](12_STATUS.md)
 
 ## Contents
 

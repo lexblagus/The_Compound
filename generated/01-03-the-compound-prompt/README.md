@@ -1,6 +1,6 @@
 # 01-03-the-compound-prompt — image catalog
 
-↖ [Generated images](../README.md) · ← [01-02-the-compound-prompt — image catalog](../01-02-the-compound-prompt/README.md) · → [01-04-the-compound-prompt — image catalog](../01-04-the-compound-prompt/README.md)
+↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [01-02-the-compound-prompt — image catalog](../01-02-the-compound-prompt/README.md) → [01-04-the-compound-prompt — image catalog](../01-04-the-compound-prompt/README.md)
 
 **Inventory:** 4 image files directly in this folder. These are grouped by their prompt or subject IDs; only direct assets are shown.
 

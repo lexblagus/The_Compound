@@ -1,6 +1,6 @@
 # Framework plans
 
-↖ [Framework home](../README.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md)
 
 Plans for the project's documentation, illustrations, image catalogs and reading website. Each plan records its scope, dependencies and execution status.
 

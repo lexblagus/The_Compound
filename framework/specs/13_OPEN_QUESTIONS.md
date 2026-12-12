@@ -1,12 +1,12 @@
 # 13 · Open Questions
 
-↖ [Specification index](README.md) · ← [12 · Project Status](12_STATUS.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [12 · Project Status](12_STATUS.md)
 
 **Status:** Open questions and provisional values
 
 **Purpose:** Items that remain provisional or unresolved; do not present them as settled facts.
 
-**Related:** [Planetary canon](03_PLANETARY_WORLD.md#planetary-specification) · [Reference catalog](../references/README.md)
+**Related:** [Planetary canon](03_PLANETARY_WORLD.md#planetary-specification), [Reference catalog](../references/README.md)
 
 ## Open questions and provisional values
 

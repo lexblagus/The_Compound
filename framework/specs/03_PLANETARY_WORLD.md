@@ -1,12 +1,12 @@
 # 03 · Planetary World
 
-↖ [Specification index](README.md) · ← [02 · World and Society](02_WORLD_AND_SOCIETY.md) · → [04 · Society and Time](04_SOCIETY_AND_TIME.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [02 · World and Society](02_WORLD_AND_SOCIETY.md) → [04 · Society and Time](04_SOCIETY_AND_TIME.md)
 
 **Status:** Canon
 
 **Purpose:** The planet's astronomical context, human habitability, regional biomes, geology, hydrology and natural cave systems.
 
-**Related:** [05 · Architecture and Sites — Caves and Tunnels](05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) · [04 · Society and Time](04_SOCIETY_AND_TIME.md)
+**Related:** [05 · Architecture and Sites — Caves and Tunnels](05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels), [04 · Society and Time](04_SOCIETY_AND_TIME.md)
 
 ## Contents
 

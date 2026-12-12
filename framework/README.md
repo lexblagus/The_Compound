@@ -1,15 +1,15 @@
-# The Compound — Framework
+# Framework
 
-↖ [Project introduction](../README.md)
+↖ [Home](../README.md)
 
 ## Navigation
 
-- **[Specifications](specs/README.md)** — enter the numbered world canon and its derived media rules.
-- **[Plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
-- **[Image prompt index](prompts/README.md)** — derived prompts grouped by series and source chapter.
+- **[Specification](specs/README.md)** — enter the numbered world canon and its derived media rules.
+- **[Framework plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
+- **[Framework prompts](prompts/README.md)** — derived prompts grouped by series and source chapter.
 - **[Generated images](../generated/README.md)** — browse the image folders; this index separates Specs illustrations from other image collections.
-- **[References](references/README.md)** — personal and environmental visual references.
-- **[Archive](archive/README.md)** — historical specification snapshots retained for provenance.
+- **[Visual references](references/README.md)** — personal and environmental visual references.
+- **[Framework archive](archive/README.md)** — historical specification snapshots retained for provenance.
 
 ## Documentation vision
 

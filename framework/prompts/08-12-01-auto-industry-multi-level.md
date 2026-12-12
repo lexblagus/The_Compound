@@ -6,7 +6,7 @@ Human-scale industrial documentary photograph from an inspection route inside a 
 
 ## Reference guidance
 
-Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the distinctions between micro-freight service robots, human auxiliaries, construction spiders and fixed machinery. Environmental references may guide cave and public-infrastructure materials only, not a copied factory composition.
+Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the distinctions between micro-freight service robots, human auxiliaries, construction spiders and fixed machinery. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave and public-infrastructure materials; follow the factory requirements below rather than reproducing a specific composition.
 
 For this scene, apply the following canon:
 

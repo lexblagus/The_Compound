@@ -1,12 +1,12 @@
 # 10 · Daily Closeups
 
-↖ [Specification index](README.md) · ← [09 · Visual Language](09_VISUAL_LANGUAGE.md) · → [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Specification](README.md) ← [09 · Visual Language](09_VISUAL_LANGUAGE.md) → [11 · Future Explorations](11_FUTURE_EXPLORATIONS.md)
 
 **Status:** Media rules
 
 **Purpose:** Series-specific viewpoint, identity references, cameos, scene framing, and prompt construction. Label it **08 · Daily Closeups** in headings and table rows; filenames retain the `08` prefix.
 
-**Related:** [Transportation](06_TRANSPORTATION.md) · [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md) · [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md) · [Visual Language](09_VISUAL_LANGUAGE.md)
+**Related:** [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md), [Visual Language](09_VISUAL_LANGUAGE.md)
 
 ## Daily Closeups: scope and visual register
 

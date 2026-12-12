@@ -6,7 +6,7 @@ Direct first-person photograph from my viewpoint at a small human-run café insi
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever a hand, arm, reflection or other protagonist detail is visible. Environmental references may guide the cave, public circulation, market density and tropical landscape without being copied literally.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever a hand, arm, reflection or other protagonist detail is visible. Ground the cave, public circulation, market density and tropical landscape in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below.
 
 For this scene, apply the following canon:
 

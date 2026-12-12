@@ -6,7 +6,7 @@ Direct first-person street-level photograph from my viewpoint while I walk throu
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Environmental references may guide cave materials, tropical landscape, public-market circulation and elevated infrastructure without being copied literally.
+This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Ground the cave materials, tropical landscape, public-market circulation and elevated infrastructure in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md), applying the scene-specific canon below.
 
 For this scene, apply the following canon:
 
