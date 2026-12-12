@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **23 image-bearing folders**. The folders contain **517 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; existing image files were not moved or renamed.
+This index links to the visual catalog in each of the **23 image-bearing folders**. The folders contain **523 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; existing image files were not moved or renamed.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -42,8 +42,8 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
-| 11 · Rail Nomad Gatherings | [11-rail-nomad-gatherings/](<./11-rail-nomad-gatherings/README.md>) | 3 |
-| 12 · Spider-Suspended Canopy | [12-spider-suspended-canopy/](<./12-spider-suspended-canopy/README.md>) | 3 |
+| 11 · Rail Nomad Gatherings | [11-rail-nomad-gatherings/](<./11-rail-nomad-gatherings/README.md>) | 7 |
+| 12 · Spider-Suspended Canopy | [12-spider-suspended-canopy/](<./12-spider-suspended-canopy/README.md>) | 5 |
 
 ## Other image folders
 

@@ -484,20 +484,47 @@ Purpose: explore the owner's passion for cinema and the quiet domestic character
 
 ### O. Rail Nomad Gatherings
 
-Rail nomadism, moving homes, shared carriers, and visits aboard a moving carrier are established in [06 · Transportation — The Nomadic Railway World](06_TRANSPORTATION.md#the-nomadic-railway-world). These images explore one possible social event and its setting; a party aboard a carrier is not a new universal rule or dress code.
+Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, and synchronized mini-train docking to a moving carrier are established in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers). These images explore one possible social event and its visual setting; a party aboard a carrier is not a new universal rule or dress code. The lower-side view illustrates the canon docking system, not a new transfer procedure.
 
 | Fjord-side arrival | Gathering in motion | Saloon portrait |
 |---|---|---|
 | <a href="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png" alt="Guests arrive in mini-trains at a stopped carrier's fjord-side saloon." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png" alt="A social gathering travels inside a large carrier crossing a dry highland steppe." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png" alt="A close portrait of me inside the moving saloon, with her in the background." width="240"></a> |
 | *Visual exploration only; [prompt 11-01](../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01).* | *Visual exploration only; [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* | *Visual exploration only; [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* |
 
+#### 11-02 · Mini-trains approaching beneath the freight deck
+
+These variations show one-person mini-trains approaching the dedicated 0.35 m-gauge side guideway beneath the large carrier's platform edge. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers); the generated views are not technical references for the exact docking interface.
+
+| Side arrival · 02 | Side arrival · 03 |
+|---|---|
+| <a href="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png" alt="A one-person mini-train approaches along a lower guideway beside the moving freight carrier." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png" alt="Mini-trains travel beside and below the freight platform on a separate supported rail pair." width="240"></a> |
+| *Variation of [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* | *Variation of [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* |
+
+#### 11-03 · Wider saloon portraits
+
+These variations frame me as part of the shared saloon, with the room, other travelers, and passing landscape visible. The wardrobe guidance favors a well-cut dress and excludes boho styling.
+
+| Saloon setting · 02 | Saloon setting · 03 |
+|---|---|
+| <a href="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png" alt="Me in a well-cut dress inside the moving saloon, with its travelers and windowed interior in view." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png" alt="A wider view of me in a dress within the shared saloon as the tropical valley passes outside." width="240"></a> |
+| *Variation of [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* | *Variation of [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* |
+
 ### P. Spider-Suspended Cave Canopy
 
-The [Underground Canopy](06_TRANSPORTATION.md#transportation-and-parking) and spider construction ecology are established concepts. This proposal explores a particular multi-level cable network and a suspended mini-train route across connected natural chambers, passages, and engineered tunnels. The images do not set new span lengths, cable specifications, or track dimensions.
+The [Underground Canopy](06_TRANSPORTATION.md#transportation-and-parking) and spider construction ecology are established concepts. This proposal explores a particular multi-level cable network and a suspended mini-train route across connected natural chambers, passages, and engineered tunnels. The cantilever-like rail extension is an image study only; it does not set new span lengths, cable specifications, or track dimensions.
 
 | Cave platform network | Suspended mini-train crossing | Cable maintenance |
 |---|---|---|
 | <a href="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png" alt="Several cable-supported platforms connect bounded cave chambers, with spiders installing anchors." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png"><img src="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png" alt="A single-person mini-train follows supported paired rails from a cave chamber into a tunnel." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png" alt="A task-built spider robot adjusts a tensioner at a cave-platform cable anchor." width="240"></a> |
 | *Visual exploration only; [prompt 12-01](../prompts/12-01-spider-suspended-canopy-network.md#12-01).* | *Visual exploration only; [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* | *Visual exploration only; [prompt 12-03](../prompts/12-03-spider-cable-maintenance.md#12-03).* |
+
+#### 12-02 · Cantilever-like railway into the cave
+
+These variations bring the suspended railway closer to the scale and framing of the [Underground Canopy reference](../../generated/10-specs/10-02-03-underground-canopy.png): a paired-rail truss projects from an anchored rock ledge over a deep, bounded cave chamber.
+
+| Cantilever-like route · 02 | Cantilever-like route · 03 |
+|---|---|
+| <a href="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png" alt="A supported mini-train track projects from a rock-anchored truss over the cave void." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png" alt="A cantilever-like paired-rail bridge extends from the cave wall into a shadowed chamber." width="240"></a> |
+| *Variation of [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* | *Variation of [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* |
 
 ---
