@@ -8,6 +8,12 @@
 
 The former monolithic specification has been retired in favor of this numbered chapter set. This README is the single canonical entry point.
 
+![A high-altitude regional panorama links the mountain Compound with settlements, caves, railways and industry.](../../generated/10-specs/10-00-01-world-atlas-overview.png)
+
+
+*This orientation view introduces the world; the canon remains in the numbered chapters.*
+[Prompt](../prompts/10-00-README.md#10-00-01)
+
 ## How to use this index
 
 Use the numbered chapter files and heading links for citations. Chapters 01–08 hold established world canon. Chapter 02 is the cross-cutting overview and navigation map; detailed rules live in the relevant topical chapters. Chapters 09–10 define visual and Daily Closeups media guidance. Chapters 11–13 hold proposals, project status and unresolved questions.

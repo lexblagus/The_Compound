@@ -8,6 +8,12 @@
 
 ## Concept
 
+![A high-altitude panorama links the tropical mountain Compound to cities, caves, railways and industry across the wider planet.](../../generated/10-specs/10-00-01-world-atlas-overview.png)
+
+
+*The Compound is one inhabited place in a much wider world.*
+[Prompt](../prompts/10-00-README.md#10-00-01)
+
 **The Compound** began as an imagined “workshop,” but the idea grew beyond that term.
 
 It is a **private creative-industrial habitat**: a gigantic personal environment for making, designing, experimenting, researching, learning, exploring, storing, repairing, relaxing and living.

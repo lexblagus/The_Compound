@@ -31,6 +31,12 @@ Railways are deeply integrated into life across the planet, connecting Compounds
 
 #### Standard dimensions and gauges
 
+![Four railway vehicle classes sit side by side on distinct parallel track pairs, from micro-freight to large carrier.](../../generated/10-specs/10-03-05-railway-scale-comparison.png)
+
+
+*The image is an approximate visual comparison; use the dimension table as authority.*
+[Prompt](../prompts/10-03-transportation.md#10-03-05)
+
 All railway dimensions use metres. Vehicle dimensions are nominal exterior envelopes; running gear, transfer decks and required clearances are additional unless specified.
 
 - **Micro-freight:** the standard pod is 0.5 m × 0.5 m × 0.5 m, including refrigerated delivery pods. It runs on a two-rail light track with a nominal 0.35 m gauge. Specialized shells and cargo fittings remain within this standard envelope.
@@ -73,6 +79,12 @@ Micro-freight pods use either track. Two pods can travel side by side, or the tr
 An in-motion delivery to a mini-train uses a designated docking section with a separate micro-freight pair placed beyond the mini-train's swept envelope or on a protected lower level. The pod matches the mini-train's speed, locks to a delivery port, transfers its cargo, and returns to its route. The four-rail corridor by itself is not used for this handoff while occupied by a mini-train.
 
 #### Module trams, large carriers and transfers
+
+![A large carrier supports one room module with separate mini-train guideways in its side zones.](../../generated/10-specs/10-03-06-module-carrier-side-guideways.png)
+
+
+*The heavy carrier track and small-gauge guideways remain physically distinct.*
+[Prompt](../prompts/10-03-transportation.md#10-03-06)
 
 An autonomous module tram carries one standard module at a time on the 5 m heavy gauge. It supports either the 10 m standard module or the 20 m double-length module on a correspondingly sized sled or wagon. A 0.35 m-gauge micro-freight pair runs through a protected underframe channel with 0.8 m clear height. The 0.5 m pod can pass beneath the module and deliver through a secure lower module port. The channel is too small for a mini-train; people reach a module from a stopped mini-train at a passenger access platform.
 

@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md) ← [02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Complete; executed 2026-12-08 and extended 2026-12-09. The catalogs cover 482 images across 21 image-bearing folders, plus 11 visual references.
+**Status:** Complete; catalog work executed 2026-12-08 and extended through 2026-12-11. The current library contains 511 generated images across 21 image-bearing folders and 8 visual references (7 personal identity/body sheets and 1 coastal-cliff environment reference).
 
 ## Purpose
 
@@ -43,7 +43,7 @@ Catalogs are navigation and discovery aids, not a new source of canon. They do n
 
 ## Relationship to 10 · Specs
 
-The 26 Plan 02 illustrations under generated/10-specs/ are included in both the generated root index and their folder catalog, and the relevant chapters link to the selected images. The catalog remains the central browseable inventory; the chapter pages use only contextual illustrations rather than duplicating the full gallery.
+The 52 Plan 02 illustrations under generated/10-specs/ are included in both the generated root index and their folder catalog, and the relevant chapters link to the selected images. The catalog remains the central browseable inventory; the chapter pages use only contextual illustrations rather than duplicating the full gallery.
 
 ## Execution checklist
 
@@ -53,14 +53,14 @@ The 26 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - [x] Add a README.md catalog to all 21 image-bearing directories, listing direct files only; the nested incoming folder has no images and needs no catalog.
 - [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
 - [x] Link generated, reference and prompt navigation from the framework indexes.
-- [x] Include all 26 illustrations from 10 · Specs in the generated root and local catalog.
+- [x] Include all 52 illustrations from 10 · Specs in the generated root and local catalog.
 - [x] Check all 482 previews and local links against the files on disk; confirm no image was moved or renamed.
 
 ## Execution record
 
 - Created one root index and 20 per-folder catalogs at initial completion, covering 481 images in PNG, JPEG/JPG and SVG formats.
 - Extended the index with a 21st folder catalog and the canonical master hero image, bringing the library total to 482 images.
-- Cataloged 8 personal appearance references using neutral IDs and 3 environmental/robotics references with scene-specific guidance and the existing do-not-copy boundary. The personal-reference identity mapping remains unassigned.
+- The current visual-reference catalog contains seven personal identity/body sheets and one coastal-cliff environmental reference with a scene-specific do-not-copy boundary. No separate robotics-reference set is maintained.
 - Kept all 179 images in generated/99-etc explicitly unclassified because project records do not establish their origin; its `incoming/` subfolder currently contains no images. Listed the supplementary PDF separately.
 - Checked that each image-bearing folder has one preview per direct image, all root catalog links resolve, and all checked local links exist.
 - The catalog update did not edit, move or rename existing image files.

@@ -47,6 +47,12 @@ The society's defining feature is not technological acceleration or centralized 
 
 ### Settled people and time nomads
 
+![A returning traveler reunites with relatives after the home world has advanced further.](../../generated/10-specs/10-01-07-time-nomad-reunion.png)
+
+
+*The traveler’s own elapsed time can be much shorter than the time passed at home.*
+[Prompt](../prompts/10-01-world-and-society.md#10-01-07)
+
 Two broad lifestyles coexist:
 
 - **Settled people** choose continuity in a particular period, place or community. They may remain with loved ones, develop a home, maintain relationships and experience the unfolding of ordinary life.
@@ -103,6 +109,12 @@ Temporal Exodus is a personal or collective choice to use spatially addressed tu
 People may make these journeys at different times and for different reasons. Their subjective aging follows the time they personally experience. The social consequences of separation, reunion and a later home-world date matter, but Temporal Exodus does not require a planetary evacuation, environmental recovery or the departure of everyone.
 
 ### Planetary Exodus
+
+![Autonomous machines maintain a settlement and restore a watershed during a long human absence.](../../generated/10-specs/10-01-08-planetary-exodus-restoration.png)
+
+
+*A possible post-Exodus interval can include patient ecological and infrastructure care.*
+[Prompt](../prompts/10-01-world-and-society.md#10-01-08)
 
 A planetary Exodus is a distinct, large-scale event associated with a secular planetary need: a long-term environmental recovery, transformation or other benefit intended for the whole of humanity and the planet.
 

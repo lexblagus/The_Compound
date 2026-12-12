@@ -112,6 +112,12 @@ The planet orbits in an astronomical setting that includes a black hole. The bla
 
 ### Climate and environmental diversity
 
+![A cool temperate fjord region with forested slopes, broad water and a supported railway.](../../generated/10-specs/10-01-05-temperate-fjord-region.png)
+
+
+*The Compound’s tropical region is one part of a planet with distinct habitable biomes.*
+[Prompt](../prompts/10-01-world-and-society.md#10-01-05)
+
 The planet should support a wide range of recognizable environments, including:
 
 - tropical rainforests and humid lowlands
@@ -177,6 +183,12 @@ Freshwater does not automatically mean potable water. Local microbiological and 
 Hydroelectric power is important in suitable regions. Its availability depends on rainfall, elevation differences, river flow, storage and ecological constraints. The Compound's cascading hydroelectric system should remain physically tied to the local mountain watershed.
 
 ### Geology and natural cave systems
+
+![Connected natural cave chambers, shafts and streams open to daylight through a large roof collapse.](../../generated/10-specs/10-01-06-karst-cave-province.png)
+
+
+*A network of chambers and openings creates depth without one unsupported void.*
+[Prompt](../prompts/10-01-world-and-society.md#10-01-06)
 
 The planet has several cave-forming geological provinces, including one unusually extensive natural cave region around the Compound. Cave systems remain geographically concentrated and geologically coherent. Natural caves form through geological and hydrological processes, not through autonomous construction machines.
 

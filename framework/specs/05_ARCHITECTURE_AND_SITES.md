@@ -90,6 +90,12 @@ This distinction is crucial.
 
 ## Modular Logic
 
+![A room module moves through a mountain transfer hall with clear rail bays, lifts and inspection access.](../../generated/10-specs/10-02-05-modular-transfer-hall.png)
+
+
+*This visualizes a possible transfer hall; the specific layout remains exploratory in chapter 11.*
+[Prompt](../prompts/10-02-architecture-and-sites.md#10-02-05)
+
 The modular system should feel physically possible.
 
 The inspiration is partly the conceptual interchangeability of the movie *Cube*, but translated into real industrial architecture.
@@ -278,6 +284,12 @@ They should disappear into darkness and imply an underground world extending far
 
 
 ### Roof-open chambers and inhabited districts
+
+![A populated cave district gathers around a broad natural roof opening with terraces and supported routes.](../../generated/10-specs/10-02-06-cenote-social-compound.png)
+
+
+*Roof-open chambers can combine cave geology, daylight and social life.*
+[Prompt](../prompts/10-02-architecture-and-sites.md#10-02-06)
 
 The inhabited cave province includes both fully roofed underground passages and natural openings to the surface. A recurring settlement type places a plaza, neighborhood or civic space in or beside a large collapse chamber, doline or karst window. Some openings hold water and may read as cenote-like; others expose dry rock, vegetation and sky. Roof-open districts connect to enclosed cave passages rather than making the whole underground world one continuous open void.
 

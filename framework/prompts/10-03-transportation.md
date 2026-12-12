@@ -1,6 +1,6 @@
 # 10-03 — Specs: Transportation
 
-- **Source chapter:** [06 — Transportation](../../specs/06_TRANSPORTATION.md)
+- **Source chapter:** [06 — Transportation](../specs/06_TRANSPORTATION.md)
 - **Prompt role:** Derived illustrations; railway dimensions and topology in the source chapter remain authoritative.
 - **Set:** Four independent images, each focused on one legible transport situation. Generate no collages, diagrams or multi-panel layouts.
 
@@ -10,9 +10,10 @@ Documentary photographs of working infrastructure integrated into lived landscap
 
 ---
 
+<a id="10-03-01"></a>
 ## 10-03-01 — Mini-train exploration across open country
 
-- **Output:** [10-03-01-mini-train-open-landscape.png](../../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
+- **Output:** [10-03-01-mini-train-open-landscape.png](../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
 - **Placement:** Transportation Network / Mini-train exploration.
 - **Alt text:** A single-person mini-train follows a supported railway through a green mountain valley toward a connected station.
 - **Caption:** The railway is both practical transport and a way to explore the planet.
@@ -27,9 +28,10 @@ Apply **Mini-train exploration**, **The railway as landscape**, **Standard dimen
 
 ---
 
+<a id="10-03-02"></a>
 ## 10-03-02 — Flush tramway through a public district
 
-- **Output:** [10-03-02-public-embedded-tramway.png](../../../generated/10-specs/10-03-02-public-embedded-tramway.png)
+- **Output:** [10-03-02-public-embedded-tramway.png](../../generated/10-specs/10-03-02-public-embedded-tramway.png)
 - **Placement:** Rail surface by context; social railway life.
 - **Alt text:** A compact tram-like wagon train crosses a busy public plaza on flush rails set into level paving.
 - **Caption:** In people-populated places, embedded rails preserve easy pedestrian crossings while remaining continuous and mechanically legible.
@@ -40,13 +42,14 @@ Photograph a lively but orderly public plaza assembled around small movable shop
 
 ### Reference guidance
 
-Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../../specs/08_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
+Apply **Rail surface by context**, **Visual continuity for railway depictions**, and **Public commercial life** in [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md). Pedestrian priority changes rail surface treatment, not the vehicle gauge or continuity.
 
 ---
 
+<a id="10-03-03"></a>
 ## 10-03-03 — Mobile homes at a scenic siding
 
-- **Output:** [10-03-03-mobile-homes-scenic-siding.png](../../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
+- **Output:** [10-03-03-mobile-homes-scenic-siding.png](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
 - **Placement:** The Nomadic Railway World — Mobile living and destinations.
 - **Alt text:** A few distinct mobile homes stand on coupled carrier wagons beside a supported railway in a broad mountain landscape.
 - **Caption:** Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.
@@ -61,9 +64,10 @@ Apply **The Nomadic Railway World**, **Mobile living**, **Destinations and tempo
 
 ---
 
+<a id="10-03-04"></a>
 ## 10-03-04 — Private bedroom platform and personal trainset
 
-- **Output:** [10-03-04-private-domestic-railway.png](../../../generated/10-specs/10-03-04-private-domestic-railway.png)
+- **Output:** [10-03-04-private-domestic-railway.png](../../generated/10-specs/10-03-04-private-domestic-railway.png)
 - **Placement:** Private domestic railway.
 - **Alt text:** A cozy bedroom hall opens onto a protected underground platform where a personal service wagon docks on supported track.
 - **Caption:** Private domestic trains arrive through a permission-controlled tunnel block and extend the resident’s intimate home.
@@ -77,6 +81,44 @@ Photograph one intimate but monumental bedroom hall deep inside natural mountain
 Apply **Private domestic railway** and **The owner's dispersed personal railway home**. The bedroom sits in a private hall; the personal trainset is normally stored on private underground tracks. Keep rails conventional and supported, and show physical docking alignment. Do not expose intimate bath/wardrobe interiors to public circulation.
 
 ---
+
+
+---
+
+<a id="10-03-05"></a>
+## 10-03-05 — Four railway scales, one product-catalog view
+
+- **Output:** [10-03-05-railway-scale-comparison.png](../../generated/10-specs/10-03-05-railway-scale-comparison.png)
+- **Placement:** 06 · Transportation — Standard dimensions and gauges.
+- **Alt text:** Four railway vehicles stand side by side on separate supported track pairs, from a micro-freight pod to a large carrier.
+- **Caption:** Distinct vehicle classes and gauges make the railway system legible at a glance.
+
+### Prompt
+
+Create a clean, label-free product-catalog photograph of four real-scale railway vehicles arranged side by side on four separate, straight, parallel track pairs in a spacious industrial test hall. Show, in order: a 0.5 m micro-freight rail pod on its 0.35 m-gauge pair; a single-person mini-train car about 2 m long, 1 m wide and 2 m high on its own 0.35 m pair; a standard room module on a heavy 5 m-gauge carrier wagon; and a large carrier wagon about 20 m long and 10 m wide, also on the heavy gauge, carrying one standard module. Use one adult standing safely beside the vehicles as an unlabelled scale cue. Keep each vehicle fully visible and its proportions distinct; there is no need to fit every 20 m length into a forced frontal view—use a slight elevated three-quarter view along the parallel tracks. Clearly separate small-gauge and heavy-gauge routes. Exact continuous paired rails, sleepers and supported track beds. No labels, text, dimensions, logos, roads, cars, intersecting rails, impossible gauge changes, stacked modules or miniature-looking carrier.
+
+### Reference guidance
+
+Apply **Standard dimensions and gauges**, **Visual continuity for railway depictions**, and **Rail surface by context** in 06 · Transportation. The visual comparison is explanatory, but generated proportions may be imperfect; the written dimension table remains authoritative.
+
+---
+
+<a id="10-03-06"></a>
+## 10-03-06 — A standard module carrier in transit
+
+- **Output:** [10-03-06-module-carrier-side-guideways.png](../../generated/10-specs/10-03-06-module-carrier-side-guideways.png)
+- **Placement:** 06 · Transportation — Heavy module and carrier gauge.
+- **Alt text:** A wide carrier supports one room module while narrow mini-train guideways occupy the side zones.
+- **Caption:** The carrier’s wide deck provides clearance for the module and separate small-rail access along both sides.
+
+### Prompt
+
+Photograph one standard 20 m by 10 m large-carrier wagon moving slowly through a broad, straight, well-supported mountain transfer corridor. A single 20 m room module, 5 m wide and 2.5 m high, sits centered on the heavy-gauge deck. Preserve the 2.5 m side zones on both sides; show narrow, separate 0.35 m-gauge mini-train guideways there, with a single-person mini-train parked securely on one guideway. The main carrier rails are one continuous 5 m-gauge pair beneath the platform sides, visibly supported by sleepers and a structural bed. Include a human technician safely on a side walkway for scale. Concrete, steel, service lighting and a visible tunnel curve ahead only if the rails remain broad and continuous. No other vehicles, no track overlap, no tiny module, no carrier legs or road wheels, no impossible track transition, no labels.
+
+### Reference guidance
+
+Apply **Standard dimensions and gauges**, **Large carrier**, **Visual continuity for railway depictions**, and **Rail surface by context** in 06 · Transportation. Maintain the stated relative sizes and do not merge the heavy and mini-train gauges.
+
 
 ## Output record
 

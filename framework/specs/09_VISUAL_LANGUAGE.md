@@ -66,6 +66,12 @@ Use motivated light sources and preserve a clear exposure hierarchy. Cool ambien
 
 ### Atmospheric mood
 
+![A supported railway crosses a distant fjord beneath layered cloud and soft late-afternoon light.](../../generated/10-specs/10-06-05-atmospheric-fjord-railway.png)
+
+
+*Weather and distance create atmosphere while the infrastructure stays legible.*
+[Prompt](../prompts/10-06-visual-language.md#10-06-05)
+
 The world may produce a subtly eerie, almost mystical atmosphere while remaining physically credible. Favor immense scale, isolation, stillness, humid haze, long sightlines, softened distance, restrained color shifts and carefully controlled light. These effects come from the environment and composition, not supernatural forces or impossible architecture.
 
 The planet's atmospheric optics may be tuned to create a distinctive but modest quality of daylight: gentle wavelength-dependent color shifts, layered haze, and occasional subtle distortion near the horizon under suitable conditions. Keep the sky and landscape recognizable and habitable. Do not imply that the ozone layer acts as a strong refractive lens; the exact atmospheric composition and optical mechanism remain open pending a physically coherent planetary profile.
@@ -128,6 +134,12 @@ This gradient is one of the project’s most important compositional ideas.
 ---
 
 ## Visual Density
+
+![A diverse group crosses a public concourse in practical clothes from varied eras and color palettes.](../../generated/10-specs/10-06-04-diverse-public-wardrobe.png)
+
+
+*Everyday clothing can range from simple and modern to vintage, technical and occasional elegance.*
+[Prompt](../prompts/10-06-visual-language.md#10-06-04)
 
 The image should be extremely sharp and detailed, but not chaotic.
 

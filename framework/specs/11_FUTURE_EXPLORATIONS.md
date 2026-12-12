@@ -26,6 +26,10 @@ Potential exploration subjects include:
 
 ### A. The Modular Transfer Hall / Transfer Terminal
 
+![A module moves through a mountain transfer hall between supported rail bays, service platforms and a freight lift.](../../generated/10-specs/10-08-01-modular-transfer-hall-transfer-terminal.png)
+
+*Visual exploration only; [prompt 10-08-01](../prompts/10-08-future-explorations.md#10-08-01); this proposal remains provisional.*
+
 V01 is the principal logistics environment of the modular architecture.
 
 It should be understood as a **mountain-embedded transfer terminal**, not as a conventional warehouse.
@@ -346,11 +350,19 @@ Purpose: establish the physical logistics system that allows The Compound's inte
 
 ### B. The Electronics Quarter
 
+![An electronics lab combines precision benches, test instruments and organized component storage.](../../generated/10-specs/10-08-02-electronics-quarter.png)
+
+*Visual exploration only; [prompt 10-08-02](../prompts/10-08-future-explorations.md#10-08-02); this proposal remains provisional.*
+
 Dense electronics laboratory plus vertically stacked component storage.
 
 Purpose: explore precision engineering and the obsessive organization of small parts.
 
 ### C. The Metalworking / Fabrication Bay
+
+![A heavy fabrication bay brings machining, welding, material stock and rail logistics together.](../../generated/10-specs/10-08-03-metalworking-fabrication-bay.png)
+
+*Visual exploration only; [prompt 10-08-03](../prompts/10-08-future-explorations.md#10-08-03); this proposal remains provisional.*
 
 Lathes, milling, welding, tooling, extraction, material stock and rail logistics.
 
@@ -358,11 +370,19 @@ Purpose: explore the heavy industrial heart of The Compound.
 
 ### D. The Fashion / Sewing Module
 
+![Makers work among cutting tables, sewing machines, dress forms and varied fabrics.](../../generated/10-specs/10-08-04-fashion-sewing-module.png)
+
+*Visual exploration only; [prompt 10-08-04](../prompts/10-08-future-explorations.md#10-08-04); this proposal remains provisional.*
+
 Large cutting table, machines, textiles, mannequins, garments and elevated fabric storage.
 
 Purpose: explore the contrast between industrial architecture and fashion/design.
 
 ### E. The Adventure Base
+
+![An expedition base connects organized cave and climbing equipment with a forest trail.](../../generated/10-specs/10-08-05-adventure-base.png)
+
+*Visual exploration only; [prompt 10-08-05](../prompts/10-08-future-explorations.md#10-08-05); this proposal remains provisional.*
 
 The expedition department with gear racks, climbing equipment, caving equipment, bicycles and maps.
 
@@ -370,11 +390,19 @@ Purpose: establish the direct transition from domestic life to wilderness explor
 
 ### F. The Caves
 
+![A bounded cave chamber with a roof opening connects to smaller natural passages and an engineered access gallery.](../../generated/10-specs/10-08-06-caves.png)
+
+*Visual exploration only; [prompt 10-08-06](../prompts/10-08-future-explorations.md#10-08-06); this proposal remains provisional.*
+
 Natural cave spaces merging with concrete tunnels and industrial infrastructure.
 
 Purpose: explore the subterranean world and its mysterious depth.
 
 ### G. The Poolrooms
+
+![A geometric technical pool sits inside a maintained concrete chamber deep in the mountain.](../../generated/10-specs/10-08-07-poolrooms.png)
+
+*Visual exploration only; [prompt 10-08-07](../prompts/10-08-future-explorations.md#10-08-07); this proposal remains provisional.*
 
 Large technical testing pools deep within the mountain.
 
@@ -382,11 +410,19 @@ Purpose: explore the uncanny beauty of geometric underwater spaces.
 
 ### H. The Hydroelectric Cascades
 
+![Water descends through reinforced channels and visible turbine halls into the lower watershed.](../../generated/10-specs/10-08-08-hydroelectric-cascades.png)
+
+*Visual exploration only; [prompt 10-08-08](../prompts/10-08-future-explorations.md#10-08-08); this proposal remains provisional.*
+
 Waterfalls, channels, pressure pipes, turbines, generators and maintenance platforms.
 
 Purpose: show how the Compound generates power from the mountain.
 
 ### I. The Library
+
+![A quiet library with books and drawing tables overlooks railway galleries and workshops.](../../generated/10-specs/10-08-09-library.png)
+
+*Visual exploration only; [prompt 10-08-09](../prompts/10-08-future-explorations.md#10-08-09); this proposal remains provisional.*
 
 Books, technical catalogs, computers, drawing table, coffee, lounge and views over the Compound.
 
@@ -394,11 +430,19 @@ Purpose: explore the intellectual side of the owner.
 
 ### J. The Wardrobe / Makeup Room
 
+![A private room combines mirrors, useful lighting, cosmetics, shoes and an organized range of clothing.](../../generated/10-specs/10-08-10-wardrobe-makeup-room.png)
+
+*Visual exploration only; [prompt 10-08-10](../prompts/10-08-future-explorations.md#10-08-10); this proposal remains provisional.*
+
 Clothing, shoes, mirrors, cosmetics, accessories and the famous wall of mirrors.
 
 Purpose: explore the intimate and feminine side of the Compound.
 
 ### K. The Garage and Vehicle Deck
+
+![A vehicle deck holds a few distinct personal vehicles, bicycles, repair tools and railway access.](../../generated/10-specs/10-08-11-garage-vehicle-deck.png)
+
+*Visual exploration only; [prompt 10-08-11](../prompts/10-08-future-explorations.md#10-08-11); this proposal remains provisional.*
 
 Modern geometric vehicles, motorcycles, bicycles, tools and access to the main transport system.
 
@@ -406,17 +450,29 @@ Purpose: establish personal mobility within the Compound.
 
 ### L. The Deep Infrastructure
 
+![A maintained service corridor reveals rail, lifts, water pipes, power and ventilation systems.](../../generated/10-specs/10-08-12-deep-infrastructure.png)
+
+*Visual exploration only; [prompt 10-08-12](../prompts/10-08-future-explorations.md#10-08-12); this proposal remains provisional.*
+
 Rail tunnels, service corridors, freight lifts, pipes, generators, water systems and dark passages.
 
 Purpose: explore the hidden machinery of the building.
 
 ### M. The Exterior Geometric Playground
 
+![Concrete stairs, terraces and angular platforms merge with exposed rock, vegetation and open sky.](../../generated/10-specs/10-08-13-exterior-geometric-playground.png)
+
+*Visual exploration only; [prompt 10-08-13](../prompts/10-08-future-explorations.md#10-08-13); this proposal remains provisional.*
+
 Concrete stairs, terraces, platforms and structural shapes merging with rock and vegetation.
 
 Purpose: explore the parts of the building that exist simply because its architecture makes them possible.
 
 ### N. The Private Mini-Cinema
+
+![An intimate stepped cinema has warm wood, individual seats, cushions and discreet projection equipment.](../../generated/10-specs/10-08-14-private-mini-cinema.png)
+
+*Visual exploration only; [prompt 10-08-14](../prompts/10-08-future-explorations.md#10-08-14); this proposal remains provisional.*
 
 An intimate stadium-configured private cinema with a warm wooden floor, shallow stepped levels, luxurious individual chairs, shared puffs, screen, subtle technical projection and sound infrastructure, plus a small minibar with a compact always-stocked refrigerator.
 

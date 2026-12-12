@@ -1,5 +1,8 @@
 # 05-03-03 — Coastal Cliff — View 03
 ## 05-03-03 — THE COASTAL CLIFF
+
+**Environmental reference:** [Coastal cliff reference](../references/05-03-03-coastal-cliff-reference.png) — use only for the cliff-integrated architecture and broad glazed facade; do not copy its signage, people or exact composition.
+
 ### An inhabited world between the mountain and the ocean
 
 Create an extraordinary, highly detailed, photorealistic cinematic architectural photograph depicting an immense coastal civilization belonging to **The Compound**.

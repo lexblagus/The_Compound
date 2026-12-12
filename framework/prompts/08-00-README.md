@@ -1,6 +1,6 @@
 # 08 · Daily Closeups — Life in the Compound
 
-↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) ← [07 · Railway systems](README.md#prompt-set-07) → [10 · Specs image prompts](10-specs/README.md) ↗ [08 · Daily Closeups — image catalog](../../generated/08-daily-closeups/README.md)
+↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) ← [07 · Railway systems](README.md#prompt-set-07) → [10 · Specs image prompts](10-00-README.md) ↗ [08 · Daily Closeups — image catalog](../../generated/08-daily-closeups/README.md)
 
 An additive set of independent image-generation prompts showing the user's first-person life as an inhabitant of The Compound: personal routines, work, relationships, travel, shared places and quiet observation.
 

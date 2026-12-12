@@ -1,6 +1,6 @@
 # 10-04 — Specs: Technology and Industry
 
-- **Source chapter:** [07 — Technology and Industry](../../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+- **Source chapter:** [07 — Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
 - **Prompt role:** Derived illustrations; robot ecology and industrial canon remain authoritative.
 - **Set:** Four independent images, each showing a specific task in a continuous space.
 
@@ -10,9 +10,10 @@ Grounded cinematic documentary photography of autonomous systems at work. Robots
 
 ---
 
+<a id="10-04-01"></a>
 ## 10-04-01 — A construction spider secures a cave canopy
 
-- **Output:** [10-04-01-construction-spider-cave-work.png](../../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
+- **Output:** [10-04-01-construction-spider-cave-work.png](../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
 - **Placement:** Robot ecology / Spider construction ecology.
 - **Alt text:** A task-built spider robot installs a cable anchor into natural cave rock above a supported platform.
 - **Caption:** Spider morphology is a functional engineering choice for difficult terrain, with visible tools and an understandable task.
@@ -23,13 +24,14 @@ Create one wide documentary photograph inside a vast natural cave where a single
 
 ### Reference guidance
 
-Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../../specs/05_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
+Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **Spider construction ecology**, and **The Underground Canopy** in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md). Show a recognizable operation and real attachment points; spider-like form serves terrain access, not character design.
 
 ---
 
+<a id="10-04-02"></a>
 ## 10-04-02 — Human auxiliary at a precision bench
 
-- **Output:** [10-04-02-human-auxiliary-workbench.png](../../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
+- **Output:** [10-04-02-human-auxiliary-workbench.png](../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
 - **Placement:** Robot ecology and design — Human auxiliaries.
 - **Alt text:** A compact square articulated robot positions a component beside a person working at a precision electronics bench.
 - **Caption:** Human auxiliaries support skilled work while the person retains judgment and responsibility.
@@ -40,13 +42,14 @@ Photograph a close, natural documentary scene at a carefully used electronics an
 
 ### Reference guidance
 
-Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../../specs/08_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
+Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilitarian garment design** in [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md). The machine assists physically; the human remains the skilled decision-maker. Keep its design wholly mechanical.
 
 ---
 
+<a id="10-04-03"></a>
 ## 10-04-03 — The hydroelectric cascade at work
 
-- **Output:** [10-04-03-hydroelectric-cascade.png](../../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
+- **Output:** [10-04-03-hydroelectric-cascade.png](../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
 - **Placement:** Water and Hydroelectric System.
 - **Alt text:** A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.
 - **Caption:** Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.
@@ -57,13 +60,14 @@ Create one continuous, wide documentary photograph inside the mountain watershed
 
 ### Reference guidance
 
-Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../../specs/03_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../../specs/04_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../../specs/05_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
+Apply **Hydrology and freshwater** and **Energy and autonomous production** in [Planetary World](../specs/03_PLANETARY_WORLD.md), **Autonomous Industry** in [Society and Time](../specs/04_SOCIETY_AND_TIME.md), and **Caves and Tunnels** in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md). Keep the cascade hydrologically connected and the machinery accessible for maintenance.
 
 ---
 
+<a id="10-04-04"></a>
 ## 10-04-04 — Railway wagon production
 
-- **Output:** [10-04-04-rail-wagon-assembly.png](../../../generated/10-specs/10-04-04-rail-wagon-assembly.png)  \
+- **Output:** [10-04-04-rail-wagon-assembly.png](../../generated/10-specs/10-04-04-rail-wagon-assembly.png)  \
 - **Placement:** The Autonomous Industrial World — Production and logistics.
 - **Alt text:** Non-humanoid industrial robots assemble a freight wagon body in a maintained factory bay while a technician inspects the work.
 - **Caption:** Autonomous production includes specialized railway equipment and visible inspection, maintenance and material handling.
@@ -77,6 +81,26 @@ Create a cinematic documentary photograph inside a large autonomous factory buil
 Apply **Industrial geography**, **Production and logistics**, and **Visual character**. Show a world-specific manufacturing process with real staging, assembly and inspection. Autonomous production remains material and maintained rather than magical or perfectly instantaneous.
 
 ---
+
+
+---
+
+<a id="10-04-05"></a>
+## 10-04-05 — An autonomous spider-robot assembly cell
+
+- **Output:** [10-04-05-spider-robot-assembly-cell.png](../../generated/10-specs/10-04-05-spider-robot-assembly-cell.png)
+- **Placement:** 07 · Technology and Industry — Autonomous Industry and Robotics.
+- **Alt text:** Non-humanoid industrial robots assemble a task-built spider machine at a maintained production cell.
+- **Caption:** The world’s autonomous industry manufactures specialized machines for its own infrastructure and work.
+
+### Prompt
+
+Create a documentary photograph inside a clean but lived-in robotic assembly cell producing one heavy construction spider robot. Several specialized industrial manipulators install a structural leg module and a utility tool head while a human technician checks a safety coupling. The spider machine is clearly non-organic and task-built: visible actuators, replaceable tool mounts, rugged feet and sensor clusters with no eyes or face. It may suggest spider mechanics but should not mimic an animal. Show the work sequence, parts trays, a maintenance stand and a finished machine in the background; all production appears practical and paced, not magical. Concrete, steel and safety colors, natural industrial light, cinematic realism. This is specialist world infrastructure manufacturing, not a standard car assembly line. No humanoid robots, expressive faces, brand logos, weapons, cluttered track network or text.
+
+### Reference guidance
+
+Apply **Autonomous Industry**, **Robotics**, **Machine families**, and **Factories and manufacturing** in 07 · Technology and Industry, plus **Visual Language** in 09. Human workers retain oversight and judgment; machine forms must communicate useful tasks rather than personality.
+
 
 ## Output record
 

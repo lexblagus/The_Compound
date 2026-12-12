@@ -17,4 +17,4 @@ Together, the plans aim for agent-compatible source documents that also read as 
 
 ## Order and dependencies
 
-Plan 01 established the chapter map. Plan 02 is complete: 26 selected chapter illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs.
+Plan 01 established the chapter map. Plan 02 is complete: 52 selected chapter and exploratory illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs.

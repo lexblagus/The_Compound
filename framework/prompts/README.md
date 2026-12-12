@@ -58,13 +58,14 @@ Prompts are derived production artifacts. The canonical specification and media 
 <a id="prompt-set-08"></a>
 ## 08 · Daily Closeups
 
-[08 · Daily Closeups prompt index](08-README.md) — scene prompts with canon and reference guidance.
+[08 · Daily Closeups prompt index](08-00-README.md) — scene prompts with canon and reference guidance.
 
 <a id="prompt-set-10"></a>
 ## 10 · Specs
 
-[10 · Specs prompt index](10-specs/README.md) — illustrations for the current specification chapters. The 10-xx identifiers are stable image-set IDs, not chapter numbers.
+[10 · Specs prompt index](10-00-README.md) — illustrations for the current specification chapters. The 10-xx identifiers are stable image-set IDs, not chapter numbers.
+- [10-08 — Future Explorations](10-08-future-explorations.md) — one exploratory image for each top-level chapter 11 section.
 
 ## Use
 
-Personal appearance references are identity anchors only when recurring people are visible. The reference catalog contains no environmental or robotics images; use the written specifications for setting, materials, circulation and machines.
+Personal appearance references are identity anchors only when recurring people are visible. The reference catalog also contains one coastal-cliff environment reference; use written specifications for all setting, materials, circulation and machine rules.

@@ -41,3 +41,12 @@ The original personal photos have been removed from this repository. These gener
 - Use individual body sheets for approximate proportions and the paired sheet when both of us appear together. Adapt clothing, pose, lighting, background and composition to the scene.
 - A purely environmental frame, anonymous crowd or body-free POV does not require personal references.
 - Environmental and robotics references are not maintained here. Add a task-specific reference sheet only when a scene needs one.
+
+
+## Environmental reference
+
+### Coastal cliff architecture
+
+![A glass-fronted public interior integrated into a monumental coastal cliff.](05-03-03-coastal-cliff-reference.png)
+
+Use this as an environmental reference for the cliff-integrated architecture and broad glazed facade in [05-03-03 — Coastal cliff](../prompts/05-03-03-coastal-cliff.md). Do not copy its signage, people, exact composition or incidental details.

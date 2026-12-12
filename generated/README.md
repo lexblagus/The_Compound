@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **21 image-bearing folders**. The folders contain **485 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
+This index links to the visual catalog in each of the **21 image-bearing folders**. The folders contain **511 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; no image files were moved or renamed.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -36,7 +36,7 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
-| 10 · Specs | [10-specs/](<./10-specs/README.md>) | 26 |
+| 10 · Specs | [10-specs/](<./10-specs/README.md>) | 52 |
 
 ## Other image folders
 

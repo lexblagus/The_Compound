@@ -11,6 +11,8 @@
 - **[Visual references](references/README.md)** — personal and environmental visual references.
 - **[Framework archive](archive/README.md)** — historical specification snapshots retained for provenance.
 
+![Workflow from canonical specs through derived prompts and attached references to generated images; written canon remains the source of truth.](authoring-workflow.svg)
+
 ## Documentation vision
 
 The framework should serve agents and people from the same source. Keep canon explicit, structured and linkable for reliable retrieval; use clear prose and navigation so people can explore the world comfortably. The long-term reading experience is an original digital planetary encyclopedia or world manual with graphic-novel storytelling: chapter openers, visual sequences, explanatory images, captions, tables and diagrams where each adds value. Grant Morrison’s 18 Days is an inspiration reference named by the owner; its particular visual qualities can be discussed during art direction and adapted to The Compound’s own identity. Written canon remains authoritative; images support it and do not carry rules by themselves.

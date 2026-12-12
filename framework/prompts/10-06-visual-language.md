@@ -1,6 +1,6 @@
 # 10-06 — Specs: Visual Language
 
-- **Source chapter:** [09 — Visual Language](../../specs/09_VISUAL_LANGUAGE.md)
+- **Source chapter:** [09 — Visual Language](../specs/09_VISUAL_LANGUAGE.md)
 - **Prompt role:** Visual demonstrations of the chapter's image principles; not new world canon.
 - **Set:** Three independent photographs. These are deliberately distinct examples, not three versions of the canonical hero image.
 
@@ -10,9 +10,10 @@ Cinematic photographic realism, credible camera placement, tactile material resp
 
 ---
 
+<a id="10-06-01"></a>
 ## 10-06-01 — The Compound as one machine for living
 
-- **Output:** [10-06-01-compound-visual-hero.png](../../../generated/10-specs/10-06-01-compound-visual-hero.png)
+- **Output:** [10-06-01-compound-visual-hero.png](../../generated/10-specs/10-06-01-compound-visual-hero.png)
 - **Placement:** Visual Language chapter opener; an illustrative overview, distinct from the canonical master hero.
 - **Alt text:** A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.
 - **Caption:** The visual flow moves from home through making and infrastructure toward wilderness.
@@ -27,9 +28,10 @@ Apply **Composition of the Canonical Hero View**, **Materials**, **Lighting**, *
 
 ---
 
+<a id="10-06-02"></a>
 ## 10-06-02 — The material and light gradient
 
-- **Output:** [10-06-02-material-and-light-gradient.png](../../../generated/10-specs/10-06-02-material-and-light-gradient.png)
+- **Output:** [10-06-02-material-and-light-gradient.png](../../generated/10-specs/10-06-02-material-and-light-gradient.png)
 - **Placement:** Visual Language — Materials and Lighting.
 - **Alt text:** A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.
 - **Caption:** The project’s visual gradient moves through motivated light and material changes, not artificial effects.
@@ -44,9 +46,10 @@ Apply **Materials**, **Lighting**, **Cinematic rendering**, and **Atmospheric mo
 
 ---
 
+<a id="10-06-03"></a>
 ## 10-06-03 — Intimate human scale inside monumental space
 
-- **Output:** [10-06-03-intimacy-and-scale.png](../../../generated/10-specs/10-06-03-intimacy-and-scale.png)
+- **Output:** [10-06-03-intimacy-and-scale.png](../../generated/10-specs/10-06-03-intimacy-and-scale.png)
 - **Placement:** The Desired Emotional Quality; Structural Scale and Human Detail.
 - **Alt text:** A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.
 - **Caption:** Personal traces make an enormous engineered environment feel inhabited rather than corporate.
@@ -60,6 +63,44 @@ Create a close-to-medium documentary photograph in a quiet corner of the Compoun
 Apply **Structural scale and human detail**, **The Desired Emotional Quality**, and the guidance that still images are a view into the world, not the whole world. Use human-scale craft in the foreground while preserving structural clarity.
 
 ---
+
+
+---
+
+<a id="10-06-04"></a>
+## 10-06-04 — Wardrobe diversity in an ordinary public place
+
+- **Output:** [10-06-04-diverse-public-wardrobe.png](../../generated/10-specs/10-06-04-diverse-public-wardrobe.png)
+- **Placement:** 09 · Visual Language — People and clothing.
+- **Alt text:** A diverse group in a public railway hall wears practical clothing from varied eras, functions and color palettes.
+- **Caption:** Ordinary public life includes varied personal styles, from simple daily clothes to occasional elegance.
+
+### Prompt
+
+Photograph a candid group of diverse adults crossing a public railway concourse. Their clothing shows a broad but believable mix: simple jeans and light shirts, modern technical jumpsuits with precise tailoring, vintage coats, countryside layers, restrained monochrome and a few richer colors. Include variation in age, body type, skin tone, faces and hairstyles. The clothes are practical, comfortable and well-made; nobody looks like a uniformed fashion campaign or a costume party. In the background, one flush embedded tram-like rail pair crosses level paving with a compact wagon approaching at a safe distance. Bright natural daylight, concrete and glass, subtle grain and documentary framing. No predominantly brown bohemian wardrobe, no luxury runway, no sci-fi bodysuits, no text or logos.
+
+### Reference guidance
+
+Apply **People**, **Clothing and fashion**, **Visual Density**, and **Cross-generator robustness** in 09 · Visual Language, plus public-space clothing guidance in 08 · People and Daily Life. Clothing is varied without turning the crowd into a costume catalog.
+
+---
+
+<a id="10-06-05"></a>
+## 10-06-05 — A distant railway in atmospheric weather
+
+- **Output:** [10-06-05-atmospheric-fjord-railway.png](../../generated/10-specs/10-06-05-atmospheric-fjord-railway.png)
+- **Placement:** 09 · Visual Language — Atmospheric mood and structural scale.
+- **Alt text:** A supported railway crosses a distant fjord beneath layered cloud while small human details anchor the foreground.
+- **Caption:** Scale and atmosphere emerge from real landscape, motivated light and clear infrastructure.
+
+### Prompt
+
+Create a wide, quiet photograph from a sheltered concrete overlook above a dramatic fjord. In the distance, one continuous supported railway follows a mountain ledge on real piers and enters a tunnel; paired rails remain aligned and physically attached to the deck. A compact single-person car is tiny but recognizable, emphasizing landscape scale. In the foreground, include one used handrail and a small rain-darkened bench, with no person required. Layered mist, cloud breaks and soft late-afternoon light create depth without supernatural color or exaggerated bloom. Keep the view open to ocean and far horizon, with a restrained cool palette and precise tactile materials. No cave interior, no hanging unsupported rails, no impossible bridge spans, no giant moon, no text.
+
+### Reference guidance
+
+Apply **Atmospheric mood**, **Structural scale and human detail**, **Lighting**, and **Visual Language** in 09 · Visual Language, and the supported-route requirements in 06 · Transportation. Atmosphere comes from weather and distance, not special effects.
+
 
 ## Output record
 

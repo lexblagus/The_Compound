@@ -143,6 +143,12 @@ Avoid portraying every factory as a single automated assembly line. Different pr
 
 ### The robot ecology
 
+![Industrial robots assemble a task-built construction spider machine in a maintained production cell.](../../generated/10-specs/10-04-05-spider-robot-assembly-cell.png)
+
+
+*Autonomous production includes specialized machines for the world’s own infrastructure.*
+[Prompt](../prompts/10-04-technology-and-industry.md#10-04-05)
+
 The industrial world contains many specialized machines, each designed for a particular task. Robot forms should be varied and functional.
 
 Possible examples include:
