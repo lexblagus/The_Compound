@@ -6,7 +6,7 @@
 
 **Proposal context:** [11 · Future Explorations — Rail Nomad Gatherings](../specs/11_FUTURE_EXPLORATIONS.md#o-rail-nomad-gatherings). Rail nomadism and social travel are canon; this particular gathering and staging arrangement are a visual exploration.
 
-**Output:** [11-01-01-fjord-rail-nomad-rendezvous.png](../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png)
+**Outputs:** [11-01-01](../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png), [11-01-02](../../generated/11-rail-nomad-gatherings/11-01-02-fjord-rail-nomad-rendezvous.png), [11-01-03](../../generated/11-rail-nomad-gatherings/11-01-03-fjord-rail-nomad-rendezvous.png)
 
 <a id="11-01"></a>
 ## Prompt

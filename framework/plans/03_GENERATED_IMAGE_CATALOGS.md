@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md) ← [02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)
 
-**Status:** Complete; catalog work executed 2026-12-08 and extended through 2026-12-12. The current library contains 523 generated images across 23 image-bearing folders and 8 visual references (7 personal identity/body sheets and 1 coastal-cliff environment reference).
+**Status:** Complete; catalog work executed 2026-12-08 and extended through 2026-12-12. The current library contains 529 generated images across 23 image-bearing folders and 8 visual references (7 personal identity/body sheets and 1 coastal-cliff environment reference).
 
 ## Purpose
 
@@ -54,7 +54,7 @@ The 52 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - [x] Update framework/references/README.md with separate personal and environmental reference galleries and their use boundaries.
 - [x] Link generated, reference and prompt navigation from the framework indexes.
 - [x] Include all 52 illustrations from 10 · Specs in the generated root and local catalog.
-- [x] Check all 523 previews and local links against the files on disk; confirm existing images were not moved or renamed.
+- [x] Check all 529 previews and local links against the files on disk; confirm existing images were not moved or renamed.
 
 ## Execution record
 
@@ -66,6 +66,7 @@ The 52 Plan 02 illustrations under generated/10-specs/ are included in both the 
 - The catalog update did not edit, move or rename existing image files.
 - Added the 11 · Rail Nomad Gatherings and 12 · Spider-Suspended Canopy collections, each with three new generated images, prompt-linked catalogs, prompt index entries, and Future Explorations links. The six generation originals remain in the local generated-image archive.
 - Added four variations to 11 · Rail Nomad Gatherings (two side-by-side mini-train arrivals and two wider dress-led saloon views) and two cantilever-like railway variations to 12 · Spider-Suspended Canopy; updated prompts, section galleries, catalogs and counts.
+- Added two fjord-side rendezvous variations and four cave-canopy variations (two platform-network views and two spider-maintenance scenes); updated prompt outputs, lightbox galleries, catalogs and counts.
 
 ## Completion criteria
 

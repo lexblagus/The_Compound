@@ -6,7 +6,7 @@
 
 **Proposal context:** [11 · Future Explorations — Spider-Suspended Cave Canopy](../specs/11_FUTURE_EXPLORATIONS.md#p-spider-suspended-cave-canopy). The Underground Canopy and construction spiders are canon; this particular dense network and route are exploratory.
 
-**Output:** [12-01-01-spider-suspended-canopy-network.png](../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png)
+**Outputs:** [12-01-01](../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png), [12-01-02](../../generated/12-spider-suspended-canopy/12-01-02-spider-suspended-canopy-network.png), [12-01-03](../../generated/12-spider-suspended-canopy/12-01-03-spider-suspended-canopy-network.png)
 
 <a id="12-01"></a>
 ## Prompt

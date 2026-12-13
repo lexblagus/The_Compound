@@ -6,7 +6,7 @@
 
 **Proposal context:** [11 · Future Explorations — Spider-Suspended Cave Canopy](../specs/11_FUTURE_EXPLORATIONS.md#p-spider-suspended-cave-canopy).
 
-**Output:** [12-03-01-spider-cable-maintenance.png](../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png)
+**Outputs:** [12-03-01](../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png), [12-03-02](../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png), [12-03-03](../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png)
 
 <a id="12-03"></a>
 ## Prompt
