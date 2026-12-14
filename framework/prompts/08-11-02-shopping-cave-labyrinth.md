@@ -16,6 +16,6 @@ For this scene, apply the following canon:
 - Residents are culturally mixed in ordinary ways—varied ages, bodies, skin tones, clothing and personal styles—without national-costume caricature or uniform crowds. Robots use sensors and tools, never faces, eyes, mouths, humanoid bodies or pet behavior.
 - Vary hairstyles, faces, hair colors, silhouettes, epochs and functionality in clothing. Mix simple practical outfits, technical garments, vintage and modern pieces, grayscale and bright accents, rural and urban influence, and occasional formality; avoid a uniformly brownish hipster market.
 - An elevated mini-train may pass above the market lanes when its guideway is visibly supported and separated from pedestrians, wagons and loading routes.
-- If my auburn-haired POV details appear, attach [my personal appearance references](../references/README.md#personal-appearance-references) for identity continuity only. Anonymous crowd scenes do not require personal references.
+- If my red-haired POV details appear, attach [my personal appearance references](../references/README.md#personal-appearance-references) for identity continuity only. Anonymous crowd scenes do not require personal references.
 - This is an open public crowd scene: place me, her, or both of us discreetly in the background near a wagon, bridge or market route. They must be incidental participants, not a posed couple or focal portrait. Attach her appearance references from [the visual-reference catalog](../references/README.md#her) whenever she is included.
 

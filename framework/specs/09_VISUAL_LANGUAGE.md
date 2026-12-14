@@ -313,6 +313,12 @@ Avoid:
 
 ---
 
+## Documentation and image catalogs
+
+Keep Markdown image tables to at most three columns. For larger catalogs, add rows rather than columns; keep filenames and status notes with each image.
+
+---
+
 ## Generated image preservation
 
 Treat `generated/` as append-only. Never delete, replace or overwrite an image there. Save every generated result, including unused variations, under `generated/` with a unique filename. Choosing a new preferred image changes presentation or selection only; retain the earlier files and include them in the appropriate catalog as alternate or unselected outputs.

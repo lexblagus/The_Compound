@@ -12,44 +12,83 @@ Personal photographs are not retained in this repository. The numbered sheets pr
 
 ### Me
 
-me-face-05 is the latest and default identity sheet. It preserves the established face proportions, auburn hair and moderate-length, fully opaque matte-black eyeliner, with the eye alignment corrected. me-face-00 through me-face-04 are retained as earlier sheets and archives.
+me-face-10 is the latest and default identity sheet. It keeps the established face and corrected eye alignment, uses the cleaner photographic finish of me-face-02, and carries the cherry-red hair and deep-brown eyes. me-face-08 and me-face-09 are retained as earlier variants; all preceding sheets remain in the archive.
 
-| Face 00 · first generated | Face 01 · second generated | Face 02 · archive | Face 03 · archive | Face 04 · previous canon | Face 05 · latest / canon |
-|---|---|---|---|---|---|
-| <a href="me-face-00.png"><img src="me-face-00.png" alt="First-generated four-view face sheet for me." width="145"></a><br><small><a href="me-face-00.png">me-face-00.png</a></small><br><small>Archive.</small> | <a href="me-face-01.png"><img src="me-face-01.png" alt="Second-generated four-view face sheet for me." width="145"></a><br><small><a href="me-face-01.png">me-face-01.png</a></small><br><small>Archive; eyeliner length reference only.</small> | <a href="me-face-02.png"><img src="me-face-02.png" alt="Earlier four-view face sheet for me." width="145"></a><br><small><a href="me-face-02.png">me-face-02.png</a></small><br><small>Archive.</small> | <a href="me-face-03.png"><img src="me-face-03.png" alt="Earlier four-view identity sheet for me." width="145"></a><br><small><a href="me-face-03.png">me-face-03.png</a></small><br><small>Archive.</small> | <a href="me-face-04.png"><img src="me-face-04.png" alt="Earlier four-view identity sheet for me with revised auburn hair and eyeliner." width="145"></a><br><small><a href="me-face-04.png">me-face-04.png</a></small><br><small>Previous canon; archive.</small> | <a href="me-face-05.png"><img src="me-face-05.png" alt="Current four-view identity sheet for me with corrected eye alignment." width="145"></a><br><small><a href="me-face-05.png">me-face-05.png</a></small><br><small>Current identity and makeup guide.</small> |
+#### Face sheets
 
-Body sheets are ordered by generation time. me-body-00 is the original everyday-clothes sheet; 01 and 02 are the gray gym-jumpsuit iterations; 03 and 04 are earlier gray athletic-catsuit iterations. me-body-05 is the current catsuit body canon, with arms made just slightly slimmer and the same subtly warm auburn hair.
+| Face 00 · first generated | Face 01 · second generated | Face 02 · archive / clean-rendering reference |
+|---|---|---|
+| <a href="me-face-00.png"><img src="me-face-00.png" alt="First-generated four-view face sheet for me." width="200"></a><br><small><a href="me-face-00.png">me-face-00.png</a></small><br><small>Archive.</small> | <a href="me-face-01.png"><img src="me-face-01.png" alt="Second-generated four-view face sheet for me." width="200"></a><br><small><a href="me-face-01.png">me-face-01.png</a></small><br><small>Archive; eyeliner length reference only.</small> | <a href="me-face-02.png"><img src="me-face-02.png" alt="Four-view face sheet with clean, natural photographic rendering." width="200"></a><br><small><a href="me-face-02.png">me-face-02.png</a></small><br><small>Archive; rendering reference.</small> |
 
-| Body 00 · original | Body 01 · gym suit | Body 02 · gym suit | Body 03 · catsuit | Body 04 · catsuit | Body 05 · latest / canon |
-|---|---|---|---|---|---|
-| <a href="me-body-00.png"><img src="me-body-00.png" alt="Original three-view body reference for me in everyday clothes." width="135"></a><br><small><a href="me-body-00.png">me-body-00.png</a></small><br><small>Archive.</small> | <a href="me-body-01.png"><img src="me-body-01.png" alt="First gray gym-jumpsuit body sheet for me." width="135"></a><br><small><a href="me-body-01.png">me-body-01.png</a></small><br><small>Archive.</small> | <a href="me-body-02.png"><img src="me-body-02.png" alt="Second gray gym-jumpsuit body sheet for me." width="135"></a><br><small><a href="me-body-02.png">me-body-02.png</a></small><br><small>Archive.</small> | <a href="me-body-03.png"><img src="me-body-03.png" alt="Earlier gray athletic-catsuit body sheet for me." width="135"></a><br><small><a href="me-body-03.png">me-body-03.png</a></small><br><small>Archive.</small> | <a href="me-body-04.png"><img src="me-body-04.png" alt="Earlier gray athletic-catsuit body sheet for me." width="135"></a><br><small><a href="me-body-04.png">me-body-04.png</a></small><br><small>Previous canon; archive.</small> | <a href="me-body-05.png"><img src="me-body-05.png" alt="Current gray athletic-catsuit body sheet for me with slightly slimmer arms." width="135"></a><br><small><a href="me-body-05.png">me-body-05.png</a></small><br><small>Current body canon.</small> |
+| Face 03 · archive | Face 04 · archive | Face 05 · archive |
+|---|---|---|
+| <a href="me-face-03.png"><img src="me-face-03.png" alt="Earlier four-view identity sheet for me." width="200"></a><br><small><a href="me-face-03.png">me-face-03.png</a></small><br><small>Archive.</small> | <a href="me-face-04.png"><img src="me-face-04.png" alt="Archived four-view identity sheet for me with auburn hair and earlier eyeliner." width="200"></a><br><small><a href="me-face-04.png">me-face-04.png</a></small><br><small>Archive.</small> | <a href="me-face-05.png"><img src="me-face-05.png" alt="Earlier four-view identity sheet with corrected eye alignment and auburn hair." width="200"></a><br><small><a href="me-face-05.png">me-face-05.png</a></small><br><small>Archive.</small> |
+
+| Face 06 · archive | Face 07 · archive | Face 08 · previous canon |
+|---|---|---|
+| <a href="me-face-06.png"><img src="me-face-06.png" alt="Four-view identity sheet with cherry-red hair and matte-black eyeliner." width="200"></a><br><small><a href="me-face-06.png">me-face-06.png</a></small><br><small>Archive; feature reference.</small> | <a href="me-face-07.png"><img src="me-face-07.png" alt="Earlier four-view identity sheet with cherry-red hair and dark-brown eyes." width="200"></a><br><small><a href="me-face-07.png">me-face-07.png</a></small><br><small>Archive.</small> | <a href="me-face-08.png"><img src="me-face-08.png" alt="Previous four-view identity sheet with cherry-red hair and dark-brown eyes." width="200"></a><br><small><a href="me-face-08.png">me-face-08.png</a></small><br><small>Previous canon; archive.</small> |
+
+| Face 09 · archive | Face 10 · latest / canon |  |
+|---|---|---|
+| <a href="me-face-09.png"><img src="me-face-09.png" alt="Earlier attempted four-view revision; retained for history." width="200"></a><br><small><a href="me-face-09.png">me-face-09.png</a></small><br><small>Archive; do not use as default.</small> | <a href="me-face-10.png"><img src="me-face-10.png" alt="Current four-view identity sheet with clean photographic rendering, cherry-red hair and deep-brown eyes." width="200"></a><br><small><a href="me-face-10.png">me-face-10.png</a></small><br><small>Current identity and makeup guide.</small> |  |
+
+#### Body sheets
+
+Body sheets are ordered by generation time. me-body-00 is the original everyday-clothes sheet; 01 and 02 are the gray gym-jumpsuit iterations; 03 and 04 are earlier gray athletic-catsuit iterations. me-body-08 is the current body-proportion guide, with the approved slender build and slightly slimmer arms. Use me-face-10 as the face identity guide; the full-body sheet is not the authority for facial detail.
+
+| Body 00 · original | Body 01 · gym suit | Body 02 · gym suit |
+|---|---|---|
+| <a href="me-body-00.png"><img src="me-body-00.png" alt="Original three-view body reference for me in everyday clothes." width="180"></a><br><small><a href="me-body-00.png">me-body-00.png</a></small><br><small>Archive.</small> | <a href="me-body-01.png"><img src="me-body-01.png" alt="First gray gym-jumpsuit body sheet for me." width="180"></a><br><small><a href="me-body-01.png">me-body-01.png</a></small><br><small>Archive.</small> | <a href="me-body-02.png"><img src="me-body-02.png" alt="Second gray gym-jumpsuit body sheet for me." width="180"></a><br><small><a href="me-body-02.png">me-body-02.png</a></small><br><small>Archive.</small> |
+
+| Body 03 · catsuit | Body 04 · catsuit | Body 05 · archive |
+|---|---|---|
+| <a href="me-body-03.png"><img src="me-body-03.png" alt="Earlier gray athletic-catsuit body sheet for me." width="180"></a><br><small><a href="me-body-03.png">me-body-03.png</a></small><br><small>Archive.</small> | <a href="me-body-04.png"><img src="me-body-04.png" alt="Earlier gray athletic-catsuit body sheet for me." width="180"></a><br><small><a href="me-body-04.png">me-body-04.png</a></small><br><small>Archive.</small> | <a href="me-body-05.png"><img src="me-body-05.png" alt="Earlier gray athletic-catsuit body sheet for me with slightly slimmer arms and auburn hair." width="180"></a><br><small><a href="me-body-05.png">me-body-05.png</a></small><br><small>Archive.</small> |
+
+| Body 06 · archive | Body 07 · archive | Body 08 · latest / canon |
+|---|---|---|
+| <a href="me-body-06.png"><img src="me-body-06.png" alt="Earlier gray athletic-catsuit body sheet for me with ruby-red hair." width="180"></a><br><small><a href="me-body-06.png">me-body-06.png</a></small><br><small>Archive; body-proportion reference.</small> | <a href="me-body-07.png"><img src="me-body-07.png" alt="Earlier gray athletic-catsuit body sheet for me." width="180"></a><br><small><a href="me-body-07.png">me-body-07.png</a></small><br><small>Archive.</small> | <a href="me-body-08.png"><img src="me-body-08.png" alt="Current gray athletic-catsuit body sheet for me." width="180"></a><br><small><a href="me-body-08.png">me-body-08.png</a></small><br><small>Current body-proportion guide.</small> |
 
 ### Her
 
 her-face-00 is her only face sheet so far and remains current.
 
+#### Face sheet
+
 | Face 00 · latest / canon |
 |---|
-| <a href="her-face-00.png"><img src="her-face-00.png" alt="Current four-view face sheet for her." width="190"></a><br><small><a href="her-face-00.png">her-face-00.png</a></small><br><small>Current identity guide.</small> |
+| <a href="her-face-00.png"><img src="her-face-00.png" alt="Current four-view face sheet for her." width="220"></a><br><small><a href="her-face-00.png">her-face-00.png</a></small><br><small>Current identity guide.</small> |
 
-Body sheets are ordered by generation time. her-body-00 is the original everyday-clothes sheet; 01 and 02 are the gray gym-jumpsuit iterations; 03 and 04 are the gray athletic-catsuit iterations. Use 04 as the latest body canon.
+#### Body sheets
 
-| Body 00 · original | Body 01 · gym suit | Body 02 · gym suit | Body 03 · catsuit | Body 04 · latest / canon |
-|---|---|---|---|---|
-| <a href="her-body-00.png"><img src="her-body-00.png" alt="Original three-view body reference for her in everyday clothes." width="145"></a><br><small><a href="her-body-00.png">her-body-00.png</a></small><br><small>Archive only.</small> | <a href="her-body-01.png"><img src="her-body-01.png" alt="First gray gym-jumpsuit body sheet for her." width="145"></a><br><small><a href="her-body-01.png">her-body-01.png</a></small><br><small>Archive only.</small> | <a href="her-body-02.png"><img src="her-body-02.png" alt="Second gray gym-jumpsuit body sheet for her." width="145"></a><br><small><a href="her-body-02.png">her-body-02.png</a></small><br><small>Archive only.</small> | <a href="her-body-03.png"><img src="her-body-03.png" alt="First gray athletic-catsuit body sheet for her." width="145"></a><br><small><a href="her-body-03.png">her-body-03.png</a></small><br><small>Earlier catsuit variation.</small> | <a href="her-body-04.png"><img src="her-body-04.png" alt="Latest gray athletic-catsuit body sheet for her." width="145"></a><br><small><a href="her-body-04.png">her-body-04.png</a></small><br><small>Current body canon.</small> |
+Body sheets are ordered by generation time. her-body-00 is the original everyday-clothes sheet; 01 and 02 are gray gym-jumpsuit iterations; 03 and 04 are gray athletic-catsuit iterations. Use her-body-04 as the current body-proportion guide.
+
+| Body 00 · original | Body 01 · gym suit | Body 02 · gym suit |
+|---|---|---|
+| <a href="her-body-00.png"><img src="her-body-00.png" alt="Original three-view body reference for her in everyday clothes." width="180"></a><br><small><a href="her-body-00.png">her-body-00.png</a></small><br><small>Archive.</small> | <a href="her-body-01.png"><img src="her-body-01.png" alt="First gray gym-jumpsuit body sheet for her." width="180"></a><br><small><a href="her-body-01.png">her-body-01.png</a></small><br><small>Archive.</small> | <a href="her-body-02.png"><img src="her-body-02.png" alt="Second gray gym-jumpsuit body sheet for her." width="180"></a><br><small><a href="her-body-02.png">her-body-02.png</a></small><br><small>Archive.</small> |
+
+| Body 03 · catsuit | Body 04 · latest / canon |  |
+|---|---|---|
+| <a href="her-body-03.png"><img src="her-body-03.png" alt="Earlier gray athletic-catsuit body sheet for her." width="180"></a><br><small><a href="her-body-03.png">her-body-03.png</a></small><br><small>Earlier catsuit variation.</small> | <a href="her-body-04.png"><img src="her-body-04.png" alt="Latest gray athletic-catsuit body sheet for her." width="180"></a><br><small><a href="her-body-04.png">her-body-04.png</a></small><br><small>Current body-proportion guide.</small> |  |
 
 ### Together
 
-The paired series preserves the original outfit sheet, the gray-jumpsuit iteration and the current catsuit sheet. The latest sheet is me-her-body-02; it shows similar builds and a 3 cm height difference (1.80 m for me, 1.77 m for her).
+The paired series preserves the original outfit sheet, the gray-jumpsuit iteration and successive catsuit sheets. me-her-body-04 is the current relative-build guide; it shows similar builds and a 3 cm height difference (1.80 m for me, 1.77 m for her). Use the individual face sheets for facial identity.
 
-| Body 00 · original | Body 01 · gym suits | Body 02 · latest / canon |
+| Body 00 · original | Body 01 · gym suits | Body 02 · archive |
 |---|---|---|
-| <a href="me-her-body-00.png"><img src="me-her-body-00.png" alt="Original paired body sheet in everyday clothes; the former height proportions are archival." width="220"></a><br><small><a href="me-her-body-00.png">me-her-body-00.png</a></small><br><small>Archive only.</small> | <a href="me-her-body-01.png"><img src="me-her-body-01.png" alt="Paired body sheet in gray gym jumpsuits, me slightly taller." width="220"></a><br><small><a href="me-her-body-01.png">me-her-body-01.png</a></small><br><small>Archive only.</small> | <a href="me-her-body-02.png"><img src="me-her-body-02.png" alt="Latest paired body sheet in gray athletic catsuits, me 3 cm taller." width="220"></a><br><small><a href="me-her-body-02.png">me-her-body-02.png</a></small><br><small>Current relative height and build guide.</small> |
+| <a href="me-her-body-00.png"><img src="me-her-body-00.png" alt="Original paired body sheet in everyday clothes; the former height proportions are archival." width="240"></a><br><small><a href="me-her-body-00.png">me-her-body-00.png</a></small><br><small>Archive.</small> | <a href="me-her-body-01.png"><img src="me-her-body-01.png" alt="Paired body sheet in gray gym jumpsuits, me slightly taller." width="240"></a><br><small><a href="me-her-body-01.png">me-her-body-01.png</a></small><br><small>Archive.</small> | <a href="me-her-body-02.png"><img src="me-her-body-02.png" alt="Paired body sheet in gray athletic catsuits, me 3 cm taller." width="240"></a><br><small><a href="me-her-body-02.png">me-her-body-02.png</a></small><br><small>Archive.</small> |
+
+| Body 03 · archive | Body 04 · latest / canon |  |
+|---|---|---|
+| <a href="me-her-body-03.png"><img src="me-her-body-03.png" alt="Earlier paired body sheet in gray athletic catsuits, me 3 cm taller." width="240"></a><br><small><a href="me-her-body-03.png">me-her-body-03.png</a></small><br><small>Archive.</small> | <a href="me-her-body-04.png"><img src="me-her-body-04.png" alt="Current paired body sheet in gray athletic catsuits, me 3 cm taller, with both current identities." width="240"></a><br><small><a href="me-her-body-04.png">me-her-body-04.png</a></small><br><small>Current relative height and build guide.</small> |  |
 
 ## Use boundaries
 
 - Attach the latest canonical face and body sheets themselves whenever either of us is visibly depicted; a catalog link alone does not provide an image attachment.
-- Use me-face-05 and her-face-00 as the default identity guides. Use me-body-05 and her-body-04 as the latest individual body guides, and me-her-body-02 when both of us appear together.
+- Use me-face-10 and her-face-00 as the default identity guides. Use me-body-08 and her-body-04 as the current individual body-proportion guides. Use me-her-body-04 only for relative build and height when we appear together.
+- For a new body sheet, use the current individual face sheet as the identity input and the previous body sheet only for body proportions and layout. For a paired sheet, use each person's current face and body sheets; use the prior paired sheet only for composition and relative height.
+- Keep revisions close to approved references: use an earlier sheet only for a clearly named feature or rendering quality, and avoid chaining from an unapproved variant. Preserve every generated version in the numbered history; do not overwrite or delete sheets.
+- Keep Markdown image tables to at most three columns; add rows as the catalog grows.
 - Earlier sheets remain visible here as generation history; do not attach them as default references.
 - Adapt clothing, pose, lighting, background and composition to the scene. Gray studio garments are not ordinary wardrobe canon.
 - A purely environmental frame, anonymous crowd or body-free POV does not require personal references.
