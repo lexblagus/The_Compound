@@ -18,9 +18,6 @@ Every repository document is linked below, nested to match its folder structure.
     - [Skill: /compound-prepare-image-prompt](.claude/commands/compound-prepare-image-prompt.md)
     - [Skill: /compound-review](.claude/commands/compound-review.md)
 - framework/
-  - archive/
-    - [Framework archive](framework/archive/README.md)
-    - [The Compound — SPEC v0.7 Series 08 addendum](framework/archive/SPEC-v0.7-series-08-addendum.md)
   - plans/
     - [Framework plans](framework/plans/00_INDEX.md)
     - [01 — Spec Reorganization](framework/plans/01_SPEC_REORGANIZATION.md)

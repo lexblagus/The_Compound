@@ -9,7 +9,6 @@
 - **[Framework prompts](prompts/README.md)** — derived prompts grouped by series and source chapter.
 - **[Generated images](../generated/README.md)** — browse the image folders; this index separates Specs illustrations from other image collections.
 - **[Visual references](references/README.md)** — personal and environmental visual references.
-- **[Framework archive](archive/README.md)** — historical specification snapshots retained for provenance.
 
 <figure class="workflow-diagram" aria-label="Interactive authoring workflow. Select a box to open its index.">
   <img src="authoring-workflow.svg" alt="Workflow from canonical specs through derived prompts and attached references to generated images; written canon remains the source of truth.">
