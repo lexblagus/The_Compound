@@ -29,7 +29,7 @@ Humans respect robots and the work they perform, while social life and emotional
 
 Some industrial robots may be finished partly or wholly in safety yellow. Yellow is a suitable recurring visual accent, but colors do not yet encode a universal robot taxonomy or function.
 
-Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; and domestic service robots that cook, wash and handle routine labor. Quadruped cargo carriers support human expeditions. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
+Robot types include spider-like construction machines for caves, hills and bridges; cave-survey drones; small delivery bots; autonomous vehicles; four-legged field and utility robots; and domestic service robots that cook, wash and handle routine labor. Quadrupeds are common across inspection, mapping, light cargo, maintenance and difficult-access work, not a rare expedition novelty. These categories have distinct forms and purposes; do not reduce them to one generic robot design.
 
 ---
 
@@ -42,6 +42,14 @@ The standard 0.5 m rail pod in the railway system is distinct from the larger mo
 ### Micro-freight service robots
 
 Small autonomous cargo and service units approximately 1 m × 1 m or 1 m × 2 m, vertical or horizontal, deliver breakfast and parcels, move ingredients, carry clothing, service domestic spaces and use compact freight corridors. They may use wheels, tracks, floor hatches, fold-out trays, drawers and tool interfaces. Their silhouettes vary with their job, but they remain boxy, practical and human-scale. A separate 0.5 m rail pod may use the standard light track.
+
+### Quadruped utility robots
+
+Four-legged mobile robots are an ordinary, widespread part of daily infrastructure and fieldwork. They carry tools or small loads, inspect industrial spaces, map difficult terrain, assist maintenance and enter places that are awkward for wheeled machines. Their design belongs to the same non-organic, task-first ecology as the other robots: a compact structural chassis, four articulated load-bearing legs, practical feet, visible sensors and task-specific payloads. Broad real-world analogues include Boston Dynamics' Spot and BigDog platforms; do not reproduce their branding or treat the machines as pets.
+
+They have sensors rather than eyes or faces. Avoid expressive heads, pet-like behavior, simulated affection or decorative animal features. Their gait may be legible as animal-like locomotion, but their presence and behavior remain plainly mechanical and utilitarian.
+
+![The robot ecology atlas includes common quadruped field and utility robots alongside the established machine families.](../../generated/09-infographs/09-01-02-robot-ecology-infographic.svg)
 
 ### Human auxiliaries
 

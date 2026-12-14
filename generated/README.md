@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **23 image-bearing folders**. The folders contain **529 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; existing image files were not moved or renamed.
+This index links to the visual catalog in each of the **23 image-bearing folders**. The folders contain **531 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject; existing image files were not moved or renamed.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -30,7 +30,7 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 8 |
 | 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
 | 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 123 |
-| 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 2 |
+| 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 4 |
 
 ## Specs illustrations
 

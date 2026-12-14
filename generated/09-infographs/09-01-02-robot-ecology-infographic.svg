@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2200" viewBox="0 0 2400 2200" role="img" aria-labelledby="title desc">
+<title id="title">The Compound — Robot Ecology</title>
+<desc id="desc">A technical infographic presenting micro-freight service robots, square human auxiliaries, construction spiders, common four-legged utility robots, and fixed or infrastructure-integrated machinery, with scale and anti-anthropomorphism rules.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a1d"/><stop offset="1" stop-color="#0a1012"/></linearGradient>
+  <linearGradient id="cave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#203035"/><stop offset="1" stop-color="#11191b"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4e3d9"/><stop offset="1" stop-color="#aeb9b5"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#223035" stroke-width="1"/></pattern>
+  <style>
+    text{font-family:Inter,"Avenir Next",Arial,sans-serif;fill:#edf0e9}
+    .kicker{font-size:20px;font-weight:600;letter-spacing:4px;fill:#8ad5c8}
+    .title{font-size:52px;font-weight:600;letter-spacing:1px}
+    .subtitle{font-size:23px;fill:#aab8b8}
+    .panel-title{font-size:25px;font-weight:600;letter-spacing:.5px}
+    .label{font-size:19px;font-weight:600}
+    .body{font-size:18px;fill:#c0cbca}
+    .small{font-size:16px;fill:#aab8b8}
+    .micro{font-size:14px;fill:#aab8b8}
+    .metric{font-size:28px;font-weight:600;fill:#f1bd72}
+    .teal{fill:#83d8c8}
+    .amber{fill:#f1b45c}
+    .muted{fill:#8c9c9e}
+    .panel{fill:#111a1d;stroke:#2c3a3d;stroke-width:2}
+    .rule{stroke:#344447;stroke-width:2}
+    .line{stroke:#9aa9a6;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .thin{stroke:#607175;stroke-width:2;fill:none}
+    .joint{fill:#f1b45c;stroke:#111a1d;stroke-width:3}
+    .sensor{fill:#263b3e;stroke:#83d8c8;stroke-width:2}
+    .tool{fill:#f1b45c;stroke:#111a1d;stroke-width:2}
+    .machine{fill:url(#metal);stroke:#eef0e6;stroke-width:2}
+    .dark-machine{fill:#344347;stroke:#879896;stroke-width:2}
+    .wheel{fill:#0b1113;stroke:#81918f;stroke-width:3}
+    .tag{fill:#1c2a2d;stroke:#3b4d50;stroke-width:1.5}
+    .leader{stroke:#83d8c8;stroke-width:2;fill:none}
+  </style>
+</defs>
+
+<rect width="2400" height="2200" fill="url(#bg)"/>
+<rect width="2400" height="2200" fill="url(#grid)" opacity=".27"/>
+
+<!-- Header -->
+<text x="90" y="76" class="kicker">THE COMPOUND  /  MACHINE ECOLOGY</text>
+<text x="90" y="142" class="title">ROBOT FAMILIES</text>
+<text x="92" y="184" class="subtitle">Purpose-built systems — from domestic service units to machines that build the cave infrastructure.</text>
+<text x="2305" y="96" text-anchor="end" class="small">DESIGN 09.02</text>
+<text x="2305" y="130" text-anchor="end" class="small">CANON STUDY</text>
+<line x1="90" y1="207" x2="2310" y2="207" class="rule"/>
+
+<!-- 01 micro freight -->
+<rect x="80" y="230" width="700" height="555" rx="16" class="panel"/>
+<text x="115" y="274" class="kicker">01 / MOBILE SERVICE</text>
+<text x="115" y="312" class="panel-title">Micro-freight robots</text>
+<text x="115" y="344" class="small">Compact, boxy units shaped around domestic and service work.</text>
+<line x1="115" y1="365" x2="745" y2="365" class="rule"/>
+
+<!-- Low cargo robot -->
+<g aria-label="Low parcel carrier">
+  <rect x="145" y="430" width="145" height="113" rx="8" class="machine"/>
+  <rect x="158" y="449" width="72" height="48" rx="4" fill="#d3d8cf" stroke="#71817e" stroke-width="2"/>
+  <path d="M158 449l36-16 36 16" fill="#edf0e9" stroke="#71817e" stroke-width="2"/>
+  <rect x="239" y="449" width="35" height="22" rx="3" class="sensor"/>
+  <circle cx="256" cy="460" r="5" fill="#83d8c8"/>
+  <rect x="145" y="520" width="145" height="23" fill="#596b6c"/>
+  <circle cx="175" cy="550" r="12" class="wheel"/><circle cx="260" cy="550" r="12" class="wheel"/>
+  <rect x="148" y="516" width="36" height="5" class="tool"/>
+</g>
+<text x="217" y="590" text-anchor="middle" class="label">DELIVERY</text>
+<text x="217" y="614" text-anchor="middle" class="micro">parcels · meals</text>
+
+<!-- Tall service cabinet -->
+<g aria-label="Tall clothing and supply carrier">
+  <rect x="354" y="405" width="120" height="138" rx="8" class="machine"/>
+  <rect x="368" y="422" width="90" height="34" rx="3" fill="#cbd2c9" stroke="#71817e" stroke-width="2"/>
+  <rect x="368" y="465" width="90" height="34" rx="3" fill="#cbd2c9" stroke="#71817e" stroke-width="2"/>
+  <rect x="368" y="508" width="90" height="22" rx="3" fill="#b7c1bb" stroke="#71817e" stroke-width="2"/>
+  <rect x="438" y="410" width="25" height="13" rx="3" class="sensor"/>
+  <circle cx="447" cy="416" r="3" fill="#83d8c8"/>
+  <rect x="354" y="531" width="120" height="12" fill="#596b6c"/>
+  <circle cx="381" cy="550" r="10" class="wheel"/><circle cx="447" cy="550" r="10" class="wheel"/>
+  <path d="M469 438h12M469 450h12M469 462h12" stroke="#f1b45c" stroke-width="3"/>
+</g>
+<text x="414" y="590" text-anchor="middle" class="label">SUPPLY</text>
+<text x="414" y="614" text-anchor="middle" class="micro">clothes · ingredients</text>
+
+<!-- Counter / care unit -->
+<g aria-label="Task-specific cookery and care unit">
+  <rect x="543" y="442" width="155" height="101" rx="8" class="dark-machine"/>
+  <rect x="558" y="457" width="67" height="52" rx="4" fill="#202c2f" stroke="#738482" stroke-width="2"/>
+  <rect x="566" y="465" width="50" height="36" rx="3" fill="#9bb0a8"/>
+  <path d="M635 467h44v17h-44z" fill="#c9d0c6" stroke="#71817e" stroke-width="2"/>
+  <path d="M648 467v-25h18v25M657 442v-16" class="line" stroke-width="5"/>
+  <circle cx="657" cy="424" r="6" class="joint"/>
+  <rect x="671" y="418" width="18" height="12" class="tool"/>
+  <rect x="543" y="531" width="155" height="12" fill="#596b6c"/>
+  <circle cx="574" cy="550" r="10" class="wheel"/><circle cx="666" cy="550" r="10" class="wheel"/>
+  <rect x="666" y="448" width="19" height="10" class="sensor"/>
+</g>
+<text x="620" y="590" text-anchor="middle" class="label">TASK UNIT</text>
+<text x="620" y="614" text-anchor="middle" class="micro">cookery · care · tools</text>
+
+<line x1="115" y1="637" x2="745" y2="637" class="rule"/>
+<text x="115" y="674" class="metric">≈ 1 × 1 m  /  1 × 2 m</text>
+<text x="115" y="704" class="small">Vertical or horizontal · wheels, floor routes, hatches, trays, drawers or tool interfaces.</text>
+<rect x="115" y="728" width="630" height="38" rx="8" class="tag"/>
+<text x="130" y="753" class="micro amber">SEPARATE CLASS: THE 0.5 m RAIL POD IS NOT THIS SERVICE ROBOT.</text>
+
+<!-- 02 human auxiliaries -->
+<rect x="810" y="230" width="700" height="555" rx="16" class="panel"/>
+<text x="845" y="274" class="kicker">02 / HUMAN WORKSPACES</text>
+<text x="845" y="312" class="panel-title">Square human auxiliaries</text>
+<text x="845" y="344" class="small">A rugged, tactile machine for shared work — smaller than an adult.</text>
+<line x1="845" y1="365" x2="1475" y2="365" class="rule"/>
+
+<!-- Workbench -->
+<path d="M902 552H1393M930 552v55M1363 552v55" stroke="#697a7a" stroke-width="8" fill="none"/>
+<rect x="1036" y="520" width="260" height="27" rx="3" fill="#b58a5a"/>
+<rect x="1092" y="488" width="92" height="26" rx="3" fill="#26383b" stroke="#7b8b89" stroke-width="2"/>
+<circle cx="1111" cy="501" r="4" fill="#83d8c8"/>
+<circle cx="1131" cy="501" r="4" fill="#83d8c8"/>
+<rect x="1200" y="492" width="68" height="18" rx="3" fill="#d8ddd3" stroke="#758481" stroke-width="2"/>
+
+<!-- Abstract human silhouette for scale -->
+<g fill="#506064" stroke="#8a9997" stroke-width="2" aria-label="Human scale reference">
+  <circle cx="942" cy="429" r="25"/>
+  <path d="M915 462Q942 448 969 462L978 520H906Z"/>
+  <path d="M912 474L885 523M971 475L995 514" fill="none" stroke="#8a9997" stroke-width="12" stroke-linecap="round"/>
+  <path d="M922 519L915 554M960 519L968 554" fill="none" stroke="#8a9997" stroke-width="14" stroke-linecap="round"/>
+</g>
+<text x="942" y="584" text-anchor="middle" class="micro">ADULT FOR SCALE</text>
+
+<!-- Block-based auxiliary -->
+<g aria-label="Square articulated auxiliary robot">
+  <rect x="1100" y="405" width="82" height="61" rx="5" class="machine"/>
+  <rect x="1109" y="414" width="25" height="14" rx="2" class="sensor"/>
+  <circle cx="1120" cy="421" r="4" fill="#83d8c8"/>
+  <rect x="1117" y="472" width="66" height="57" rx="5" class="dark-machine"/>
+  <circle cx="1149" cy="469" r="12" class="joint"/>
+  <rect x="1189" y="481" width="75" height="48" rx="5" class="machine"/>
+  <circle cx="1187" cy="505" r="10" class="joint"/>
+  <path d="M1225 481V454L1256 438" class="line" stroke-width="12"/>
+  <circle cx="1225" cy="480" r="9" class="joint"/>
+  <circle cx="1257" cy="437" r="8" class="joint"/>
+  <path d="M1264 430l19-10M1264 444l19 10" stroke="#f1b45c" stroke-width="6" stroke-linecap="round"/>
+  <rect x="1126" y="529" width="138" height="15" rx="4" fill="#596b6c"/>
+  <path d="M1144 544v8M1247 544v8" stroke="#889795" stroke-width="6"/>
+</g>
+
+<!-- Callouts -->
+<path d="M1085 402L1049 385H980" class="leader"/>
+<text x="850" y="391" class="micro teal">PANEL-MOUNTED OPTICS</text>
+<path d="M1151 468L1205 392H1304" class="leader"/>
+<text x="1309" y="397" class="micro teal">HINGED BLOCKS</text>
+<path d="M1272 437L1322 431H1418" class="leader"/>
+<text x="1424" y="436" class="micro amber">TOOL SOCKET</text>
+
+<text x="845" y="644" class="label">Rectangular modules  ·  hinges  ·  manipulators  ·  tool sockets</text>
+<text x="845" y="675" class="small">Precise and reconfigurable; never a humanoid body or organic-curved companion.</text>
+<rect x="845" y="708" width="630" height="58" rx="8" fill="#172629" stroke="#3a5c5b" stroke-width="1.5"/>
+<text x="866" y="733" class="kicker" style="font-size:15px;letter-spacing:2px">HUMAN RETAINS JUDGMENT</text>
+<text x="866" y="755" class="micro">The auxiliary supports cooking, lab work, care, maintenance and inspection.</text>
+
+<!-- 03 construction spiders -->
+<rect x="1540" y="230" width="780" height="555" rx="16" class="panel"/>
+<text x="1575" y="274" class="kicker">03 / CIVIL &amp; ROUGH-TERRAIN WORK</text>
+<text x="1575" y="312" class="panel-title">Construction spiders</text>
+<text x="1575" y="344" class="small">Multi-legged geometry is functional engineering, not animal identity.</text>
+<line x1="1575" y1="365" x2="2285" y2="365" class="rule"/>
+
+<!-- Cave face / structure -->
+<path d="M1590 537Q1630 453 1691 466Q1755 402 1818 451Q1874 420 1931 452V588H1590Z" fill="#182528" stroke="#38494c" stroke-width="2"/>
+<path d="M1600 548H1930" stroke="#6b7b78" stroke-width="5"/>
+<path d="M1620 544V474M1640 544V468M1845 544V468M1865 544V477" stroke="#466166" stroke-width="4"/>
+<path d="M1600 501L1641 470L1692 489M1841 479L1882 454L1926 475" fill="none" stroke="#718785" stroke-width="3"/>
+<!-- Spider body -->
+<path d="M1698 485L1732 456H1798L1830 482L1815 516H1712Z" fill="#d1d5cc" stroke="#eef0e6" stroke-width="3"/>
+<path d="M1728 458L1745 438H1782L1796 458" fill="#9aa9a4" stroke="#e1e6dc" stroke-width="2"/>
+<rect x="1750" y="443" width="18" height="12" rx="2" class="sensor"/>
+<circle cx="1759" cy="449" r="3" fill="#83d8c8"/>
+<rect x="1800" y="472" width="25" height="27" rx="3" fill="#344347" stroke="#f1b45c" stroke-width="2"/>
+<!-- Cable reel -->
+<circle cx="1709" cy="486" r="20" fill="#344347" stroke="#f1b45c" stroke-width="4"/>
+<circle cx="1709" cy="486" r="7" fill="#f1b45c"/>
+<path d="M1699 476l20 20M1719 476l-20 20" stroke="#a8b4ae" stroke-width="2"/>
+<!-- Legs, with articulated joints and gripper feet -->
+<g fill="none" stroke="#a9b5af" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M1716 489L1680 470L1657 437L1634 433"/>
+  <path d="M1718 501L1675 505L1652 535L1629 540"/>
+  <path d="M1730 512L1708 536L1701 566L1678 576"/>
+  <path d="M1807 487L1840 465L1864 435L1887 431"/>
+  <path d="M1814 500L1858 506L1882 536L1906 540"/>
+  <path d="M1805 512L1827 538L1835 565L1858 575"/>
+</g>
+<g>
+  <circle cx="1680" cy="470" r="8" class="joint"/><circle cx="1657" cy="437" r="7" class="joint"/>
+  <circle cx="1675" cy="505" r="8" class="joint"/><circle cx="1652" cy="535" r="7" class="joint"/>
+  <circle cx="1708" cy="536" r="8" class="joint"/><circle cx="1701" cy="566" r="7" class="joint"/>
+  <circle cx="1840" cy="465" r="8" class="joint"/><circle cx="1864" cy="435" r="7" class="joint"/>
+  <circle cx="1858" cy="506" r="8" class="joint"/><circle cx="1882" cy="536" r="7" class="joint"/>
+  <circle cx="1827" cy="538" r="8" class="joint"/><circle cx="1835" cy="565" r="7" class="joint"/>
+  <path d="M1624 431h18l-4 8h-17zM1618 538h20l-5 8h-18zM1667 574h22l-5 8h-20zM1882 429h18l4 8h-17zM1900 536h20l5 8h-18zM1852 573h22l5 8h-20z" fill="#f1b45c"/>
+</g>
+<!-- Tooling on spider -->
+<path d="M1820 482L1855 474L1877 486" fill="none" stroke="#c2ccc4" stroke-width="8" stroke-linecap="round"/>
+<rect x="1870" y="477" width="27" height="20" rx="3" class="tool"/>
+<path d="M1897 487h22m-8-8l8 8-8 8" fill="none" stroke="#f1b45c" stroke-width="4"/>
+<path d="M1689 467C1661 449 1654 427 1638 416" fill="none" stroke="#83d8c8" stroke-width="3"/>
+<text x="1588" y="603" class="micro">ANCHOR / CABLE / CLIMB / ASSEMBLE</text>
+
+<!-- Scale/work use list -->
+<line x1="1940" y1="393" x2="1940" y2="613" class="rule"/>
+<text x="1970" y="412" class="label teal">TASK-SPECIFIC TOOLS</text>
+<text x="1970" y="448" class="small">Anchor installation</text>
+<text x="1970" y="477" class="small">Cable deployment</text>
+<text x="1970" y="506" class="small">Structural assembly</text>
+<text x="1970" y="535" class="small">Material handling</text>
+<text x="1970" y="564" class="small">Survey &amp; maintenance</text>
+<rect x="1970" y="583" width="284" height="34" rx="7" class="tag"/>
+<text x="1984" y="606" class="micro amber">FROM REPAIR TO DAM-SCALE WORK</text>
+
+<line x1="1575" y1="637" x2="2285" y2="637" class="rule"/>
+<text x="1575" y="676" class="label">Angular housings  ·  mechanical joints  ·  replaceable tools</text>
+<text x="1575" y="706" class="small">Gripping or magnetic feet · cable reels · task-specific safety systems.</text>
+<text x="1575" y="748" class="micro amber">SPIDER-LIKE ONLY WHERE THE LIMB GEOMETRY SERVES THE TASK.</text>
+
+<!-- 04 fixed / integrated -->
+<rect x="80" y="820" width="1160" height="590" rx="16" class="panel"/>
+<text x="115" y="864" class="kicker">04 / FIXED &amp; INFRASTRUCTURE-INTEGRATED</text>
+<text x="115" y="903" class="panel-title">Not every robot is a mobile body</text>
+<text x="115" y="935" class="small">Autonomy also lives in work cells and machinery built into the site.</text>
+<line x1="115" y1="956" x2="1205" y2="956" class="rule"/>
+
+<!-- Machinery icon 1: assembly arm -->
+<g aria-label="Fixed assembly arm">
+  <rect x="145" y="1022" width="207" height="137" rx="8" fill="#172427" stroke="#435356" stroke-width="2"/>
+  <path d="M168 1127H332M177 1140H323" stroke="#83d8c8" stroke-width="5"/>
+  <rect x="242" y="1104" width="34" height="22" fill="#c7cec4" stroke="#eff0e7" stroke-width="2"/>
+  <path d="M190 1124V1084L217 1061L243 1075L256 1049" class="line" stroke-width="13"/>
+  <circle cx="217" cy="1061" r="9" class="joint"/><circle cx="243" cy="1075" r="9" class="joint"/>
+  <path d="M256 1049l13-13M256 1049l17 6" stroke="#f1b45c" stroke-width="5"/>
+  <text x="248" y="1197" text-anchor="middle" class="label">ASSEMBLY CELL</text>
+  <text x="248" y="1223" text-anchor="middle" class="micro">arms · fixtures · tool heads</text>
+</g>
+
+<!-- Machinery icon 2: conveyor + inspection arch -->
+<g aria-label="Conveyor and inspection station">
+  <rect x="405" y="1022" width="230" height="137" rx="8" fill="#172427" stroke="#435356" stroke-width="2"/>
+  <path d="M429 1125H610M435 1138H604" stroke="#879896" stroke-width="5"/>
+  <circle cx="447" cy="1143" r="7" fill="#516366"/><circle cx="490" cy="1143" r="7" fill="#516366"/><circle cx="535" cy="1143" r="7" fill="#516366"/><circle cx="580" cy="1143" r="7" fill="#516366"/>
+  <path d="M469 1122V1057H574V1122" fill="none" stroke="#9daaa5" stroke-width="9"/>
+  <rect x="482" y="1068" width="21" height="18" rx="3" class="sensor"/>
+  <rect x="521" y="1091" width="49" height="31" rx="3" fill="#d7dbd0" stroke="#788885" stroke-width="2"/>
+  <path d="M491 1057v-15m60 15v-15" stroke="#f1b45c" stroke-width="4"/>
+  <text x="520" y="1197" text-anchor="middle" class="label">INSPECTION LINE</text>
+  <text x="520" y="1223" text-anchor="middle" class="micro">conveyors · sensors · sorting</text>
+</g>
+
+<!-- Machinery icon 3: gantry -->
+<g aria-label="Gantry and rail-mounted manipulator">
+  <rect x="688" y="1022" width="230" height="137" rx="8" fill="#172427" stroke="#435356" stroke-width="2"/>
+  <path d="M719 1140V1056H887V1140M719 1065H887" fill="none" stroke="#9daaa5" stroke-width="9"/>
+  <rect x="782" y="1060" width="38" height="26" rx="3" class="dark-machine"/>
+  <path d="M801 1086v25l-22 17m22-17l19 17" class="line" stroke-width="8"/>
+  <circle cx="801" cy="1111" r="7" class="joint"/>
+  <path d="M772 1129h13m-13 0l5-7m-5 7l5 7M817 1129h13m-13 0l5-7m-5 7l5 7" stroke="#f1b45c" stroke-width="4"/>
+  <text x="803" y="1197" text-anchor="middle" class="label">SITE GANTRY</text>
+  <text x="803" y="1223" text-anchor="middle" class="micro">cranes · guided manipulators</text>
+</g>
+
+<!-- Machinery icon 4: boring / batching -->
+<g aria-label="Boring and batching plant">
+  <rect x="971" y="1022" width="230" height="137" rx="8" fill="#172427" stroke="#435356" stroke-width="2"/>
+  <path d="M996 1138H1176" stroke="#667879" stroke-width="5"/>
+  <path d="M1020 1124V1071H1065V1124M1027 1071l15-24 16 24" fill="#aab5af" stroke="#e7e9df" stroke-width="2"/>
+  <path d="M1043 1094h62" stroke="#f1b45c" stroke-width="7"/>
+  <path d="M1100 1086l30 8-30 8z" fill="#f1b45c"/>
+  <rect x="1129" y="1058" width="38" height="72" rx="4" fill="#3d4d50" stroke="#9daaa5" stroke-width="2"/>
+  <path d="M1137 1072h22M1137 1084h22M1137 1096h22" stroke="#83d8c8" stroke-width="3"/>
+  <text x="1086" y="1197" text-anchor="middle" class="label">CIVIL WORKS</text>
+  <text x="1086" y="1223" text-anchor="middle" class="micro">boring · batching · utilities</text>
+</g>
+
+<line x1="115" y1="1260" x2="1205" y2="1260" class="rule"/>
+<text x="115" y="1302" class="label">The task defines the form; the machine may be fixed, semi-mobile or site-integrated.</text>
+<text x="115" y="1335" class="small">Cookers · manufacturing cells · assembly arms · conveyors · inspection stations · cranes · boring rigs.</text>
+<text x="115" y="1375" class="micro amber">A MOBILE SILHOUETTE IS NOT REQUIRED FOR A MACHINE TO BELONG TO THIS ECOLOGY.</text>
+
+<!-- 05 boundaries -->
+<rect x="1270" y="820" width="1050" height="590" rx="16" class="panel"/>
+<text x="1305" y="864" class="kicker">05 / SHARED DESIGN BOUNDARIES</text>
+<text x="1305" y="903" class="panel-title">Engineered systems, never artificial people</text>
+<text x="1305" y="935" class="small">Respect and admiration come from capability, craft and useful work.</text>
+<line x1="1305" y1="956" x2="2285" y2="956" class="rule"/>
+
+<!-- Sensor sample -->
+<rect x="1310" y="986" width="270" height="172" rx="10" fill="#172427" stroke="#435356" stroke-width="2"/>
+<text x="1330" y="1018" class="label teal">SENSORS, NOT EYES</text>
+<rect x="1340" y="1040" width="203" height="76" rx="6" fill="url(#metal)" stroke="#eef0e6" stroke-width="2"/>
+<rect x="1361" y="1056" width="42" height="26" rx="3" class="sensor"/>
+<circle cx="1374" cy="1069" r="5" fill="#83d8c8"/>
+<path d="M1431 1048v-10h24v10" fill="#344347" stroke="#f1b45c" stroke-width="2"/>
+<rect x="1480" y="1050" width="42" height="10" rx="4" fill="#f1b45c"/>
+<text x="1330" y="1144" class="micro">camera / lidar / proximity / status</text>
+
+<!-- Robot behavior sample -->
+<rect x="1600" y="986" width="300" height="172" rx="10" fill="#172427" stroke="#435356" stroke-width="2"/>
+<text x="1620" y="1018" class="label teal">TASK BEFORE PERSONALITY</text>
+<path d="M1650 1103V1054H1751V1103M1660 1103v10M1741 1103v10" fill="none" stroke="#d2d8cf" stroke-width="9"/>
+<path d="M1751 1064L1790 1044L1813 1062" fill="none" stroke="#9daaa5" stroke-width="9" stroke-linecap="round"/>
+<rect x="1805" y="1055" width="24" height="16" rx="3" class="tool"/>
+<circle cx="1790" cy="1044" r="7" class="joint"/>
+<text x="1620" y="1144" class="micro">optics · tool interface · purposeful motion</text>
+
+<!-- Boundary sample -->
+<rect x="1920" y="986" width="365" height="172" rx="10" fill="#172427" stroke="#435356" stroke-width="2"/>
+<text x="1940" y="1018" class="label teal">KEEP THE BOUNDARIES</text>
+<circle cx="1983" cy="1070" r="19" fill="#7f8e89"/>
+<path d="M1964 1089Q1983 1081 2002 1089L2010 1120H1956Z" fill="#7f8e89"/>
+<path d="M1968 1117l-4 19m34-19l5 19" stroke="#7f8e89" stroke-width="8" stroke-linecap="round"/>
+<text x="2025" y="1068" class="small">People stay people.</text>
+<text x="2025" y="1094" class="small">Cats &amp; dogs stay biological.</text>
+<text x="2025" y="1120" class="small">Animal-like shape only</text>
+<text x="2025" y="1144" class="small">when the task needs it.</text>
+
+<line x1="1305" y1="1182" x2="2285" y2="1182" class="rule"/>
+<text x="1305" y="1224" class="label">Never add:</text>
+<rect x="1415" y="1198" width="174" height="40" rx="8" class="tag"/><text x="1502" y="1224" text-anchor="middle" class="micro">paired expressive eyes</text>
+<rect x="1602" y="1198" width="127" height="40" rx="8" class="tag"/><text x="1665" y="1224" text-anchor="middle" class="micro">a face or mouth</text>
+<rect x="1742" y="1198" width="162" height="40" rx="8" class="tag"/><text x="1823" y="1224" text-anchor="middle" class="micro">humanoid torso / hands</text>
+<rect x="1917" y="1198" width="155" height="40" rx="8" class="tag"/><text x="1994" y="1224" text-anchor="middle" class="micro">pet behavior</text>
+<text x="1305" y="1288" class="small">Sensors may be cameras, lidar, depth or proximity sensors, inspection optics and restrained indicators.</text>
+<text x="1305" y="1320" class="small">A useful spider, mule or giraffe-like arrangement is engineering morphology, never a pet identity.</text>
+<text x="1305" y="1375" class="micro amber">NO ANDROIDS  ·  NO PEOPLE-SHAPED ROBOTS  ·  NO IMPLIED FACIAL EMOTION</text>
+
+<!-- 06 quadruped utility robots -->
+<rect x="80" y="1450" width="2240" height="330" rx="16" class="panel"/>
+<text x="115" y="1492" class="kicker">06 / MOBILE FIELD SYSTEMS</text>
+<text x="115" y="1531" class="panel-title">Quadruped utility robots</text>
+<text x="115" y="1558" class="small">A common mobile machine for inspection, mapping, cargo and difficult access.</text>
+<line x1="115" y1="1578" x2="2285" y2="1578" class="rule"/>
+
+<!-- Four-legged field utility platform: clearly mechanical, no face -->
+<g aria-label="Four-legged utility robot with sensors and a task payload">
+  <path d="M180 1632L218 1597H426L465 1622V1680H180Z" class="machine"/>
+  <path d="M208 1611H423M197 1641H450" stroke="#607175" stroke-width="3" fill="none"/>
+  <rect x="280" y="1579" width="55" height="20" rx="4" class="dark-machine"/>
+  <rect x="294" y="1582" width="28" height="12" rx="2" class="sensor"/>
+  <circle cx="308" cy="1588" r="3.5" fill="#83d8c8"/>
+  <rect x="365" y="1591" width="38" height="12" rx="3" class="tool"/>
+  <!-- far legs -->
+  <g fill="none" stroke="#71817e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M224 1676L211 1708L184 1726"/>
+    <path d="M415 1676L429 1707L458 1725"/>
+  </g>
+  <!-- near legs -->
+  <g fill="none" stroke="#a9b5af" stroke-width="15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M257 1677L242 1712L218 1734"/>
+    <path d="M384 1677L399 1712L427 1734"/>
+  </g>
+  <g>
+    <circle cx="211" cy="1708" r="8" class="joint"/><circle cx="429" cy="1707" r="8" class="joint"/>
+    <circle cx="242" cy="1712" r="9" class="joint"/><circle cx="399" cy="1712" r="9" class="joint"/>
+    <path d="M204 1726h-28l-7 8h31zM449 1725h29l7 8h-31zM205 1734h30l-8 8h-30zM422 1734h31l8 8h-30z" class="tool"/>
+  </g>
+</g>
+<text x="510" y="1628" class="label teal">COMMON ACROSS INDUSTRY AND FIELDWORK</text>
+<text x="510" y="1663" class="body">Four articulated legs · practical feet · structural chassis · tool or sensor payload.</text>
+<text x="510" y="1697" class="body">Inspection · mapping · light cargo · maintenance · hazardous or difficult-access spaces.</text>
+<text x="510" y="1733" class="small">Machine behavior and sensor cues stay utilitarian; no face, pet role or expressive eyes.</text>
+<rect x="1770" y="1600" width="470" height="120" rx="10" class="tag"/>
+<text x="1800" y="1642" class="label amber">FOUR-LEGGED UTILITY CLASS</text>
+<text x="1800" y="1677" class="small">Widespread, task-led mobile systems.</text>
+<text x="1800" y="1708" class="micro">Animal-like gait does not imply animal identity.</text>
+
+<!-- Footer -->
+<g transform="translate(0 370)">
+<line x1="80" y1="1450" x2="2320" y2="1450" class="rule"/>
+<text x="90" y="1491" class="kicker">ONE NON-ORGANIC ECOLOGY</text>
+<text x="90" y="1525" class="small">People retain judgment  ·  machines bring capability  ·  each form follows its work.</text>
+
+<rect x="80" y="1554" width="1035" height="147" rx="12" fill="#111a1d" stroke="#2c3a3d" stroke-width="2"/>
+<text x="112" y="1595" class="label amber">SCALE DISTINCTION</text>
+<text x="112" y="1630" class="body">0.5 m rail pod ≠ 1 × 1 m / 1 × 2 m service robot</text>
+<text x="112" y="1664" class="small">The pod belongs to a separate standard rail system. Do not assume guideway compatibility.</text>
+
+<rect x="1140" y="1554" width="1180" height="147" rx="12" fill="#111a1d" stroke="#2c3a3d" stroke-width="2"/>
+<text x="1172" y="1595" class="label teal">HOW TO READ THE PLATE</text>
+<rect x="1174" y="1620" width="18" height="18" rx="3" fill="#83d8c8"/><text x="1207" y="1635" class="small">mobile / articulated systems</text>
+<rect x="1485" y="1620" width="18" height="18" rx="3" fill="#8d9d99"/><text x="1518" y="1635" class="small">fixed / integrated machinery</text>
+<rect x="1840" y="1620" width="18" height="18" rx="3" fill="#f1b45c"/><text x="1873" y="1635" class="small">active tool / task marker</text>
+<text x="1172" y="1670" class="micro">Robot taxonomy and constraints: framework/specs/07_TECHNOLOGY_AND_INDUSTRY.md  ·  dimensions are shown only where specified.</text>
+</g>
+</svg>
