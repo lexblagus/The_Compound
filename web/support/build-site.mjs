@@ -24,14 +24,17 @@ const SITE_FILES = [
   { source: 'web/support/lightbox.js', output: 'assets/lightbox.js' },
 ];
 
-const trackedFiles = execFileSync('git', ['ls-files', '-z'], { cwd: ROOT })
+const projectFiles = [...new Set(execFileSync(
+  'git', ['ls-files', '--cached', '--others', '--exclude-standard', '-z'], { cwd: ROOT },
+)
   .toString('utf8')
   .split('\0')
-  .filter(Boolean)
+  .filter(Boolean))]
+  .filter((file) => existsSync(path.join(ROOT, file)))
   .sort();
 
 const canonicalPath = (file) => file.normalize('NFC');
-const sourceMarkdown = trackedFiles.filter((file) => file.toLowerCase().endsWith(MARKDOWN_EXT));
+const sourceMarkdown = projectFiles.filter((file) => file.toLowerCase().endsWith(MARKDOWN_EXT));
 const markdownSet = new Set(sourceMarkdown.map(canonicalPath));
 const buildSource = (file) => (
   file === '.gitignore'
@@ -40,7 +43,7 @@ const buildSource = (file) => (
   || file.startsWith('web/support/')
   || file.startsWith('web/public/')
 );
-const assetFiles = trackedFiles.filter((file) => !markdownSet.has(canonicalPath(file)) && !buildSource(file));
+const assetFiles = projectFiles.filter((file) => !markdownSet.has(canonicalPath(file)) && !buildSource(file));
 const assetLookup = new Map(assetFiles.map((file) => [canonicalPath(file), file]));
 const assetSet = new Set(assetLookup.keys());
 const outputMarkdown = new Map(sourceMarkdown.map((file) => [canonicalPath(file), outputPathForMarkdown(file)]));
@@ -48,7 +51,7 @@ const sourceDirectories = new Set();
 const folderIndexes = new Map();
 const errors = [];
 
-for (const file of trackedFiles) {
+for (const file of projectFiles) {
   let directory = path.posix.dirname(file);
   while (directory !== '.') {
     sourceDirectories.add(canonicalPath(directory));
@@ -548,7 +551,7 @@ for (const page of preparedPages) {
 for (const assetPath of assetFiles) {
   const outputAsset = path.join(OUTPUT, ...assetPath.split('/'));
   if (!existsSync(outputAsset) || statSync(outputAsset).size !== statSync(path.join(ROOT, assetPath)).size) {
-    errors.push(`Tracked asset was not copied completely: ${assetPath}`);
+    errors.push(`Local asset was not copied completely: ${assetPath}`);
   }
 }
 
@@ -558,7 +561,7 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   const totalBytes = assetFiles.reduce((size, file) => size + statSync(path.join(ROOT, file)).size, 0);
-  console.log(`Built ${preparedPages.length} Markdown pages and copied ${assetFiles.length} tracked assets.`);
+  console.log(`Built ${preparedPages.length} Markdown pages and copied ${assetFiles.length} local assets.`);
   console.log(`Copied asset size: ${(totalBytes / 1024 / 1024).toFixed(1)} MiB.`);
   console.log(`Output: ${path.relative(ROOT, OUTPUT)}/`);
   console.log('Internal pages, anchors, and local assets validated.');
