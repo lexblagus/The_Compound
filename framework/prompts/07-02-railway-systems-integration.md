@@ -19,9 +19,9 @@ Use one continuous architectural space with bridges, level courts, shafts, tunne
 Use metric dimensions and maintain clear, consistent scale relationships:
 
 - A micro-freight pod is a compact 0.5 m × 0.5 m × 0.5 m unit on a two-rail track with 0.35 m gauge.
-- Each mini-train car is about 2 m long × 1 m wide × 1.6 m high, with four wheels and one seated person at most. It uses the same 0.35 m gauge.
+- Each mini-train car is about 2 m long × 1 m wide × 2 m high, with four wheels and one seated person at most. It uses the same 0.35 m gauge.
 - The micro/mini corridor has four rails arranged as two adjacent two-rail tracks. The track centre lines are 0.75 m apart. Show the mini-train on the outer pair; leave the neighboring inner pair clear because the mini car's 1 m-wide body occupies its safety envelope. Do not depict another mini-train or a micro-freight pod passing beside it in this same section.
-- A standard room module is 10 m long × 5 m wide × 2.5 m high. It sits on one 12 m-long × 10 m-wide carrier platform. Each platform carries one module; several platforms couple into a long consist. The two main support rails are 5 m apart.
+- A standard room module is 10 m long × 5 m wide × 2.5 m high. It sits on a matching 10 m-long × 10 m-wide carrier platform. Each platform carries one module; several platforms couple into a long consist. The two main support rails are 5 m apart.
 - The large carrier is 10 m wide overall. In addition to its 5 m-gauge support pair, show a 0.35 m-gauge mini-train pair along each side and a protected 0.35 m-gauge micro-freight pair below the modules. These are eight physical rails in three distinct vertical or lateral systems, not one crowded level track.
 - A 0.8 m-high protected underframe channel lets the 0.5 m micro-freight pod pass beneath a module and reach a secure lower delivery port. Mini-trains cannot pass beneath module trams.
 

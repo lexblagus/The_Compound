@@ -15,5 +15,5 @@ For this scene, apply the following canon:
 - Keep geology, hydrology, safety distances, drainage galleries and structural supports physically plausible. Any visible rail line is a continuous paired alignment with consistent gauge, supported bed and connected approaches; grade transitions are structurally legible.
 - Robots are engineered equipment with sensors, lidar and tool modules, never eyes, faces, mouths, humanoid forms or animal pets.
 - This is an operational external civic-work zone, so use conventional supported rails, sleepers or clear structural beds rather than flush downtown tram rails.
-- Human inspectors should vary in faces, hairstyles, hair colors, bodies and practical technical clothing. Modern tailored jumpsuits are welcome, but they must be durable and functional rather than latex-like or hyper-sexualized.
+- Human inspectors should vary in faces, hairstyles, hair colors, bodies and practical technical clothing. Use durable, functional, well-cut technical workwear suited to the task; avoid costume-like or revealing designs.
 

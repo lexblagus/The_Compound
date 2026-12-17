@@ -21,9 +21,9 @@ On a separate, connected transfer spur deeper in the scene, show a stopped platf
 Keep the Compound's canonical proportions:
 
 - Micro-freight pod: 0.5 m × 0.5 m × 0.5 m on a 0.35 m-gauge two-rail track.
-- Mini-train car: about 2 m long × 1 m wide × 1.6 m high, one seated passenger at most, four wheels, 0.35 m gauge.
+- Mini-train car: about 2 m long × 1 m wide × 2 m high, one seated passenger at most, four wheels, 0.35 m gauge.
 - Room module: 10 m × 5 m × 2.5 m, carried on a support sled.
-- Large carrier platform wagon: 12 m long × 10 m wide; 10 m overall carrier width; one module per wagon. Its main support rails have 5 m gauge. Several platform wagons couple into the long consist.
+- Large carrier platform wagon: 10 m long × 10 m wide when carrying the standard 10 m module; 20 m-long wagons carry the matching 20 m module. The carrier is 10 m wide overall, with one module per wagon. Its main support rails have 5 m gauge. Several platform wagons couple into the long consist.
 
 The shared micro/mini corridor has four rails: two adjacent 0.35 m-gauge pairs whose centre lines are 0.75 m apart. The mini-train runs on the outer pair and reserves the inner track's clearance. Its docking pod uses a separate protected pair beyond that envelope. The carrier has two heavy support rails, mini-train guideways on both sides, and a protected micro-freight pair below: keep these routes distinct and structurally supported.
 

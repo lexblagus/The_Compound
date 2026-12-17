@@ -6,7 +6,7 @@ Direct first-person documentary photograph from my viewpoint entering a public c
 
 ## Reference guidance
 
-Use the market and public-architecture references in `framework/references/` as guidance for openness, human-scale social browsing and layered circulation. Do not copy their people, signage or exact architecture.
+Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for public-market circulation, cave architecture and social life. The [coastal cliff reference](../references/05-03-03-coastal-cliff-reference.png) may guide broad architectural massing only; it is not a market layout to reproduce.
 
 For this scene, apply the following canon:
 
@@ -17,6 +17,6 @@ For this scene, apply the following canon:
 - In this dense market, the paired rails are recessed into walkable pavement like a modern tram line. They remain mechanically real but should not be raised obstacles or misstep hazards.
 - An elevated mini-train route may pass above the shop street or wagon district, with clearly supported guideway, safe separation and believable connections. Treat the overhead railway as ordinary daily infrastructure, not spectacle.
 - Keep the people diverse in faces, hairstyles, hair colors, bodies and clothing: practical shirts and jeans, technical workwear, vintage pieces, rural and urban styles, grayscale, color and occasional elegance. Avoid a uniformly brown hipster crowd.
-- Attach [my personal appearance references](../references/README.md#personal-appearance-references) if I am visible in Direct POV details; do not copy reference poses, outfits or backgrounds.
-- Because this is Direct POV, keep me behind the camera and place her discreetly in the market crowd, walking beside a thematic wagon or browsing without looking posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
+- Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background.
+- Because this is Direct POV, keep me behind the camera and place her discreetly in the market crowd, walking beside a thematic wagon or browsing without looking posed. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
 

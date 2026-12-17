@@ -6,7 +6,7 @@ Direct first-person photograph during a quiet winter stay in a rented house on a
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, arm, reflection or partial figure is visible, and attach her designated appearance references from [the visual-reference catalog](../references/README.md#her) whenever she appears. Use [Planetary World](../specs/03_PLANETARY_WORLD.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the open cliff, fjord landscape and elevated circulation; the scene-specific constraints below govern this rented place.
+This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. Use [Planetary World](../specs/03_PLANETARY_WORLD.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the open cliff, fjord landscape and elevated circulation; the scene-specific constraints below govern this rented place.
 
 For this scene, apply the following canon:
 
@@ -15,5 +15,5 @@ For this scene, apply the following canon:
 - If the route is visible, keep the paired rails continuous, consistently gauged and physically supported. The suspended elevator and climbing route should have believable structure, clearances and safety logic.
 - She may share the retreat naturally, but the scene should favor quiet relationship and activity over a posed couple portrait. Concrete, timber, exposed rock, moss, weather and dense vegetation should make the dwelling feel specific to its cliff setting.
 - This is the second surface-oriented scene in the set. Favor open air, fjord, distant horizon and surface weather; do not default to a cave interior.
-- Any technical clothing or jumpsuit is modern, tailored and practical, with durable panels and useful closures rather than a latex-like or hyper-sexualized sci-fi catsuit.
+- For actual climbing or work, use durable, well-cut technical layers with useful closures; studio catsuit sheets are proportion references, not wardrobe. My ordinary style favors dresses, while practical trousers are appropriate for the activity.
 

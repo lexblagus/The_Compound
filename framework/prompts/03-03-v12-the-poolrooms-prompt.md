@@ -44,7 +44,7 @@ The uncanny quality comes from scale, repetition, water, geometry, isolation and
 
 ---
 
-## 1. CORE CONCEPT
+## 1. Core concept
 
 The Poolrooms are a technical aquatic testing environment inside The Compound.
 
@@ -87,7 +87,7 @@ But the Poolrooms of The Compound are purpose-built, technically credible and ac
 
 ---
 
-# 2. SPATIAL PRIORITY
+# 2. Spatial priority
 
 This image is primarily about the relationship between **dry architecture and contained water**.
 
@@ -113,7 +113,7 @@ The scene should read as a real architectural section through a large aquatic te
 
 ---
 
-# 3. WATER / DRY-SURFACE TOPOLOGY — NON-NEGOTIABLE
+# 3. Water / dry-surface topology — non-negotiable
 
 This is the most important correction from previous generations.
 
@@ -174,7 +174,7 @@ The underwater architecture must have **depth**.
 
 ---
 
-# WATERLINE AND MULTI-LEVEL GEOMETRY — STRICT SPATIAL RULES
+# Waterline and multi-level geometry — strict spatial rules
 
 The facility may contain several architectural elevations, but every elevation and water body must have an unambiguous physical relationship to the others.
 
@@ -230,7 +230,7 @@ Prefer one large, clearly readable pool over numerous intersecting tanks. Preser
 
 ---
 
-# COMPOSITIONAL VALIDATION PASS
+# Compositional validation pass
 
 Before finalizing the image, check the scene from the camera's point of view:
 
@@ -250,7 +250,7 @@ The primary success criterion is not the number of architectural features. It is
 
 ---
 
-# 4. MAIN TECHNICAL POOL
+# 4. Main technical pool
 
 A single enormous deep rectangular technical pool dominates the central composition.
 
@@ -285,7 +285,7 @@ The pool should feel like a giant engineered void filled with water.
 
 ---
 
-# 5. SECONDARY AQUATIC SPACES
+# 5. Secondary aquatic spaces
 
 A few secondary pools or connected tanks may appear beyond the main pool.
 
@@ -308,7 +308,7 @@ The facility should feel like one integrated research complex.
 
 ---
 
-# 6. DRY TECHNICAL DECKS
+# 6. Dry technical decks
 
 The dry circulation system is visually important.
 
@@ -336,7 +336,7 @@ The architecture should make this distinction visually unavoidable.
 
 ---
 
-# 7. UNDERWATER ARCHITECTURE
+# 7. Underwater architecture
 
 The Poolrooms contain architecture beneath the water as well as above it.
 
@@ -367,7 +367,7 @@ The underwater world should feel like a distinct second layer below the dry arch
 
 ---
 
-# 8. UNDERWATER OBSERVATION WINDOWS
+# 8. Underwater observation windows
 
 Include several large, thick, technically engineered observation windows.
 
@@ -385,7 +385,7 @@ The underwater spaces should feel physically contained, not blended into the dry
 
 ---
 
-# 9. DIVING AND TESTING INFRASTRUCTURE
+# 9. Diving and testing infrastructure
 
 The facility contains serious technical diving infrastructure.
 
@@ -413,7 +413,7 @@ Avoid recreational swimming equipment.
 
 ---
 
-# 10. ADVENTURE / EXPEDITION CONNECTION
+# 10. Adventure / expedition connection
 
 The Poolrooms are closely connected to The Compound's Adventure / Expedition department.
 
@@ -440,7 +440,7 @@ It is a working technical environment.
 
 ---
 
-# 11. CAVES AND GEOLOGY
+# 11. Caves and geology
 
 The Poolrooms are deep inside the mountain and gradually merge with the natural cave system.
 
@@ -468,7 +468,7 @@ They coexist rather than replacing one another.
 
 ---
 
-# 12. SUBTERRANEAN TUNNELS
+# 12. Subterranean tunnels
 
 The Poolrooms connect to the broader cave and tunnel system.
 
@@ -491,11 +491,11 @@ The viewer should understand that the tunnel is another route through the mounta
 
 ---
 
-# 13. RAILWAY CONNECTION
+# 13. Railway connection
 
 The Compound's industrial railway is present in the Poolrooms, but it remains secondary to the water.
 
-A narrow-gauge industrial rail line may pass along a dry technical deck or behind a maintenance gallery.
+A narrow-gauge industrial rail line may pass along a dry technical deck or behind a maintenance gallery. Keep it as continuous paired rails of one consistent gauge on a supported bed; show a mechanical turnout at any branch and no floating or overlapping track.
 
 A small autonomous industrial tram may be visible at a distance.
 
@@ -516,7 +516,7 @@ The railway should not cross through the water unless it is clearly a purpose-bu
 
 ---
 
-# 14. MOVABLE TECHNICAL POOL MODULE
+# 14. Movable technical pool module
 
 The Compound includes the possibility of a movable technical pool module.
 
@@ -543,7 +543,7 @@ Do not make the module appear to spill or merge water into surrounding architect
 
 ---
 
-# 15. CONNECTION TO THE HYDROLOGICAL SYSTEM
+# 15. Connection to the hydrological system
 
 The Poolrooms belong to the same mountain water system as the Compound's waterfalls and hydroelectric infrastructure.
 
@@ -567,7 +567,7 @@ Do not make every body of water appear to be connected into one impossible conti
 
 ---
 
-# 16. POOLROOMS ATMOSPHERE
+# 16. Poolrooms atmosphere
 
 Use the conceptual emotional language of the Poolrooms without reproducing a generic Backrooms set.
 
@@ -611,7 +611,7 @@ No horror-game aesthetic.
 
 ---
 
-# 17. LIGHTING
+# 17. Lighting
 
 Use primarily cool, indirect subterranean lighting.
 
@@ -641,7 +641,7 @@ Depth requires darkness.
 
 ---
 
-# 18. WATER AND REFLECTIONS
+# 18. Water and reflections
 
 Water must obey physical reality.
 
@@ -669,7 +669,7 @@ The viewer must perceive a real liquid volume with a visible surface and substan
 
 ---
 
-# 19. SCALE AND DEPTH
+# 19. Scale and depth
 
 The main pool should feel enormous.
 
@@ -698,7 +698,7 @@ The facility should feel larger than a normal swimming complex but remain recogn
 
 ---
 
-# 20. ARCHITECTURAL GEOMETRY
+# 20. Architectural geometry
 
 Use precise brutalist geometry:
 
@@ -721,7 +721,7 @@ This relationship should be visible throughout the image.
 
 ---
 
-# 21. HUMAN ACCESS
+# 21. Human access
 
 There are absolutely no people in the image.
 
@@ -743,7 +743,7 @@ Human circulation must remain clearly separated from the water except at deliber
 
 ---
 
-# 22. PERSONAL CHARACTER
+# 22. Personal character
 
 This is still The Compound.
 
@@ -765,7 +765,7 @@ The place should feel like one person's private obsession with engineering, expl
 
 ---
 
-# 23. MYSTERIOUS IDENTIFIERS
+# 23. Mysterious identifiers
 
 A few tiny identifiers may appear naturally:
 
@@ -811,7 +811,7 @@ The architecture and equipment must communicate the function.
 
 ---
 
-# 24. NO PEOPLE
+# 24. No people
 
 Absolutely no people.
 
@@ -831,7 +831,7 @@ Its function is expressed entirely through architecture and equipment.
 
 ---
 
-# 25. NO GENERIC POOL AESTHETICS
+# 25. No generic pool aesthetics
 
 Avoid:
 
@@ -860,7 +860,7 @@ Instead, emphasize:
 
 ---
 
-# 26. WATER TOPOLOGY CHECK
+# 26. Water topology check
 
 Before finalizing the image, preserve the following physical hierarchy:
 
@@ -879,7 +879,7 @@ The spatial relationships are more important than decorative detail.
 
 ---
 
-# 27. COMPOSITION
+# 27. Composition
 
 Use a wide cinematic composition.
 
@@ -907,11 +907,11 @@ Do not overcrowd the scene.
 
 ---
 
-# 28. DEPTH
+# 28. Depth
 
 Use several distinct spatial layers.
 
-### NEAR
+### Near
 
 - dry deck
 - pool edge
@@ -920,7 +920,7 @@ Use several distinct spatial layers.
 - equipment
 - water surface
 
-### MIDDLE
+### Middle
 
 - deep pool
 - submerged structures
@@ -928,7 +928,7 @@ Use several distinct spatial layers.
 - bridge or catwalk
 - secondary pool
 
-### FAR
+### Far
 
 - cave openings
 - tunnels
@@ -943,7 +943,7 @@ The viewer should feel that the mountain continues much farther than the visible
 
 ---
 
-# 29. VISUAL DENSITY
+# 29. Visual density
 
 Maintain the exceptional sharpness and detail of The Compound.
 
@@ -967,7 +967,7 @@ The image should feel enormous because there is room.
 
 ---
 
-# 30. ENGINEERING REALISM
+# 30. Engineering realism
 
 Everything must appear physically plausible.
 
@@ -1003,7 +1003,7 @@ Avoid geometry that could only exist as a visual hallucination.
 
 ---
 
-# 31. MATERIALS
+# 31. Materials
 
 Primary materials:
 
@@ -1025,7 +1025,7 @@ The main visual color accent should be the blue-green water against gray concret
 
 ---
 
-# 32. ATMOSPHERIC BALANCE
+# 32. Atmospheric balance
 
 Target emotional balance:
 
@@ -1049,7 +1049,7 @@ Make it quietly extraordinary.
 
 ---
 
-# 33. FINAL IMAGE STATEMENT
+# 33. Final image statement
 
 This is not a picture of a swimming pool.
 

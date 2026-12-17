@@ -13,6 +13,6 @@ Apply the following established constraints:
 - Human shipbuilders remain visible and useful. Keep their routes separated from machine surfaces and freight corridors; admiration is for precise non-organic work alongside human craftsmanship, not robot worship.
 - Any visible rail-mounted platform uses continuous paired rails, consistent gauge, supported track bed and physically connected loading interfaces. Do not let rails float, overlap without a turnout or terminate arbitrarily.
 - This is an operational shipyard, so use conventional supported rails and clear structural beds, not flush downtown tram rails.
-- Human shipbuilders should vary in faces, hairstyles, hair colors, bodies and clothing. Use practical modern technical garments, older workwear, jeans and shirts, grayscale and color; avoid a uniform brownish hipster crowd and avoid hyper-sexualized sci-fi jumpsuits.
-- If I appear as an inspector, attach [my personal appearance references](../references/README.md#personal-appearance-references); otherwise no personal reference is needed for anonymous shipbuilders.
+- Human shipbuilders should vary in faces, hairstyles, hair colors, bodies and clothing. Use practical modern technical garments, older workwear, jeans and shirts, grayscale and color; avoid a uniform brownish hipster crowd and keep workwear functional, durable and well-cut.
+- If I appear as an inspector, attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Otherwise no personal reference is needed for anonymous shipbuilders.
 

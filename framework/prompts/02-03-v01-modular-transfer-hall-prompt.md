@@ -22,7 +22,7 @@ The result should feel real and dreamlike simultaneously.
 
 ---
 
-# 1. CORE IDEA
+# 1. Core idea
 
 The Compound does not contain a conventional warehouse where interchangeable rooms are stored in rows.
 
@@ -64,7 +64,7 @@ The system is complicated, but its rules are consistent.
 
 ---
 
-# 2. MOST IMPORTANT COMPOSITIONAL CHANGE
+# 2. Most important compositional change
 
 Do NOT create a giant warehouse-like panorama.
 
@@ -97,7 +97,7 @@ The mountain provides the world around them.
 
 ---
 
-# 3. THE TERMINAL IS A LABYRINTH, NOT A WAREHOUSE
+# 3. The terminal is a labyrinth, not a warehouse
 
 The terminal should not consist of a regular rectangular hall with many identical bays.
 
@@ -132,7 +132,7 @@ The viewer should gradually understand the rules.
 
 ---
 
-# 4. THE MODULES MUST BE VISUALLY READABLE
+# 4. The modules must be visually readable
 
 The modules are standardized architectural cells.
 
@@ -154,7 +154,7 @@ The viewer should be able to look into several modules from the foreground.
 
 ---
 
-# 5. THEMATIC MODULES
+# 5. Thematic modules
 
 Show several nearby modules whose functions are clearly identifiable through their interiors.
 
@@ -267,7 +267,7 @@ Do not create a visual catalog.
 
 ---
 
-# 6. MODULE STATES
+# 6. Module states
 
 Show several modules in different physical states.
 
@@ -309,7 +309,7 @@ These states should establish that the rooms are interchangeable.
 
 ---
 
-# 7. AUTONOMOUS MODULE TRAMS
+# 7. Autonomous module trams
 
 The module-moving vehicles are **small autonomous industrial trams**.
 
@@ -361,7 +361,7 @@ No people.
 
 ---
 
-# 8. RAIL NETWORK
+# 8. Rail network
 
 The railway is the circulatory system of V01.
 
@@ -372,7 +372,7 @@ The floor and architectural levels contain an interconnected network of:
 - parallel tracks
 - switches
 - crossings
-- turntables
+- dedicated rotary bogie-transfer pockets for stopped, locked wagons
 - transfer tables
 - short rail spurs
 - long corridors
@@ -380,7 +380,7 @@ The floor and architectural levels contain an interconnected network of:
 - loading tracks
 - elevator approach rails
 
-The rail system should visibly connect different parts of the terminal.
+The rail system should visibly connect different parts of the terminal. Keep each route as a continuous paired track of consistent gauge, with mechanical turnouts at branches and clear support at grade crossings. Keep module, mini-train and micro-freight routes distinct; never rotate a whole wagon on a turntable or let tracks float, overlap or merge arbitrarily.
 
 Some lines move modules.
 
@@ -402,7 +402,7 @@ The rail system should look like a real transport infrastructure scaled for room
 
 ---
 
-# 9. TRANSFER COURTS
+# 9. Transfer courts
 
 The terminal contains several **flat, level tram courts**.
 
@@ -434,7 +434,7 @@ These courts should feel like railway maintenance yards compressed into the moun
 
 ---
 
-# 10. THE MULTIDIMENSIONAL ELEVATOR
+# 10. The multidimensional elevator
 
 Include a major **module-transfer elevator** somewhere in the visible system.
 
@@ -469,7 +469,7 @@ Rooms can travel not only left/right but **up/down through the mountain**.
 
 ---
 
-# 11. PEDESTRIAN ACCESS
+# 11. Pedestrian access
 
 The terminal is designed for humans as well as machines.
 
@@ -511,7 +511,7 @@ The architecture alone establishes this.
 
 ---
 
-# 12. CAVES AND GEOLOGY
+# 12. Caves and geology
 
 The cave system should be spectacular but must not overwhelm the modules.
 
@@ -552,7 +552,7 @@ It is the geographic structure around which the terminal was constructed.
 
 ---
 
-# 13. MODULES INSIDE THE CAVE SYSTEM
+# 13. Modules inside the cave system
 
 Some modules should be visibly positioned **inside geological corridors**.
 
@@ -574,7 +574,7 @@ Do not let the deeper cave perspective conceal every module.
 
 ---
 
-# 14. CAVE LOGISTICS
+# 14. Cave logistics
 
 Make it clear that modules arrive through the mountain.
 
@@ -602,7 +602,7 @@ The viewer should understand that the room on the tram may have come from somewh
 
 ---
 
-# 15. OPENINGS TO THE JUNGLE
+# 15. Openings to the jungle
 
 At least one large opening should connect the terminal directly to the sunny tropical exterior.
 
@@ -633,7 +633,7 @@ It breathes.
 
 ---
 
-# 16. INTERIOR / EXTERIOR BALANCE
+# 16. Interior / exterior balance
 
 The image should contain both:
 
@@ -667,7 +667,7 @@ This creates the feeling:
 
 ---
 
-# 17. STANDARDIZED PROPORTIONS
+# 17. Standardized proportions
 
 Every module must have the same outer structural proportions.
 
@@ -687,7 +687,7 @@ Different interiors provide the variety.
 
 ---
 
-# 18. MODULE EXTERIOR LANGUAGE
+# 18. Module exterior language
 
 The modules should not look like generic shipping containers.
 
@@ -715,7 +715,7 @@ The module is a **room**, not a container.
 
 ---
 
-# 19. MYSTERIOUS IDENTIFIERS
+# 19. Mysterious identifiers
 
 Use a few private indexing marks.
 
@@ -754,7 +754,7 @@ Do not make the scene an infographic.
 
 ---
 
-# 20. NO PEOPLE
+# 20. No people
 
 There are absolutely no people anywhere.
 
@@ -775,7 +775,7 @@ The absence of people should make the space feel private and slightly uncanny.
 
 ---
 
-# 21. PERSONAL CHARACTER
+# 21. Personal character
 
 Even though V01 is an industrial logistics environment, it belongs to one person.
 
@@ -797,7 +797,7 @@ These details make the architecture feel personal.
 
 ---
 
-# 22. NOISE CONTROL
+# 22. Noise control
 
 The previous generations were successful because of their sharpness and richness.
 
@@ -831,7 +831,7 @@ Allow portions of rock to remain visually simple.
 
 ---
 
-# 23. LIGHTING
+# 23. Lighting
 
 Use cinematic late-afternoon tropical light.
 
@@ -867,7 +867,7 @@ Avoid glowing fantasy technology.
 
 ---
 
-# 24. MATERIALS
+# 24. Materials
 
 Use:
 
@@ -904,7 +904,7 @@ The system remains carefully maintained.
 
 ---
 
-# 25. STRUCTURAL REALISM
+# 25. Structural realism
 
 The architecture may be fantastical in ambition.
 
@@ -942,7 +942,7 @@ No giant inclined working floors.
 
 ---
 
-# 26. CAMERA AND SCALE
+# 26. Camera and scale
 
 The camera should be at a believable architectural viewing height.
 
@@ -971,7 +971,7 @@ Use strong perspective lines created by:
 
 ---
 
-# 27. VISUAL LAYERS
+# 27. Visual layers
 
 Organize the scene into overlapping layers.
 
@@ -1023,7 +1023,7 @@ This layered organization is essential.
 
 ---
 
-# 28. THE MODULES AND THE CAVES MUST SHARE THE FRAME
+# 28. The modules and the caves must share the frame
 
 Do not separate them into different visual zones.
 
@@ -1041,7 +1041,7 @@ The viewer should feel that **the infrastructure has been built inside the geolo
 
 ---
 
-# 29. THE RIGHT AMOUNT OF STRANGENESS
+# 29. The right amount of strangeness
 
 The Compound is dreamlike.
 
@@ -1057,7 +1057,7 @@ These combinations are strange because of what they mean, not because the physic
 
 ---
 
-# 30. VISUAL STORY
+# 30. Visual story
 
 The image should tell a simple story:
 
@@ -1085,7 +1085,7 @@ The Compound is moving its own rooms around while remaining completely usable as
 
 ---
 
-# 31. EMOTIONAL QUALITY
+# 31. Emotional quality
 
 The image should evoke:
 
@@ -1121,7 +1121,7 @@ followed by:
 
 ---
 
-# 32. FINAL VISUAL STATEMENT
+# 32. Final visual statement
 
 Do not produce a warehouse.
 

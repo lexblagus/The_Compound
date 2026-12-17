@@ -11,7 +11,7 @@ The architecture is monumental, brutalist, industrial, and deeply atmospheric, b
 
 There is a sense that this world has been continuously expanded, modified, explored, and reinvented over many years. It is not a perfectly planned theme park or a sterile futuristic city. It is an organic accumulation of ideas, discoveries, ambitions, experiments, and personal obsessions, all connected by an underlying architectural and engineering intelligence.
 
-### A WORLD OF WORLDS
+### A world of worlds
 
 Within this environment, countless distinct worlds coexist.
 
@@ -29,7 +29,7 @@ Some spaces are highly sophisticated and technologically advanced. Others are ra
 
 Every environment has its own identity, atmosphere, materials, light, and purpose, yet all belong to the same world.
 
-### THE INFRASTRUCTURE
+### The infrastructure
 
 One of the defining characteristics of the Compound is that its infrastructure is itself a world worth exploring.
 
@@ -41,7 +41,7 @@ Some places reveal the immense machinery that makes the world possible. Others c
 
 There is a fascinating coexistence between the intimate scale of human activity and the almost incomprehensible scale of the infrastructure supporting it.
 
-### THE LANDSCAPE
+### The landscape
 
 The Compound exists within a vast, lush, tropical environment.
 
@@ -53,7 +53,7 @@ There are open spaces where the building meets the wilderness, elevated viewpoin
 
 Nature is not simply a decorative background. It is an essential part of the Compound's identity.
 
-### ATMOSPHERE AND EMOTIONAL CHARACTER
+### Atmosphere and emotional character
 
 The world should communicate an unusual combination of feelings:
 
@@ -73,7 +73,7 @@ It should feel like a place that could almost exist, if someone had spent a life
 
 The architecture should be physically convincing, the environments should have depth and scale, and the infrastructure should suggest a coherent underlying logic. But the overall experience can be extraordinary, surprising, and occasionally surreal.
 
-### VISUAL LANGUAGE
+### Visual language
 
 Use a sophisticated cinematic architectural visualization aesthetic, with the richness and visual storytelling of an exceptionally detailed environment concept painting.
 
@@ -93,7 +93,7 @@ Instead, create a compelling visual synthesis of the entire world. It may use an
 
 No people are necessary. The places, objects, architecture, and environments should tell the story by themselves.
 
-### THE CENTRAL IDEA
+### The central idea
 
 The Compound is not a monument to wealth, power, or status.
 

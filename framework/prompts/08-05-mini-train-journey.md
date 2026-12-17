@@ -6,7 +6,7 @@ Direct first-person documentary photograph from my viewpoint inside one enclosed
 
 ## Reference guidance
 
-This is Direct POV from me; attach [my personal appearance references](../references/README.md#personal-appearance-references) if hands, arms, hair or a reflection are visible. Use [Railway](../specs/06_TRANSPORTATION.md#railway) as the governing railway reference, but keep the prompt's compact vehicle definition in force: one enclosed `2 m × 1 m × 2 m` car, at most one seated person, four wheels and a `0.35 m`-gauge light track. A second car is optional but the consist must not exceed two cars or approximately `4 m`.
+This is Direct POV from me. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Use [Railway](../specs/06_TRANSPORTATION.md#railway) as the governing railway reference, but keep the prompt's compact vehicle definition in force: one enclosed `2 m × 1 m × 2 m` car, at most one seated person, four wheels and a `0.35 m`-gauge light track. A second car is optional but the consist must not exceed two cars or approximately `4 m`.
 
 For this scene, apply the following canon:
 

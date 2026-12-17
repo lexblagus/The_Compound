@@ -1,5 +1,5 @@
 # 05-03-03 — Coastal Cliff — View 03
-## 05-03-03 — THE COASTAL CLIFF
+## 05-03-03 — the coastal cliff
 
 **Environmental reference:** [Coastal cliff reference](../references/05-03-03-coastal-cliff-reference.png) — use only for the cliff-integrated architecture and broad glazed facade; do not copy its signage, people or exact composition.
 
@@ -25,7 +25,7 @@ The image should feel like an extraordinary photograph of a real place in an alt
 
 ---
 
-# 1. VISUAL IDENTITY — BRUTALIST RETRO-FUTURISM
+# 1. Visual identity — brutalist retro-futurism
 
 The architecture is fundamentally **brutalist**.
 
@@ -103,7 +103,7 @@ This distinction should be subtly visible throughout the image: enormous machine
 
 ---
 
-# 2. THE COASTAL GEOLOGY
+# 2. The coastal geology
 
 A gigantic natural cliff rises directly from the ocean, extending far into the distance.
 
@@ -137,7 +137,7 @@ As the coastline extends toward the far background, this reverse inclination gra
 
 ---
 
-# 3. THE DISTRIBUTED CAVE-CITY
+# 3. The distributed cave-city
 
 The cliff continues far into the background, progressively fading into atmospheric haze.
 
@@ -168,7 +168,7 @@ The distant cliff formations return to their more regular crescent-like geologic
 
 ---
 
-# 4. THE GREAT FJORD INCISION
+# 4. The great fjord incision
 
 The main geological feature is an enormous natural incision in the cliff, opening toward the ocean and penetrating deeply into the mountain.
 
@@ -206,7 +206,7 @@ Its immense rock walls, depth and vertical complexity are essential to the compo
 
 ---
 
-# 5. THE MONUMENTAL GLASS SHOPPING STRUCTURE
+# 5. The monumental glass shopping structure
 
 One of the strongest architectural features is a gigantic transparent shopping structure integrated into the **upper part of the cliff**, well above the beach settlements.
 
@@ -292,7 +292,7 @@ Human-scale details give the interior local character: distinctive lighting, col
 
 ### Freight trains inside the shopping structure
 
-An especially important detail is the presence of autonomous freight trains operating inside the shopping environment.
+An important detail is the movement of goods inside the shopping environment: show a short freight-configured mini-train or standard 0.5 m micro-freight pods on a separate service route, never conventional freight rolling stock.
 
 These are not conventional Earth railway trains.
 
@@ -300,7 +300,7 @@ Show compact, specialized autonomous freight vehicles moving through dedicated i
 
 Different vehicles carry different categories of goods.
 
-One train transports furniture, with sofas, chairs or shelving secured on modular freight platforms.
+A dedicated module carrier transports a single furniture module on its matching support wagon, with the load secured within the module envelope.
 
 Another carries clothing in specialized enclosed or open transport modules.
 
@@ -318,7 +318,7 @@ This is the foreground's main visual attraction.
 
 ---
 
-# 6. OTHER CAVE SPACES AND SOCIAL AREAS
+# 6. Other cave spaces and social areas
 
 The remaining cave entrances and architectural openings throughout the fjord reveal different aspects of everyday life.
 
@@ -346,7 +346,7 @@ A café might have a distinctive tiled entrance, a workshop might have a colored
 
 ---
 
-# 7. THE DISTRIBUTED RAILWAY SYSTEM
+# 7. The distributed railway system
 
 Railways remain visible at several elevations throughout the entire composition.
 
@@ -356,7 +356,7 @@ Depict:
 - Small autonomous exploration vehicles.
 - Single-person open and enclosed mini-trains.
 - Double-unit vehicles.
-- Compact freight trains.
+- Freight-configured mini-trains or compact 0.5 m micro-freight pods, each on its own appropriate paired route.
 - Specialized thematic transport vehicles.
 - Refrigerated and utility pods.
 - Modular freight carriers.
@@ -380,11 +380,11 @@ They should look like a family of specialized autonomous machines, with a cohere
 
 Avoid conventional locomotive-and-carriage compositions.
 
-The railway infrastructure should follow the brutalist architectural language: substantial concrete track supports, exposed structural members, functional platforms and mechanical transfer systems.
+The railway infrastructure should follow the brutalist architectural language: substantial concrete track supports, exposed structural members, functional platforms and mechanical transfer systems. Follow [Transportation](../specs/06_TRANSPORTATION.md#transportation-network): each visible route has continuous paired rails of a consistent gauge, physically connected platforms and explicit turnouts or grade separation. Show a few readable corridors rather than a web of overlapping lines; keep heavy-carrier, mini-train and micro-freight routes structurally distinct.
 
 ---
 
-# 8. THE BEACHES — A SEQUENCE OF DISTINCT COASTAL PLACES
+# 8. The beaches — a sequence of distinct coastal places
 
 Compose the coastline as several distinct small beaches and coves shaped by local geography, not one continuous resort beach.
 
@@ -464,7 +464,7 @@ Some beaches have a small cave entrance connecting directly to the mountain's in
 
 ---
 
-# 9. THE OCCASIONAL CLIFFSIDE HARBOR
+# 9. The occasional cliffside harbor
 
 If a harbor appears, keep it compact and functional, tucked into a natural recess at the foot of the cliff.
 
@@ -491,7 +491,7 @@ It should appear only occasionally, as one of several different coastal features
 
 ---
 
-# 10. CANOPY INFRASTRUCTURE AND CONSTRUCTION ROBOTS
+# 10. Canopy infrastructure and construction robots
 
 The vegetation and exposed rock contain suspended installations:
 - Elevated pedestrian bridges.
@@ -524,7 +524,7 @@ They should not dominate the image.
 
 ---
 
-# 11. COLOR, LIGHTING AND ATMOSPHERE
+# 11. Color, lighting and atmosphere
 
 Use a naturally rich, cinematic palette without excessive saturation; soft daylight, warm interior light and distant haze should preserve geological detail.
 
@@ -585,7 +585,7 @@ The world itself is technologically advanced and contemporary to its inhabitants
 
 ---
 
-# 12. COMPOSITION AND VISUAL HIERARCHY
+# 12. Composition and visual hierarchy
 
 Use a wide cinematic frame, preferably 16:9 or wider.
 
@@ -629,7 +629,7 @@ The glass is planar, with straight structural ribs and visible mechanical suppor
 
 The shopping structure is positioned high on the cliff, well above the beach.
 
-The viewer can see furniture, clothing, household objects, social spaces and autonomous freight trains carrying goods through the building.
+The viewer can see furniture, clothing, household objects and social spaces, with a few mini-trains or micro-freight units delivering goods through distinct service routes.
 
 The interior should be clearly visible and sufficiently detailed to reward closer inspection.
 
@@ -657,7 +657,7 @@ The viewer should be able to explore the image and continually discover new plac
 
 ---
 
-# 13. PHYSICAL REALISM AND CONSTRAINTS
+# 13. Physical realism and constraints
 
 The image must look like a photograph of a physically existing place.
 
@@ -708,13 +708,13 @@ The world should feel immense, sophisticated, functional, colorful and lived-in.
 
 ---
 
-# THE CENTRAL IDEA
+# The central idea
 
 A vast coastal civilization has grown into the geological spaces of an immense tropical cliff.
 
 In the distance, an entire cave-city fades into the horizon. Closer, a gigantic fjord incision reveals a vertical neighborhood of social spaces, bridges, railways and rooms hidden inside the mountain.
 
-High above the beach, an enormous flat glass façade leans outward from the cliff, exposing the everyday abundance of The Compound: an open shopping environment where furniture, clothing and goods arrive on autonomous freight trains, and people simply take what they need.
+High above the beach, an enormous flat glass façade leans outward from the cliff, exposing the everyday abundance of The Compound: an open shopping environment where furniture, clothing and goods arrive on module carriers or micro-freight routes, and people simply take what they need.
 
 The monumental architecture is brutalist, built by enormous autonomous machines. Its smaller spaces, however, are full of local character: brickwork, ornaments, distinctive details, cafés, homes and social places shaped by human-scale design and smaller construction robots.
 

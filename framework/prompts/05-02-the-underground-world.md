@@ -1,10 +1,9 @@
 # 05-02 — The Underground World
-# THE UNDERGROUND WORLD
 ## A civilization woven into the geological depths
 
 Create an extraordinarily detailed, photorealistic cinematic environment depicting an immense underground world within the mountains of The Compound.
 
-This is a single spectacular establishing shot into a vast, interconnected subterranean landscape where several distinct geological cave systems converge and coexist with an immense, sophisticated network of human infrastructure.
+This is a single spectacular establishing shot into a vast, interconnected subterranean landscape within one regionally coherent karst province. Chambers of varied scale, shafts, waterways and engineered galleries connect through the limestone or dolomite, integrated with an immense network of human infrastructure.
 
 The image should feel like a photograph taken from a real place: physically convincing geology, credible engineering, realistic materials, natural lighting, atmospheric depth, and an extraordinary sense of scale.
 
@@ -12,11 +11,9 @@ This is not a fantasy dungeon, a conventional mine, a science-fiction city, or a
 
 It is an immense natural world that has been carefully explored, connected, inhabited, and integrated with the infrastructure of The Compound.
 
-## 1. THE COMPOSITION — AN IMMENSE UNDERGROUND LANDSCAPE
+## 1. The composition — an immense underground landscape
 
-Show a monumental interconnected cave environment, with the camera positioned at an elevated observation point overlooking several enormous chambers and branching tunnels.
-
-The scene should extend deep into the mountain, revealing multiple geological levels, passages, bridges, platforms, natural openings, underground waterways, and distant chambers disappearing into darkness.
+Show a monumental but geologically coherent cave network, with the camera overlooking chambers of varied size, branching passages and several underground levels. The vastness comes from connected halls, shafts, collapse openings, underground waterways and engineered galleries disappearing into darkness—not one unsupported cavern spanning kilometres.
 
 Avoid a single homogeneous cavern.
 
@@ -26,45 +23,15 @@ The viewer should be able to understand that this is an enormous network of natu
 
 Use overlapping layers of foreground, middle ground, and distant background to communicate extraordinary depth and scale.
 
-## 2. GEOLOGICAL DIVERSITY — DISTINCT CAVE ENVIRONMENTS
+## 2. Regional geology — a connected karst province
 
-Integrate several different cave types into the same interconnected landscape.
+The Compound occupies a regionally concentrated cave province in thick limestone or dolomite, shaped over geological time by groundwater, drainage, uplift and river incision. Keep the connected cave system geologically coherent; do not combine unrelated volcanic lava tubes, hypogenic caves and separate geological provinces in this one landscape.
 
-### Karst limestone systems
+Show natural dissolution chambers, branching passages, shafts, underground rivers, mineral deposits, stalactites, stalagmites, flowstone, travertine terraces and irregular sculpted walls. Fractures and bedding planes may guide passages. A roof collapse may create a large daylight opening, while other connected routes remain fully roofed.
 
-Include enormous dissolution chambers, winding passages, natural shafts, underground rivers, mineral deposits, stalactites, stalagmites, flowstone, travertine terraces, and irregular sculpted walls.
+Large rooms are exceptional features, not the default scale. Use rock ribs, natural pillars, collapse openings or engineered support to explain extraordinary spans. Let the network of chambers, vertical shafts, rivers and separate engineered galleries create the immense scale; avoid a kilometre-wide unsupported roof. Distinguish natural caves from machine-built tunnels and hybrid spaces. See [Geology and natural cave systems](../specs/03_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
 
-Some chambers should be vast, with high ceilings and complex formations.
-
-Show evidence of long geological processes: mineral deposition, water erosion, sediment layers, and different generations of cave formations.
-
-### Volcanic lava tubes
-
-Include elongated basalt tunnels with relatively smooth, flowing walls, lava shelves, ropey lava textures, solidified lava formations, and occasional collapsed ceilings.
-
-Some passages should retain their characteristic tubular geometry, extending far into the mountain.
-
-Show intersections between multiple volcanic tunnels and larger chambers.
-
-Where appropriate, include natural skylights and collapsed roof sections connecting underground passages with the exterior mountain environment.
-
-### Tectonic fracture caves
-
-Show enormous irregular fissures, steep vertical walls, fractured rock masses, deep crevices, and passages following geological discontinuities.
-
-Some spaces should feel narrow, vertical, and dramatic, contrasting with the enormous horizontal chambers elsewhere.
-
-### Hypogenic and mineral-rich caves
-
-Include unusual mineral formations, colorful mineral crusts, crystalline deposits, and sculptural geological surfaces.
-
-Use naturally plausible mineral colors: iron reds and ochres, copper greens and blues, sulfur yellows, white calcite, dark manganese deposits, translucent crystals, and subtle metallic reflections.
-
-The geological diversity should be spectacular but credible.
-
-Avoid making every wall colorful. Let large areas of dark limestone, gray basalt, pale calcite, and wet stone provide contrast.
-
-## 3. THE COMPOUND — INFRASTRUCTURE INSIDE THE MOUNTAIN
+## 3. The Compound — infrastructure inside the mountain
 
 The natural cave systems are integrated with a sophisticated network of engineered infrastructure.
 
@@ -91,17 +58,13 @@ Do not cover the entire cave with concrete or turn it into a conventional underg
 
 The natural rock must remain dominant.
 
-## 4. FREIGHT AND MODULAR TRANSPORTATION
+## 4. Freight and modular transportation
 
 Show several large freight vehicles and modular transport systems operating within the underground network.
 
-A particularly important visual element:
+A particularly important visual element is a large carrier stopped on an engineered transfer platform anchored to suitable rock.
 
-**Large freight carriers parked on elevated platforms built into enormous cave openings and natural cave windows.**
-
-Some platforms should project from the cavern walls, overlooking immense underground voids.
-
-A large articulated carrier may be parked on one of these platforms, carrying standardized architectural modules or complete modular structures.
+Each carrier wagon carries one standardized room module; keep the 10 m overall width, 5 m-gauge support pair, platform load path and approach clear. The platform must visibly connect to the cavern structure and provide safe clearance. Avoid making a heavy carrier appear to float from an unsupported cave wall or hang from a light pedestrian bridge.
 
 Other freight vehicles should be visible on underground railway tracks, waiting at transfer stations or moving through distant tunnels.
 
@@ -109,28 +72,28 @@ Show the scale and sophistication of the logistics network without making the im
 
 Freight infrastructure should appear distributed throughout the underground environment.
 
-## 5. MINI-TRAINS — PEOPLE AND GOODS MOVING THROUGH THE CAVES
+## 5. Mini-trains — people and goods moving through the caves
 
 Include compact autonomous mini-trains traveling through the underground network.
 
 Some should carry people through scenic cave passages and observation areas.
 
-Others should transport goods, tools, equipment, containers, and small freight pods.
+Freight-configured mini-trains carry only secured small goods within their standard envelope; standard 0.5 m micro-freight pods use a separate paired route or protected channel.
 
 Show different configurations:
 
-- Small open passenger cars.
-- Enclosed exploration vehicles.
-- Compact cargo trains.
-- Small autonomous utility vehicles.
+- Open or enclosed single-person cars, each approximately 2 m × 1 m × 2 m on 0.35 m gauge and carrying at most one seated person.
+- Short coupled consists of those cars, with freight loads kept within the same vehicle envelope.
+- Standard 0.5 m micro-freight pods on distinct light-rail pairs.
+- Larger autonomous service robots on suitable floor-running or dedicated routes.
 
-Some trains should be visible on elevated tracks crossing large chambers, while others disappear into natural lava tubes or engineered galleries.
+Some mini-trains should be visible on supported tracks crossing selected chambers, while others disappear into natural karst passages or engineered galleries. Keep each route as a continuous paired track of consistent gauge, with explicit turnouts and structurally supported grade crossings; separate the 5 m carrier route from 0.35 m mini-train and micro-freight pairs.
 
 The trains should be relatively small compared with the geological environment.
 
 They are transportation systems integrated into a much larger world, not the central subject of the image.
 
-## 6. WATER — UNDERGROUND RIVERS AND INTERNAL WATERFALLS
+## 6. Water — underground rivers and internal waterfalls
 
 Water should be a major visual and geological element.
 
@@ -153,7 +116,7 @@ Water should appear physically convincing, with realistic reflections, transpare
 
 Avoid making the underground environment look like an artificial water park.
 
-## 7. THE CANOPY — CONNECTIONS WITH THE SURFACE WORLD
+## 7. The canopy — connections with the surface world
 
 The underground world should not be completely isolated from the exterior.
 
@@ -171,7 +134,7 @@ The transition between the underground geological environment and the elevated r
 
 The canopy is not a decorative background. It is another connected layer of the Compound.
 
-## 8. AUTONOMOUS ROBOTS — CONSTRUCTION AND EXPLORATION
+## 8. Autonomous robots — construction and exploration
 
 Include several specialized autonomous spider construction robots operating inside the caves.
 
@@ -193,7 +156,7 @@ The robots must feel like specialized industrial machines adapted to extraordina
 
 Their scale should be substantial enough to communicate their engineering capability, but small relative to the enormous caves.
 
-## 9. LIGHTING, COLOR AND ATMOSPHERE
+## 9. Lighting, color and atmosphere
 
 Make this underground world visually rich and colorful while retaining geological realism.
 
@@ -209,7 +172,7 @@ Use a sophisticated combination of:
 
 The color palette should emerge primarily from the geology and water:
 
-Dark basalt, warm limestone, pale calcite, rust-red iron deposits, ochre, copper-green minerals, turquoise water, deep blue pools, lush rainforest greens, and restrained industrial yellow.
+Dark wet limestone and dolomite, pale calcite, rust-red iron deposits, ochre, copper-green minerals, turquoise water, deep blue pools, lush rainforest greens and restrained industrial yellow.
 
 Create strong visual contrasts between warm illuminated infrastructure, colorful geological formations, dark passages, and blue-green water.
 
@@ -217,7 +180,7 @@ Do not illuminate every part of the cave.
 
 The darkness should remain an important part of the environment.
 
-## 10. SCALE AND HUMAN PRESENCE
+## 10. Scale and human presence
 
 The environment must communicate immense scale.
 
@@ -229,7 +192,7 @@ The freight carriers, robots, platforms, bridges, and waterfalls should also pro
 
 The viewer should feel that this underground world extends vastly beyond what is visible in the frame.
 
-## 11. VISUAL STYLE AND REALISM
+## 11. Visual style and realism
 
 Photorealistic environmental cinematography.
 

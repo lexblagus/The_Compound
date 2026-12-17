@@ -6,7 +6,7 @@ Direct first-person candid photograph from a bench in a shared Compound concours
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below for the cave, public concourse, landscape and circulation.
+This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below for the cave, public concourse, landscape and circulation.
 
 For this scene, apply the following canon:
 
@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Maintenance machines are respected utilitarian equipment, not characters: use sensors, cameras or tool interfaces without eyes, faces, mouths, humanoid anatomy or pet behavior.
 - In this people-populated concourse, public rails are embedded tram-like rails that people can step across safely. Keep continuous paired rails, consistent gauge, drainage, physically connected platforms and explicit turnouts or crossings.
 - Make the crowd genuinely varied in hairstyles, faces, hair colors, ages, bodies and clothing: simple practical outfits, technical garments, vintage pieces, grayscale, color and occasional formality can coexist without a brownish hipster default.
-- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
+- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
 

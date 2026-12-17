@@ -1,22 +1,22 @@
 # 01-04 — The Compound
 
-Create a single wide cinematic architectural visualization of “THE COMPOUND”: an enormous private brutalist residence, fabrication campus, engineering laboratory, library, expedition base, recreation complex and personal habitat embedded deeply into a lush tropical Brazilian mountain.
+Create a single wide cinematic architectural visualization of “The Compound”: an enormous private brutalist residence, fabrication campus, engineering laboratory, library, expedition base, recreation complex and personal habitat embedded deeply into a lush tropical Brazilian mountain.
 
 This image should preserve the successful visual language and overall composition of the previous Compound view while developing the architecture into a more coherent, believable and dreamlike organism.
 
 The Compound should feel simultaneously:
 
-REAL AND ONIRIC
+Real and dreamlike
 
-ENGINEERED AND GEOLOGICAL
+Engineered and geological
 
-INDUSTRIAL AND DOMESTIC
+Industrial and domestic
 
-MASSIVE AND INTIMATE
+Massive and intimate
 
-TECHNICAL AND PERSONAL
+Technical and personal
 
-A place that could almost exist, except that one person has somehow built it on an impossible scale.
+A place that could almost exist, except that one person has somehow conceived it on an impossible scale, with autonomous machines helping build and maintain it.
 
 The viewpoint is a wide three-quarter architectural sectional cutaway.
 
@@ -32,17 +32,17 @@ The architectural cut should remain clean and convincing.
 
 The Compound should look as though it was deliberately built this way.
 
-COMPOSITION
+Composition
 
 Preserve the successful compositional balance:
 
-THE LEFT SIDE:
+The left side:
 bright exterior landscape, jungle, mountains, distant anonymous Brazilian city, open domestic areas, terraces, library, lounge, private spaces and large glazing.
 
-THE CENTER:
+The center:
 the main architectural organism, workshop modules, structural lattice, machinery, railways, transfer platforms, elevators, conveyors and open industrial spaces.
 
-THE RIGHT SIDE:
+The right side:
 the building penetrates increasingly deeply into the mountain and becomes geological and subterranean.
 
 The right side should contain:
@@ -83,7 +83,7 @@ The viewer should not be able to identify one exact line where “the building e
 
 The two systems merge.
 
-BRAZILIAN LANDSCAPE
+Brazilian landscape
 
 The setting is a generic tropical Brazilian mountain landscape.
 
@@ -109,7 +109,7 @@ The distant city should feel almost unrealistically far away.
 
 The primary impression is that The Compound has been built in a remote elevated jungle environment overlooking civilization from a distance.
 
-STRUCTURE AS GEOLOGY
+Structure as geology
 
 The architectural structure is formed from massive reinforced-concrete foundations and structural frames that physically merge with the mountain.
 
@@ -187,7 +187,7 @@ The right side especially should contain these geometric remnants of structure, 
 
 The result should evoke the feeling of discovering a giant abandoned modernist civilization that is actually still completely functional and privately maintained.
 
-MODULAR ARCHITECTURE
+Modular architecture
 
 The Compound is built from a permanent structural megaframe containing standardized modular bays.
 
@@ -261,7 +261,7 @@ Avoid making the movement look like science fiction teleportation.
 
 The mechanical logic must be visible.
 
-MODULAR RAIL SYSTEM
+Modular rail system
 
 The railway network is one of the most important systems in the building.
 
@@ -269,19 +269,11 @@ It does not merely transport objects.
 
 It moves modules.
 
-Small industrial narrow-gauge locomotives and freight carts move through the Compound.
+Compact single-person mini-trains and standard 0.5 m micro-freight pods use distinct light-rail routes; larger room modules travel on separate 5 m-gauge module trams and carriers.
 
-Some tracks carry normal freight.
+Each route has continuous paired rails of one consistent gauge, visible support or a clear integrated track bed, and physically connected platforms. Show a mechanical turnout where routes branch, and clear structural separation at grade crossings. In dense public areas, embed light rails flush into walkable paving; in yards, tunnels, private blocks and remote routes, use conventional supported track.
 
-Some tracks are wide enough to carry complete modules.
-
-Rail junctions allow modules to change direction.
-
-Transfer platforms connect parallel rail sections.
-
-Vertical lift platforms move modules between stacked levels.
-
-Large freight elevators can accept complete modules.
+Transfer platforms and vertical lifts move modules between aligned rail sections and structural levels. Large module elevators accept complete modules. Keep the rail hierarchy legible rather than showing every rail scale crossing at once.
 
 A module may be seen sitting on a low industrial rail chassis.
 
@@ -309,7 +301,7 @@ Some connect to elevators.
 
 The railway is the circulatory system of The Compound.
 
-LOGISTICS
+Logistics
 
 Add a second layer of movement:
 
@@ -339,7 +331,7 @@ Avoid making the infrastructure look decorative.
 
 Everything should appear to have a practical destination.
 
-THE WORKSHOPS
+The workshops
 
 The different departments must remain visually distinguishable even without text.
 
@@ -347,7 +339,7 @@ Do not rely on signs.
 
 Use the equipment, materials, lighting and spatial organization of each area.
 
-METALWORKING
+Metalworking
 
 Industrial lathe.
 
@@ -387,7 +379,7 @@ Partially completed assemblies.
 
 Heavy structural flooring.
 
-ELECTRONICS
+Electronics
 
 Bench power supplies.
 
@@ -437,7 +429,7 @@ Shelves of printed parts.
 
 Experimental prototypes.
 
-FASHION AND SEWING
+Fashion and sewing
 
 Large cutting tables.
 
@@ -461,7 +453,7 @@ Partially finished clothing.
 
 This area should have more warmth and visual softness than the industrial departments.
 
-SOFTWARE AND CAD
+Software and CAD
 
 Large technical workstations.
 
@@ -487,7 +479,7 @@ Technical drawings.
 
 The screens should show real engineering or CAD interfaces, not generic sci-fi interfaces.
 
-CHEMICAL LAB
+Chemical lab
 
 Fume extraction.
 
@@ -507,7 +499,7 @@ Industrial chemical storage modules.
 
 The chemical storage system is physically isolated but structurally integrated into the same modular architecture.
 
-ADVENTURE / EXPEDITION
+Adventure / expedition
 
 This department should be especially prominent.
 
@@ -593,7 +585,7 @@ surface wilderness
 
 Some ropes and equipment may visually connect the built environment to the cave network.
 
-CAVES AND TUNNELS
+Caves and tunnels
 
 The mountain contains a large subterranean environment.
 
@@ -647,7 +639,7 @@ They should feel like they continue much farther than the viewer can see.
 
 The Compound should suggest that a hidden underground world exists beyond the visible section.
 
-TECHNICAL POOLS / POOLROOMS
+Technical pools / poolrooms
 
 Make the technical aquatic facilities visually important.
 
@@ -717,7 +709,7 @@ Some should disappear into the mountain.
 
 Some should be connected by submerged passages or service corridors.
 
-HYDROELECTRIC CASCADES
+Hydroelectric cascades
 
 Preserve and emphasize the cascading water system.
 
@@ -757,7 +749,7 @@ The machinery should remain visible.
 
 The relationship between beautiful waterfall and heavy industrial equipment should be one of the visual signatures of the project.
 
-THE DOMESTIC AREAS
+The domestic areas
 
 The upper and left portions of The Compound contain quieter personal spaces.
 
@@ -801,7 +793,7 @@ The library should visually overlook the workshops below.
 
 A person could sit with coffee and watch the railway system moving beneath the library.
 
-PERSONAL WARDROBE AND MAKEUP AREA
+Personal wardrobe and makeup area
 
 Include a very intimate private area.
 
@@ -849,7 +841,7 @@ The wardrobe and makeup area may have a spectacular view through glass toward th
 
 This is one of the places where the enormous industrial environment and the very personal domestic environment should collide most strongly.
 
-NO PEOPLE
+No people
 
 There are absolutely no people in the image.
 
@@ -879,7 +871,7 @@ A pair of elegant shoes waits beside the wardrobe.
 
 The environment suggests that the owner has just left the frame.
 
-MYSTERIOUS IDENTIFIERS
+Mysterious identifiers
 
 Allow occasional tiny identifiers.
 
@@ -917,7 +909,7 @@ They are hints that the Compound has an internal language known only to its owne
 
 Do not turn them into labels.
 
-VEHICLES
+Vehicles
 
 Include a few vehicles.
 
@@ -953,7 +945,7 @@ The vehicles should look functional, slightly eccentric and beautifully engineer
 
 NO HELICOPTER.
 
-ARCHITECTURAL PLAY
+Architectural play
 
 One of the most important characteristics of The Compound is that its enormous structural geometry creates spaces that are not strictly necessary.
 
@@ -981,7 +973,7 @@ The Compound is not only a place to work.
 
 It is a place to wander.
 
-WATER, ROCK AND CONCRETE
+Water, rock and concrete
 
 Make the material relationships exceptionally strong.
 
@@ -1019,7 +1011,7 @@ water staining concrete
 
 But the industrial areas remain maintained and functional.
 
-TIME AND ATMOSPHERE
+Time and atmosphere
 
 Use late afternoon or early evening natural light.
 
@@ -1043,7 +1035,7 @@ The distant landscape should remain luminous enough to establish depth.
 
 The right-hand tunnels may contain small points of warm industrial lighting fading into darkness.
 
-VISUAL DENSITY
+Visual density
 
 Keep the exceptional sharpness and detail of previous generations.
 
@@ -1059,7 +1051,7 @@ The image should reward close inspection.
 
 At first glance:
 
-THE COMPOUND.
+The Compound.
 
 At second glance:
 
@@ -1091,7 +1083,7 @@ the personal life hidden among the machinery.
 
 The viewer should keep discovering things.
 
-FINAL IMPRESSION
+Final impression
 
 The Compound should feel like the physical embodiment of one person's mind.
 

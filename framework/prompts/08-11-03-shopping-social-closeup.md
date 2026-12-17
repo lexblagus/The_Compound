@@ -6,7 +6,7 @@ Intimate shared-moment documentary photograph during an ordinary shopping stop i
 
 ## Reference guidance
 
-Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#her) when she is visible. Use them only for broad identity continuity; do not copy poses, outfits or backgrounds. I am red-haired. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the market, people and rail setting; follow the scene-specific canon below.
+When both of us are visible, attach [me-face-10.png](../references/me-face-10.png), [me-body-08.png](../references/me-body-08.png), [her-face-00.png](../references/her-face-00.png), and [her-body-04.png](../references/her-body-04.png). Add [me-her-body-04.png](../references/me-her-body-04.png) only to match our relative build and 3 cm height difference; use the individual face sheets for identity. Do not copy reference poses, outfits or backgrounds. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the market, people and rail setting; follow the scene-specific canon below.
 
 For this scene, apply the following canon:
 
@@ -14,6 +14,6 @@ For this scene, apply the following canon:
 - The shop is a customized sliding freight wagon. Keep the open shutter, shelves, tools, samples, couplers and service access believable, with a railway platform beyond that remains physically connected.
 - Shopping is non-monetary browsing and allocation. A micro-freight unit may transfer a parcel along a separate lane, but it is boxy equipment with sensors and no face, eyes, hands or pet behavior. A cat remains biological.
 - This people-populated public district uses embedded tram-like rails: continuous paired rails with consistent gauge, drainage and a flush walkable bed. The monumental cave-city, bridges, arches, plants, waterfalls and wagons remain a lived public environment rather than advertising scenery.
-- She is my pinned recurring partner: attach her designated personal references from [the visual-reference catalog](../references/README.md#her) when she is visible, and attach [my personal appearance references](../references/README.md#personal-appearance-references) for any visible red-haired detail of mine. Do not copy a reference pose, outfit or background.
+- Keep her a recurring partner and preserve natural interaction; do not copy any reference pose, outfit or background.
 - Background people should show diversity in faces, hairstyles, hair colors, bodies and clothing, including simple practical outfits, technical workwear, vintage and modern styles, grayscale, color and occasional elegance rather than a brownish hipster default.
 

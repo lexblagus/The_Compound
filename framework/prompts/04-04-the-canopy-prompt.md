@@ -1,5 +1,5 @@
 # 04-04 — The Canopy
-# THE CANOPY
+# The canopy
 ## A civilization built among the treetops
 
 Create an extraordinary, cinematic, highly detailed environmental image depicting an immense elevated exploration and observation network constructed within the canopy of a vast tropical rainforest on the planet of The Compound.
@@ -22,7 +22,7 @@ The forest remains alive and dominant. Architecture and machinery adapt to it.
 
 ---
 
-## 1. THE RAINFOREST
+## 1. The rainforest
 
 The setting is an enormous tropical rainforest, with a Brazilian Atlantic-Forest-like character, on the Earthlike planet of The Compound.
 
@@ -63,7 +63,7 @@ It is a genuine wilderness.
 
 ---
 
-## 2. THE ELEVATED WORLD
+## 2. The elevated world
 
 Suspended throughout the forest is a sophisticated network of architectural structures.
 
@@ -127,7 +127,7 @@ The viewer should be able to understand that there are many possible paths throu
 
 ---
 
-## 3. THE SPIDER CONSTRUCTION ROBOTS
+## 3. The spider construction robots
 
 These machines are the visual protagonists of the scene.
 
@@ -204,7 +204,7 @@ Do not repeat an identical robot design everywhere.
 
 ---
 
-## 4. THE CONSTRUCTION SCENE
+## 4. The construction scene
 
 The image should capture an active construction operation.
 
@@ -260,5 +260,3 @@ Avoid robots simply standing decoratively on platforms.
 The scene should show actual engineering work.
 
 ---
-
-## 5. THE

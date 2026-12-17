@@ -6,7 +6,7 @@ Third-person observational photograph from the private bedroom platform immediat
 
 ## Reference guidance
 
-Attach [my personal appearance references](../references/README.md#personal-appearance-references) when I am visible and her designated appearance references from [the visual-reference catalog](../references/README.md#her) when she is visible. Use them for broad identity continuity only; never copy a pose, outfit or background. I am red-haired. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave materials and railway infrastructure; do not reproduce a specific location. Do not substitute a generic male body or a recurring dark-haired Asian man.
+If I appear, attach [me-body-08.png](../references/me-body-08.png) for my body and [me-face-10.png](../references/me-face-10.png) if my face is visible. If she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. When both of us appear, also attach [me-her-body-04.png](../references/me-her-body-04.png) only for relative build and 3 cm height difference. Do not copy reference poses, outfits or backgrounds. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave materials and railway infrastructure; do not reproduce a specific location. Do not substitute a generic male body or a recurring dark-haired Asian man.
 
 For this scene, apply the following canon:
 

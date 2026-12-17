@@ -20,7 +20,7 @@ It should feel real enough to operate, yet strange and dreamlike enough to feel 
 
 ---
 
-## 1. PRIMARY VISUAL IDEA
+## 1. Primary visual idea
 
 The previous concept of a large warehouse full of module bays is replaced by a different spatial organization.
 
@@ -62,7 +62,7 @@ It should feel like a hidden underground city designed specifically for moving r
 
 ---
 
-## 2. ARCHITECTURAL CUTAWAY
+## 2. Architectural cutaway
 
 Use a wide three-quarter sectional cutaway.
 
@@ -95,7 +95,7 @@ The architecture should become progressively more geological toward the interior
 
 ---
 
-## 3. THE MOUNTAIN IS THE STORAGE SYSTEM
+## 3. The mountain is the storage system
 
 The interchangeable modules are stored and transported **inside the mountain**.
 
@@ -121,7 +121,7 @@ The viewer should not be able to easily determine where the original mountain en
 
 ---
 
-## 4. MODULAR SYSTEM
+## 4. Modular system
 
 The modules remain standardized and interchangeable.
 
@@ -151,7 +151,7 @@ The viewer should be able to understand this mechanism without explanatory text.
 
 ---
 
-## 5. AUTONOMOUS MODULE TRAMS
+## 5. Autonomous module trams
 
 The primary vehicles of V01 are **small autonomous industrial trams** designed specifically to carry interchangeable modules.
 
@@ -196,7 +196,7 @@ The system should visually communicate:
 
 ---
 
-## 6. FLAT TRAM COURTS
+## 6. Flat tram courts
 
 The terminal contains several **large, level, flat transfer surfaces**.
 
@@ -213,11 +213,13 @@ The yards may include:
 - multiple parallel tracks
 - switches
 - crossings
-- turntables
+- dedicated rotary bogie-transfer pockets for stopped, locked wagons
 - transfer tables
 - docking positions
 - maintenance zones
 - temporary module parking positions
+
+Keep each track as continuous paired rails of a consistent gauge, integrated into the level yard floor with visible anchoring and service access. Show explicit turnouts at branches and supported grade separation where routes cross; never rotate a whole wagon on a turntable or let rails overlap arbitrarily.
 
 The flooring should feel like a real industrial maintenance yard:
 
@@ -245,7 +247,7 @@ These courts are connected by the multidimensional elevator and the cave rail ne
 
 ---
 
-## 7. OPENINGS TO THE JUNGLE
+## 7. Openings to the jungle
 
 Some of the flat tram courts open dramatically toward the outside.
 
@@ -289,7 +291,7 @@ This creates one of the most beautiful contrasts in the scene:
 
 ---
 
-## 8. THE MULTIDIMENSIONAL ELEVATOR
+## 8. The multidimensional elevator
 
 The multidimensional elevator is one of the major architectural elements.
 
@@ -335,7 +337,7 @@ The viewer should understand:
 
 ---
 
-## 9. PEDESTRIAN ACCESS
+## 9. Pedestrian access
 
 The Compound's modularity does NOT mean people must remove a module before entering it.
 
@@ -372,7 +374,7 @@ There are **no people in the image**, but the architecture must clearly support 
 
 ---
 
-## 10. MODULE CORRIDORS AND ALLEYS
+## 10. Module corridors and alleys
 
 Inside the mountain, create an intricate labyrinth.
 
@@ -405,7 +407,7 @@ This should feel much more like an underground logistics district than a warehou
 
 ---
 
-## 11. CAVE CONNECTIONS
+## 11. Cave connections
 
 The caves are an integral part of the logistics system.
 
@@ -433,7 +435,7 @@ The viewer should understand that a module can travel deep inside the mountain b
 
 ---
 
-## 12. GEOLOGY AND ENGINEERING
+## 12. Geology and engineering
 
 The concrete structure should merge directly into the mountain.
 
@@ -470,7 +472,7 @@ The combination should feel timeless.
 
 ---
 
-## 13. STORAGE WITHOUT A WAREHOUSE
+## 13. Storage without a warehouse
 
 Modules may be stored in several ways, but do not create a conventional storage warehouse.
 
@@ -495,7 +497,7 @@ The modules provide the interchangeable functions.
 
 ---
 
-## 14. DIFFERENT MODULE TYPES
+## 14. Different module types
 
 A few modules should reveal what lies beyond V01.
 
@@ -528,7 +530,7 @@ The module's purpose should be readable from its interior rather than from a sig
 
 ---
 
-## 15. MYSTERIOUS IDENTIFIERS
+## 15. Mysterious identifiers
 
 Small private identifiers may appear naturally.
 
@@ -570,7 +572,7 @@ The identifiers are clues, not explanations.
 
 ---
 
-## 16. NO PEOPLE
+## 16. No people
 
 Absolutely no people.
 
@@ -593,7 +595,7 @@ But no human figures.
 
 ---
 
-## 17. NATURAL LIGHT
+## 17. Natural light
 
 Natural sunlight is a major architectural component.
 
@@ -626,7 +628,7 @@ Moss and small plants may exist near naturally wet rock.
 
 ---
 
-## 18. ATMOSPHERE
+## 18. Atmosphere
 
 Use cinematic late-afternoon tropical light.
 
@@ -646,7 +648,7 @@ The scene should feel beautiful and slightly uncanny without becoming horror.
 
 ---
 
-## 19. VISUAL DENSITY
+## 19. Visual density
 
 Maintain extremely high sharpness and believable detail.
 
@@ -669,7 +671,7 @@ The complexity should come from **spatial relationships**, not from an excessive
 
 ---
 
-## 20. VEHICLES
+## 20. Vehicles
 
 The module trams are the primary vehicles.
 
@@ -700,7 +702,7 @@ No helicopter.
 
 ---
 
-## 21. MATERIAL LANGUAGE
+## 21. Material language
 
 Use:
 
@@ -732,7 +734,7 @@ but it remains highly maintained and functional.
 
 ---
 
-## 22. SCALE
+## 22. Scale
 
 The terminal is enormous.
 
@@ -756,7 +758,7 @@ This is a private industrial infrastructure system hidden in a mountain.
 
 ---
 
-## 23. COMPOSITIONAL PRIORITY
+## 23. Compositional priority
 
 The main visual hierarchy should be:
 
@@ -777,7 +779,7 @@ It is an underground **transfer organism**.
 
 ---
 
-## 24. THE CENTRAL VISUAL STATEMENT
+## 24. The central visual statement
 
 The image should communicate this idea without written explanation:
 
@@ -801,7 +803,7 @@ And:
 
 ---
 
-## 25. FINAL IMAGE CHARACTER
+## 25. Final image character
 
 The final image should feel like a place that exists somewhere inside the larger canonical Compound.
 

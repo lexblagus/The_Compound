@@ -147,13 +147,13 @@ Tracks run:
 - toward cave-connected infrastructure
 - alongside conveyors and other logistics systems
 
-Use realistic industrial rail geometry.
+Use realistic industrial rail geometry: continuous paired rails of a consistent gauge on each route, mechanically anchored or integrated into the floor, with distinct gauges kept separate. A branch needs a visible turnout; a grade crossing needs clear height separation and structural support. Do not let rails float, overlap without a junction, or merge into another gauge.
 
 Include multiple switches and junctions.
 
 Include at least one substantial transfer junction where a module carrier can change direction.
 
-Include one or more transfer tables or turntable-like mechanisms where appropriate.
+Where a right-angle route change is needed, show a dedicated rotary bogie-transfer pocket for a stopped, locked wagon; keep the wagon supported and level while its bogies are repositioned in sequence. Never rotate the entire wagon on a turntable.
 
 The railway should have the practical appearance of a large industrial maintenance yard rather than a toy train system.
 

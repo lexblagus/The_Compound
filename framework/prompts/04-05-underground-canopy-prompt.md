@@ -1,27 +1,27 @@
 # 04-05 — The Underground Canopy
 ## A Suspended Infrastructure Across an Immense Cave World
 
-Create an extraordinarily detailed, cinematic architectural environment depicting a vast underground cave system transformed into a three-dimensional network of suspended infrastructure.
+Create an extraordinarily detailed, cinematic architectural environment depicting a regional cave province with a selective three-dimensional network of suspended infrastructure.
 
-This is not a conventional cave, a mine, or an underground railway station. It is an immense natural subterranean world, containing enormous chambers, deep vertical shafts, gigantic geological halls, narrow passages, branching tunnels, underground valleys, and distant caverns disappearing into darkness.
+This is not a conventional cave, a mine, or an underground railway station. It is a geologically coherent network of natural chambers, shafts, passages, underground streams and engineered galleries, with spaces of varied scale. Make the vastness legible through connected chambers, vertical shafts, collapse openings and distant passages—not one unsupported roof span stretching for kilometres. Follow [Planetary World — Geology and natural cave systems](../specs/03_PLANETARY_WORLD.md#geology-and-natural-cave-systems) and [Architecture and Sites — Caves and Tunnels](../specs/05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels).
 
 Within this geological world, an extraordinary engineered ecosystem has emerged.
 
-Autonomous spider construction machines have progressively attached structural cables, anchors, tensioning systems, and suspension assemblies to the walls, ceilings, pillars, and natural rock formations throughout the cave system. From this immense network of cables, they have constructed suspended bridges, platforms, corridors, observation decks, railway guideways, transfer stations, parking areas, and entire architectural environments.
+Autonomous spider construction machines install structural anchors, tensioners and cable assemblies in selected chambers and along suitable rock walls. From these cables they build a selective network of suspended bridges, platforms, corridors, observation decks and supported railway guideways. Keep large cable spans anchored to credible rock and engineered supports; leave other chambers and passages natural.
 
 The result is an underground equivalent of a rainforest canopy — except that instead of trees, the supporting environment is an immense geological landscape, and instead of branches, there is a sophisticated web of engineered infrastructure suspended across the void.
 
 The cave is no longer merely something to explore. It has become a place to travel through, inhabit temporarily, work in, observe, and use as part of the planetary transportation network.
 
-## 1. THE GEOLOGICAL WORLD
+## 1. The geological world
 
 The natural cave system must feel immense, ancient, and overwhelmingly larger than the structures built inside it.
 
 Show multiple scales of geological space:
 
-- Enormous chambers with ceilings hundreds of meters above the floor.
+- Chambers of varied size, with only a few exceptional halls reaching hundreds of metres in height.
 - Deep vertical shafts connecting different underground elevations.
-- Vast open voids with distant walls barely visible through atmospheric haze.
+- A few large open voids whose walls recede through atmospheric haze; use visible pillars, collapse openings or engineered supports to explain exceptional spans.
 - Natural stone pillars, enormous stalactites, mineral formations, and irregular rock surfaces.
 - Long tunnels connecting chambers, some wide enough for railway infrastructure and others narrow, winding, and difficult to access.
 - Smaller passages branching away into unexplored darkness.
@@ -33,9 +33,9 @@ The geology should be irregular, complex, and visually dominant. Avoid making th
 
 The rock surfaces should display geological variety: dark wet limestone, rough gray stone, mineral deposits, pale formations, occasional crystalline surfaces, and areas of exposed rock with subtle color variations.
 
-The scale should be difficult to comprehend. Some structures should appear tiny against the cave walls, emphasizing the enormous volume of the environment.
+Make the scale difficult to comprehend through several connected chambers, shafts, natural openings, underground rivers and engineered galleries. Do not depict a routine kilometre-wide unsupported roof span. Structures may appear tiny against the rock without making every cave immense.
 
-## 2. THE CABLE NETWORK — A SECONDARY STRUCTURAL LANDSCAPE
+## 2. The cable network — a secondary structural landscape
 
 The defining feature of this environment is the immense engineered cable network attached directly to the cave geology.
 
@@ -62,7 +62,7 @@ Some sections should look like a carefully engineered suspension bridge system. 
 
 Do not make the cables look like random spider webs. They are heavy industrial structural systems, installed with precision and designed to support significant loads.
 
-## 3. SUSPENDED ARCHITECTURE
+## 3. Suspended architecture
 
 The cable network supports a vast collection of suspended architectural structures.
 
@@ -108,7 +108,7 @@ There are no streets in the usual sense. There are bridges, rails, corridors, pl
 
 Some structures are exposed and industrial. Others are enclosed modules with glazed walls, warm interiors, or small observation rooms.
 
-## 4. THE SPIDER CONSTRUCTION MACHINES
+## 4. The spider construction machines
 
 The spider construction robots are essential protagonists of the scene.
 
@@ -159,7 +159,7 @@ Their presence should communicate that this enormous infrastructure is continuou
 
 They should feel like specialized industrial equipment, not a generic collection of robotic animals.
 
-## 5. THE UNDERGROUND TRANSPORTATION NETWORK
+## 5. The underground transportation network
 
 The suspended infrastructure is integrated into the planetary railway system.
 
@@ -169,35 +169,31 @@ Show a variety of railway scales:
 
 **Mini-trains**
 
-Compact autonomous electric trains with small open or enclosed passenger cars. They travel through the suspended network, cross bridges, enter tunnels, and stop at exploration platforms.
+Compact mini-train cars are approximately 2 m × 1 m × 2 m, use a 0.35 m-gauge paired track and carry at most one seated passenger each. Short coupled consists may travel on guideways specifically engineered for their loads; show continuous rails and visible bridge or cable support.
 
-Some are carrying individual explorers. Others carry equipment, supplies, or small cargo units.
+**Module trams**
 
-**Module trains**
-
-Compact carriers transporting standardized architectural modules between different underground areas. Their tracks connect transfer platforms, underground terminals, and larger railway networks.
+A module tram carries one standardized room module on its 5 m-gauge support pair. Use this vehicle only on a level, engineered route with clear structural capacity and module-sized clearances.
 
 **Large carriers**
 
-Where the geometry permits, wide railway structures accommodate larger articulated carriers transporting several standardized modules together.
-
-These should appear only in spaces with sufficient clearance. They must not be forced into narrow tunnels or onto undersized bridges.
+A 10 m-wide large carrier may appear only in a chamber or transfer structure explicitly engineered for its width and load. Each carrier wagon carries one matching module; do not put large carriers on narrow suspended bridges or slender cable platforms.
 
 **Micro-freight**
 
-Small autonomous cargo units move supplies and components through dedicated routes or alongside suitable railway systems.
+Standard 0.5 m micro-freight rail pods use their own 0.35 m-gauge paired route or a protected channel; larger floor-running service robots use separate compatible lanes. Keep these routes distinct from occupied mini-train clearance.
 
-Railway lines should branch in multiple directions, connecting distant chambers, tunnels, observation areas, parking structures, and underground terminals.
+Show only a few legible railway routes connecting chambers, tunnels, observation areas, parking structures and underground terminals. Each route uses continuous paired rails with a consistent gauge and visible support. Branches need explicit turnouts; grade-separated crossings need clear structural separation. Do not let rails float, overlap, or silently change gauge.
 
 Some tracks should disappear into natural tunnels. Others should cross enormous open spaces on suspended bridges.
 
 The railway should look integrated into the architecture rather than simply placed on top of pedestrian bridges.
 
-Include switches, junctions, rail supports, transfer tables, loading platforms, maintenance access, and mechanical connections.
+Include only the necessary switches, junctions, rail supports, loading platforms and maintenance access. Right-angle route changes require a dedicated, stopped-and-locked bogie-transfer mechanism; do not place a whole wagon on a rotating turntable.
 
 The transportation system should feel like a functional part of the underground environment, not an amusement-park attraction.
 
-## 6. PARKING, STAGING, AND TEMPORARY OCCUPATION
+## 6. Parking, staging, and temporary occupation
 
 One of the most interesting uses of the cave system is its enormous available volume.
 
@@ -217,13 +213,13 @@ These spaces should suggest that the cave system is not just a transportation co
 
 People can travel underground, stop in a particular chamber, park their mobile home or workspace, and spend time exploring the surrounding environment.
 
-Some platforms may support small furnished modules with windows looking into the cave.
+Some platforms may support standard furnished room modules with windows looking into the cave, but only where the platform and access route visibly support the module load. Intimate bathing wagons remain in a closed private bedroom block, not exposed on public canopy platforms.
 
 Others are purely functional, with exposed steel structures, mechanical equipment, rail connections, and cable assemblies.
 
 Do not make every platform identical. They should respond to the local geology and intended use while remaining compatible with the standardized modular infrastructure.
 
-## 7. THE EXPERIENCE OF EXPLORATION
+## 7. The experience of exploration
 
 The underground network should invite exploration.
 
@@ -245,7 +241,7 @@ Not every cave needs to be illuminated. Large portions of the natural system sho
 
 The engineered network should appear as a growing layer of human access and occupation within a much larger natural world.
 
-## 8. LIGHTING AND ATMOSPHERE
+## 8. Lighting and atmosphere
 
 Lighting should emphasize the enormous depth and volume of the cave.
 
@@ -266,7 +262,7 @@ The contrast between illuminated infrastructure and enormous dark geological spa
 
 The suspended network should look like a constellation of engineered structures floating inside a gigantic natural void.
 
-## 9. ARCHITECTURAL AND MATERIAL LANGUAGE
+## 9. Architectural and material language
 
 Preserve the Compound's characteristic visual language:
 
@@ -287,7 +283,7 @@ It should feel like a personal world built for exploration, engineering, experim
 
 The natural cave must remain visually dominant. The engineered structures should complement the geology rather than conceal it.
 
-## 10. COMPOSITION — A WORLD INSIDE THE MOUNTAIN
+## 10. Composition — a world inside the mountain
 
 Create a spectacular wide-angle architectural view from a position inside one of the largest cave chambers.
 
@@ -314,7 +310,7 @@ Make the suspended network appear to extend far beyond the visible chamber, cont
 
 The viewer should feel that this is only one small portion of an enormous underground world.
 
-## 11. VISUAL PRIORITIES
+## 11. Visual priorities
 
 The most important visual elements, in order:
 

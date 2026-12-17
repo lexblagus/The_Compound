@@ -1,5 +1,5 @@
 # 04-03 — Rail and Autonomous Industries Ride
-# THE AUTONOMOUS INDUSTRIAL WORLD
+# The autonomous industrial world
 ## A journey through the factories that build a civilization
 
 Create an extraordinary, highly detailed, cinematic environment depicting a visit through an immense autonomous industrial complex on the planet of The Compound.
@@ -10,7 +10,7 @@ This is not a conventional factory tour, a manufacturing exhibition, or a futuri
 
 It is a real industrial ecosystem that produces practically everything necessary for an entire civilization: infrastructure, machinery, tools, electronics, vehicles, furniture, construction materials, household commodities, technical equipment, and countless everyday objects.
 
-The factories are operational, autonomous, sophisticated, and interconnected. They manufacture, assemble, inspect, package, transport, repair, and maintain the products and infrastructure used throughout the planet.
+The factories are operational, autonomous, sophisticated and interconnected. They manufacture, assemble, inspect, package, transport, repair and maintain the products and infrastructure used throughout the planet, especially trains and wagons, spider robots, turbines, glass, garments, tools and durable home goods—not standard road-car bodies or generic automobile assembly lines.
 
 The industrial complex is so enormous and diverse that exploring it becomes an adventure in itself.
 
@@ -20,7 +20,7 @@ A person can spend hours or even days travelling through its different sectors, 
 
 ---
 
-## 1. THE INDUSTRIAL LANDSCAPE
+## 1. The industrial landscape
 
 Imagine an industrial territory extending for kilometers in every direction.
 
@@ -44,23 +44,13 @@ Each factory has a distinct architectural identity determined by its production 
 
 The complex should communicate that an enormous variety of specialized industries coexist here, all contributing to the operation of a sophisticated civilization.
 
-## 2. THE MINI-TRAIN JOURNEY
+## 2. The mini-train journey
 
 The visitor explores the industrial world using a small personal mini-train.
 
 These vehicles belong to the planetary railway hierarchy described in The Compound specification.
 
-They are compact, amusement-park-like personal trains, consisting of small locomotives and individual open or enclosed passenger cars.
-
-They are practical transportation vehicles, not toys.
-
-They have recognizable railway engineering, proper wheels, couplings, seats, controls, headlights, and appropriate proportions.
-
-Some are open-air, allowing passengers to experience the factories directly.
-
-Others are enclosed, providing comfort through colder, noisier, or more industrial environments.
-
-Their designs can be varied and personalized without losing their common railway identity.
+They are practical, compact mini-train cars, not amusement-park rides or conventional locomotive-and-coach trains. Each car is approximately 2 m long × 1 m wide × 2 m high, uses a 0.35 m-gauge paired track and carries at most one seated person. Short consists may use coupled open or enclosed cars with proper wheels, controls and clearances; keep them human-scale and mechanically credible.
 
 The mini-train follows dedicated narrow-gauge routes through the industrial complex.
 
@@ -78,13 +68,13 @@ The experience should be visually exciting, with a sense of continuous discovery
 
 The little train is travelling through a real working industrial world, not through an artificial attraction.
 
-## 3. A NETWORK OF DIFFERENT PATHS
+## 3. A network of different paths
 
 One of the most important aspects of this environment is the variety of railway routes.
 
 The visitor should have many possible directions to explore.
 
-The railway network branches into different industrial sectors, connects multiple levels, crosses between buildings, and sometimes disappears into distant corridors.
+The railway network branches into different industrial sectors, connects multiple levels, crosses between buildings and sometimes disappears into distant corridors. Keep the visible routes sparse and traceable: continuous paired rails of consistent gauge, supported beds or clear integrated track beds, visible turnouts at branches, and structural separation at grade crossings. Do not let rails float, overlap or merge arbitrarily.
 
 Some tracks run straight through enormous production halls.
 
@@ -112,7 +102,7 @@ The railway should feel like an exploration network rather than a fixed sightsee
 
 **There is always another route to take.**
 
-## 4. THE INDUSTRIAL SECTORS
+## 4. The industrial sectors
 
 The industrial territory contains a remarkable diversity of production environments.
 
@@ -348,7 +338,7 @@ These environments should communicate that the civilization values reliability a
 
 ---
 
-## 5. THE INFINITE INDUSTRIAL CORRIDORS
+## 5. The infinite industrial corridors
 
 A particularly fascinating architectural feature of this world is the existence of enormous pedestrian corridors connecting the factories.
 
@@ -414,7 +404,7 @@ There should be a feeling of being inside an enormous interconnected architectur
 
 The architecture must remain physically coherent, with plausible stairs, landings, railings, structural supports, and accessible connections.
 
-## 6. PARKING PLATFORMS AND PEDESTRIAN EXPLORATION
+## 6. Parking platforms and pedestrian exploration
 
 The mini-train system includes dedicated places where visitors can park their personal trains and continue exploring on foot.
 
@@ -451,8 +441,10 @@ A person can arrive by mini-train, leave it parked, explore an enormous factory 
 
 **The railway connects the destinations; the pedestrian network reveals them.**
 
-## 7. THE MACHINES AND THEIR ECOLOGY
+## 7. The machines and their ecology
 
 The entire industrial ecosystem operates autonomously.
+
+Include a few task-focused four-legged utility robots for inspection or light maintenance, with four articulated load-bearing legs, practical feet, sensors and a clear payload. They are common machines, not pets; do not reproduce branded chassis.
 
 Robots perform manufacturing,

@@ -1,5 +1,5 @@
 # 05-03-01 — Coastal Cliff — View 01
-# THE COASTAL CLIFF
+# The coastal cliff
 ## A world built into the edge of the ocean
 
 Create an extraordinary, photorealistic cinematic architectural photograph depicting a monumental coastal landscape on the planet of The Compound.
@@ -12,7 +12,7 @@ The visual inspiration is contemplative, atmospheric architectural photography: 
 
 The result should be beautiful, sophisticated, colorful and believable. Avoid conventional science-fiction aesthetics.
 
-## 1. THE LANDSCAPE — A MONUMENTAL COASTAL FJORD
+## 1. The landscape — a monumental coastal fjord
 
 A gigantic cliff rises almost vertically from the ocean, forming an immense coastal fjord-like geological formation.
 
@@ -30,7 +30,7 @@ The ocean is deep blue-green, with subtle waves, reflections and coastal foam.
 
 Small beaches appear at the base of the cliff, creating intimate pockets of habitation against the enormous landscape.
 
-## 2. THE CLIFF — ARCHITECTURE EMBEDDED IN GEOLOGY
+## 2. The cliff — architecture embedded in geology
 
 The cliff face contains multiple enormous natural cave entrances and engineered tunnel entrances.
 
@@ -56,7 +56,7 @@ The cliff should look like a natural geological formation that has gradually bec
 
 Avoid a uniform architectural grid imposed over the entire rock wall.
 
-## 3. THE LIBRARY — THE CENTRAL ARCHITECTURAL LANDMARK
+## 3. The library — the central architectural landmark
 
 In the nearer section of the cliff, show a spectacular, enormous glass architectural structure integrated into the mountain.
 
@@ -91,7 +91,7 @@ The glass should reflect portions of the ocean, sky and surrounding jungle while
 
 This structure should be visually extraordinary without looking like a conventional luxury resort.
 
-## 4. THE UNDERGROUND AND CAVE ENTRANCES
+## 4. The underground and cave entrances
 
 Across the cliff, reveal multiple distinct cave and tunnel entrances.
 
@@ -115,7 +115,7 @@ Some entrances are partly concealed by jungle vegetation, while others are expos
 
 The viewer should feel that the visible cliff is only the exterior surface of an enormous interconnected subterranean world.
 
-## 5. THE CANOPY — ELEVATED LIVING AND INFRASTRUCTURE
+## 5. The canopy — elevated living and infrastructure
 
 At several locations on the cliff, reveal elevated canopy installations extending from the rock and vegetation.
 
@@ -143,7 +143,7 @@ Show dense tropical plants, vines, ferns, moss, palms and trees growing around p
 
 The canopy should feel like an additional inhabited layer of the cliff.
 
-## 6. SPIDER CONSTRUCTION ROBOTS
+## 6. Spider construction robots
 
 Include a small number of specialized spider construction robots distributed across the landscape.
 
@@ -163,7 +163,7 @@ Other small robots may be visible on distant platforms or near tunnel entrances.
 
 They should be subtle details that reward closer inspection rather than dominate the composition.
 
-## 7. THE COASTAL SETTLEMENTS — SMALL BEACHES AT SEA LEVEL
+## 7. The coastal settlements — small beaches at sea level
 
 At the base of the enormous cliff, several small beaches and natural coves contain modest architectural settlements.
 
@@ -191,7 +191,7 @@ The railway is integrated into the geography rather than imposed as a convention
 
 Keep the settlements sparse enough that the beaches, rock and ocean remain visually dominant.
 
-## 8. RAILWAY AND MOVEMENT
+## 8. Railway and movement
 
 Show occasional mini-trains operating along the cliff and coastal railway system.
 
@@ -205,9 +205,9 @@ The railway should feel like a distributed network connecting different levels o
 
 Do not introduce oversized conventional passenger trains.
 
-The trains are compact, functional, elegant and consistent with the Compound's multi-scale railway system.
+The trains are compact, functional and consistent with the Compound's multi-scale railway system. Follow [Transportation](../specs/06_TRANSPORTATION.md#transportation-network): show continuous paired rails of a consistent gauge, supported on the coastal ledge or bridge, with physically connected platforms and explicit turnouts. Keep routes distinct and traceable; do not let tracks float, overlap or merge arbitrarily.
 
-## 9. VEGETATION AND GEOLOGICAL DIVERSITY
+## 9. Vegetation and geological diversity
 
 The cliff is covered in patches of dense tropical vegetation, with exposed geological surfaces in between.
 
@@ -234,7 +234,7 @@ Small waterfalls may emerge from natural fissures and flow down the cliff toward
 
 The vegetation should feel established and ecologically integrated, not like decorative landscaping.
 
-## 10. LIGHT, COLOR AND ATMOSPHERE
+## 10. Light, color and atmosphere
 
 Use beautiful late-afternoon tropical light.
 
@@ -265,7 +265,7 @@ Create a delicate atmospheric haze in the distance, helping the cliff recede int
 
 Avoid exaggerated fantasy lighting, neon colors or artificial cinematic effects.
 
-## 11. CAMERA AND COMPOSITION
+## 11. Camera and composition
 
 Wide cinematic aerial photograph, preferably 16:9 or wider.
 
@@ -291,7 +291,7 @@ Do not make the image look like an architectural masterplan, an infographic or a
 
 It must feel like a photograph taken from the outside of a real place.
 
-## 12. HUMAN PRESENCE AND SCALE
+## 12. Human presence and scale
 
 The main image should not be crowded with people.
 
@@ -303,7 +303,7 @@ Robots should remain occasional and purposeful.
 
 The overall impression should be a functioning, inhabited world, not an abandoned megastructure.
 
-## 13. PHOTOGRAPHIC REALISM AND AESTHETIC
+## 13. Photographic realism and aesthetic
 
 Extremely realistic architectural and landscape photography.
 

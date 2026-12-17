@@ -6,7 +6,7 @@ Direct first-person street-level photograph from my viewpoint while I walk throu
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) if a hand, reflection or other visible protagonist detail requires identity continuity. Ground the cave materials, tropical landscape, public-market circulation and elevated infrastructure in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md), applying the scene-specific canon below.
+This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Ground the cave materials, tropical landscape, public-market circulation and elevated infrastructure in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md), applying the scene-specific canon below.
 
 For this scene, apply the following canon:
 
@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Robots are purposeful infrastructure with sensors and tool interfaces, never eyes, faces, mouths, humanoid bodies or pet behavior.
 - In this dense people-populated downtown, public rails are tram-like and embedded flush or near-flush in a level walkable surface. Keep paired rails, consistent gauge, drainage and physically connected platforms legible without creating a trip hazard. Crossings and turnouts need explicit mechanical logic.
 - Crowd wardrobe is intentionally varied: practical jeans and shirts, technical workwear, vintage pieces, rural and urban clothing, grayscale outfits, color accents and occasional restrained formality. Avoid a uniformly brown, hipster or fashion-editorial crowd.
-- Because this is Direct POV, keep me behind the camera and place her discreetly somewhere in the crowd—beside a shop wagon, crossing a bridge or waiting near the station—without making her a focal portrait. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
+- Because this is Direct POV, keep me behind the camera and place her discreetly somewhere in the crowd—beside a shop wagon, crossing a bridge or waiting near the station—without making her a focal portrait. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
 

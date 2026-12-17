@@ -6,7 +6,7 @@ Direct first-person photograph from my viewpoint at a small human-run café insi
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [my personal appearance references](../references/README.md#personal-appearance-references) whenever a hand, arm, reflection or other protagonist detail is visible. Ground the cave, public circulation, market density and tropical landscape in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below.
+This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Ground the cave, public circulation, market density and tropical landscape in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below.
 
 For this scene, apply the following canon:
 
@@ -16,5 +16,5 @@ For this scene, apply the following canon:
 - Nearby robots are boxy, purpose-built tools with sensors and interfaces, never faces, eyes, mouths, humanoid bodies or pet behavior. Human conversation and browsing remain central.
 - In this dense public district, visible passenger or wagon rails are embedded tram-like rails: flush or near-flush, drained, walkable and still a continuous paired alignment with a consistent gauge. Keep passenger and freight circulation related but separate.
 - People beside the wagons should have genuinely varied practical, vintage, modern, rural, urban, grayscale and colorful clothing; avoid a uniformly brown hipster crowd.
-- Because this is Direct POV, keep me behind the camera and place her discreetly among the café customers or passing residents, absorbed in an ordinary activity rather than posed. Attach her appearance references from [the visual-reference catalog](../references/README.md#her).
+- Because this is Direct POV, keep me behind the camera and place her discreetly among the café customers or passing residents, absorbed in an ordinary activity rather than posed. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
 

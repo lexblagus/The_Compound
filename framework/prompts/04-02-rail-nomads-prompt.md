@@ -1,5 +1,5 @@
 # 04-02 — Rail Nomads
-## THE NOMADIC RAILWAY WORLD
+## The nomadic railway world
 ### A living civilization connected by rail
 
 Create an extraordinary, highly detailed cinematic environment depicting an immense railway civilization spread across a vast tropical rainforest valley, surrounded by mountains, highlands, lakes, rivers, forests, and distant settlements.
@@ -8,11 +8,11 @@ This is not a conventional railway system. It is an entire way of life organized
 
 The railway is the connective tissue of a vast, inhabited world. Cities, small communities, isolated homesteads, mobile workshops, recreational destinations, remote camps, and entire social environments are connected by an intricate network of railways.
 
-Some people live in permanent cities. Others live in small mobile homes attached to miniature locomotives. Some travel continuously. Some settle for months in beautiful isolated locations before moving somewhere else. Some travel together in large groups, transforming their trains into moving social spaces.
+Some people live in permanent cities. Others travel with standardized mobile-home modules carried on suitable large-carrier wagons, temporarily parking them at destinations. Some travel continuously; others settle for months in beautiful isolated locations before moving somewhere else. Groups may gather around linked carrier consists and shared modules, while personal mini-trains provide local travel and social visits.
 
 The result should feel like a civilization that has developed its own geography, architecture, culture, and rhythm of life around railway mobility.
 
-## 1. THE GREAT LANDSCAPE
+## 1. The great landscape
 
 The scene takes place in an enormous, lush rainforest valley, with dramatic tropical mountains enclosing a vast geographical basin.
 
@@ -33,7 +33,7 @@ There are several distinct geographical environments:
 
 The natural landscape is the dominant geographical structure. The railway civilization follows, crosses, and occasionally transforms it.
 
-## 2. THE RAILWAY NETWORK
+## 2. The railway network
 
 The railway system should be one of the most fascinating visual elements in the entire composition.
 
@@ -47,7 +47,7 @@ Different scales of transportation coexist:
 
 Long-distance routes connect major cities, regional centers, distant valleys, industrial facilities, and highland settlements.
 
-These routes use larger locomotives and passenger or freight trains. They cross long bridges, follow mountain contours, disappear into tunnels, and connect regions that would otherwise be separated by difficult terrain.
+Long-distance routes are built for heavy module trams and large carriers, with clearances, bridges and tunnels designed for their width and load. They follow mountain contours and connect distant regions; do not substitute conventional passenger coaches or locomotive-and-carriage trains.
 
 **Regional and local railways**
 
@@ -57,19 +57,19 @@ They branch away from the main routes and penetrate areas where large trains wou
 
 **Miniature personal railways**
 
-At the smallest scale, an extensive network of narrow-gauge tracks allows individual people and small groups to travel using compact personal locomotives and tiny trains.
+At the smallest passenger scale, an extensive 0.35 m-gauge network carries compact 2 m × 1 m × 2 m mini-train cars, with at most one seated person per car. Short coupled consists connect individuals to local stations, destinations and designated carrier transfer docks.
 
 These miniature railways are especially important. They reach secluded places, connect remote homes, provide access to local stations, and allow people to move freely around their surroundings.
 
-The different railway systems interact through transfer stations, gauge-changing facilities, interchange platforms, and carefully designed connections.
+Different vehicle classes meet at designed transfer stations, interlocked docking points and loading platforms. Each track keeps its assigned gauge; vehicles do not change gauge on an ordinary route.
 
-The result is a rich hierarchy of transportation, from major regional trains down to tiny personal locomotives.
+The hierarchy ranges from 10 m-wide large carriers and 5 m-gauge module trams to single-person mini-trains and 0.5 m micro-freight pods, each on a distinct, legible route.
 
-## 3. THE NOMADS
+## 3. The nomads
 
 The nomads are one of the defining elements of this civilization.
 
-They are people who have chosen not to live in a conventional permanent house. Their homes are mobile railway structures, combining a compact locomotive with a personalized living module.
+They are people who have chosen not to live in a conventional permanent house. Their homes are standardized 5 m-wide, 2.5 m-high room modules, 10 m or 20 m long, carried on matching support wagons or large-carrier consists; a mini-train is not the locomotive for a home.
 
 Each nomad has a different configuration.
 
@@ -81,7 +81,7 @@ Some are compact and almost primitive. Others are sophisticated, beautifully eng
 
 These mobile homes are not conventional passenger carriages. They are small architectural environments designed to be inhabited.
 
-They can be attached to compact locomotives, detached at suitable locations, parked on sidings, or connected to other modules.
+A carrier can stop at a suitable transfer area and leave a module on a dedicated parking spur or engineered pad, where available utilities can be connected. The carrier then continues along its route.
 
 Some nomads travel alone. Others travel with partners, families, friends, or small communities.
 
@@ -91,7 +91,7 @@ One might have a mobile electronics workshop. Another might have a tiny greenhou
 
 There should be a wonderful variety of these little mobile worlds.
 
-## 4. THE MOVING COMMUNITIES
+## 4. The moving communities
 
 Not all trains are solitary.
 
@@ -103,7 +103,7 @@ Others organize elaborate moving parties: long, colorful, unusual trains contain
 
 These are not conventional passenger trains. They are temporary social environments.
 
-Imagine a long, slow-moving railway gathering, with several small locomotives distributed throughout a connected train formation.
+Imagine a slow-moving gathering of linked carrier wagons and shared modules. Personal mini-trains may join the social event only at designated, low-speed, interlocked docks.
 
 Some modules are enclosed and comfortable. Others are open-air platforms with seating, plants, lights, decorations, and people enjoying the journey.
 
@@ -115,7 +115,7 @@ There should be a sense of spontaneous social organization: people connecting th
 
 The railway itself becomes a social space.
 
-## 5. CITIES AND SETTLEMENTS
+## 5. Cities and settlements
 
 The landscape contains several types of settlements.
 
@@ -149,13 +149,13 @@ Some look almost like villages, but their houses can move.
 
 Throughout the landscape, individual nomads and small groups have established isolated homes.
 
-A tiny mobile train might be parked beside a lake, on a forest clearing, beneath an enormous rock formation, or overlooking a waterfall.
+A mobile-home module might be parked on its carrier or transferred to an engineered pad beside a lake, in a forest clearing, beneath a rock formation, or overlooking a waterfall.
 
 Some locations have small extensions such as decks, gardens, shelters, equipment storage, and outdoor kitchens.
 
 These places should feel peaceful, personal, and deeply connected to nature.
 
-## 6. THE HIGHLANDS AND DISTANT JOURNEYS
+## 6. The highlands and distant journeys
 
 The railway civilization does not end at the central valley.
 
@@ -165,7 +165,7 @@ These routes are visually dramatic, crossing enormous bridges, following mountai
 
 Some trains are visibly traveling toward distant destinations.
 
-A major passenger train might be crossing a high mountain bridge.
+A large-carrier consist might be crossing a heavy bridge designed for its load.
 
 A convoy of small nomadic trains might be following a narrow railway along a forested ridge.
 
@@ -175,11 +175,11 @@ Some tracks disappear into distant mountain tunnels, suggesting that the railway
 
 The highlands should communicate distance, adventure, freedom, and the possibility of always going somewhere else.
 
-## 7. RAILWAY LIFE AND EVERYDAY ACTIVITIES
+## 7. Railway life and everyday activities
 
 Show the railway as a living environment rather than an abstract transportation network.
 
-There are people arriving at small stations, connecting their mobile homes, exchanging equipment, visiting friends, repairing locomotives, loading supplies, preparing food, exploring the surrounding landscape, and simply enjoying their lives.
+People arrive at small stations, transfer or park their mobile-home modules, exchange equipment, visit friends, maintain mini-trains and carrier bogies, load supplies, prepare food, explore the landscape and enjoy their lives.
 
 Some people are cycling along paths beside the tracks.
 
@@ -191,7 +191,7 @@ Some are working in small mobile workshops.
 
 Some are gathering on open railway platforms.
 
-Some are traveling through the forest in tiny personal locomotives.
+Some travel through the forest in single-person mini-trains on supported local routes.
 
 Others are simply sitting outside their mobile homes, enjoying the view.
 
@@ -199,7 +199,7 @@ The world should suggest an entire culture of mobility, independence, engineerin
 
 It should not look like a conventional tourism destination or a crowded transportation hub. It is a society in which the railway is deeply integrated into everyday life.
 
-## 8. ARCHITECTURAL AND ENGINEERING CHARACTER
+## 8. Architectural and engineering character
 
 The railway system should feel technically convincing.
 
@@ -215,9 +215,9 @@ Bridges should respond to the landscape. Tunnels should enter actual geological 
 
 The network can be extraordinarily complex, but it should never look like random decorative lines drawn across the landscape.
 
-The railway civilization has developed sophisticated engineering precisely because mobility is central to its existence.
+Keep every visible route as continuous paired rails with a consistent gauge, appropriate support and physically connected platforms. Use explicit turnouts at branches and structural separation at grade crossings; do not draw floating, tangled or silently gauge-changing tracks. The railway civilization has developed sophisticated engineering precisely because mobility is central to its existence.
 
-## 9. THE VISUAL COMPOSITION
+## 9. The visual composition
 
 Create a spectacular, expansive aerial-oblique panorama that reveals the entire railway civilization as a living geographical system.
 
@@ -245,13 +245,13 @@ The composition should contain multiple simultaneous stories:
 - A remote mobile workshop in a forest clearing.
 - A small railway settlement gathered around a junction.
 - Miniature trains connecting isolated locations.
-- A long-distance train disappearing into a mountain tunnel.
+- A large-carrier consist disappearing into a mountain tunnel built to its clearances.
 - A convoy of mobile homes traveling toward the highlands.
 - A quiet lakeside camp where someone has temporarily made a home.
 
 These scenes should belong to one continuous landscape, not appear as disconnected illustrations.
 
-## 10. LIGHT, ATMOSPHERE, AND MOOD
+## 10. Light, atmosphere, and mood
 
 The atmosphere should be immersive, cinematic, and emotionally rich.
 
@@ -267,7 +267,7 @@ The world should feel active without being chaotic.
 
 Avoid dystopian industrial imagery, military aesthetics, excessive urban density, generic science-fiction vehicles, and conventional high-speed railway imagery.
 
-Avoid making every train identical. The diversity of locomotives, mobile homes, and railway formations is part of the world's identity.
+Avoid making every vehicle identical. The diversity of mini-trains, carrier consists, mobile-home modules and railway formations is part of the world's identity.
 
 Do not turn the scene into a labeled infographic or a map with symbols and legends.
 
@@ -275,7 +275,7 @@ No large explanatory text, labels, titles, or interface overlays.
 
 People may appear as small environmental figures, giving scale and life to the landscape, but the world itself remains the protagonist.
 
-## THE CENTRAL IDEA
+## The central idea
 
 This is a civilization where a home does not have to stay in one place.
 

@@ -10,7 +10,7 @@ Use a wide three-quarter view from an elevated pedestrian gallery or platform. T
 
 In the foreground, a small open or enclosed mini-train pauses at a platform. Its single-person cars provide human scale and suggest the owner's pleasure in exploring the underground stations. A few compact micro-freight units may travel beside the mini-train on a separate or paired service route. Farther into the scene, a module carrier or large-carrier track can be glimpsed through a broad tunnel opening, but it should not compete with the station as the main subject.
 
-The tracks should form a readable network: platforms, switches, a transfer court or junction, service access and tunnels with clear destinations. Keep the rails clear of water. Use raised track beds, drainage channels, retaining edges and maintenance walkways where the railway passes near streams or falls.
+The tracks should form a readable network: platforms, switches, a transfer court or junction, service access and tunnels with clear destinations. Keep each route as a continuous pair of rails with a consistent gauge and supported bed; show a real turnout at a branch and clear structural separation at a grade crossing. Do not let rails float, overlap or merge into another route. Keep the rails clear of water. Use raised track beds, drainage channels, retaining edges and maintenance walkways where the railway passes near streams or falls.
 
 ## Cave water and geology
 

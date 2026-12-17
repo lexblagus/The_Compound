@@ -1,5 +1,5 @@
 # 05-03-02 — Coastal Cliff — View 02
-## 05-03-02 — THE COASTAL CLIFF
+## 05-03-02 — the coastal cliff
 ### An inhabited world carved into the edge of the ocean
 
 Create an extraordinary, highly detailed, photorealistic cinematic architectural photograph depicting an immense coastal cliff civilization belonging to **The Compound**.
@@ -154,7 +154,7 @@ Depict the distinctive transportation language of The Compound:
 - Small autonomous single-person exploration vehicles.
 - Compact enclosed and open mini-trains.
 - Double-unit vehicles.
-- Small freight trains carrying goods and materials.
+- Short freight-configured mini-trains within the standard single-car envelope, or compact 0.5 m micro-freight pods on their own paired route.
 - Specialized refrigerated and utility transport pods.
 - Thematic vehicles designed for particular environments and purposes.
 - Compact module carriers.
@@ -175,7 +175,7 @@ Show railway infrastructure at several elevations:
 
 A few trains should be clearly visible in the image, while others appear as small details that reward closer inspection.
 
-The railway system must feel distributed throughout the cliff, not concentrated into one conventional railway line.
+The railway system must feel distributed throughout the cliff, not concentrated into one conventional railway line. Follow [Transportation](../specs/06_TRANSPORTATION.md#transportation-network): each route is a continuous pair of rails with one consistent gauge, visibly supported along ledges and bridges, and connected at explicit turnouts or grade-separated crossings. Keep the number of visible routes low enough to trace; do not let tracks float, overlap or merge arbitrarily.
 
 ## 7. The beach settlements
 
