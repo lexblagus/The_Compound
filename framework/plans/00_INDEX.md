@@ -6,7 +6,7 @@ Plans for the project's documentation, illustrations, image catalogs and reading
 
 ## Intended outcome
 
-Together, the plans aim for agent-compatible source documents that also read as a visually rich, human-friendly planetary encyclopedia or world manual. Plans 01–03 organize the knowledge and its visual library; Plan 04 proposes a static website for reading and publishing that material.
+Together, the plans aim for agent-compatible source documents that also read as a visually rich, human-friendly planetary encyclopedia or world manual. Plans 01–03 organize the knowledge and its visual library; Plan 04 establishes a static website; Plan 05 records the requested prompt-image refresh.
 
 ## Index
 
@@ -14,7 +14,8 @@ Together, the plans aim for agent-compatible source documents that also read as 
 - **[02 — Image Generation for Spec](02_IMAGE_GENERATION_FOR_SPEC.md)** — Define the **10 · Specs** image series and create a curated illustration set for substantive spec chapters.
 - **[03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)** — Add a browseable Markdown catalog for each generated-image folder and turn the references README into a visual catalog.
 - **[04 — Static Reading Website](04_READING_WEBSITE.md)** — Build a locally previewable static site from approved Markdown and media, preserving the folder-based navigation and adding image-catalog lightboxes.
+- **[05 — Prompt Image Refresh](05_PROMPT_IMAGE_REFRESH.md)** — Track 82 requested image variations across 43 existing prompts; batch sizes and membership remain open.
 
 ## Order and dependencies
 
-Plan 01 established the chapter map. Plan 02 is complete: 52 selected chapter and exploratory illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs.
+Plan 01 established the chapter map. Plan 02 is complete: 52 selected chapter and exploratory illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs. Plan 05 records 82 requested outputs across 43 audited prompts; no generation batches have been assigned or run.
