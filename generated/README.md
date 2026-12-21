@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **578 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject. The Expedition files were renumbered in travel order while retaining every image.
+This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **621 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject. The Expedition files were renumbered in travel order while retaining every image.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -16,20 +16,20 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 01 · Compound and planetary railway prompts | [01-01-the-compound-prompt/](<./01-01-the-compound-prompt/README.md>) | 3 |
 | 01 · Compound and planetary railway prompts | [01-02-the-compound-prompt/](<./01-02-the-compound-prompt/README.md>) | 4 |
 | 01 · Compound and planetary railway prompts | [01-03-the-compound-prompt/](<./01-03-the-compound-prompt/README.md>) | 4 |
-| 01 · Compound and planetary railway prompts | [01-04-the-compound-prompt/](<./01-04-the-compound-prompt/README.md>) | 3 |
-| 01 · Compound and planetary railway prompts | [01-05-the-planetary-railway-system-prompt/](<./01-05-the-planetary-railway-system-prompt/README.md>) | 7 |
-| 02 · Modular transfer and stations | [02-01-v01-modular-transfer-hall-prompt/](<./02-01-v01-modular-transfer-hall-prompt/README.md>) | 6 |
-| 02 · Modular transfer and stations | [02-02-v01-modular-transfer-terminal-prompt/](<./02-02-v01-modular-transfer-terminal-prompt/README.md>) | 3 |
-| 02 · Modular transfer and stations | [02-03-v01-modular-transfer-hall-prompt/](<./02-03-v01-modular-transfer-hall-prompt/README.md>) | 2 |
-| 02 · Modular transfer and stations | [02-04-v01-underground-railway-stations-prompt/](<./02-04-v01-underground-railway-stations-prompt/README.md>) | 3 |
+| 01 · Compound and planetary railway prompts | [01-04-the-compound-prompt/](<./01-04-the-compound-prompt/README.md>) | 4 |
+| 01 · Compound and planetary railway prompts | [01-05-the-planetary-railway-system-prompt/](<./01-05-the-planetary-railway-system-prompt/README.md>) | 8 |
+| 02 · Modular transfer and stations | [02-01-v01-modular-transfer-hall-prompt/](<./02-01-v01-modular-transfer-hall-prompt/README.md>) | 7 |
+| 02 · Modular transfer and stations | [02-02-v01-modular-transfer-terminal-prompt/](<./02-02-v01-modular-transfer-terminal-prompt/README.md>) | 4 |
+| 02 · Modular transfer and stations | [02-03-v01-modular-transfer-hall-prompt/](<./02-03-v01-modular-transfer-hall-prompt/README.md>) | 3 |
+| 02 · Modular transfer and stations | [02-04-v01-underground-railway-stations-prompt/](<./02-04-v01-underground-railway-stations-prompt/README.md>) | 4 |
 | 03 · Poolrooms | [03-01-v12-the-poolrooms-prompt/](<./03-01-v12-the-poolrooms-prompt/README.md>) | 2 |
 | 03 · Poolrooms | [03-02-v12-the-poolrooms-prompt/](<./03-02-v12-the-poolrooms-prompt/README.md>) | 3 |
-| 03 · Poolrooms | [03-03-v12-the-poolrooms-prompt/](<./03-03-v12-the-poolrooms-prompt/README.md>) | 6 |
-| 04 · World Overview, Rail Nomads and Canopy | [04 · World Overview, Rail Nomads and Canopy](<./04-world-overview-rail-nomads-and-canopy/README.md>) | 17 |
-| 05 · Planet, Underground World and Coastal Cliffs | [05 · Planet, Underground World and Coastal Cliffs](<./05-planet-underground-world-and-coastal-cliffs/README.md>) | 56 |
-| 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 8 |
-| 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 27 |
-| 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 123 |
+| 03 · Poolrooms | [03-03-v12-the-poolrooms-prompt/](<./03-03-v12-the-poolrooms-prompt/README.md>) | 7 |
+| 04 · World Overview, Rail Nomads and Canopy | [04 · World Overview, Rail Nomads and Canopy](<./04-world-overview-rail-nomads-and-canopy/README.md>) | 22 |
+| 05 · Planet, Underground World and Coastal Cliffs | [05 · Planet, Underground World and Coastal Cliffs](<./05-planet-underground-world-and-coastal-cliffs/README.md>) | 60 |
+| 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 9 |
+| 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 33 |
+| 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 143 |
 | 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 4 |
 
 ## Specs illustrations
