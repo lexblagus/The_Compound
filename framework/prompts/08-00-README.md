@@ -4,6 +4,8 @@
 
 An additive set of independent image-generation prompts showing the user's first-person life as an inhabitant of The Compound: personal routines, work, relationships, travel, shared places and quiet observation.
 
+Story overview: [01 · Daily Closeups](../stories/01-daily-closeups.md).
+
 ## Canon and use
 
 The canon is distributed across [02 · World and Society](../specs/02_WORLD_AND_SOCIETY.md), [05 · Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [06 · Transportation](../specs/06_TRANSPORTATION.md), [07 · Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md) and [08 · People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md). General visual guidance is in [09 · Visual Language](../specs/09_VISUAL_LANGUAGE.md); series-specific rules are in [10 · Daily Closeups](../specs/10_DAILY_CLOSEUPS.md). The governing visual principle is everyday extraordinary: intimate domestic, social and working life framed by monumental geology, infrastructure and autonomous systems. The protagonist's personal Compound may be a contiguous enormous territory, a distributed network of connected spaces, or both; rented locations can be reserved for different durations, and the bedroom's private railway block is permission-controlled.

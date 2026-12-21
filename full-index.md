@@ -115,6 +115,10 @@ Every repository document is linked below, nested to match its folder structure.
     - [11 · Future Explorations](framework/specs/11_FUTURE_EXPLORATIONS.md)
     - [12 · Project Status](framework/specs/12_STATUS.md)
     - [13 · Open Questions](framework/specs/13_OPEN_QUESTIONS.md)
+  - stories/
+    - [Stories and travel diaries](framework/stories/README.md)
+    - [01 · Daily Closeups](framework/stories/01-daily-closeups.md)
+    - [02 · The Expedition](framework/stories/02-the-expedition.md)
 - generated/
   - 00-master-hero/
     - [Canonical master hero](generated/00-master-hero/README.md)

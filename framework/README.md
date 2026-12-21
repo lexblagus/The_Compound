@@ -7,6 +7,7 @@
 - **[Specification](specs/README.md)** — enter the numbered world canon and its derived media rules.
 - **[Framework plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
 - **[Framework prompts](prompts/README.md)** — derived prompts grouped by series and source chapter.
+- **[Stories and travel diaries](stories/README.md)** — narrative drafts that connect canon into lived journeys; story proposals do not automatically change canon.
 - **[Generated images](../generated/README.md)** — browse the image folders; this index separates Specs illustrations from other image collections.
 - **[Visual references](references/README.md)** — personal and environmental visual references.
 
