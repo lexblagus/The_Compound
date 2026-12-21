@@ -9,7 +9,7 @@ The Compound is an ongoing speculative worldbuilding project. It follows daily l
 ## Index
 
 - [**Framework**](framework/README.md) — how the documentation, visual rules and production workflow fit together.
-	- [Specification](framework/specs/README.md) — the source of truth for the world, its people, places and systems.
+	- [**Specification**](framework/specs/README.md) — the source of truth for the world, its people, places and systems.
 	- [**Narratives**](framework/stories/README.md) — lived journeys and personal narratives set in The Compound.
 	- [Prompts](framework/prompts/README.md) — prompts derived from the canon.
 	- [Visual references](framework/references/README.md) — personal identity references and separate environmental guidance.
