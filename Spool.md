@@ -175,4 +175,71 @@ Beautiful, perfect, on spot!
 
 Generate new images and update catalogs, narratives and travel diary (when and where needed).
 
+---
+
+They are all wonderfull!
+The wardrobe continuity was genious!
+
+For 14-12-02-jungle-footpath, I want the same dress in 14-13-02-waiting-beside-railway but carring the heavy backpack and gear (as usual, generate new image).
+
+`14-14-01-far-side-logistics-point` was sloppy but also with the corrected `14-14-02-far-side-logistics-point` doesnt make sense a table and structure in the middle of the cavern. Make sense have sensors and lights here and there (this is a previouslly autonomouslly surveyed cave) but not structures like that.
+
+I love the `14-07-02-rock-cut-refuge`. I want a new image that shows the begin of the journey right after that entrance. As we can see, the entrance is heavelly constructuted by the robots, and I image a scene where the artificial construction by the spiders in that cave slowlly fades away leaving the natural cave geology, with smaller constructed passages here and there. And still a little of fiber options lightning also fading. In the entrance, as we can see, this place is a maze of constructed halls fading into the geological carts nature into the deep.
+
+Another picture I would like to have: there is this real expedition to Chapada Diamantina I did – you think all this is far from reality? Nooo… I did real, extraordinary solo expeditions like this one! So, there is this picture I love very much (upload 1) and I would like to re-interpretate in the narrative: in the desert, me and the mule walking away to the outbacks. Take a look to the picture and make the prompot in a way this reference image is not needed (or, if you think is really needed, save i to the 99-etc) I think that would fit between 14-05 and 14-06.
+
+---
+
+`14-12-02-underwater-traverse` is great! But I want a more drmatic picture. Show the diver in the vastness of the underwater cave, with gorgeous, unbeliveable underwater speleothemes iluminated by the powerfull torchs of the female technical diver. To the scene be dramatic, the diver can be depict as a small figure in the vastness of the underwater. Colorfull, wild, almost outter planet. Look for reference pictures of expeditions like that. Make it epic. Not all pictures needs to shoe me inclose-up. This is more about the expedition than me, altought is importsnt have close-ups, but we have enought in other pictures – `14-06-02-sandstone-slot-canyons` is a good example of scale (but we want more; Villeneuve do it so well in his movies)
+
+The Dune-inspired style is a great start in `14-04-02-arrival-in-the-desert` (and sibling ones), but there is too much "contrast" of styles between the covering fabrics and the technical jumpsuit undeneath. Lets make them mix better in the looks? Perhaps we can think of a technical jumpsuit more sand-themed that mix better with the outter fabrics. I din't want this outter layer to be just a fabric slaped over the tech suit. 14-04-02: love the head scar! Bit looks just rags slaped around; 14-04-01: looks more an composing attire (but needs more fabric). Add new pictures where this wardrobe is being used.
+
+By the way, remember `14-06-01-desert-walk-with-cargo-mule` is a sand, harsh desert with no greenery. Background canios, yes. My Chapada picture was just a framing reference, not nature reference.
+
+`14-03-01-selecting-expedition-equipment` is such a beautifull dress and it can replace top-left in `me-wardrobe-04`. Same for `14-20-01-arrival-and-gathering` shall replace bottom-right. Top right is too close to center (which is great, keep it). Replace that by the `14-19-01-ride-to-the-gathering` dress. Generate new chart, update references
+
+---
+
+Porra, the desert scenes ficaram foda!! Perfeito demais!!! Muito melhor do que minha imaginação mais fértil! Parabéns!!!
+
+Altought the tent in `14-05-03-desert-camp` is not realistic: the tent is too small for a person (specially a tall woman like me). My real tent is a Manaslu Discovery that I love very much and you can use as reference: avoid using the "iglu" style, its kind of outdated. Draw a more technical tent.
+
+The mule does not carry bottles of water like that: looks like I bought it in a gas station. The water is carried in a water tank in the belly of the robodog (no need to be very proeminent, a 10-liter tanks is good enought to spend a few days). Very subtly, in the far background we could see some cave entrances (not super defined, just holes where the sand starts becoming rock).
+
+`14-14-03-underwater-traverse` is great, but the spelotemas are too repetitive. Just take a look at the uploaded pictures: they are not exactly references but they show the geological diversity and that is what I am looking for in this underwater picture. Colorful has been respected but is colorfull all around, not balanced in a way that a given scene spot is in some pallette where other different geological spot have another coloring style. You see what I mean, is not just colors spread all around, to be realistic the color must reflect something, like a geological feature or how the light is reflected by that material. Is hard to describe more "color realism" of that scene.
+
+---
+
+Illustrate the narrative (`framework/stories/02-the-expedition.md` like we did in the specs) with the following chosen images:
+
+```
+14-01-02-bedroom-and-route-planning.png
+14-02-01-mini-train-to-downtown.png
+14-03-01-selecting-expedition-equipment.png
+14-04-04-arrival-in-the-desert.png
+14-05-04-desert-camp.png
+14-06-03-desert-walk-with-cargo-mule.png
+14-07-02-sandstone-slot-canyons.png
+14-08-02-rock-cut-refuge.png
+14-09-01-from-constructed-halls-to-natural-caves.png
+14-10-01-cargo-robot-handoff.png
+14-11-02-underground-lake-camp.png
+14-12-01-dive-staging.png
+14-13-01-vertical-cave-descent.png
+14-14-04-underwater-traverse.png
+14-15-02-far-side-emergence.png
+14-16-03-far-side-logistics-point.png
+14-17-02-tropical-cave-ascent.png
+14-18-03-jungle-footpath.png
+14-19-02-waiting-beside-railway.png
+14-20-01-mini-train-pickup.png
+14-21-01-ride-to-the-gathering.png
+14-22-01-arrival-and-gathering.png
+```
+
+When built, this images should open in the lightbox, as usual.
+
+Commit all work.
+I love all this, thanks for paiting the scenes there were merelly in my mind.
+
 ◤

@@ -84,15 +84,19 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 
 ### Wardrobe · city and business
 
-**me-wardrobe-04** is the current city-and-business wardrobe style guide, not a fixed wardrobe or uniform. It keeps the approved teal and cobalt dresses, black fashion dress, floral options, sunny-yellow dress and fitted cherry-red dress. The middle-right shirt dress is now clean indigo denim, and the bottom-center separates use a fitted black sleeveless top, a dark textured floral midi skirt, a simple belt and heels. The palette ranges from mild weather and boots to tropical warmth and heeled sandals, and from flat-color business wear to informal prints. The former black-and-gold print in **me-wardrobe-00** is not part of this narrative. **me-wardrobe-00** through **me-wardrobe-03** remain in the generation history. Use **me-wardrobe-04** as a flexible taste guide: vary garments, colors and details for the scene while preserving my personal style. Victorian and boho influences are occasional possibilities, not my usual look.
+**me-wardrobe-06** is the current flexible city-and-business wardrobe style guide. It is not a fixed wardrobe or uniform. The top-left navy wrap dress draws on [the equipment selection scene](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), the top-right floral dress on [the train ride](../../generated/14-the-expedition/14-21-01-ride-to-the-gathering.png), and the bottom-right red dress on [the gathering](../../generated/14-the-expedition/14-22-01-arrival-and-gathering.png). The other six panels are preserved from 04, including the approved center. **05** is the generated draft and **06** combines its three new panels with the six original panels. Use imagination to vary garments and colors for each scene. Victorian and boho touches may appear occasionally; they are not usual defaults. The former black-and-gold outfit in 00 is not part of the narrative.
 
 | Wardrobe 00 · archive | Wardrobe 01 · archive | Wardrobe 02 · archive |
 |---|---|---|
 | <a href="me-wardrobe-00.png"><img src="me-wardrobe-00.png" alt="Archived first six-look city and business dress palette." width="320"></a><br><small><a href="me-wardrobe-00.png">me-wardrobe-00.png</a></small> | <a href="me-wardrobe-01.png"><img src="me-wardrobe-01.png" alt="Archived nine-look wardrobe palette from mild weather to tropical warmth." width="320"></a><br><small><a href="me-wardrobe-01.png">me-wardrobe-01.png</a></small> | <a href="me-wardrobe-02.png"><img src="me-wardrobe-02.png" alt="Archived nine-look palette with a black dress, separates and a fitted red dress." width="320"></a><br><small><a href="me-wardrobe-02.png">me-wardrobe-02.png</a></small> |
 
-| Wardrobe 03 · archive | Wardrobe 04 · latest style guide |
+| Wardrobe 03 · archive | Wardrobe 04 · archive |
 |---|---|
-| <a href="me-wardrobe-03.png"><img src="me-wardrobe-03.png" alt="Archived palette with Victorian-inspired blouse-and-skirt separates." width="420"></a><br><small><a href="me-wardrobe-03.png">me-wardrobe-03.png</a></small> | <a href="me-wardrobe-04.png"><img src="me-wardrobe-04.png" alt="Current nine-look wardrobe palette with an indigo denim dress and a dark patterned skirt outfit." width="420"></a><br><small><a href="me-wardrobe-04.png">me-wardrobe-04.png</a></small> |
+| <a href="me-wardrobe-03.png"><img src="me-wardrobe-03.png" alt="Archived palette with Victorian-inspired blouse-and-skirt separates." width="420"></a><br><small><a href="me-wardrobe-03.png">me-wardrobe-03.png</a></small> | <a href="me-wardrobe-04.png"><img src="me-wardrobe-04.png" alt="Earlier nine-look wardrobe palette with an indigo denim dress and a dark patterned skirt outfit." width="420"></a><br><small><a href="me-wardrobe-04.png">me-wardrobe-04.png</a></small> |
+
+| Wardrobe 05 · generated draft | Wardrobe 06 · current style guide |
+|---|---|
+| <a href="me-wardrobe-05.png"><img src="me-wardrobe-05.png" alt="Generated wardrobe draft with three revised dresses." width="420"></a><br><small><a href="me-wardrobe-05.png">me-wardrobe-05.png</a></small> | <a href="me-wardrobe-06.png"><img src="me-wardrobe-06.png" alt="Current wardrobe guide with three revised dresses and six preserved panels." width="420"></a><br><small><a href="me-wardrobe-06.png">me-wardrobe-06.png</a></small> |
 
 
 ### Technical gear · vertical, cave diving and trekking
@@ -113,7 +117,7 @@ Use activity-specific, plausible equipment. Rope-work scenes may need a fitted h
 - Keep revisions close to approved references: use an earlier sheet only for a clearly named feature or rendering quality, and avoid chaining from an unapproved variant. Preserve every generated version in the numbered history; do not overwrite or delete sheets.
 - Keep Markdown image tables to at most three columns; add rows as the catalog grows.
 - Earlier sheets remain visible here as generation history; do not attach them as default references.
-- Adapt clothing, pose, lighting, background and composition to the scene. Gray studio garments are not ordinary wardrobe canon. When my outfit is visible, me-wardrobe-04 may be attached as a clothing-only guide for city, social and soft-work attire. Treat its outfits as examples rather than templates; use imagination within my personal style and adapt for activity, weather and setting. Victorian and boho touches may appear occasionally but are not defaults. The sheet does not define party attire or technical outdoor and blue-collar work clothing.
+- Adapt clothing, pose, lighting, background and composition to the scene. Gray studio garments are not ordinary wardrobe canon. When my outfit is visible, me-wardrobe-06 may be attached as a clothing-only guide for city, social and soft-work attire. Treat its outfits as examples rather than templates; use imagination within my personal style and adapt for activity, weather and setting. Victorian and boho touches may appear occasionally but are not defaults. The sheet does not define party attire or technical outdoor and blue-collar work clothing.
 - A purely environmental frame, anonymous crowd or body-free POV does not require personal references.
 - Environmental and robotics references are cataloged in their relevant project areas rather than here.
 
