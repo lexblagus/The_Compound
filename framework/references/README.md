@@ -2,13 +2,13 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md)
 
-This catalog contains generated identity and body sheets for recurring people. Face sheets guide identity and expression; body sheets record body proportions and the evolution of neutral reference clothing. The latest body sheets use plain matte gray athletic catsuits; those outfits are proportion guides, not wardrobe canon.
+This catalog contains generated identity, body-proportion and wardrobe sheets for recurring people. Face sheets guide identity and expression; body sheets record proportions and neutral reference clothing; wardrobe sheets guide clothing only. The latest body sheets use plain matte gray athletic catsuits; those outfits are proportion guides, not wardrobe canon.
 
 **Governing guidance:** [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md).
 
 ## Personal appearance references
 
-Personal photographs are not retained in this repository. The numbered sheets preserve the generated reference history. Within each person-and-sheet type, suffixes start at 00 and increase with generation time. Do not recycle numbers. The highest-numbered sheet is the current default when marked canonical; earlier sheets are retained as history and should not be attached as defaults.
+Personal photographs are not retained in this repository. The numbered sheets preserve generated reference history. Within each person-and-sheet type, suffixes start at 00 and increase with generation time; do not recycle numbers. Face and body sheets anchor identity and proportions, with the highest-numbered canonical sheets as defaults. Wardrobe sheets express style preferences, not a fixed set of outfits: use the latest sheet as a flexible taste guide and adapt clothing to the scene.
 
 ### Me
 
@@ -82,6 +82,18 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 |---|---|---|
 | <a href="me-her-body-03.png"><img src="me-her-body-03.png" alt="Earlier paired body sheet in gray athletic catsuits, me 3 cm taller." width="240"></a><br><small><a href="me-her-body-03.png">me-her-body-03.png</a></small><br><small>Archive.</small> | <a href="me-her-body-04.png"><img src="me-her-body-04.png" alt="Current paired body sheet in gray athletic catsuits, me 3 cm taller, with both current identities." width="240"></a><br><small><a href="me-her-body-04.png">me-her-body-04.png</a></small><br><small>Current relative height and build guide.</small> |  |
 
+### Wardrobe · city and business
+
+**me-wardrobe-04** is the current city-and-business wardrobe style guide, not a fixed wardrobe or uniform. It keeps the approved teal and cobalt dresses, black fashion dress, floral options, sunny-yellow dress and fitted cherry-red dress. The middle-right shirt dress is now clean indigo denim, and the bottom-center separates use a fitted black sleeveless top, a dark textured floral midi skirt, a simple belt and heels. The palette ranges from mild weather and boots to tropical warmth and heeled sandals, and from flat-color business wear to informal prints. The former black-and-gold print in **me-wardrobe-00** is not part of this narrative. **me-wardrobe-00** through **me-wardrobe-03** remain in the generation history. Use **me-wardrobe-04** as a flexible taste guide: vary garments, colors and details for the scene while preserving my personal style. Victorian and boho influences are occasional possibilities, not my usual look.
+
+| Wardrobe 00 · archive | Wardrobe 01 · archive | Wardrobe 02 · archive |
+|---|---|---|
+| <a href="me-wardrobe-00.png"><img src="me-wardrobe-00.png" alt="Archived first six-look city and business dress palette." width="320"></a><br><small><a href="me-wardrobe-00.png">me-wardrobe-00.png</a></small> | <a href="me-wardrobe-01.png"><img src="me-wardrobe-01.png" alt="Archived nine-look wardrobe palette from mild weather to tropical warmth." width="320"></a><br><small><a href="me-wardrobe-01.png">me-wardrobe-01.png</a></small> | <a href="me-wardrobe-02.png"><img src="me-wardrobe-02.png" alt="Archived nine-look palette with a black dress, separates and a fitted red dress." width="320"></a><br><small><a href="me-wardrobe-02.png">me-wardrobe-02.png</a></small> |
+
+| Wardrobe 03 · archive | Wardrobe 04 · latest style guide |
+|---|---|
+| <a href="me-wardrobe-03.png"><img src="me-wardrobe-03.png" alt="Archived palette with Victorian-inspired blouse-and-skirt separates." width="420"></a><br><small><a href="me-wardrobe-03.png">me-wardrobe-03.png</a></small> | <a href="me-wardrobe-04.png"><img src="me-wardrobe-04.png" alt="Current nine-look wardrobe palette with an indigo denim dress and a dark patterned skirt outfit." width="420"></a><br><small><a href="me-wardrobe-04.png">me-wardrobe-04.png</a></small> |
+
 ## Use boundaries
 
 - Attach the latest canonical face and body sheets themselves whenever either of us is visibly depicted; a catalog link alone does not provide an image attachment.
@@ -90,7 +102,7 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 - Keep revisions close to approved references: use an earlier sheet only for a clearly named feature or rendering quality, and avoid chaining from an unapproved variant. Preserve every generated version in the numbered history; do not overwrite or delete sheets.
 - Keep Markdown image tables to at most three columns; add rows as the catalog grows.
 - Earlier sheets remain visible here as generation history; do not attach them as default references.
-- Adapt clothing, pose, lighting, background and composition to the scene. Gray studio garments are not ordinary wardrobe canon.
+- Adapt clothing, pose, lighting, background and composition to the scene. Gray studio garments are not ordinary wardrobe canon. When my outfit is visible, me-wardrobe-04 may be attached as a clothing-only guide for city, social and soft-work attire. Treat its outfits as examples rather than templates; use imagination within my personal style and adapt for activity, weather and setting. Victorian and boho touches may appear occasionally but are not defaults. The sheet does not define party attire or technical outdoor and blue-collar work clothing.
 - A purely environmental frame, anonymous crowd or body-free POV does not require personal references.
 - Environmental and robotics references are cataloged in their relevant project areas rather than here.
 
