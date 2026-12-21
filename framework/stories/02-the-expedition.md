@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Stories](README.md) ← [01 · Daily Closeups](01-daily-closeups.md)
 
-**Status:** Narrative draft for review; not canon.
+**Status:** Canonical narrative. Future episodes may extend the expedition with new places and activities while preserving the events and route recorded here.
 
 **Image series:** [14 · The Expedition](../prompts/14-00-README.md) · [image catalog](../../generated/14-the-expedition/README.md).
 
@@ -68,7 +68,7 @@ The dunes gradually give way to exposed sandstone and winding slot canyons. The 
 
 *14-07 · Sandstone slot canyons*
 
-One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders have enlarged and linked parts of the refuge over time. Its exact relationship to an Exodus-era building program remains to be settled. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
+One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders have enlarged and linked parts of the refuge over time. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
 
 [![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-08-02-rock-cut-refuge.png)](../../generated/14-the-expedition/14-08-02-rock-cut-refuge.png)
 
@@ -98,7 +98,7 @@ At the shore of a vast underground lake, I make camp. The temperature is comfort
 
 Solo cave diving is the most dangerous part of my plan. I know the risk, and I do not confuse careful preparation or advanced equipment with safety. No other diver enters the water with me. A trained surface monitor records my departure and watches for my return; the water passage itself remains a solo traverse. Remote support can respond to an alert, but cannot guarantee a rescue from deep inside a cave.
 
-An autonomous cargo drone brings the sealed diving equipment to a surveyed dry staging hall above the entry lake. I spend a day or two there, resting and eating rehydrated expedition meals before the long passage. Autonomous survey drones have mapped the route over many years. I study the route data, fixed survey line and terrain on my pressure-sealed tablet I then descend through a series of vertical pitches to the water.
+An autonomous cargo drone brings the sealed diving equipment to a surveyed dry staging hall above the entry lake. I spend a day or two there, resting and eating rehydrated expedition meals before the long passage. Autonomous survey drones have mapped the route over many years. I study the route data, fixed survey line and terrain on my pressure-sealed tablet. I then descend through a series of vertical pitches to the water.
 
 [![A helmet lamp picks out the rock on the descent toward the entry lake.](../../generated/14-the-expedition/14-13-01-vertical-cave-descent.png)](../../generated/14-the-expedition/14-13-01-vertical-cave-descent.png)
 
@@ -114,7 +114,7 @@ The dive is a single, planned technical traverse, expected to take eight to ten 
 
 *14-14 · The underwater traverse*
 
-I follow the planned ascent and decompression profile and surface at the far-side exit. On the wet ledge I remove my hood and hold it with a gloved hand, my hair wet against my head as I manage the weight of the kit. The geology changes around me. The chambers ahead are quartz-rich: some passages may be formed in quartzite, while other spaces may be lined with quartz crystals. I leave the exact geological explanation open for now; both visual possibilities can coexist in the draft without establishing a new planetary rule.
+I follow the planned ascent and decompression profile and surface at the far-side exit. On the wet ledge I remove my hood and hold it with a gloved hand, my hair wet against my head as I manage the weight of the kit. The geology changes around me. The chambers ahead are quartz-rich: some passages may be formed in quartzite, while other spaces may be lined with quartz crystals. The origin of these particular chambers remains uncertain.
 
 [![I surface on the far side with my hood removed and my hair wet.](../../generated/14-the-expedition/14-15-02-far-side-emergence.png)](../../generated/14-the-expedition/14-15-02-far-side-emergence.png)
 
@@ -195,14 +195,14 @@ The prompts and images illustrate these scene beats. The sequence follows the tr
 21. **14-21 — Ride to the gathering:** The one-person passenger car carries me through the tropical watershed toward the town.
 22. **14-22 — Arrival and gathering:** At the rail-connected town I change into my packed dress and heels and join the gathering.
 
-## Continuity notes for review
+## Continuity notes
 
 - The route is one continuous mapped journey. Its surface and cave legs connect physically; no turnstile is involved.
 - The far-side “quartz caves” intentionally remain open to both quartzite geology and crystal-lined chambers.
 - The rock-cut refuge is associated with construction spiders. Whether its construction belongs specifically to the Planetary Exodus, the Temporal Exodus, or a later period is not established here.
 - Planet-wide communication, underground repeaters, local beacons and prior survey data reduce uncertainty but do not guarantee access, safety or rescue.
 - The cave-dive passage is a story about an exceptional, high-risk solo choice, not a diving guide. Remote monitoring does not make solo overhead-environment diving safe.
-- These story details remain proposals. They do not amend the canon chapters until separately reviewed.
+- This account establishes the events of this journey. Its local features do not imply that every cave, refuge or railway stop works the same way. Future episodes can extend the journey without rewriting these events.
 
 ## Reference anchors
 
@@ -211,4 +211,4 @@ The prompts and images illustrate these scene beats. The sequence follows the tr
 - [Devil’s Spring System — Ginnie Springs](https://ginniespringsoutdoors.com/dive/devils-spring-system/): underwater-cave visual reference; do not copy a specific route or composition.
 - [Australian Cave Diving Group — Cave Diving Code of Practice](https://cdg.caves.org.au/CDG-Downloads/ASF-Cave-Diving-Code-of-Practice2020.pdf): background for portraying the dive as specialist, high-risk activity with surface monitoring; this story is not operational guidance.
 
-The real-world references inform visual texture and risk context only. The expedition's route and its exact geology remain fictional.
+The real-world references inform visual texture and risk context. The route is canonical within The Compound, with geological uncertainties noted above.

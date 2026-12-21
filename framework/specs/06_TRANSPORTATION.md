@@ -303,6 +303,8 @@ People may visit friends aboard a moving carrier, gather in shared modules, trav
 
 Mini-trains can connect with larger carriers using appropriate coupling or transfer arrangements, including designated low-speed sections. Such interactions should be physically legible and operationally plausible.
 
+In [The Expedition](../stories/02-the-expedition.md), a mini-train collects the traveler at a remote stop and carries her equipment in separate freight cars on the way to a gathering. This is a particular pickup arrangement, without implying that every remote stop has the same service.
+
 The railway should feel lived in, but avoid turning every scene into a crowded festival. Quiet journeys, solitary exploration and small gatherings are equally valid.
 
 ### Destinations and temporary occupation

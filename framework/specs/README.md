@@ -31,6 +31,8 @@ If a prompt or image disagrees with canon, canon takes precedence. A useful new 
 - **Canon — [07 · Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)** — robotics, energy, facilities, production and civic works.
 - **Canon — [08 · People and Daily Life](08_PEOPLE_AND_DAILY_LIFE.md)** — people, personal spaces, relationships, clothing and public life.
 
+**Canonical narrative** — [02 · The Expedition](../stories/02-the-expedition.md) records one continuous journey. The topical chapters define general world rules, and the narrative establishes the events of this particular trip.
+
 ## Visual canon and media rules
 
 - **Visual canon and media rules — [09 · Visual Language](09_VISUAL_LANGUAGE.md)** — materials, light, composition, recurring patterns and production guidance for still images, video, text and comics.
@@ -65,7 +67,7 @@ A medium-specific specification may decide what to show, emphasize, omit or styl
 
 - The world canon takes precedence over an individual prompt or artifact.
 - Media specifications interpret the canon for their medium; they do not replace it.
-- Individual prompts, scripts, story drafts, shot lists and comic pages are derived artifacts.
+- Approved narratives establish their recorded events within the world canon. Individual prompts, scripts, story drafts, shot lists and comic pages are derived artifacts.
 - Generated images and videos are visual interpretations, not authoritative sources for world facts.
 - If an artifact reveals a useful new idea, record it as a proposal and deliberately decide whether it becomes canon.
 - If a contradiction appears, resolve it at the specification level rather than allowing incompatible versions to accumulate.

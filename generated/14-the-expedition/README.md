@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-Twenty-two scenes follow the traveler from home through a continuous desert, cave and tropical route. These images illustrate the [expedition draft](../../framework/stories/02-the-expedition.md); the story remains under review. Each preview opens the full image.
+Twenty-two scenes follow the traveler from home through a continuous desert, cave and tropical route. These images interpret the canonical [Expedition](../../framework/stories/02-the-expedition.md). Each preview opens the full image.
 
 <a id="14-01"></a>
 ## 14-01 — Bedroom and route planning

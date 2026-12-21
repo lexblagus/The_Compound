@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) → [Image catalog](../../generated/14-the-expedition/README.md)
 
-Twenty-two scene prompts follow the [expedition draft](../stories/02-the-expedition.md) in travel order. The route remains exploratory.
+Twenty-two scene prompts follow the canonical [Expedition](../stories/02-the-expedition.md) in travel order. The images interpret its scenes.
 
 - [14-01 — Bedroom and route planning](14-01-bedroom-and-route-planning.md) → [images](../../generated/14-the-expedition/README.md#14-01)
 - [14-02 — Mini-train to downtown](14-02-mini-train-to-downtown.md) → [images](../../generated/14-the-expedition/README.md#14-02)

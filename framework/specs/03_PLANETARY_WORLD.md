@@ -220,6 +220,8 @@ Autonomous survey drones map natural cave systems. Machines may install repeater
 - **engineered galleries** are machine-built infrastructure;
 - **hybrid spaces** occur where infrastructure is inserted into or connected with natural caves.
 
+[The Expedition](../stories/02-the-expedition.md) follows a continuous route from a dry sandstone region through engineered and natural passages, a flooded traverse and a tropical watershed. Its far-side quartz-rich chambers are a local feature. Their precise geological origin remains open.
+
 ### Mineral resources and material cycles
 
 The planet has unusually rich and accessible mineral deposits. Gold, crystals, gemstones, industrial minerals and ordinary construction materials can be abundant in selected geological provinces.

@@ -4,7 +4,7 @@
 
 **Canon sources:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Visual Language](../specs/09_VISUAL_LANGUAGE.md).
 
-**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Dive staging. This scene is an exploratory illustration of the draft route.
+**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Dive staging. This scene is an illustrative interpretation of the canonical route.
 
 **Outputs:** [14-12-01](../../generated/14-the-expedition/14-12-01-dive-staging.png), [14-12-02](../../generated/14-the-expedition/14-12-02-dive-staging.png)
 

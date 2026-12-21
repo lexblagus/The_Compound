@@ -4,7 +4,7 @@
 
 **Canon sources:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Visual Language](../specs/09_VISUAL_LANGUAGE.md).
 
-**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Desert camp. This scene is an exploratory illustration of the draft route.
+**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Desert camp. This scene is an illustrative interpretation of the canonical route.
 
 **Outputs:** [14-05-01](../../generated/14-the-expedition/14-05-01-desert-camp.png), [14-05-02](../../generated/14-the-expedition/14-05-02-desert-camp.png), [14-05-03](../../generated/14-the-expedition/14-05-03-desert-camp.png), [14-05-04](../../generated/14-the-expedition/14-05-04-desert-camp.png)
 

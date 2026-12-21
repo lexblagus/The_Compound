@@ -4,7 +4,7 @@
 
 **Canon sources:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Visual Language](../specs/09_VISUAL_LANGUAGE.md).
 
-**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — From constructed halls to natural caves. This scene illustrates the draft route.
+**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — From constructed halls to natural caves. This scene illustrates the canonical route.
 
 **Outputs:** [14-09-01](../../generated/14-the-expedition/14-09-01-from-constructed-halls-to-natural-caves.png)
 

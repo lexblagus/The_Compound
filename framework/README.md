@@ -7,7 +7,7 @@
 - **[Specification](specs/README.md)** — enter the numbered world canon and its derived media rules.
 - **[Framework plans](plans/00_INDEX.md)** — the numbered specification reorganization, illustration and image-catalog plans.
 - **[Framework prompts](prompts/README.md)** — derived prompts grouped by series and source chapter.
-- **[Stories and travel diaries](stories/README.md)** — narrative drafts that connect canon into lived journeys; story proposals do not automatically change canon.
+- **[Stories and travel diaries](stories/README.md)** — canonical narratives and drafts that connect world rules into lived journeys.
 - **[Generated images](../generated/README.md)** — browse the image folders; this index separates Specs illustrations from other image collections.
 - **[Visual references](references/README.md)** — personal and environmental visual references.
 
@@ -25,7 +25,7 @@ The framework should serve agents and people from the same source. Keep canon ex
 
 ## Source of truth
 
-The chapters labeled Canon in [specs/README.md](specs/README.md) are the authoritative source for The Compound's established world facts. Media specifications and individual artifacts derive from them and must not silently redefine canon.
+The chapters labeled Canon in [specs/README.md](specs/README.md) define established world rules. The approved [Expedition](stories/02-the-expedition.md) records the events of one journey within those rules. Media specifications and individual artifacts derive from them and must not silently redefine canon.
 
 Keep provisional values and unresolved questions explicitly marked. When an artifact introduces a promising new idea, treat it as a proposal until it is deliberately incorporated into the world canon.
 

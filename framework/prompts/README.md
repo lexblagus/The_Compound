@@ -85,7 +85,7 @@ Prompts are derived production artifacts. The canonical specification and media 
 <a id="prompt-set-14"></a>
 ## 14 · The Expedition
 
-[14 · The Expedition prompt index](14-00-README.md) — twenty-two scenes from the story draft.
+[14 · The Expedition prompt index](14-00-README.md) — twenty-two scenes from the canonical narrative.
 
 ## Use
 

@@ -19,6 +19,7 @@
 - [Recurring people and companions](#recurring-people-and-companions)
 - [Population and personal style](#population-and-personal-style)
 - [Public commercial life](#public-commercial-life)
+- [The Expedition](#the-expedition)
 
 ---
 
@@ -254,3 +255,9 @@ In monumental natural caves, wagons can form labyrinthine arrangements around go
 People may walk directly beside thematic shop wagons while makers work inside them. This is a desired public-life composition: keep the pedestrian route safe and legible, and use embedded tram-like rails in the people-populated zone so the surface remains easy to cross. The wagons, workers and passersby should feel like an ordinary neighborhood assembled from movable infrastructure, not a theme park or fashion show.
 
 Elevated mini-train routes may pass above a commercial street or wagon district, making the railway visibly part of daily commerce. Keep the elevated line structurally supported, separated from pedestrian and loading clearances, and connected through believable stations, bridges or guideways. This overhead relationship is a favored visual possibility, not a requirement for every market.
+
+---
+
+## The Expedition
+
+[The Expedition](../stories/02-the-expedition.md) follows one resident from home through a multi-week journey to a railway gathering. Her clothing changes with the activity, from a home dress and city heels to technical expedition gear, then a floral dress on the level tropical trail. The solo cave dive is an exceptional, high-risk choice. Survey data and remote monitoring do not make it safe or guarantee rescue.

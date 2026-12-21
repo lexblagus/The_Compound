@@ -353,7 +353,7 @@ Its spatial sequence may be:
 
 > gear storage → repair area → engineered tunnel → natural rock passage → cave → mountain wilderness
 
-The built environment should visibly dissolve into the geological environment.
+The built environment should visibly dissolve into the geological environment. In [The Expedition](../stories/02-the-expedition.md), constructed halls give way to smaller linked passages and natural cave geology, with traces of lighting fading into the dark.
 
 ---
 
