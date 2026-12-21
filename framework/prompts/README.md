@@ -82,6 +82,11 @@ Prompts are derived production artifacts. The canonical specification and media 
 - [12-03 — Spider cable maintenance](12-03-spider-cable-maintenance.md) → [images](../../generated/12-spider-suspended-canopy/README.md#12-03)
 
 
+<a id="prompt-set-14"></a>
+## 14 · The Expedition
+
+[14 · The Expedition prompt index](14-00-README.md) — fourteen scenes from the story draft.
+
 ## Use
 
 Personal appearance references are identity anchors only when recurring people are visible. The reference catalog also contains one coastal-cliff environment reference; use written specifications for all setting, materials, circulation and machine rules.

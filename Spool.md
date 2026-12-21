@@ -122,4 +122,57 @@ A multi-wagon mini train arrives. I load all my equipment in the trailers, look 
 
 Take this narrative and polish it and publish to a proper page of the framework (maybe sibling to the Daily Closeups). After the narrative review we will start generating images. Feel free to make changes and suggestions and maybe make some "image points", the suggested photo shots will be generating for the scenes decribed.
 
+
+---
+
+Those are GORGEOUS pictures!!
+I LOVE them all and lets tweek them just  a little bit – a second or third version for each one.
+
+14-01-01-bedroom-and-route-planning.png
+Great, but I dont use caquies at home: I use short, cozy, home dresses. Make my bedrom as a huge hall; think of a airport waiting room with large glasses to the tarmac: but my room is filled with personal bellongings (bookshelfs, desk etc; same decorating stuff).
+
+
+14-02-01-selecting-expedition-equipment.png
+Simply perfect, no change needed at all; on spot!
+
+14-03-01-arrival-in-the-desert.png
+On spot as well! But more Dune wardrobe: aesthetic fabrics over the technical suit.
+
+14-04-01-desert-camp.png
+Beautiful, perfect, on spot!
+
+14-05-01-rock-cut-refuge.png
+Another one I loved! Lets explore more that entrance with more details on the entrance. I love this feeling of "there might be an etire world inside waiting to be discovered"
+
+14-06-01-sandstone-slot-canyons.png
+Feels a little like "Lexa over Antelope Canyon". Lets keep this but add more natural elements in the composition, enriching the scene
+
+14-07-01-underground-lake-camp.png
+Beautiful, perfect, on spot! Just as I always imagined.
+
+
+14-08-01-dive-staging.png
+Beautiful, perfect, on spot! Just as I always imagined.
+
+
+14-09-01-underwater-traverse.png
+Overall is great, just try to regenerate because I hair+cap got a little weird: its like the generator is trying to show I am red haired and have a diving cap at same shot. No problem not showing my main characvteristics like the red hair to emphasice the diving equipment. I expect in the diving pictures only my eyes are visible because of the gear all over.
+
+14-10-01-far-side-emergence.png
+Beautiful, perfect! Wet hair, as it should be. Try to show the removed head cap anywhere so the scene make sense, not a "model posing as an outdoor explorer"but to be a beautifull woman explorer actually in a exploration shot.
+
+14-11-01-tropical-cave-ascent.png
+Beautiful, perfect, on spot!
+
+14-12-01-jungle-footpath.png
+You know what? On this scene I think I can be more relaxed in terms of the technical attire and use a shorts and top.
+
+14-13-01-waiting-beside-railway.png
+Same thing: I have relaxed already and the tech suits are too repetitive. In this point of the journey I have reached a relaed clothing, most possibly a "contry" flourished mini dress to relax while I wait for the rescuing mini train.
+
+14-14-01-arrival-and-gathering.png
+Beautiful, perfect, on spot!
+
+Generate new images and update catalogs, narratives and travel diary (when and where needed).
+
 ◤
