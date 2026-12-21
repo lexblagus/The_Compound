@@ -94,6 +94,17 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 |---|---|
 | <a href="me-wardrobe-03.png"><img src="me-wardrobe-03.png" alt="Archived palette with Victorian-inspired blouse-and-skirt separates." width="420"></a><br><small><a href="me-wardrobe-03.png">me-wardrobe-03.png</a></small> | <a href="me-wardrobe-04.png"><img src="me-wardrobe-04.png" alt="Current nine-look wardrobe palette with an indigo denim dress and a dark patterned skirt outfit." width="420"></a><br><small><a href="me-wardrobe-04.png">me-wardrobe-04.png</a></small> |
 
+
+### Technical gear · vertical, cave diving and trekking
+
+**me-technical-gear-01** is the current personal technical clothing and equipment palette. It is a flexible guide, not a fixed uniform: vary the suit and carried kit to fit the activity and conditions while keeping the modern athletic, practical, restrained near-future character. The overall mood stays black, charcoal and gray, with small vibrant accents in cobalt or electric teal, cherry red and safety orange. **me-technical-gear-00** is retained as the earlier generation. The grid reads by row: vertical rope work at the top; cave diving in the middle; trekking and dry caving at the bottom.
+
+| Gear 00 · earlier generation | Gear 01 · current guide |
+|---|---|
+| <a href="me-technical-gear-00.png"><img src="me-technical-gear-00.png" alt="Earlier nine-look technical gear sheet in a mostly dark palette." width="360"></a><br><small><a href="me-technical-gear-00.png">me-technical-gear-00.png</a></small> | <a href="me-technical-gear-01.png"><img src="me-technical-gear-01.png" alt="Current nine-look technical gear sheet with restrained cobalt, teal, cherry-red and safety-orange accents on predominantly dark equipment." width="360"></a><br><small><a href="me-technical-gear-01.png">me-technical-gear-01.png</a></small> |
+
+Use activity-specific, plausible equipment. Rope-work scenes may need a fitted harness, helmet, rope, carabiners and quickdraws, ascenders or descenders, and trad protection such as cams and nuts. Cave-diving scenes use a neoprene suit with a suitable rebreather, cylinders, correctly routed hoses, primary and backup lights, and canisters as appropriate. Trekking and dry-caving clothing is lightweight and breathable, with stretch fabric and Cordura-like reinforcement at abrasion points. Do not load every outfit with every item; choose gear for the actual task.
+
 ## Use boundaries
 
 - Attach the latest canonical face and body sheets themselves whenever either of us is visibly depicted; a catalog link alone does not provide an image attachment.
