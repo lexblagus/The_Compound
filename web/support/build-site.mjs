@@ -16,6 +16,8 @@ import { defaultTreeAdapter, parse, serialize, serializeOuter } from 'parse5';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUTPUT = path.join(ROOT, 'web', 'public');
+const WATCH_MODE = process.env.SITE_WATCH === '1';
+const BUILD_ID = `${Date.now()}-${process.pid}`;
 const HTML_NS = 'http://www.w3.org/1999/xhtml';
 const INTERNAL_ORIGIN = 'https://compound.invalid';
 const MARKDOWN_EXT = '.md';
@@ -377,6 +379,22 @@ function pageShell(outputPagePath, title, body) {
   const lightboxHref = relativeOutputHref(outputPagePath, SITE_FILES[1].output);
   const escapedTitle = escapeHtml(title);
   const documentTitle = /^the compound$/i.test(title.trim()) ? escapedTitle : `${escapedTitle} · The Compound`;
+  const watchMetadata = WATCH_MODE ? `  <meta name="site-build-id" content="${BUILD_ID}">` : '';
+  const watchScript = WATCH_MODE ? `  <script>
+    (() => {
+      const markerUrl = new URL('/.site-build.json', window.location.href);
+      const currentBuild = '${BUILD_ID}';
+      window.setInterval(async () => {
+        try {
+          markerUrl.searchParams.set('check', String(Date.now()));
+          const response = await fetch(markerUrl, { cache: 'no-store' });
+          if (!response.ok) return;
+          const marker = await response.json();
+          if (marker.id && marker.id !== currentBuild) window.location.reload();
+        } catch { /* The next poll retries while a rebuild is in progress. */ }
+      }, 1000);
+    })();
+  </script>` : '';
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -384,6 +402,7 @@ function pageShell(outputPagePath, title, body) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#d9d9d9">
+${watchMetadata}
   <title>${documentTitle}</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -410,6 +429,7 @@ function pageShell(outputPagePath, title, body) {
     <a class="lightbox-direct-link" href="#">Open image directly</a>
   </dialog>
   <script src="${lightboxHref}" defer></script>
+${watchScript}
 </body>
 </html>`;
 }
@@ -560,6 +580,9 @@ if (errors.length) {
   for (const error of [...new Set(errors)]) console.error(`- ${error}`);
   process.exitCode = 1;
 } else {
+  if (WATCH_MODE) {
+    writeFileSync(path.join(OUTPUT, '.site-build.json'), JSON.stringify({ id: BUILD_ID }), 'utf8');
+  }
   const totalBytes = assetFiles.reduce((size, file) => size + statSync(path.join(ROOT, file)).size, 0);
   console.log(`Built ${preparedPages.length} Markdown pages and copied ${assetFiles.length} local assets.`);
   console.log(`Copied asset size: ${(totalBytes / 1024 / 1024).toFixed(1)} MiB.`);
