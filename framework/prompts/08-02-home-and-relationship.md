@@ -6,7 +6,7 @@ Direct first-person photograph from my viewpoint inside my personal Compound on 
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. If a two-shot frames us together, also use [me-her-body-04.png](../references/me-her-body-04.png) for relative build and height. The first-person viewpoint can carry the scene without showing either face.
+This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. If a two-shot frames us together, also use [me-her-body-04.png](../references/people/me-her-body-04.png) for relative build and height. The first-person viewpoint can carry the scene without showing either face.
 
 For this scene, apply the following canon:
 

@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
@@ -23,7 +23,7 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-18-01-underwater-traverse.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The first image guides cave composition only. The second guides equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-18-01-underwater-traverse.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The first image guides cave composition only. The second guides equipment only.
 - The hood covers all hair and skin around the mask. Identity can remain implicit beneath the equipment.
 
 ## Prompt — variation 03
@@ -52,7 +52,7 @@ Create one horizontal 3:2 cinematic documentary photograph during the flooded ca
 
 ### Reference guidance for variation 05
 
-- Attach the current [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). The scene guides cave scale and geology; the personal sheets guide identity and equipment fit only. This is the latest generation-time serial in the final scene sequence.
+- Attach the current [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). The scene guides cave scale and geology; the personal sheets guide identity and equipment fit only. This is the latest generation-time serial in the final scene sequence.
 
 ## Prompt — variation 06
 
@@ -60,12 +60,12 @@ Create one horizontal 3:2 cinematic underwater documentary photograph of the vas
 
 ### Reference guidance for variation 06
 
-- Attach [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use the scene for cave composition and the gear sheet for diving equipment.
+- Attach [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the scene for cave composition and the gear sheet for diving equipment.
 
 ## Prompt — variation 07
 
-Create one horizontal 3:2 documentary photograph during the flooded-cave traverse. Place the lone diver in the far-left third and reveal a vast, geologically varied chamber to the right. A rugged tablet is clearly mounted to her left forearm with straps; she is actively checking it, eyes angled down. Its screen faces inward toward her eyes. Show the tablet's rear casing and straps to the camera, never a front-facing display. Keep her fully enclosed neoprene hood and sealed mask so only her eyes show, with correct rebreather and torch placement. The cave, not the close-up, dominates the frame. Localized pale calcite and ochre staining are revealed by torch beams against cool shadowed stone. No extra divers, rainbow wash, text, logos, collage or overlays.
+Create one horizontal 3:2 documentary photograph during the flooded-cave traverse. Place the lone diver in the far-left third and reveal a vast, geologically varied chamber to the right. A rugged tablet is clearly mounted to her left forearm with straps; she is actively checking it, eyes angled down. Its screen faces inward toward her eyes. Show the tablet's rear casing and straps to the camera, never a front-facing display. Keep her fully enclosed neoprene hood and sealed diving mask/goggles firmly on her face so only her eyes are visible through the lenses; no bare eyes or removed mask underwater. Keep the correct rebreather and torch placement. The cave, not the close-up, dominates the frame. Localized pale calcite and ochre staining are revealed by torch beams against cool shadowed stone. No extra divers, rainbow wash, text, logos, collage or overlays.
 
 ### Reference guidance for variation 07
 
-- Attach [scene 05](../../generated/14-the-expedition/14-18-05-underwater-traverse.png), [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png), [me-technical-gear-04](../references/me-technical-gear-04.png), [me-face-10](../references/me-face-10.png) and [me-body-08](../references/me-body-08.png). Scene 05 guides the tablet activity, scene 04 the cave scale, and personal/gear sheets guide identity and equipment.
+- Attach [scene 05](../../generated/14-the-expedition/14-18-05-underwater-traverse.png), [scene 04](../../generated/14-the-expedition/14-18-04-underwater-traverse.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png), [me-face-10](../references/people/me-face-10.png) and [me-body-08](../references/people/me-body-08.png). Scene 05 guides the tablet activity, scene 04 the cave scale, and personal/gear sheets guide identity and equipment.

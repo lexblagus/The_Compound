@@ -6,7 +6,7 @@ Direct first-person close-up from my viewpoint inside my permanent personal trai
 
 ## Reference guidance
 
-Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. Do not substitute an unrelated generic body or a recurring dark-haired Asian person for me. Use [Transportation](../specs/06_TRANSPORTATION.md) for railway geometry and the scene-specific canon below for cave materials, circulation and atmosphere.
+Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. Do not substitute an unrelated generic body or a recurring dark-haired Asian person for me. Use [Transportation](../specs/06_TRANSPORTATION.md) for railway geometry and the scene-specific canon below for cave materials, circulation and atmosphere.
 
 For this scene, apply the following canon:
 

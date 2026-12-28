@@ -6,7 +6,7 @@ Intimate shared-moment documentary photograph during an ordinary shopping stop i
 
 ## Reference guidance
 
-When both of us are visible, attach [me-face-10.png](../references/me-face-10.png), [me-body-08.png](../references/me-body-08.png), [her-face-00.png](../references/her-face-00.png), and [her-body-04.png](../references/her-body-04.png). Add [me-her-body-04.png](../references/me-her-body-04.png) only to match our relative build and 3 cm height difference; use the individual face sheets for identity. Do not copy reference poses, outfits or backgrounds. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the market, people and rail setting; follow the scene-specific canon below.
+When both of us are visible, attach [me-face-10.png](../references/people/me-face-10.png), [me-body-08.png](../references/people/me-body-08.png), [her-face-00.png](../references/people/her-face-00.png), and [her-body-04.png](../references/people/her-body-04.png). Add [me-her-body-04.png](../references/people/me-her-body-04.png) only to match our relative build and 3 cm height difference; use the individual face sheets for identity. Do not copy reference poses, outfits or backgrounds. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the market, people and rail setting; follow the scene-specific canon below.
 
 For this scene, apply the following canon:
 

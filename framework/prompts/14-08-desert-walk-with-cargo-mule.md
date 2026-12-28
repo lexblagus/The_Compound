@@ -10,11 +10,11 @@
 
 ## Prompt — variation 01
 
-Create a new horizontal 3:2 cinematic documentary photograph for The Compound's Expedition, scene 14-08. A lone traveler and her compact four-legged robotic cargo mule walk away along a pale rocky track into vast dry grassland. A clear blue sky with a few small white clouds fills most of the frame; low flat-topped sandstone cliffs and distant mesas frame the horizon. Small figures move toward the distance. The traveler wears flowing pale sun-protective wraps over practical technical clothing and carries a small pack. The functional quadruped carries expedition loads on a visible cargo frame, with no face or pet features. Natural midday light, solitary expedition mood. Face and body sheets guide identity and proportions, with dark brown eyes, red hair and opaque black eyeliner when visible. Ground anatomy, materials, lighting and scale in physical reality. No lettering, logos, collage or overlays.
+Create a new horizontal 3:2 cinematic documentary photograph for The Compound's Expedition, scene 14-08. An epic rear view of a lone traveler and one of exactly two identical compact four-legged robotic cargo mules walking away across a harsh, completely arid sand desert. Enormous bare dunes, exposed sandstone canyons and distant cliffs sit beneath a broad blue sky. No grass, greenery, shrubs or vegetation. The traveler wears flowing pale sun-protective wraps integrated with practical technical clothing and carries a structured expedition pack. The functional faceless mule carries expedition loads on a visible cargo frame. Natural midday light and a solitary expedition mood. Face and body sheets guide identity and proportions, with dark brown eyes, red hair and opaque black eyeliner when visible. Ground anatomy, materials, lighting and scale in physical reality. No lettering, logos, collage or overlays.
 
 ### Reference guidance
 
-- Attach [scene and desert wardrobe](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [cargo robot continuity](../../generated/14-the-expedition/14-07-02-desert-camp.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png). Scene references guide the indicated setting or clothing. Face and body sheets guide identity and proportions when visible; the technical sheet, when attached, guides practical equipment only.
+- Attach [scene and desert wardrobe](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [cargo robot continuity](../../generated/14-the-expedition/14-07-02-desert-camp.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png). Scene references guide the indicated setting or clothing. Face and body sheets guide identity and proportions when visible; the technical sheet, when attached, guides practical equipment only.
 
 ## Prompt — variation 02
 
@@ -22,7 +22,7 @@ Create a new horizontal 3:2 cinematic documentary photograph for The Compound’
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01 framing only](../../generated/14-the-expedition/14-08-01-desert-walk-with-cargo-mule.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-technical-gear-04](../references/me-technical-gear-04.png), [me-face-10](../references/me-face-10.png), and [me-body-08](../references/me-body-08.png).
+- Attach [scene 01 framing only](../../generated/14-the-expedition/14-08-01-desert-walk-with-cargo-mule.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png), [me-face-10](../references/people/me-face-10.png), and [me-body-08](../references/people/me-body-08.png).
 - Use scene 01 only for the rear-view framing; disregard its grassland. The new scene takes place in the harsh sand desert.
 
 ## Prompt — variation 03
@@ -31,7 +31,7 @@ Create a new horizontal 3:2 cinematic documentary photograph for The Compound’
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-08-02-desert-walk-with-cargo-mule.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png) and [me-technical-gear-04](../references/me-technical-gear-04.png).
+- Attach [scene 02](../../generated/14-the-expedition/14-08-02-desert-walk-with-cargo-mule.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png).
 - Scene 02 guides the scale and setting. Arrival image 14-06-04 guides the light fabric and broad outer-layer volume; the gear sheet guides the base suit. Keep the water tank enclosed.
 
 Variation 03 is the current guide for these details. Earlier variations remain available.

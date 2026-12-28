@@ -10,5 +10,5 @@ I wear the red modernist vertical-caving suit with a fitted technical silhouette
 
 ## Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), and [me-technical-gear-04](../references/me-technical-gear-04.png). Use the personal sheets for identity and proportions and the technical sheet for equipment fit, with the red caving colorway specified in Plan 06.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the personal sheets for identity and proportions and the technical sheet for equipment fit, with the red caving colorway specified in Plan 06.
 - [14-16 vertical cave descent](../../generated/14-the-expedition/14-16-01-vertical-cave-descent.png) guides route continuity only. Use a different camera angle and ledge.

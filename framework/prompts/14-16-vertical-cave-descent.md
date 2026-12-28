@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound's Ex
 
 ### Reference guidance
 
-- Attach [scene reference 1](../../generated/14-the-expedition/14-14-02-underground-lake-camp.png), [scene reference 2](../../generated/14-the-expedition/14-15-02-dive-staging.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
+- Attach [scene reference 1](../../generated/14-the-expedition/14-14-02-underground-lake-camp.png), [scene reference 2](../../generated/14-the-expedition/14-15-02-dive-staging.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
 
 ## Prompt — variation 02
 
@@ -22,4 +22,4 @@ Create one horizontal 3:2 cinematic documentary photograph of my first descent t
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-16-01-vertical-cave-descent.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use the existing image for the descent context, with red caving gear specified here.
+- Attach [scene 01](../../generated/14-the-expedition/14-16-01-vertical-cave-descent.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the existing image for the descent context, with red caving gear specified here.

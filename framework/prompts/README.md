@@ -85,10 +85,10 @@ Prompts are derived production artifacts. The canonical specification and media 
 <a id="prompt-set-14"></a>
 ## 14 · The Expedition
 
-[14 · The Expedition prompt index](14-00-README.md) — the current twenty-two numbered image prompts. The proposed twenty-five-scene order is in [Plan 06](../plans/06_EXPEDITION_IMAGE_REVISION.md).
+[14 · The Expedition prompt index](14-00-README.md) — the current 26-scene prompt set. [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records the pending train-chart review and selected visual-continuity revisions. Do not generate from those revisions before the charts are approved.
 
 - [Expedition revision prompt drafts](14-expedition-revision/README.md) — unnumbered new scenes held for the planned narrative and filename remapping.
 
 ## Use
 
-Personal appearance references are identity anchors only when recurring people are visible. The reference catalog also contains one coastal-cliff environment reference; use written specifications for all setting, materials, circulation and machine rules.
+Personal appearance references are identity anchors only when recurring people are visible. The reference catalog separates people, train-family charts and one-off environmental references; use written specifications for setting, materials, circulation and machine rules.

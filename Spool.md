@@ -16,7 +16,43 @@ Retrofufura: I would like to go back discussing the Retrofutura YouTube channel;
 
 ---
 
-…
+## The reference charts
+
+- folderize references folder:
+  - people (me and her) – no more folders within
+  - trains (to be created soon; expedition-mini-train-00 will be deleted/replaced) – no more folders within
+  - etc (coastal cliff, remove `-reference` from the filename)
+- For the trains reference chart, I've been thinking about the same system we used in the people references, 4 train sizes (like 2 people), three views (like the different peron views):
+  - Sizes
+	- micro freight deliverer
+	- mini train
+	- standard trains and wagons
+	- large carriers
+  - views
+    - front, side, back
+	- inside (only the mini-train)
+- thematic wagons:
+  rail lines are standard. As already spec'd someties they are elevated like train lines and sometimes they are integrated to the city floor like trams. The boogies and chassis are identical and standerdized by the auto industry, but the wagons can be customized and have different styles. The standard is a neutral (between futuristic and realistic) and depending on the theme, they can be customized. For example, the bath wagon and the makeup make a lot sense to be more vintage, steampunk or victorian. The shopping carriers can be very minimalistic because the goal is the product display. There is no hard rue of wagon/locomotive style, depends on the context.
+- cabin view of mini-train have a main tablet with controls and a very few, mechanical butttons and controls. Inspiration: Ferrari Luce wheel and dashboard controls – remember train does not have a wheel but can have one or two levers. A large tablet like modern car tablets controls everything else and shows the current route (like train line management diagrams in control rooms). 
+
+## Expedition fixings
+
+Considering Series 14 of generated images.
+
+- 01: my compund is several meters (about 300m) above the shoreline. The window to the sea/lake with the view to the city is a very tall, about 20m high. It is like the Coastal Cliff constructions (`05-planet-underground-world-and-coastal-cliffs`) inside view as a personal, intimate compound.
+- redo images with new reference charts
+- I'll take only two identical cargo mules (not three, not different in size and model) to the expedition
+- I loved 10 so much, is so perfect!
+- 11 to 13 contructed cave architecture have no wirings, tube or technical infrastructure (except for the fiber optioc lightining and survey/localizaton routers). The construction spiders of the past just carved out the sand/rock to be visitable. This is not a living place with electricity or running water (unless for internal channels and springs here and there). In 13 I reach the trains terminal by a carved corridor, not an elevator. I like more the 13-01 outdoor train line (just out of an smaller cave exit corridor) and I also enjoyed the 13-02 clothing exchange while seting up the mini trains gear. A mule can be stored in the wagon while another mule is at my side (like 13-02). 
+- I want all the backpacks to be a litte (I said little) more geometric; my real backpack is the Black Diamond Creek 50 that is a great inpiration – by inspiration I mean no hard-reference; that backpack is modern, almost futuristic but maybe too minimalistic. The backpacks cane be more colorfull and detailed.
+- 18-07 I am not wearing the diving googles, big mistake. Underwater, googles always on.
+- 20 and 21 I can be a little more muddy: cave exploration is a quite dirty activity.
+
+Do not generate anything yet, just let me know what you think about these ideas and make plan or text editions for the topics you agree with. After I review the reference charts and approve them, we'll be regenerating the expedition images. Later on, we'll be revisitng other, older images.
+
+Questions:
+- Do you have any suggestion to add to the Expedition narrative?
+- Do you have any suggestion of other reference charts we should add?
 
 ---
 

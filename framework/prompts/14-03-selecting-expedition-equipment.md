@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides personal dress style, with freedom to design a new outfit.
 
 ## Prompt — variation 02
@@ -23,7 +23,7 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
 ## Prompt — variation 03
 
@@ -35,9 +35,9 @@ Use believable freight-wagon interiors, realistic retail fixtures, materials and
 
 ### Reference guidance for variation 03
 
-- Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png), and [me-technical-gear-04](../references/me-technical-gear-04.png). Use scene 01 for downtown setting continuity, the face and body sheets for identity and proportions, the wardrobe sheet for flexible city clothing, and the technical sheet only for gear design.
+- Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use scene 01 for downtown setting continuity, the face and body sheets for identity and proportions, the wardrobe sheet for flexible city clothing, and the technical sheet only for gear design.
 
-Current reference guidance uses [me-wardrobe-06](../references/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
+Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
 
 ## Hair continuity
 

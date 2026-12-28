@@ -13,7 +13,7 @@ Expand the canonical Expedition with four scenes and sixteen new variations, pre
 - One dark-charcoal train recurs through the story: one enclosed passenger car for one person and exactly two coupled freight cars.
 - Three faceless quadruped utility robots of different sizes support the journey. The largest is the cargo mule; the small survey unit can travel beyond railway access to a mapped waypoint.
 - The traveler follows a physically continuous surveyed foot and cave route. The train follows connected railway and meets her at terminals and sidings.
-- The sand-colored technical base suit is integrated with its lightweight, generous, wind-catching mantle. The mantle volume follows [14-06-04](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png); the base suit follows [technical gear 04](../references/me-technical-gear-04.png).
+- The sand-colored technical base suit is integrated with its lightweight, generous, wind-catching mantle. The mantle volume follows [14-06-04](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png); the base suit follows [technical gear 04](../references/people/me-technical-gear-04.png).
 - At the cave terminal, she returns desert layers and changes between activities in a light gym jumpsuit. Red vertical-caving gear and dark navy-gray cave-diving gear remain distinct. Far-side equipment uses a large backpack and flexible haul bags, never square suitcases.
 - The far-side logistics point has discrete sensors and lights on natural rock, without a table, station or built platform. The final gathering includes an informal workshop beside the freight car.
 

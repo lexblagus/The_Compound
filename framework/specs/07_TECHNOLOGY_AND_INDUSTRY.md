@@ -47,7 +47,7 @@ Small autonomous cargo and service units approximately 1 m × 1 m or 1 m × 2 m,
 
 Four-legged mobile robots are an ordinary, widespread part of daily infrastructure and fieldwork. They carry tools or small loads, inspect industrial spaces, map difficult terrain, assist maintenance and enter places that are awkward for wheeled machines. Their design belongs to the same non-organic, task-first ecology as the other robots: a compact structural chassis, four articulated load-bearing legs, practical feet, visible sensors and task-specific payloads. Broad real-world analogues include Boston Dynamics' Spot and BigDog platforms; do not reproduce their branding or treat the machines as pets.
 
-They have sensors rather than eyes or faces. Avoid expressive heads, pet-like behavior, simulated affection or decorative animal features. Their gait may be legible as animal-like locomotion, but their presence and behavior remain plainly mechanical and utilitarian.
+They have sensors rather than eyes or faces. Avoid expressive heads, pet-like behavior, simulated affection or decorative animal features. Their gait may be legible as animal-like locomotion, but their presence and behavior remain plainly mechanical and utilitarian. On the Expedition, the traveler uses exactly two identical load-bearing cargo mules of one model and size; one can ride in a freight wagon with its legs folded and restrained while the other accompanies her on foot. Do not add a third survey robot or vary the pair's scale or design.
 
 ![The robot ecology atlas includes common quadruped field and utility robots alongside the established machine families.](../../generated/09-infographs/09-01-02-robot-ecology-infographic.svg)
 

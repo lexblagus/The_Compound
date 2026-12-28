@@ -19,6 +19,6 @@ Through the broad side windows, the train is clearly moving through a humid trop
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png) for my current identity, cherry-red hair, deep dark-brown eyes and opaque matte-black eyeliner with a controlled wing; use [me-body-08](../references/me-body-08.png) for my body proportions. Attach [her-face-00](../references/her-face-00.png) for her subtle background identity. Do not copy reference-sheet pose, clothing, neutral backdrop, or studio lighting.
+- Attach [me-face-10](../references/people/me-face-10.png) for my current identity, cherry-red hair, deep dark-brown eyes and opaque matte-black eyeliner with a controlled wing; use [me-body-08](../references/people/me-body-08.png) for my body proportions. Attach [her-face-00](../references/people/her-face-00.png) for her subtle background identity. Do not copy reference-sheet pose, clothing, neutral backdrop, or studio lighting.
 - Use [10-03-03 — Mobile homes at a scenic siding](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png) as a reference for a lived-in mobile module, not as a room-layout template.
 - Follow [08 · People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for varied personal style and [06 · Transportation](../specs/06_TRANSPORTATION.md) for the carrier's role. Keep the framing medium-wide: I am an identifiable person within the shared saloon, and the environment is an equal part of the image.

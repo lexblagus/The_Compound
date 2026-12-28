@@ -8,9 +8,9 @@
 
 **Route:** One physically continuous, surveyed journey from the desert to the tropical railway rendezvous. It includes surface travel, connected natural caves and a short engineered rail branch; there is no turnstile or hidden transport jump.
 
-**Revision note:** The story now follows its final 26-scene order. Plan 06 records the completed renumbering and the 20 new image generations.
+**Revision note:** The story follows its current 26-scene order. Plan 06 records the completed first image pass; [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records the pending reference-chart review and selected continuity fixes. Existing images are not being changed until those charts are reviewed.
 
-**Canon anchors:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Society and Time](../specs/04_SOCIETY_AND_TIME.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), and the [technical gear reference](../references/me-technical-gear-04.png).
+**Canon anchors:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Society and Time](../specs/04_SOCIETY_AND_TIME.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), and the [technical gear reference](../references/people/me-technical-gear-04.png).
 
 ## Preface
 
@@ -20,7 +20,7 @@ The route runs from dry, wind-shaped country through sandstone passages and a ma
 
 ## Preparation
 
-I wake in my warm, quiet bedroom inside the mountain. A broad protected window looks across an enormous inland lake, so wide that it reads like an ocean from here. On the far shore, a green city with a punk edge breaks through the forest. The bedroom opens out into a vast private hall, with tall glazing like an airport lounge and my books, desk, plants and familiar furnishings around the bed. I wear a short, soft home dress and slippers as I plan the route.
+I wake in my warm, quiet bedroom inside the mountain. The Compound is perched roughly 300 metres above the lake shoreline. A protected glass wall, about 20 metres high, looks across the water toward the green city on the far shore, so the lake reads like an inland sea from here. The bedroom opens into a vast private hall with the scale of an airport lounge, while my bookshelves, desk, plants and familiar furnishings keep it unmistakably personal. I wear a short, soft home dress and slippers as I plan the route.
 
 [![A spacious mountain bedroom overlooking the lake as I plan the route.](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)
 
@@ -44,7 +44,7 @@ Compact, boxy load-carrying robots take the packed cases from the displays to th
 
 The wider market view shows the wagon-based specialist shops, navigation counter and people planning together.
 
-When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The consist is a compact, dark-charcoal mini-train with one enclosed passenger car for me and two freight cars for supplies and equipment. I load it for the full route, arranging the gear so each change of activity has its own cases and packed bags. Three faceless four-legged utility robots of different sizes ride securely in the freight cars: a small survey unit, a medium carrier and the larger cargo mule. They are field machines, not pets. I program the small survey unit to leave from the last serviceable siding and meet me at a mapped point beyond the rails, near the sandstone cave route.
+When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The consist is a compact, dark-charcoal mini-train with one enclosed passenger car for me and two freight cars for supplies and equipment. Its chassis, couplers and running gear use the standard components for its class; the practical freight bodies can be adapted to this expedition. I load it for the full route, arranging gear in geometric, structured backpacks with useful compartments, restrained color accents and more visible detail. I take exactly two identical faceless four-legged cargo mules of the same model and size. Their sensors, load frames and articulated legs are practical and plainly mechanical. One mule can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
 
 [![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png)
 
@@ -52,7 +52,7 @@ When I return to my personal adventure wagon inside the Compound, I assemble the
 
 This is the train I will use throughout the expedition. It can continue along the surveyed railway while I walk a connected foot route, then meet me at designated terminals and sidings for supplies and changes of gear. Where the railway ends, a dispatched quadruped can reach a surveyed meeting point beyond the tracks.
 
-Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the two freight wagons and the equipment secured inside them. The paper chart, GPS, foldable tablet and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
+Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the two freight wagons and the equipment secured inside them. A large central tablet shows the route and railway-line management diagram; one or two levers and a few tactile mechanical controls sit beside it, with no steering wheel. The cabin keeps the standard mini-train width and height—1 m wide and 2 m high—but is about 2.6 m long so the single seat can fold into a berth long enough for me to stretch out and nap. Outlets and secured storage make it practical for a long ride. The paper chart, GPS and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
 
 [![I review the route inside the passenger cabin with the loaded freight wagons behind me.](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)
 
@@ -62,7 +62,7 @@ I intend to spend most of the journey alone, then join a celebration after I rea
 
 ## Across the desert and into the caves
 
-The same dark-charcoal three-car train brings me to a railhead on a broad desert flatland. I leave the passenger car there and continue on foot with the cargo mule while the train follows its assigned railway route toward our next meeting point. Low amber sunlight reaches across the dunes, and wind works constantly against my progress. The immense dunes have an Arrakis-like austerity, but the setting, clothes and equipment remain original. A four-legged cargo robot carries my tent, water, food and heavier supplies. It is a field machine, not a pet: a visible load frame, practical sensors and four articulated legs built for the terrain. My sand-colored technical one-piece has articulated reinforcement, breathable woven panels and compact cooling and hydration support. Over it, a generous, very lightweight sun mantle and head scarf attach cleanly at the collar and shoulders. Broad, airy woven panels catch the wind and trail behind me, sharing the suit’s warm tones and construction details. The cinematic desert silhouette still leaves me needing rest and water.
+The same dark-charcoal three-car train brings me to a railhead on a broad desert flatland. I leave the passenger car there and continue on foot with one cargo mule while its identical partner carries another part of the load. The train follows its assigned railway route toward our next meeting point. Low amber sunlight reaches across the dunes, and wind works constantly against my progress. The immense dunes have an Arrakis-like austerity, but the setting, clothes and equipment remain original. Both mules use the same visible load frame, practical sensors and four articulated legs; neither has a face or pet features. My sand-colored technical one-piece has articulated reinforcement, breathable woven panels and compact cooling and hydration support. Over it, a generous, very lightweight sun mantle and head scarf attach cleanly at the collar and shoulders. Broad, airy woven panels catch the wind and trail behind me, sharing the suit’s warm tones and construction details. The cinematic desert silhouette still leaves me needing rest and water.
 
 [![The desert railhead, the cargo mule and my integrated sand-colored attire.](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png)](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png)
 
@@ -76,7 +76,7 @@ For several days, the walk is slow. Each evening I pitch my elongated double-wal
 
 The catalog also keeps earlier camp variations; this view shows the night cookout beneath both moons.
 
-After camp, I cross wind-sculpted dunes and bare sandstone under a vast blue sky. Distant canyon walls frame the horizon across the harsh, vegetation-free desert. A few small dark openings hint at caves where the sand meets bare rock. The cargo mule keeps pace beside me, carrying the heavy supplies toward the outback.
+After camp, I cross wind-sculpted dunes and bare sandstone under a vast blue sky. Distant canyon walls frame the horizon across the harsh, vegetation-free desert. A few small dark openings hint at caves where the sand meets bare rock. The two identical cargo mules share the heavy supplies and keep pace with me toward the outback. Their structured, geometric load frames and backpacks use practical pockets and a few colorful details without resembling a branded product.
 
 [![The cargo mule and I walk across bare dunes toward sandstone canyons.](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png)](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png)
 
@@ -88,13 +88,13 @@ The dunes gradually give way to exposed sandstone and winding slot canyons. The 
 
 *14-09 · Sandstone slot canyons*
 
-One narrow branch leads into a porous sandstone cave network. From its mouth the passages seem to divide like openings in a bath sponge, with dozens of connected hollows, arches and tubes disappearing through the rock. I am still wearing my integrated sand-colored desert suit. The scale makes me feel smaller than an ant beside this vast natural maze. As planned, the small survey robot meets me at a mapped opening farther inside, beyond the railway's reach. It helps me check the route; the stone remains natural geology, not robot-built foam.
+One narrow branch leads into a porous sandstone cave network. From its mouth the passages seem to divide like openings in a bath sponge, with dozens of connected hollows, arches and tubes disappearing through the rock. I am still wearing my integrated sand-colored desert suit. The scale makes me feel smaller than an ant beside this vast natural maze. As planned, one of the two identical cargo mules meets me at a mapped opening farther inside, beyond the railway's reach, while its partner carries the main load. Its survey sensors help me check the route; the stone remains natural geology, not robot-built foam.
 
 [![A small survey robot waits inside the vast porous sandstone maze.](../../generated/14-the-expedition/14-10-01-porous-sandstone-caves.png)](../../generated/14-the-expedition/14-10-01-porous-sandstone-caves.png)
 
 *14-10 · Porous sandstone cave network*
 
-One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders shaped and linked parts of the refuge long ago, but they have left. Their precise cuts and installed anchors remain among weathered natural surfaces. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
+One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders shaped and linked parts of the refuge long ago, but they have left. Their precise cuts and installed anchors remain among weathered natural surfaces. There is no active utility network here: no electrical wiring, pipes or technical tubes. Sparse fiber-optic light and small survey/localization routers are the only visible modern infrastructure. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
 
 [![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png)](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png)
 
@@ -102,15 +102,15 @@ One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, t
 
 The catalog keeps alternate views of the completed refuge and its deep entrance.
 
-Just inside, the spiders’ precise cut halls gradually yield to rough natural vaults and fissures. A few narrow engineered connectors remain, while the fiber-optic daylight dwindles into scattered glimmers before the dark geological passages take over.
+Just inside, the spiders’ precise cut halls gradually yield to rough natural vaults and fissures. A few narrow carved connectors remain, while sparse fiber-optic light dwindles into scattered glimmers. Small survey/localization routers mark selected junctions. There are no electrical wires, pipes or technical tubes; the dark geological passages take over.
 
 [![Spider-cut halls give way to irregular natural vaults and dark passages.](../../generated/14-the-expedition/14-12-02-from-constructed-halls-to-natural-caves.png)](../../generated/14-the-expedition/14-12-02-from-constructed-halls-to-natural-caves.png)
 
 *14-12 · From constructed halls to natural caves*
 
-From the hybrid halls in 14-12, I take a short surveyed connector to a modest service exit in the side wall. It opens directly onto a small rail siding in the same cave system; it is a practical branch, not a station built in the middle of a cavern. The train meets me there on its connected route. I return the desert layers and bulk provisions to the freight cars, check in for food, and prepare for narrower cave routes. Between technical outfits I wear a plain, very light gym jumpsuit. The red vertical-caving suit and dark blue-gray diving suit are laid out for their separate activities.
+From the hybrid halls in 14-12, I walk along a carved corridor to a smaller cave-exit portal. Just beyond the opening, an outdoor rail line follows the rock face; the train waits on this connected route, not inside an elevator or an artificial station set in the cavern. I return the desert layers and bulk provisions to the freight cars, check in for food, and prepare for narrower cave routes. Between technical outfits I wear a plain, very light gym jumpsuit. The red vertical-caving suit and dark blue-gray diving suit are laid out for their separate activities.
 
-I secure the large cargo mule inside a freight wagon for its return journey, with its articulated legs folded under its chassis and restrained for transport. I pack the small survey robot with my cave equipment. After the handoff, I leave the siding through the same service doorway and continue on foot through the connected hybrid cave toward the underground lake and dive route.
+I secure one cargo mule in a freight wagon, its legs folded beneath the chassis and restrained for transport. Its identical partner remains at my side with the cave load. After the exchange, I continue on foot through the connected hybrid cave toward the underground lake and dive route. The carved halls have no utility wiring, pipes or tubes; only sparse fiber-optic light and small survey/localization routers remain.
 
 [![The cargo robot transfers to a freight carrier at the rendezvous.](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png)](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png)
 
@@ -118,7 +118,7 @@ I secure the large cargo mule inside a freight wagon for its return journey, wit
 
 The dry cave section starts with walkable galleries and gradually narrows into more demanding passages. The mapped route includes underground lakes and large halls, but not every passage is open, lit or safe. In selected built areas, optical daylight reaches a few chambers from the surface. Farther in, my headlamp is essential. Local beacons and the surveyed route help me orient myself; they are not underground GPS, and a map cannot predict every change in water or rock.
 
-At the shore of a vast underground lake, I make camp. The temperature is comfortable, and my red vertical-caving suit is flexible enough for the approach while reinforced at abrasion points. The cargo mule is on its return journey, and the remaining supplies are divided between my large expedition backpack and the train’s freight cars. Carrying the gear I need myself is tiring. The isolation feels sharper. That, too, is part of the expedition I chose.
+At the shore of a vast underground lake, I make camp. The temperature is comfortable, and my red vertical-caving suit is flexible enough for the approach while reinforced at abrasion points. The first mule is returning in the freight wagon; its identical partner stays with me at the dry camp and carries part of the load. The rest of my supplies are organized in a structured, geometric multi-day backpack with practical pockets and subtle color accents, alongside the train’s freight cars. Carrying the gear I need myself is tiring. The isolation feels sharper. That, too, is part of the expedition I chose.
 
 [![A broad underground lake and a camp lit by a headlamp.](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)
 
@@ -148,7 +148,7 @@ After checking the landing area, I return to the upper staging ledge. I gather t
 
 At the waterline I change into the dark blue-gray diving suit. A compact planning tablet sits on my left forearm, and practical lights are mounted around my helmet and shoulders. I make one last quiet check of the mapped route and dive status before the solo traverse.
 
-The dive is a single, planned technical traverse, expected to take eight to ten hours, with decompression adding more time. The route drops into the flooded cave, passes through a dark, confined network, then rises toward an exit on the far side. My dark blue-gray neoprene suit carries the compact tablet on my left forearm. Its display gives me the mapped route, my position, basic vitals and a quiet summary of dive status and remaining NOx breathing-gas supply. Head and shoulder lights reveal separate patches of rock rather than washing the whole chamber in color. My hood covers my hair and ears, and only my eyes are visible behind the mask.
+The dive is a single, planned technical traverse, expected to take eight to ten hours, with decompression adding more time. The route drops into the flooded cave, passes through a dark, confined network, then rises toward an exit on the far side. My dark blue-gray neoprene suit carries the compact tablet on my left forearm. Its display gives me the mapped route, my position, basic vitals and a quiet summary of dive status and remaining NOx breathing-gas supply. Head and shoulder lights reveal separate patches of rock rather than washing the whole chamber in color. My hood covers my hair and ears, and the sealed diving mask/goggles stay on throughout the underwater traverse; only my eyes are visible through its lenses.
 
 [![A tiny hooded diver lights distinct formations in the vast flooded cave.](../../generated/14-the-expedition/14-18-04-underwater-traverse.png)](../../generated/14-the-expedition/14-18-04-underwater-traverse.png)
 
@@ -162,7 +162,7 @@ I follow the planned ascent and decompression profile and surface at the far-sid
 
 *14-19 · Far-side emergence*
 
-The dive is over, but the equipment is still mine to move. I carry it through several kilometres of dry cave to a sheltered natural ledge along the surveyed route. A large expedition backpack and several flexible haul bags hold the load; there are no hard-sided square cases. Small autonomous survey sensors and individual lights mark the way. I set the bags on the natural rock, rest and review my journal on the sealed tablet. Only after the most dangerous section is behind me do I publish the full expedition entry and photographs. The journey log has been running throughout, but I have spent little time reading reactions.
+The dive is over, but the equipment is still mine to move. I carry it through several kilometres of dry cave to a sheltered natural ledge along the surveyed route. A large structured, geometric expedition backpack with practical compartments and restrained color accents, plus several flexible haul bags, hold the load; there are no hard-sided square cases. Mud and mineral silt mark my boots, gloves, lower suit and pack after the long cave traverse. Small autonomous survey sensors and individual lights mark the way. I set the bags on the natural rock, rest and review my journal on the sealed tablet. Only after the most dangerous section is behind me do I publish the full expedition entry and photographs. The journey log has been running throughout, but I have spent little time reading reactions.
 
 After securing the dive equipment, I change into the red vertical-caving suit for the final climb toward the tropical forest.
 
@@ -172,7 +172,7 @@ After securing the dive equipment, I change into the red vertical-caving suit fo
 
 ## The rise of the explorer
 
-The far-side cave passages rise toward a tropical forest. Water returns in streams and internal waterfalls, and the geology shifts as the route climbs. The expedition has now lasted several weeks; by the time I reach the surface, it is approaching two months.
+The far-side cave passages rise toward a tropical forest. Water returns in streams and internal waterfalls, and the geology shifts as the route climbs. My red vertical-work suit, boots and pack are visibly marked with cave mud and mineral silt from the ascent, not freshly cleaned. The expedition has now lasted several weeks; by the time I reach the surface, it is approaching two months.
 
 [![An underground river and waterfall lead toward the tropical forest.](../../generated/14-the-expedition/14-21-03-tropical-cave-ascent.png)](../../generated/14-the-expedition/14-21-03-tropical-cave-ascent.png)
 

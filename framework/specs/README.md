@@ -4,7 +4,7 @@
 
 **Authority:** This README is the canonical index and folder guide. The linked chapters are the canonical specification and its derived media rules.
 
-**Visual library:** [Generated image catalogs](../../generated/README.md), [Visual references](../references/README.md), [Framework prompts](../prompts/README.md)
+**Visual library:** [Generated image catalogs](../../generated/README.md), [Visual references index](../references/README.md), [People references](../references/people.md), [Train references](../references/trains.md), [Other references](../references/etc.md), [Framework prompts](../prompts/README.md)
 
 The former monolithic specification has been retired in favor of this numbered chapter set. This README is the single canonical entry point.
 

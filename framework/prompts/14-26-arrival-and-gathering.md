@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides personal dress style, with freedom to design a new outfit.
 
 ## Prompt — variation 02
@@ -23,27 +23,27 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-26-01-arrival-and-gathering.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-26-01-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
-Current reference guidance uses [me-wardrobe-06](../references/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
+Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
 
 
 ## Prompt — variation 03
 
-Create one horizontal 3:2 candid documentary photograph at the expedition gathering. The same dark-charcoal mini-train is parked on a connected siding, with one passenger car and exactly two freight cars. Beside an open freight car, I share expedition photographs and route sketches on a modest screen while a small mixed group gathers around the equipment and flexible haul bags. Some visitors are experienced adventurers; others simply enjoy hearing about the trip and seeing the gear. People ask questions and talk among themselves. This feels like an informal workshop woven into a friendly gathering, with no stage, podium, spotlight or heroic speech. The town and train remain part of the scene. I wear a modern personal dress and high heels. Candid mixed-distance composition, warm evening light and ordinary social curiosity. Ground the people, equipment and platform in physical reality. No legible screen text, logos, collage or overlays.
+Create one horizontal 3:2 candid documentary photograph at the expedition gathering. The same dark-charcoal long-range mini-train is parked on a connected siding, with one comfortable long-range passenger car and exactly two freight cars. Beside an open freight car, I share expedition photographs and route sketches on a modest screen while a small mixed group gathers around the equipment and flexible haul bags. Some visitors are experienced adventurers; others simply enjoy hearing about the trip and seeing the gear. People ask questions and talk among themselves. This feels like an informal workshop woven into a friendly gathering, with no stage, podium, spotlight or heroic speech. The town and train remain part of the scene. I wear a modern personal dress and high heels. Candid mixed-distance composition, warm evening light and ordinary social curiosity. Ground the people, equipment and platform in physical reality. No legible screen text, logos, collage or overlays.
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-26-02-arrival-and-gathering.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-wardrobe-06](../references/me-wardrobe-06.png). The existing scene guides atmosphere only; personal sheets guide identity and flexible clothing style.
+- Attach [scene 02](../../generated/14-the-expedition/14-26-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). The existing scene guides atmosphere only; personal sheets guide identity and flexible clothing style.
 
 ## Prompt — variation 04
 
-Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact compact dark-charcoal cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/expedition-mini-train-00.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
+Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact dark-charcoal long-range passenger cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/trains/expedition-mini-train-03.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
 
 ### Reference guidance for variation 04
 
-- Attach [scene 03](../../generated/14-the-expedition/14-26-03-arrival-and-gathering.png), [expedition-mini-train-00](../references/expedition-mini-train-00.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-wardrobe-06](../references/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
+- Attach [scene 03](../../generated/14-the-expedition/14-26-03-arrival-and-gathering.png), [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
 
-## Train continuity reference
+## Train continuity references
 
-Use [expedition-mini-train-00](../references/expedition-mini-train-00.png) for the recurring exterior and consist.
+Use [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png) for the recurring exterior and consist, plus [train-coupler-00](../references/trains/train-coupler-00.png) for the visible mechanical couplers and secondary service connector.

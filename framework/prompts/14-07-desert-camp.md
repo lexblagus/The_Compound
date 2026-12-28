@@ -10,20 +10,20 @@
 
 ## Prompt — variation 01
 
-Create one horizontal 3:2 cinematic documentary photograph for The Compound, scene 14-07, Desert camp. A small expedition tent pitched on sheltered ground among immense wind-shaped dunes at dusk. The traveler in pale sun-protective technical layers tends the camp beside a compact four-legged cargo robot parked in standby with its load frame visible. Show water containers and practical heat-management gear, fine windblown sand and an expansive sky. Frame from a medium distance, with the shelter and terrain more prominent than a portrait. Quiet documentary realism, cool shadows and warm sand. The first two sheets guide the traveler's identity and proportions only. Preserve the face, dark brown eyes, red hair when visible, and controlled opaque matte-black eyeliner. Do not copy sheet poses, backgrounds or neutral clothing. The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents. Ground materials, scale and lighting in physical reality. No text, logos, collage, or overlays.
+Create one horizontal 3:2 cinematic documentary photograph for The Compound, scene 14-07, Desert camp. A full-size technical backpacking tent stands on sheltered ground among immense wind-shaped dunes at dusk, properly scaled for a 1.8 m adult, with an elongated sleeping compartment, structured vestibule, double wall, arched poles, guy lines and stakes. Avoid a small round igloo-style tent. The traveler tends camp beside one of exactly two identical faceless quadruped cargo mules; its discreet water tank is integrated inside the belly chassis, with no external bottles or jugs. Show practical heat-management gear, fine windblown sand and an expansive sky. Frame from a medium distance, with shelter and terrain more prominent than a portrait. Quiet documentary realism, cool shadows and warm sand. The first two sheets guide the traveler's identity and proportions only. Preserve the face, dark brown eyes, red hair when visible, and controlled opaque matte-black eyeliner. Do not copy sheet poses, backgrounds or neutral clothing. The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents. Ground materials, scale and lighting in physical reality. No text, logos, collage, or overlays.
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
 
-Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of The Compound's Expedition 14-07. The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only. Keep the successful desert camp scene: a small practical tent sheltered among vast dunes at dusk, the traveler tending water and shelter gear in technical layers, a four-legged cargo robot parked in standby. Make a subtle alternate viewpoint with the wind lifting sand and cool shadows against warm dunes. The robot remains a functional load frame with no face. Ground lighting, materials, scale and anatomy in physical reality. No text, logos, collage or overlays.
+Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of The Compound's Expedition 14-07. The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only. Keep the successful desert camp scene: a full-size technical backpacking tent, correctly proportioned for a tall adult and with an elongated sleeping compartment and practical vestibule, sheltered among vast dunes at dusk. Avoid an igloo-style tent. The traveler tends camp beside one of exactly two identical faceless cargo mules; its small water tank is inside the belly chassis, never carried as external bottles or jugs. Make a subtle alternate viewpoint with wind lifting sand and cool shadows against warm dunes. The mule remains a functional load frame with no face. Ground lighting, materials, scale and anatomy in physical reality. No text, logos, collage or overlays.
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-07-01-desert-camp.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-07-01-desert-camp.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
 ## Prompt — variation 03
 
@@ -31,7 +31,7 @@ Create a new horizontal 3:2 cinematic documentary photograph for The Compound’
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-07-02-desert-camp.png), [arrival attire](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png).
+- Attach [scene 02](../../generated/14-the-expedition/14-07-02-desert-camp.png), [arrival attire](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png).
 - The arrival image guides the integrated outfit. The face and body sheets guide identity and proportions when visible.
 
 ## Prompt — variation 04
@@ -49,7 +49,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound’s 
 
 ### Reference guidance for variation 05
 
-- Attach [scene 04](../../generated/14-the-expedition/14-07-04-desert-camp.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-technical-gear-04](../references/me-technical-gear-04.png), [me-face-10](../references/me-face-10.png), and [me-body-08](../references/me-body-08.png). Scene 04 guides tent scale; the arrival image guides the outer layer's light fabric and broad drape; the technical sheet guides the base suit; personal sheets guide identity and proportions.
+- Attach [scene 04](../../generated/14-the-expedition/14-07-04-desert-camp.png), [arrival overlayer](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png), [me-face-10](../references/people/me-face-10.png), and [me-body-08](../references/people/me-body-08.png). Scene 04 guides tent scale; the arrival image guides the outer layer's light fabric and broad drape; the technical sheet guides the base suit; personal sheets guide identity and proportions.
 
 Variation 05 is the planned night-camp interpretation. Earlier variations remain available.
 

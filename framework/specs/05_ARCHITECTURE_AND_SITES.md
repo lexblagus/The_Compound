@@ -6,7 +6,7 @@
 
 **Purpose:** The permanent megastructure, modular spaces, landscapes, mountains, caves, and canopies.
 
-**Related:** [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md)
+**Related:** [Transportation](06_TRANSPORTATION.md), [Technology and Industry](07_TECHNOLOGY_AND_INDUSTRY.md), [Environmental visual references](../references/etc.md)
 
 ## Contents
 

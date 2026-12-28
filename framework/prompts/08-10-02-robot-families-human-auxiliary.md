@@ -12,7 +12,7 @@ The robot taxonomy and design constraints are defined in [Robot ecology and desi
 - Use a rugged vintage Bang & Olufsen interpretation—precise, tactile, restrained and mechanical—with sensors and inspection optics embedded in panels, never arranged as eyes. No face, mouth, human hands, pet behavior or android silhouette.
 - The human remains the engineer making the important decision. The cat is a biological companion and must remain visually separate from the admired machine.
 - The workshop is assembled from carrier wagons inside the personal Compound and opens toward a monumental cave, railway and planted infrastructure. Show tools, cables, dust, drinks and unfinished work rather than showroom polish.
-- Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background.
+- Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background.
 - Keep the Bang & Olufsen-inspired instruments and auxiliary robot gorgeous through restrained materials, precise mechanisms and tactile engineering—not organic curves, faces or humanoid styling.
 - Technical clothing is modern, well-cut and practical: tailored panels, durable textiles and useful closures, never latex, transparent or hyper-sexualized sci-fi bodywear.
 

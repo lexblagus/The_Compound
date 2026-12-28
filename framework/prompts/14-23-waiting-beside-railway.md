@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
@@ -23,5 +23,5 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-23-01-waiting-beside-railway.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only.
+- Attach [scene 01](../../generated/14-the-expedition/14-23-01-waiting-beside-railway.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only.
 - The clothing or landscape adjustment is specific to this scene. Preserve the expedition route and the traveler’s established identity.

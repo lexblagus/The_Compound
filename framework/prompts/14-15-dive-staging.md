@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
@@ -23,7 +23,7 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-15-01-dive-staging.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-15-01-dive-staging.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
 ## Prompt — variation 03
 
@@ -31,4 +31,4 @@ Create one horizontal 3:2 cinematic documentary photograph on the dry staging le
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-15-02-dive-staging.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use the existing scene for staging layout, with the new suit distinction specified here.
+- Attach [scene 02](../../generated/14-the-expedition/14-15-02-dive-staging.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the existing scene for staging layout, with the new suit distinction specified here.

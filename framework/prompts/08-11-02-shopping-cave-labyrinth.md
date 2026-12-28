@@ -6,7 +6,7 @@ Third-person architectural street photograph of a labyrinthine commercial distri
 
 ## Reference guidance
 
-Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for the market, cave-city materials and public circulation. The [coastal cliff reference](../references/05-03-03-coastal-cliff-reference.png) may guide broad geological massing only; do not treat it as a market reference or reproduce its location.
+Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for the market, cave-city materials and public circulation. The [coastal cliff reference](../references/etc/05-03-03-coastal-cliff.png) may guide broad geological massing only; do not treat it as a market reference or reproduce its location.
 
 For this scene, apply the following canon:
 
@@ -16,6 +16,6 @@ For this scene, apply the following canon:
 - Residents are culturally mixed in ordinary ways—varied ages, bodies, skin tones, clothing and personal styles—without national-costume caricature or uniform crowds. Robots use sensors and tools, never faces, eyes, mouths, humanoid bodies or pet behavior.
 - Vary hairstyles, faces, hair colors, silhouettes, epochs and functionality in clothing. Mix simple practical outfits, technical garments, vintage and modern pieces, grayscale and bright accents, rural and urban influence, and occasional formality; avoid a uniformly brownish hipster market.
 - An elevated mini-train may pass above the market lanes when its guideway is visibly supported and separated from pedestrians, wagons and loading routes.
-- Attach [me-body-08.png](../references/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. If no protagonist is visible, no personal reference is needed.
-- This is an open public crowd scene: place me, her, or both of us discreetly in the background near a wagon, bridge or market route. They must be incidental participants, not a posed couple or focal portrait. When she appears, attach [her-face-00.png](../references/her-face-00.png) for identity and [her-body-04.png](../references/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+- Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. If no protagonist is visible, no personal reference is needed.
+- This is an open public crowd scene: place me, her, or both of us discreetly in the background near a wagon, bridge or market route. They must be incidental participants, not a posed couple or focal portrait. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
 

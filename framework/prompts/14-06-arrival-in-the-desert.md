@@ -10,7 +10,7 @@
 
 ## Expedition train continuity
 
-Use the same compact dark-charcoal consist throughout the expedition: one enclosed passenger car sized for a single person, coupled to exactly two freight cars. Keep the car shapes, finish, window arrangement and couplings visually consistent with the train-setup draft. The consist follows connected rails and meets me at surveyed railway stops. Do not substitute a full-size passenger train.
+Use the same dark-charcoal expedition consist throughout: one enclosed, comfortable long-distance passenger car for a single person with a folding seat-bed, coupled to exactly two freight cars. Keep the car shapes, finish, window arrangement and couplings visually consistent with the train-setup draft. The consist follows connected rails and meets me at surveyed railway stops. Do not substitute a full-size passenger train.
 
 ## Prompt — variation 01
 
@@ -18,7 +18,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
@@ -27,7 +27,7 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 - The clothing or landscape adjustment is specific to this scene. Preserve the expedition route and the traveler’s established identity.
 
 ## Prompt — variation 03
@@ -36,7 +36,7 @@ Create a new horizontal 3:2 cinematic documentary photograph for The Compound’
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png).
+- Attach [scene 02](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png).
 - Scene 02 guides the setting and head scarf. The face and body sheets guide identity and proportions when visible.
 
 ## Prompt — variation 04
@@ -52,11 +52,11 @@ Variation 04 is the current guide for these details. Earlier variations remain a
 
 ## Prompt — variation 05
 
-Create one horizontal 3:2 cinematic documentary photograph at the remote desert railhead. The recurring expedition train is a compact dark-charcoal consist: one enclosed passenger car for one person and exactly two coupled freight cars. Keep its low profile, windows, couplings and finish consistent with the later cave terminal and tropical pickup. I step away from the passenger car in the integrated sand-colored technical outfit, while the faceless four-legged cargo mule stands beside the freight load frame. Over the fitted technical suit, wear a very lightweight, generous sun mantle and head scarf in coordinated sand tones. Broad airy, slightly translucent woven panels are anchored at the collar and shoulders, billow in the wind and trail behind me; they are much larger than the base suit but remain a designed protective layer, not a heavy coat or loose rags. Bare dunes and sandstone cliffs extend into warm low sunlight. Show the supported paired rails and a practical platform, with the train clearly separate from the walking route. No full-size passenger train, external water bottles, text, logos, collage or overlays. Ground materials, scale and light in physical reality.
+Create one horizontal 3:2 cinematic documentary photograph at the remote desert railhead. The recurring expedition train is a dark-charcoal consist: one enclosed long-range passenger car with a folding seat-bed and exactly two coupled freight cars. Keep its low profile, windows, couplings and finish consistent with the later cave terminal and tropical pickup. I step away from the passenger car in the integrated sand-colored technical outfit, while the faceless four-legged cargo mule stands beside the freight load frame. Over the fitted technical suit, wear a very lightweight, generous sun mantle and head scarf in coordinated sand tones. Broad airy, slightly translucent woven panels are anchored at the collar and shoulders, billow in the wind and trail behind me; they are much larger than the base suit but remain a designed protective layer, not a heavy coat or loose rags. Bare dunes and sandstone cliffs extend into warm low sunlight. Show the supported paired rails and a practical platform, with the train clearly separate from the walking route. No full-size passenger train, external water bottles, text, logos, collage or overlays. Ground materials, scale and light in physical reality.
 
 ### Reference guidance for variation 05
 
-- Attach [scene 04](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use scene 04 for the outer layer's airy fabric and generous volume, the gear sheet for the underlying suit, and the train continuity block above for the consist definition. Do not copy scene 04's composition.
+- Attach [scene 04](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use scene 04 for the outer layer's airy fabric and generous volume, the gear sheet for the underlying suit, and the train continuity block above for the consist definition. Do not copy scene 04's composition.
 
 ## Hair continuity
 
@@ -64,12 +64,12 @@ Hair continuity: keep the hair loose and untied; the desert scarf may drape over
 
 ## Prompt — variation 06
 
-Create one horizontal 3:2 documentary photograph at the remote, harsh desert railhead. The train is the same compact dark-charcoal one-person cab coupled to exactly two low open freight wagons shown in [the mini-train reference](../references/expedition-mini-train-00.png). I step from the platform toward bare dunes and sandstone cliffs with a faceless four-legged cargo mule nearby. My integrated sand/taupe technical suit and very light generous wind-catching mantle share materials and construction; the mantle is not loose costume fabric. My cherry-red hair is loose and untied, with the mantle and scarf draped from the shoulders rather than binding my hair. The mule carries water in a discreet tank inside its belly chassis. No greenery, external bottles, full-size train, text, logos, collage or overlays.
+Create one horizontal 3:2 documentary photograph at the remote, harsh desert railhead. The train is the same dark-charcoal long-range one-person passenger car coupled to exactly two low open freight wagons shown in [the Expedition train chart](../references/trains/expedition-mini-train-03.png). I step from the platform toward bare dunes and sandstone cliffs with a faceless four-legged cargo mule nearby. My integrated sand/taupe technical suit and very light generous wind-catching mantle share materials and construction; the mantle is not loose costume fabric. My cherry-red hair is loose and untied, with the mantle and scarf draped from the shoulders rather than binding my hair. The mule carries water in a discreet tank inside its belly chassis. No greenery, external bottles, full-size train, text, logos, collage or overlays.
 
 ### Reference guidance for variation 06
 
-- Attach [scene 05](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [expedition-mini-train-00](../references/expedition-mini-train-00.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use scene 05 for the setting, the train sheet for vehicle continuity, the personal sheets for identity and proportions, and the gear sheet for the suit only.
+- Attach [scene 05](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png), [mini-train-cabin-03](../references/trains/mini-train-cabin-03.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use scene 05 for the setting, the train sheet for vehicle continuity, the personal sheets for identity and proportions, and the gear sheet for the suit only.
 
 ## Train continuity reference
 
-Use [expedition-mini-train-00](../references/expedition-mini-train-00.png) for the recurring cab, freight cars, windows and couplings.
+Use [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png) for the recurring cab, freight cars, windows and couplings.

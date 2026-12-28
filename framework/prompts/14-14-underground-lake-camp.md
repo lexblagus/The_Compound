@@ -14,7 +14,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound, sce
 
 ### Reference guidance
 
-- Attach [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The face and body sheets guide identity and proportions when visible. The sheets' poses, backgrounds and neutral clothing do not define the scene.
 - The third sheet guides practical technical gear only, adapted to the environment. Use mostly charcoal and black with small vibrant accents.
 
 ## Prompt — variation 02
@@ -23,12 +23,12 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-14-01-underground-lake-camp.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-technical-gear-04](../references/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
+- Attach [scene 01](../../generated/14-the-expedition/14-14-01-underground-lake-camp.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
 ## Prompt — variation 03
 
-Create one horizontal 3:2 cinematic documentary photograph at a safe dry bank beside a vast underground lake. I have made camp after entering the cave on foot. I wear the red modernist vertical-caving suit with practical abrasion reinforcement, helmet and headlamp; the larger cargo mule has returned with the train. My remaining provisions fit into a backpack and a few compact soft bags. A modest tent and warm task light sit near the water, while the immense lake and dark chamber dominate the composition. Reflections and a few supported built elements establish scale without filling the cavern with structures. No fantasy glow, no uniform daylight, no text, logos, collage or overlays. Ground the atmosphere and equipment in physical reality.
+Create one horizontal 3:2 cinematic documentary photograph at a safe dry bank beside a vast underground lake. I have made camp after entering the cave on foot. I wear the red modernist vertical-caving suit with practical abrasion reinforcement, helmet and headlamp; one of exactly two identical cargo mules has returned with the train; its matching partner remains with me at camp. My remaining provisions fit into a backpack and a few compact soft bags. A modest tent and warm task light sit near the water, while the immense lake and dark chamber dominate the composition. Reflections and a few supported built elements establish scale without filling the cavern with structures. No fantasy glow, no uniform daylight, no text, logos, collage or overlays. Ground the atmosphere and equipment in physical reality.
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-14-02-underground-lake-camp.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-technical-gear-04](../references/me-technical-gear-04.png). Use the prior image for lake scale, with the red caving color specified here.
+- Attach [scene 02](../../generated/14-the-expedition/14-14-02-underground-lake-camp.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the prior image for lake scale, with the red caving color specified here.
