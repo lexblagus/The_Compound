@@ -1,6 +1,6 @@
 # Visual references
 
-↖ [Home](../../README.md) ↖ [Framework](../README.md)
+↖ [Home](../../README.md) ← [Prompts](../prompts/README.md)
 
 This is the index for visual-reference material. The assets remain in three flat folders: `people/` for identity, body, wardrobe and technical-gear sheets; `trains/` for railway vehicles and cabins; and `etc/` for environmental and other one-off references. Do not add folders within these categories.
 

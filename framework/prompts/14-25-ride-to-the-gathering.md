@@ -18,7 +18,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound's Ex
 
 ### Reference guidance
 
-- Attach [scene reference 1](../../generated/14-the-expedition/14-23-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-26-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png) and [mini-train-cabin-03](../references/trains/mini-train-cabin-03.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
+- Attach [scene reference 1](../../generated/14-the-expedition/14-23-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-26-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) and [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
 
 ## Prompt — variation 02
 
@@ -32,12 +32,12 @@ Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrob
 
 ## Prompt — variation 03
 
-Create one horizontal 3:2 interior documentary photograph inside the same one-person long-distance mini-train cabin shown in [the Expedition train chart](../references/trains/expedition-mini-train-03.png). Keep its single brown folding seat-bed, squared charcoal framing, broad windows and practical tablet-led console. The traveler rides through forested cliffs and river valleys; exactly two coupled freight wagons are visible through rear-side glazing. Keep the current hairstyle and clothing from scene 02 unchanged. No alternate cabin, extra seat, full-size train, extra cars, readable text, logos, collage or overlays.
+Create one horizontal 3:2 interior documentary photograph inside the same one-person long-distance mini-train cabin shown in [the Expedition train chart](../references/trains/expedition-mini-train-04.png). Keep its single brown folding seat-bed, squared charcoal framing, broad windows and practical tablet-led console. The traveler rides through forested cliffs and river valleys; exactly two coupled freight wagons are visible through rear-side glazing. Keep the current hairstyle and clothing from scene 02 unchanged. No alternate cabin, extra seat, full-size train, extra cars, readable text, logos, collage or overlays.
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-25-02-ride-to-the-gathering.png), [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png), [mini-train-cabin-03](../references/trains/mini-train-cabin-03.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and clothing; use the train sheet for cabin design.
+- Attach [scene 02](../../generated/14-the-expedition/14-25-02-ride-to-the-gathering.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and clothing; use the train sheet for cabin design.
 
 ## Train continuity references
 
-Use the [Expedition train chart](../references/trains/expedition-mini-train-03.png) for the exterior carrier and the [mini-train cabin chart](../references/trains/mini-train-cabin-03.png) for the long-distance interior, folding berth, controls and amenities.
+Use the [Expedition train chart](../references/trains/expedition-mini-train-04.png) for the exterior carrier and the [mini-train cabin chart](../references/trains/mini-train-cabin-04.png) for the long-distance interior, folding berth, controls and amenities.

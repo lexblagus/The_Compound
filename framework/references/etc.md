@@ -1,6 +1,6 @@
 # Environmental and other references
 
-↖ [Visual references index](README.md) · [People](people.md) · [Trains](trains.md)
+↖ [Home](../../README.md) ↖ [Visual references](README.md) ← [Trains](trains.md)
 
 **Governing guidance:** [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [Visual Language](../specs/09_VISUAL_LANGUAGE.md).
 

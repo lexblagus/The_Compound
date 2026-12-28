@@ -20,7 +20,7 @@ The route runs from dry, wind-shaped country through sandstone passages and a ma
 
 ## Preparation
 
-I wake in my warm, quiet bedroom inside the mountain. The Compound is perched roughly 300 metres above the lake shoreline. A protected glass wall, about 20 metres high, looks across the water toward the green city on the far shore, so the lake reads like an inland sea from here. The bedroom opens into a vast private hall with the scale of an airport lounge, while my bookshelves, desk, plants and familiar furnishings keep it unmistakably personal. I wear a short, soft home dress and slippers as I plan the route.
+I wake in my warm, quiet bedroom inside the mountain. The Compound is perched roughly 300 metres above the lake shoreline. A protected glass wall, about 20 metres high, looks across the water toward the green city on the far shore, so the lake reads like an inland sea from here. The bedroom opens into a vast private hall with the scale of an airport lounge, while my bookshelves, desk, plants and familiar furnishings keep it unmistakably personal. I wear a short, soft home dress and am barefoot as I plan the route. This is the only barefoot scene in the Expedition.
 
 [![A spacious mountain bedroom overlooking the lake as I plan the route.](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)
 
@@ -28,7 +28,7 @@ I wake in my warm, quiet bedroom inside the mountain. The Compound is perched ro
 
 Behind the rocky bedroom, a private passage reaches my platform and locked domestic spur. I call the bathing wagon assigned to my home from its underground parking place. It arrives without exposing the intimate space to the public railway or to an outdoor view. With a tablet-laptop beside the bath, I lay out the first version of my route. Every serious expedition begins at a table with a map.
 
-After bathing and makeup, I choose a sharply cut, modern dress and heels for the city. The mini-train carries me through the tunnels and rolling terrain toward the downtown malls. On the ride, I refine the itinerary and check the weather, water and survey information for each leg.
+After bathing and makeup, I choose a sharply cut, modern dress and black pointed stiletto high heels for the city. I keep the same heels through the equipment market, train setup and cabin route review (14-02–14-05). The mini-train carries me through the tunnels and rolling terrain toward the downtown malls. On the ride, I refine the itinerary and check the weather, water and survey information for each leg.
 
 [![A private mini-train carries me toward the downtown malls.](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png)](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png)
 

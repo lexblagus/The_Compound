@@ -1,6 +1,6 @@
 # People and personal appearance references
 
-↖ [Visual references index](README.md) · [Trains](trains.md) · [Other references](etc.md)
+↖ [Home](../../README.md) ↖ [Visual references](README.md) → [Trains](trains.md)
 
 **Governing guidance:** [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md).
 
@@ -14,7 +14,7 @@ me-face-10 is the latest and default identity sheet. It keeps the established fa
 
 #### Shadow scale silhouette
 
-[me-shadow-00.png](people/me-shadow-00.png) is the exact flat shadow silhouette supplied for human-scale comparisons. Use it in train reference charts instead of a newly invented or photographic person; it is a scale marker, not a face or body identity sheet.
+[me-shadow-01.png](people/me-shadow-01.png) is the current featureless 1.8 m scale silhouette, derived from the proportions in me-body-08. Use it in train reference charts instead of a photographic or generic figure; it is a personal scale marker, not a face or identity sheet. me-shadow-00 is retained as the earlier generic silhouette reference.
 
 #### Face sheets
 

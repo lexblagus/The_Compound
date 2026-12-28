@@ -38,12 +38,12 @@ Create one horizontal 3:2 candid documentary photograph at the expedition gather
 
 ## Prompt — variation 04
 
-Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact dark-charcoal long-range passenger cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/trains/expedition-mini-train-03.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
+Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact dark-charcoal long-range passenger cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/trains/expedition-mini-train-04.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
 
 ### Reference guidance for variation 04
 
-- Attach [scene 03](../../generated/14-the-expedition/14-26-03-arrival-and-gathering.png), [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
+- Attach [scene 03](../../generated/14-the-expedition/14-26-03-arrival-and-gathering.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
 
 ## Train continuity references
 
-Use [expedition-mini-train-03](../references/trains/expedition-mini-train-03.png) for the recurring exterior and consist, plus [train-coupler-00](../references/trains/train-coupler-00.png) for the visible mechanical couplers and secondary service connector.
+Use [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the recurring exterior and consist, plus [train-coupler-00](../references/trains/train-coupler-00.png) for the visible mechanical couplers and secondary service connector.
