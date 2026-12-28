@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Bedroom and route planning. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-01-01](../../generated/14-the-expedition/14-01-01-bedroom-and-route-planning.png), [14-01-02](../../generated/14-the-expedition/14-01-02-bedroom-and-route-planning.png)
+**Outputs:** [14-01](../../generated/14-the-expedition/14-01-01-bedroom-and-route-planning.png), [14-01](../../generated/14-the-expedition/14-01-02-bedroom-and-route-planning.png), [14-01](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)
 
 ## Prompt — variation 01
 
@@ -25,3 +25,15 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 - Attach [scene 01](../../generated/14-the-expedition/14-01-01-bedroom-and-route-planning.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only.
 - The clothing or landscape adjustment is specific to this scene. Preserve the expedition route and the traveler’s established identity.
+
+## Hair continuity
+
+Hair continuity: wear the hair fully loose and untied around the shoulders; no bun or ponytail.
+
+## Prompt — variation 03
+
+Create one horizontal 3:2 cinematic documentary photograph in the same immense personal bedroom and route-planning hall. Keep its lake-facing glass wall, bookshelves, desk, map table and familiar personal belongings. Show me reviewing the expedition map in a short cozy home dress, barefoot. My cherry-red hair is fully released, untied and naturally falling around my shoulders. Preserve the quiet, lived-in atmosphere and the monumental room scale. No slippers, shoes, bun or ponytail, text, logos, collage or overlays.
+
+### Reference guidance for variation 03
+
+- Attach [scene 02](../../generated/14-the-expedition/14-01-02-bedroom-and-route-planning.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png) and [me-wardrobe-06](../references/me-wardrobe-06.png). Scene 02 guides room composition; the personal sheets guide identity, proportions and flexible clothing style.

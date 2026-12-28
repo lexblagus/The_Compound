@@ -305,6 +305,8 @@ Mini-trains can connect with larger carriers using appropriate coupling or trans
 
 In [The Expedition](../stories/02-the-expedition.md), a mini-train collects the traveler at a remote stop and carries her equipment in separate freight cars on the way to a gathering. This is a particular pickup arrangement, without implying that every remote stop has the same service.
 
+The canonical [Expedition](../stories/02-the-expedition.md) uses one recurring compact dark-charcoal mini-train with an enclosed one-person passenger car and two coupled freight cars. It carries supplies along connected railway while the traveler follows a surveyed foot route and meets it at designated terminals or sidings. This is one configured expedition consist, not a universal mini-train layout. Its rail terminal branches into a completed, supported cave gallery; the walking route joins it through a separate cave passage.
+
 The railway should feel lived in, but avoid turning every scene into a crowded festival. Quiet journeys, solitary exploration and small gatherings are equally valid.
 
 ### Destinations and temporary occupation

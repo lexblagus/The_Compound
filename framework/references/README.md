@@ -84,7 +84,7 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 
 ### Wardrobe · city and business
 
-**me-wardrobe-06** is the current flexible city-and-business wardrobe style guide. It is not a fixed wardrobe or uniform. The top-left navy wrap dress draws on [the equipment selection scene](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), the top-right floral dress on [the train ride](../../generated/14-the-expedition/14-21-01-ride-to-the-gathering.png), and the bottom-right red dress on [the gathering](../../generated/14-the-expedition/14-22-01-arrival-and-gathering.png). The other six panels are preserved from 04, including the approved center. **05** is the generated draft and **06** combines its three new panels with the six original panels. Use imagination to vary garments and colors for each scene. Victorian and boho touches may appear occasionally; they are not usual defaults. The former black-and-gold outfit in 00 is not part of the narrative.
+**me-wardrobe-06** is the current flexible city-and-business wardrobe style guide. It is not a fixed wardrobe or uniform. The top-left navy wrap dress draws on [the equipment selection scene](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), the top-right floral dress on [the train ride](../../generated/14-the-expedition/14-25-01-ride-to-the-gathering.png), and the bottom-right red dress on [the gathering](../../generated/14-the-expedition/14-26-01-arrival-and-gathering.png). The other six panels are preserved from 04, including the approved center. **05** is the generated draft and **06** combines its three new panels with the six original panels. Use imagination to vary garments and colors for each scene. Victorian and boho touches may appear occasionally; they are not usual defaults. The former black-and-gold outfit in 00 is not part of the narrative.
 
 | Wardrobe 00 · archive | Wardrobe 01 · archive | Wardrobe 02 · archive |
 |---|---|---|
@@ -99,13 +99,17 @@ The paired series preserves the original outfit sheet, the gray-jumpsuit iterati
 | <a href="me-wardrobe-05.png"><img src="me-wardrobe-05.png" alt="Generated wardrobe draft with three revised dresses." width="420"></a><br><small><a href="me-wardrobe-05.png">me-wardrobe-05.png</a></small> | <a href="me-wardrobe-06.png"><img src="me-wardrobe-06.png" alt="Current wardrobe guide with three revised dresses and six preserved panels." width="420"></a><br><small><a href="me-wardrobe-06.png">me-wardrobe-06.png</a></small> |
 
 
-### Technical gear · vertical, cave diving and trekking
+### Technical gear · exploration and work
 
-**me-technical-gear-01** is the current personal technical clothing and equipment palette. It is a flexible guide, not a fixed uniform: vary the suit and carried kit to fit the activity and conditions while keeping the modern athletic, practical, restrained near-future character. The overall mood stays black, charcoal and gray, with small vibrant accents in cobalt or electric teal, cherry red and safety orange. **me-technical-gear-00** is retained as the earlier generation. The grid reads by row: vertical rope work at the top; cave diving in the middle; trekking and dry caving at the bottom.
+**me-technical-gear-04** is the current technical clothing and equipment guide, not a fixed uniform. It has six activity-specific looks: dry caving and spelunking, cave diving, sand trekking, tropical trekking, vertical work, and industrial workwear. The red vertical-work suit and navy/charcoal cave-diving equipment remain distinct; the diving look includes a left-arm navigation tablet and helmet/shoulder lights. Tropical trekking uses a feminine short-sleeved green-and-yellow suit with a very large multi-day pack and no headwear. The sand look includes oversized fashion sunglasses. For the desert overlayer, the sheet shows the base technical suit and protective wrap; use [14-06-04](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png) for the scene-specific, larger and lighter wind-catching fabric. The Caterpillar-yellow work suit is for industrial work. **me-technical-gear-03**, **me-technical-gear-02**, **me-technical-gear-01** and **me-technical-gear-00** remain available as earlier generations.
 
-| Gear 00 · earlier generation | Gear 01 · current guide |
+| Gear 00 · archive | Gear 01 · archive | Gear 02 · archive |
+|---|---|---|
+| <a href="me-technical-gear-00.png"><img src="me-technical-gear-00.png" alt="Archived technical gear sheet in a mostly dark palette." width="300"></a><br><small><a href="me-technical-gear-00.png">me-technical-gear-00.png</a></small> | <a href="me-technical-gear-01.png"><img src="me-technical-gear-01.png" alt="Earlier nine-look technical gear sheet with restrained accent colors." width="300"></a><br><small><a href="me-technical-gear-01.png">me-technical-gear-01.png</a></small> | <a href="me-technical-gear-02.png"><img src="me-technical-gear-02.png" alt="Earlier five-category technical gear chart with red, navy and desert looks." width="300"></a><br><small><a href="me-technical-gear-02.png">me-technical-gear-02.png</a></small> |
+
+| Gear 03 · archive | Gear 04 · current guide |
 |---|---|
-| <a href="me-technical-gear-00.png"><img src="me-technical-gear-00.png" alt="Earlier nine-look technical gear sheet in a mostly dark palette." width="360"></a><br><small><a href="me-technical-gear-00.png">me-technical-gear-00.png</a></small> | <a href="me-technical-gear-01.png"><img src="me-technical-gear-01.png" alt="Current nine-look technical gear sheet with restrained cobalt, teal, cherry-red and safety-orange accents on predominantly dark equipment." width="360"></a><br><small><a href="me-technical-gear-01.png">me-technical-gear-01.png</a></small> |
+| <a href="me-technical-gear-03.png"><img src="me-technical-gear-03.png" alt="Earlier five-look technical wardrobe guide." width="420"></a><br><small><a href="me-technical-gear-03.png">me-technical-gear-03.png</a></small> | <a href="me-technical-gear-04.png"><img src="me-technical-gear-04.png" alt="Current six-look technical wardrobe guide: dry caving, cave diving, sand trekking, tropical trekking, vertical work and Caterpillar-yellow industrial workwear." width="420"></a><br><small><a href="me-technical-gear-04.png">me-technical-gear-04.png</a></small> |
 
 Use activity-specific, plausible equipment. Rope-work scenes may need a fitted harness, helmet, rope, carabiners and quickdraws, ascenders or descenders, and trad protection such as cams and nuts. Cave-diving scenes use a neoprene suit with a suitable rebreather, cylinders, correctly routed hoses, primary and backup lights, and canisters as appropriate. Trekking and dry-caving clothing is lightweight and breathable, with stretch fabric and Cordura-like reinforcement at abrasion points. Do not load every outfit with every item; choose gear for the actual task.
 
@@ -128,3 +132,13 @@ Use activity-specific, plausible equipment. Rope-work scenes may need a fitted h
 ![A glass-fronted public interior integrated into a monumental coastal cliff.](05-03-03-coastal-cliff-reference.png)
 
 Use this as an environmental reference for the cliff-integrated architecture and broad glazed facade in [05-03-03 — Coastal cliff](../prompts/05-03-03-coastal-cliff.md). Do not copy its signage, people, exact composition or incidental details.
+
+## Vehicle reference
+
+### Expedition mini-train
+
+This two-view sheet defines the recurring expedition vehicle: one compact, dark-charcoal passenger cab for a single seated traveler, coupled to exactly two open freight wagons. It also sets the cabin's single brown seat, broad framed windows and compact practical console. Keep its dimensions, window framing, finish, couplings and wheelsets consistent in exterior and interior scenes. Use it as a design guide, not a mandate to repeat the same camera angle.
+
+[<img src="expedition-mini-train-00.png" alt="Two-view design reference for the Compound expedition mini-train exterior and one-person cabin." width="520">](expedition-mini-train-00.png)
+
+Apply this reference in [train setup](../prompts/14-04-train-and-equipment-setup.md), [cabin review](../prompts/14-05-train-cabin-route-review.md), [desert arrival](../prompts/14-06-arrival-in-the-desert.md), [cave handoff](../prompts/14-13-cargo-robot-handoff.md), [tropical pickup](../prompts/14-24-mini-train-pickup.md), [ride cabin](../prompts/14-25-ride-to-the-gathering.md) and [gathering](../prompts/14-26-arrival-and-gathering.md).

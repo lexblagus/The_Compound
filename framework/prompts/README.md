@@ -85,7 +85,9 @@ Prompts are derived production artifacts. The canonical specification and media 
 <a id="prompt-set-14"></a>
 ## 14 · The Expedition
 
-[14 · The Expedition prompt index](14-00-README.md) — twenty-two scenes from the canonical narrative.
+[14 · The Expedition prompt index](14-00-README.md) — the current twenty-two numbered image prompts. The proposed twenty-five-scene order is in [Plan 06](../plans/06_EXPEDITION_IMAGE_REVISION.md).
+
+- [Expedition revision prompt drafts](14-expedition-revision/README.md) — unnumbered new scenes held for the planned narrative and filename remapping.
 
 ## Use
 

@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Selecting expedition equipment. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-03-01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03-02](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png)
+**Outputs:** [14-03](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-03-selecting-expedition-equipment.png)
 
 ## Prompt — variation 01
 
@@ -25,4 +25,20 @@ Create a new horizontal 3:2 cinematic documentary photograph, variation 02 of Th
 
 - Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The first image guides the scene and atmosphere. The second and third guide the traveler's identity and proportions only. The final sheet guides appropriate clothing or equipment only.
 
+## Prompt — variation 03
+
+Create one horizontal 3:2 cinematic documentary photograph for The Compound, scene 14-03, selecting expedition equipment. Show a massive indoor adventure-gear market built from several parked freight wagons opened as distinct practical shops in a broad downtown mall concourse. The wagons form a legible market with separate, visually varied displays for surfing, sailing, caving, cave diving, climbing, trekking, desert touring, and companion utility robots. Keep the scene spacious and navigable, with clear aisles and no traffic conflicts. The shops should feel like maintained specialist equipment stores, not a theme park or a jumble sale.
+
+In the foreground, I compare navigation equipment at one counter: folded printed charts, a rugged GPS, a foldable tablet and compact communicators. I am in a polished modern city dress and heels, choosing tools and checking a route rather than posing for an advert. Across the concourse, other explorers browse or sit on café sofas, making plans over maps and drinks. A few boxy quadruped utility robots wait beside packed cases. The scale of the market and its social planning atmosphere matter as much as my figure.
+
+Use believable freight-wagon interiors, realistic retail fixtures, materials and human scale. Give each sector a distinct equipment silhouette without relying on readable signs. Bright public lighting and a candid documentary viewpoint. Preserve the established face, body proportions, dark brown eyes, saturated cherry-red hair and opaque matte-black eyeliner when visible. No text, logos, collage or overlays.
+
+### Reference guidance for variation 03
+
+- Attach [scene 01](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png), and [me-technical-gear-04](../references/me-technical-gear-04.png). Use scene 01 for downtown setting continuity, the face and body sheets for identity and proportions, the wardrobe sheet for flexible city clothing, and the technical sheet only for gear design.
+
 Current reference guidance uses [me-wardrobe-06](../references/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
+
+## Hair continuity
+
+Hair continuity: a neat high bun/updo, with the familiar front fringe clearly visible.

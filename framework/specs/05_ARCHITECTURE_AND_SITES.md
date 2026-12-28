@@ -353,6 +353,8 @@ Its spatial sequence may be:
 
 > gear storage → repair area → engineered tunnel → natural rock passage → cave → mountain wilderness
 
+In the Expedition, constructed halls lead to natural sandstone and cave passages. A railway terminal occupies a discrete engineered side gallery connected by a surveyed walking route; do not place a station structure in the middle of a natural chamber. A completed site may show precise cuts, anchors and fixed survey lights after construction robots have left.
+
 The built environment should visibly dissolve into the geological environment. In [The Expedition](../stories/02-the-expedition.md), constructed halls give way to smaller linked passages and natural cave geology, with traces of lighting fading into the dark.
 
 ---

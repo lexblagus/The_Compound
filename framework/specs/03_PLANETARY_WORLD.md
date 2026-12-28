@@ -206,6 +206,8 @@ The Compound occupies one regionally concentrated cave province, not a planetwid
 
 Uplift and river incision can lower local base levels and water tables, leaving cave passages at several elevations. Resistant beds or caprock, competent rock and long periods of relative tectonic stability help preserve large chambers. Fractures can guide water and cave development, while ongoing deformation and earthquakes also increase instability; the region needs a history that allows both formation and preservation.
 
+One mapped desert province can include porous, branching sandstone passages: rounded openings, connected hollows and narrow rock tubes formed by local erosion and weathering. This is a regional geological form, not a planet-wide cave template and not literal sponge-like biological material.
+
 Cave dimensions depend on local rock structure, water history, depth and stress, not on planetary radius or gravity alone. The planet's global parameters do not need to change to support this regional cave province.
 
 Cave length, depth and chamber size are different measurements. Surveyed system length is the cumulative mapped route through connected passages; it is not straight-line distance, vertical relief or the thickness of rock above a particular lake. Earth already has exceptional regional networks measured in hundreds of kilometres: the U.S. National Park Service reports more than 426 miles (about 686 km) of mapped passage in Mammoth Cave. That is a branching system, not one straight tunnel or one vast room. [NPS: Mammoth Cave frequently asked questions](https://www.nps.gov/maca/faqs.htm)

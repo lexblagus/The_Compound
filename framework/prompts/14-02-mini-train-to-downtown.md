@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Mini-train to downtown. This scene illustrates the canonical route.
 
-**Output:** [14-02-01](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png)
+**Outputs:** [14-02](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png)
 
 ## Prompt — variation 01
 
@@ -17,3 +17,11 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound's Ex
 - Attach [scene reference 1](../../generated/14-the-expedition/14-01-02-bedroom-and-route-planning.png), [scene reference 2](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [me-face-10](../references/me-face-10.png), [me-body-08](../references/me-body-08.png), [me-wardrobe-06](../references/me-wardrobe-06.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
 
 Current reference guidance uses [me-wardrobe-06](../references/me-wardrobe-06.png) for flexible clothing style. Earlier outputs predate this sheet and used the earlier wardrobe guidance.
+
+## Hair continuity
+
+Hair continuity: a neat high bun/updo, with the familiar front fringe clearly visible.
+
+## Train continuity reference
+
+Use [expedition-mini-train-00](../references/expedition-mini-train-00.png) as the recurring train design reference: one compact passenger cab and exactly two freight wagons.

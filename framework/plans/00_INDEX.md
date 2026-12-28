@@ -15,6 +15,7 @@ Together, the plans aim for agent-compatible source documents that also read as 
 - **[03 — Image Catalogs](03_GENERATED_IMAGE_CATALOGS.md)** — Add a browseable Markdown catalog for each generated-image folder and turn the references README into a visual catalog.
 - **[04 — Static Reading Website](04_READING_WEBSITE.md)** — Build a locally previewable static site from approved Markdown and media, preserving the folder-based navigation and adding image-catalog lightboxes.
 - **[05 — Prompt Image Refresh](05_PROMPT_IMAGE_REFRESH.md)** — Record the completed one-image-per-prompt refresh across 43 prompts.
+- **[06 — Expedition Narrative and Image Revision](06_EXPEDITION_IMAGE_REVISION.md)** — Refine the Expedition route, scene order, train continuity and technical-gear prompts before the next generation pass.
 
 ## Order and dependencies
 
