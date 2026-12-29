@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Mini-train to downtown. This scene illustrates the canonical route.
 
-**Outputs:** [14-02](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png)
+**Outputs:** [14-02](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png), [14-02-02-mini-train-to-downtown.png](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png)
 
 ## Prompt — variation 01
 
@@ -25,3 +25,15 @@ Hair continuity: a neat high bun/updo, with the familiar front fringe clearly vi
 ## Train continuity references
 
 Use the [standard train-family chart](../references/trains/train-family-06.png) and [train visual-reference page](../references/trains.md) for the standard commuter exterior and proportions. Do not use the Expedition cabin chart here; the city car has a fixed seat and standard 2 m × 1 m × 2 m envelope.
+
+## New prompt — variation 02
+
+Create a new horizontal 3:2 cinematic documentary photograph inside the standard one-person city mini-train on the ride toward downtown. Show the passenger cabin at a natural three-quarter angle: narrow, squared, realistic proportions; one fixed seat; a large route/control tablet; one or two levers and a few tactile controls; no steering wheel. Through the glazing, the rail line approaches a lively mall concourse built inside a vast inhabited cave. I wear a modern city dress and the same black pointed stiletto heels established for scenes 14-02–14-05. Keep the train as a compact personal vehicle, not a full-size railcar; the standard cabin is distinct from the longer Expedition sleeper. Candid, relaxed travel moment, physically plausible rail perspective, no lettering or logos.
+
+### Reference guidance for variation 02
+
+- Attach [train-family-06](../references/trains/train-family-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-02-01-mini-train-to-downtown](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png) for the relevant identity, scene, wardrobe, train or equipment details.

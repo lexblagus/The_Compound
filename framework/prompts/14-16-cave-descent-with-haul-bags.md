@@ -1,6 +1,6 @@
-# 14-17 — Cave descent with expedition haul bags
+# 14-16 — Cave descent with expedition haul bags
 
-**Outputs:** [14-17](../../generated/14-the-expedition/14-17-01-cave-descent-with-haul-bags.png)
+**Outputs:** [14-16](../../generated/14-the-expedition/14-16-01-cave-descent-with-haul-bags.png)
 
 ## Prompt
 
@@ -10,5 +10,5 @@ I wear the red modernist vertical-caving suit with a fitted technical silhouette
 
 ## Reference guidance
 
-- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the personal sheets for identity and proportions and the technical sheet for equipment fit, with the red caving colorway specified in Plan 06.
-- [14-16 vertical cave descent](../../generated/14-the-expedition/14-16-01-vertical-cave-descent.png) guides route continuity only. Use a different camera angle and ledge.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), and [me-technical-gear-04](../references/people/me-technical-gear-04.png). Use the personal sheets for identity and proportions and the technical sheet for equipment fit, with the red caving colorway from the technical wardrobe sheet.
+- [14-15 vertical cave descent](../../generated/14-the-expedition/14-15-01-vertical-cave-descent.png) guides route continuity only. Use a different camera angle and ledge.

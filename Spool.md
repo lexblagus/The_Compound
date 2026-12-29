@@ -18,15 +18,15 @@ Retrofufura: I would like to go back discussing the Retrofutura YouTube channel;
 
 ## Series 14 refresh
 
-Before the next plan revision and image pass:
-- Keep current 14-18-01 through 14-18-04 as the wide underwater scene; 14-18-04 stays selected.
-- Move current 14-18-05 through 14-18-07 into a new close-framed 14-19 scene, with its own prompt file and individual variation prompts. Add variation 08 when its image is available; it is not currently in the generated folder.
-- Renumber current scenes 14-19 through 14-26 as 14-20 through 14-27 and update prompts, image names, catalogs, story links and indexes.
-- Reorder and renumber the dive sequence: current 14-16 vertical descent → 14-15, current 14-17 haul-down → 14-16, current 14-15 dive staging → 14-17.
-- Cancel the backpack redesign; retain the existing regeneration exceptions.
-- Green light received to update and execute Plan 07; create one new candidate for each scene in scope.
+Plan 07 is greenlit and the reference-page organization was committed first as `11ab675`. The Expedition pass is now complete: 27 scenes, 90 cataloged images and 13 new candidates.
 
----
+- Scene order is 14-15 vertical descent, 14-16 haul-bag descent, 14-17 dive staging.
+- 14-18 keeps the four wide underwater images; 14-18-04 remains the selected wide view.
+- The former 14-18-05–07 images are preserved as 14-19-01–03; 14-19-04 is the new close underwater candidate.
+- The Plan 07 refresh candidates are 14-02-02, 14-03-04, 14-04-03, 14-06-07, 14-07-06, 14-11-04, 14-12-03, 14-13-04, 14-19-04, 14-23-04, 14-25-04, 14-26-04 and 14-27-05.
+- The 14-04-03 dress and 14-26-04 footwear were corrected; 14-01 remains the only barefoot scene.
+- The previous no-regeneration exceptions remain intact. The backpack redesign was canceled.
+- The story, prompt index and three-column lightbox catalog now follow all 27 scenes.
 
 ## The Expedition (very first draft)
 

@@ -2,30 +2,27 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-The 26 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog contains all 77 retained images, including the 30 new generations. Each preview opens the full image in the lightbox.
+The 27 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 90 images, including 13 candidates added in the Plan 07 refresh. Every preview opens the full-size image in the lightbox.
 
 <a id="14-01"></a>
 ## 14-01 — Bedroom and route planning
 
 Prompt: [14-01 — Bedroom and route planning](../../framework/prompts/14-01-bedroom-and-route-planning.md)
 
-| Variation 01 | Variation 02 |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-01-01-bedroom-and-route-planning.png"><img src="14-01-01-bedroom-and-route-planning.png" alt="14-01 — variation 01" width="300"></a><br><code>14-01-01-bedroom-and-route-planning.png</code> | <a href="14-01-02-bedroom-and-route-planning.png"><img src="14-01-02-bedroom-and-route-planning.png" alt="14-01 — variation 02" width="300"></a><br><code>14-01-02-bedroom-and-route-planning.png</code> |  |
+| <a href="14-01-01-bedroom-and-route-planning.png"><img src="14-01-01-bedroom-and-route-planning.png" alt="14-01 — variation 01" width="300"></a><br><code>14-01-01-bedroom-and-route-planning.png</code> | <a href="14-01-02-bedroom-and-route-planning.png"><img src="14-01-02-bedroom-and-route-planning.png" alt="14-01 — variation 02" width="300"></a><br><code>14-01-02-bedroom-and-route-planning.png</code> | <a href="14-01-03-bedroom-and-route-planning.png"><img src="14-01-03-bedroom-and-route-planning.png" alt="14-01 — variation 03" width="300"></a><br><code>14-01-03-bedroom-and-route-planning.png</code> |
 
 
-
-| Variation 03 |  |  |
-| --- | --- | --- |
-| <a href="14-01-03-bedroom-and-route-planning.png"><img src="14-01-03-bedroom-and-route-planning.png" alt="14-01 — variation 03" width="300"></a><br><code>14-01-03-bedroom-and-route-planning.png</code> |  |  |
 <a id="14-02"></a>
 ## 14-02 — Mini-train to downtown
 
 Prompt: [14-02 — Mini-train to downtown](../../framework/prompts/14-02-mini-train-to-downtown.md)
 
-| Variation 01 |  |  |
+| Variation 01 | Variation 02 |  |
 | --- | --- | --- |
-| <a href="14-02-01-mini-train-to-downtown.png"><img src="14-02-01-mini-train-to-downtown.png" alt="14-02 — variation 01" width="300"></a><br><code>14-02-01-mini-train-to-downtown.png</code> |  |  |
+| <a href="14-02-01-mini-train-to-downtown.png"><img src="14-02-01-mini-train-to-downtown.png" alt="14-02 — variation 01" width="300"></a><br><code>14-02-01-mini-train-to-downtown.png</code> | <a href="14-02-02-mini-train-to-downtown.png"><img src="14-02-02-mini-train-to-downtown.png" alt="14-02 — variation 02" width="300"></a><br><code>14-02-02-mini-train-to-downtown.png</code> |  |
+
 
 <a id="14-03"></a>
 ## 14-03 — Selecting expedition equipment
@@ -36,34 +33,31 @@ Prompt: [14-03 — Selecting expedition equipment](../../framework/prompts/14-03
 | --- | --- | --- |
 | <a href="14-03-01-selecting-expedition-equipment.png"><img src="14-03-01-selecting-expedition-equipment.png" alt="14-03 — variation 01" width="300"></a><br><code>14-03-01-selecting-expedition-equipment.png</code> | <a href="14-03-02-selecting-expedition-equipment.png"><img src="14-03-02-selecting-expedition-equipment.png" alt="14-03 — variation 02" width="300"></a><br><code>14-03-02-selecting-expedition-equipment.png</code> | <a href="14-03-03-selecting-expedition-equipment.png"><img src="14-03-03-selecting-expedition-equipment.png" alt="14-03 — variation 03" width="300"></a><br><code>14-03-03-selecting-expedition-equipment.png</code> |
 
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-03-04-selecting-expedition-equipment.png"><img src="14-03-04-selecting-expedition-equipment.png" alt="14-03 — variation 04" width="300"></a><br><code>14-03-04-selecting-expedition-equipment.png</code> |  |  |
+
+
 <a id="14-04"></a>
 ## 14-04 — Train and equipment setup
 
 Prompt: [14-04 — Train and equipment setup](../../framework/prompts/14-04-train-and-equipment-setup.md)
 
-| Variation 01 |  |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-04-01-train-and-equipment-setup.png"><img src="14-04-01-train-and-equipment-setup.png" alt="14-04 — variation 01" width="300"></a><br><code>14-04-01-train-and-equipment-setup.png</code> |  |  |
+| <a href="14-04-01-train-and-equipment-setup.png"><img src="14-04-01-train-and-equipment-setup.png" alt="14-04 — variation 01" width="300"></a><br><code>14-04-01-train-and-equipment-setup.png</code> | <a href="14-04-02-train-and-equipment-setup.png"><img src="14-04-02-train-and-equipment-setup.png" alt="14-04 — variation 02" width="300"></a><br><code>14-04-02-train-and-equipment-setup.png</code> | <a href="14-04-03-train-and-equipment-setup.png"><img src="14-04-03-train-and-equipment-setup.png" alt="14-04 — variation 03" width="300"></a><br><code>14-04-03-train-and-equipment-setup.png</code> |
 
 
-
-| Variation 02 |  |  |
-| --- | --- | --- |
-| <a href="14-04-02-train-and-equipment-setup.png"><img src="14-04-02-train-and-equipment-setup.png" alt="14-04 — variation 02" width="300"></a><br><code>14-04-02-train-and-equipment-setup.png</code> |  |  |
 <a id="14-05"></a>
 ## 14-05 — Train cabin route review
 
 Prompt: [14-05 — Train cabin route review](../../framework/prompts/14-05-train-cabin-route-review.md)
 
-| Variation 01 |  |  |
+| Variation 01 | Variation 02 |  |
 | --- | --- | --- |
-| <a href="14-05-01-train-cabin-route-review.png"><img src="14-05-01-train-cabin-route-review.png" alt="14-05 — variation 01" width="300"></a><br><code>14-05-01-train-cabin-route-review.png</code> |  |  |
+| <a href="14-05-01-train-cabin-route-review.png"><img src="14-05-01-train-cabin-route-review.png" alt="14-05 — variation 01" width="300"></a><br><code>14-05-01-train-cabin-route-review.png</code> | <a href="14-05-02-train-cabin-route-review.png"><img src="14-05-02-train-cabin-route-review.png" alt="14-05 — variation 02" width="300"></a><br><code>14-05-02-train-cabin-route-review.png</code> |  |
 
 
-
-| Variation 02 |  |  |
-| --- | --- | --- |
-| <a href="14-05-02-train-cabin-route-review.png"><img src="14-05-02-train-cabin-route-review.png" alt="14-05 — variation 02" width="300"></a><br><code>14-05-02-train-cabin-route-review.png</code> |  |  |
 <a id="14-06"></a>
 ## 14-06 — Arrival in the desert
 
@@ -73,15 +67,15 @@ Prompt: [14-06 — Arrival in the desert](../../framework/prompts/14-06-arrival-
 | --- | --- | --- |
 | <a href="14-06-01-arrival-in-the-desert.png"><img src="14-06-01-arrival-in-the-desert.png" alt="14-06 — variation 01" width="300"></a><br><code>14-06-01-arrival-in-the-desert.png</code> | <a href="14-06-02-arrival-in-the-desert.png"><img src="14-06-02-arrival-in-the-desert.png" alt="14-06 — variation 02" width="300"></a><br><code>14-06-02-arrival-in-the-desert.png</code> | <a href="14-06-03-arrival-in-the-desert.png"><img src="14-06-03-arrival-in-the-desert.png" alt="14-06 — variation 03" width="300"></a><br><code>14-06-03-arrival-in-the-desert.png</code> |
 
-| Variation 04 | Variation 05 |  |
+| Variation 04 | Variation 05 | Variation 06 |
 | --- | --- | --- |
-| <a href="14-06-04-arrival-in-the-desert.png"><img src="14-06-04-arrival-in-the-desert.png" alt="14-06 — variation 04" width="300"></a><br><code>14-06-04-arrival-in-the-desert.png</code> | <a href="14-06-05-arrival-in-the-desert.png"><img src="14-06-05-arrival-in-the-desert.png" alt="14-06 — variation 05" width="300"></a><br><code>14-06-05-arrival-in-the-desert.png</code> |  |
+| <a href="14-06-04-arrival-in-the-desert.png"><img src="14-06-04-arrival-in-the-desert.png" alt="14-06 — variation 04" width="300"></a><br><code>14-06-04-arrival-in-the-desert.png</code> | <a href="14-06-05-arrival-in-the-desert.png"><img src="14-06-05-arrival-in-the-desert.png" alt="14-06 — variation 05" width="300"></a><br><code>14-06-05-arrival-in-the-desert.png</code> | <a href="14-06-06-arrival-in-the-desert.png"><img src="14-06-06-arrival-in-the-desert.png" alt="14-06 — variation 06" width="300"></a><br><code>14-06-06-arrival-in-the-desert.png</code> |
 
-
-
-| Variation 06 |  |  |
+| Variation 07 |  |  |
 | --- | --- | --- |
-| <a href="14-06-06-arrival-in-the-desert.png"><img src="14-06-06-arrival-in-the-desert.png" alt="14-06 — variation 06" width="300"></a><br><code>14-06-06-arrival-in-the-desert.png</code> |  |  |
+| <a href="14-06-07-arrival-in-the-desert.png"><img src="14-06-07-arrival-in-the-desert.png" alt="14-06 — variation 07" width="300"></a><br><code>14-06-07-arrival-in-the-desert.png</code> |  |  |
+
+
 <a id="14-07"></a>
 ## 14-07 — Desert camp
 
@@ -91,9 +85,10 @@ Prompt: [14-07 — Desert camp](../../framework/prompts/14-07-desert-camp.md)
 | --- | --- | --- |
 | <a href="14-07-01-desert-camp.png"><img src="14-07-01-desert-camp.png" alt="14-07 — variation 01" width="300"></a><br><code>14-07-01-desert-camp.png</code> | <a href="14-07-02-desert-camp.png"><img src="14-07-02-desert-camp.png" alt="14-07 — variation 02" width="300"></a><br><code>14-07-02-desert-camp.png</code> | <a href="14-07-03-desert-camp.png"><img src="14-07-03-desert-camp.png" alt="14-07 — variation 03" width="300"></a><br><code>14-07-03-desert-camp.png</code> |
 
-| Variation 04 | Variation 05 |  |
+| Variation 04 | Variation 05 | Variation 06 |
 | --- | --- | --- |
-| <a href="14-07-04-desert-camp.png"><img src="14-07-04-desert-camp.png" alt="14-07 — variation 04" width="300"></a><br><code>14-07-04-desert-camp.png</code> | <a href="14-07-05-desert-camp.png"><img src="14-07-05-desert-camp.png" alt="14-07 — variation 05" width="300"></a><br><code>14-07-05-desert-camp.png</code> |  |
+| <a href="14-07-04-desert-camp.png"><img src="14-07-04-desert-camp.png" alt="14-07 — variation 04" width="300"></a><br><code>14-07-04-desert-camp.png</code> | <a href="14-07-05-desert-camp.png"><img src="14-07-05-desert-camp.png" alt="14-07 — variation 05" width="300"></a><br><code>14-07-05-desert-camp.png</code> | <a href="14-07-06-desert-camp.png"><img src="14-07-06-desert-camp.png" alt="14-07 — variation 06" width="300"></a><br><code>14-07-06-desert-camp.png</code> |
+
 
 <a id="14-08"></a>
 ## 14-08 — Desert walk with cargo mule
@@ -104,6 +99,7 @@ Prompt: [14-08 — Desert walk with cargo mule](../../framework/prompts/14-08-de
 | --- | --- | --- |
 | <a href="14-08-01-desert-walk-with-cargo-mule.png"><img src="14-08-01-desert-walk-with-cargo-mule.png" alt="14-08 — variation 01" width="300"></a><br><code>14-08-01-desert-walk-with-cargo-mule.png</code> | <a href="14-08-02-desert-walk-with-cargo-mule.png"><img src="14-08-02-desert-walk-with-cargo-mule.png" alt="14-08 — variation 02" width="300"></a><br><code>14-08-02-desert-walk-with-cargo-mule.png</code> | <a href="14-08-03-desert-walk-with-cargo-mule.png"><img src="14-08-03-desert-walk-with-cargo-mule.png" alt="14-08 — variation 03" width="300"></a><br><code>14-08-03-desert-walk-with-cargo-mule.png</code> |
 
+
 <a id="14-09"></a>
 ## 14-09 — Sandstone slot canyons
 
@@ -112,6 +108,7 @@ Prompt: [14-09 — Sandstone slot canyons](../../framework/prompts/14-09-sandsto
 | Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
 | <a href="14-09-01-sandstone-slot-canyons.png"><img src="14-09-01-sandstone-slot-canyons.png" alt="14-09 — variation 01" width="300"></a><br><code>14-09-01-sandstone-slot-canyons.png</code> | <a href="14-09-02-sandstone-slot-canyons.png"><img src="14-09-02-sandstone-slot-canyons.png" alt="14-09 — variation 02" width="300"></a><br><code>14-09-02-sandstone-slot-canyons.png</code> | <a href="14-09-03-sandstone-slot-canyons.png"><img src="14-09-03-sandstone-slot-canyons.png" alt="14-09 — variation 03" width="300"></a><br><code>14-09-03-sandstone-slot-canyons.png</code> |
+
 
 <a id="14-10"></a>
 ## 14-10 — Porous sandstone cave network
@@ -122,6 +119,7 @@ Prompt: [14-10 — Porous sandstone cave network](../../framework/prompts/14-10-
 | --- | --- | --- |
 | <a href="14-10-01-porous-sandstone-caves.png"><img src="14-10-01-porous-sandstone-caves.png" alt="14-10 — variation 01" width="300"></a><br><code>14-10-01-porous-sandstone-caves.png</code> |  |  |
 
+
 <a id="14-11"></a>
 ## 14-11 — The rock-cut refuge
 
@@ -131,29 +129,35 @@ Prompt: [14-11 — The rock-cut refuge](../../framework/prompts/14-11-rock-cut-r
 | --- | --- | --- |
 | <a href="14-11-01-rock-cut-refuge.png"><img src="14-11-01-rock-cut-refuge.png" alt="14-11 — variation 01" width="300"></a><br><code>14-11-01-rock-cut-refuge.png</code> | <a href="14-11-02-rock-cut-refuge.png"><img src="14-11-02-rock-cut-refuge.png" alt="14-11 — variation 02" width="300"></a><br><code>14-11-02-rock-cut-refuge.png</code> | <a href="14-11-03-rock-cut-refuge.png"><img src="14-11-03-rock-cut-refuge.png" alt="14-11 — variation 03" width="300"></a><br><code>14-11-03-rock-cut-refuge.png</code> |
 
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-11-04-rock-cut-refuge.png"><img src="14-11-04-rock-cut-refuge.png" alt="14-11 — variation 04" width="300"></a><br><code>14-11-04-rock-cut-refuge.png</code> |  |  |
+
+
 <a id="14-12"></a>
 ## 14-12 — From constructed halls to natural caves
 
 Prompt: [14-12 — From constructed halls to natural caves](../../framework/prompts/14-12-from-constructed-halls-to-natural-caves.md)
 
-| Variation 01 | Variation 02 |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-12-01-from-constructed-halls-to-natural-caves.png"><img src="14-12-01-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 01" width="300"></a><br><code>14-12-01-from-constructed-halls-to-natural-caves.png</code> | <a href="14-12-02-from-constructed-halls-to-natural-caves.png"><img src="14-12-02-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 02" width="300"></a><br><code>14-12-02-from-constructed-halls-to-natural-caves.png</code> |  |
+| <a href="14-12-01-from-constructed-halls-to-natural-caves.png"><img src="14-12-01-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 01" width="300"></a><br><code>14-12-01-from-constructed-halls-to-natural-caves.png</code> | <a href="14-12-02-from-constructed-halls-to-natural-caves.png"><img src="14-12-02-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 02" width="300"></a><br><code>14-12-02-from-constructed-halls-to-natural-caves.png</code> | <a href="14-12-03-from-constructed-halls-to-natural-caves.png"><img src="14-12-03-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 03" width="300"></a><br><code>14-12-03-from-constructed-halls-to-natural-caves.png</code> |
+
 
 <a id="14-13"></a>
 ## 14-13 — Cargo robot handoff
 
 Prompt: [14-13 — Cargo robot handoff](../../framework/prompts/14-13-cargo-robot-handoff.md)
 
-| Variation 01 | Variation 02 |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-13-01-cargo-robot-handoff.png"><img src="14-13-01-cargo-robot-handoff.png" alt="14-13 — variation 01" width="300"></a><br><code>14-13-01-cargo-robot-handoff.png</code> | <a href="14-13-02-cargo-robot-handoff.png"><img src="14-13-02-cargo-robot-handoff.png" alt="14-13 — variation 02" width="300"></a><br><code>14-13-02-cargo-robot-handoff.png</code> |  |
+| <a href="14-13-01-cargo-robot-handoff.png"><img src="14-13-01-cargo-robot-handoff.png" alt="14-13 — variation 01" width="300"></a><br><code>14-13-01-cargo-robot-handoff.png</code> | <a href="14-13-02-cargo-robot-handoff.png"><img src="14-13-02-cargo-robot-handoff.png" alt="14-13 — variation 02" width="300"></a><br><code>14-13-02-cargo-robot-handoff.png</code> | <a href="14-13-03-cargo-robot-handoff.png"><img src="14-13-03-cargo-robot-handoff.png" alt="14-13 — variation 03" width="300"></a><br><code>14-13-03-cargo-robot-handoff.png</code> |
 
-
-
-| Variation 03 |  |  |
+| Variation 04 |  |  |
 | --- | --- | --- |
-| <a href="14-13-03-cargo-robot-handoff.png"><img src="14-13-03-cargo-robot-handoff.png" alt="14-13 — variation 03" width="300"></a><br><code>14-13-03-cargo-robot-handoff.png</code> |  |  |
+| <a href="14-13-04-cargo-robot-handoff.png"><img src="14-13-04-cargo-robot-handoff.png" alt="14-13 — variation 04" width="300"></a><br><code>14-13-04-cargo-robot-handoff.png</code> |  |  |
+
+
 <a id="14-14"></a>
 ## 14-14 — The underground lake camp
 
@@ -163,138 +167,160 @@ Prompt: [14-14 — The underground lake camp](../../framework/prompts/14-14-unde
 | --- | --- | --- |
 | <a href="14-14-01-underground-lake-camp.png"><img src="14-14-01-underground-lake-camp.png" alt="14-14 — variation 01" width="300"></a><br><code>14-14-01-underground-lake-camp.png</code> | <a href="14-14-02-underground-lake-camp.png"><img src="14-14-02-underground-lake-camp.png" alt="14-14 — variation 02" width="300"></a><br><code>14-14-02-underground-lake-camp.png</code> | <a href="14-14-03-underground-lake-camp.png"><img src="14-14-03-underground-lake-camp.png" alt="14-14 — variation 03" width="300"></a><br><code>14-14-03-underground-lake-camp.png</code> |
 
+
 <a id="14-15"></a>
-## 14-15 — Dive staging
+## 14-15 — Vertical cave descent
 
-Prompt: [14-15 — Dive staging](../../framework/prompts/14-15-dive-staging.md)
-
-| Variation 01 | Variation 02 | Variation 03 |
-| --- | --- | --- |
-| <a href="14-15-01-dive-staging.png"><img src="14-15-01-dive-staging.png" alt="14-15 — variation 01" width="300"></a><br><code>14-15-01-dive-staging.png</code> | <a href="14-15-02-dive-staging.png"><img src="14-15-02-dive-staging.png" alt="14-15 — variation 02" width="300"></a><br><code>14-15-02-dive-staging.png</code> | <a href="14-15-03-dive-staging.png"><img src="14-15-03-dive-staging.png" alt="14-15 — variation 03" width="300"></a><br><code>14-15-03-dive-staging.png</code> |
-
-<a id="14-16"></a>
-## 14-16 — Vertical cave descent
-
-Prompt: [14-16 — Vertical cave descent](../../framework/prompts/14-16-vertical-cave-descent.md)
+Prompt: [14-15 — Vertical cave descent](../../framework/prompts/14-15-vertical-cave-descent.md)
 
 | Variation 01 | Variation 02 |  |
 | --- | --- | --- |
-| <a href="14-16-01-vertical-cave-descent.png"><img src="14-16-01-vertical-cave-descent.png" alt="14-16 — variation 01" width="300"></a><br><code>14-16-01-vertical-cave-descent.png</code> | <a href="14-16-02-vertical-cave-descent.png"><img src="14-16-02-vertical-cave-descent.png" alt="14-16 — variation 02" width="300"></a><br><code>14-16-02-vertical-cave-descent.png</code> |  |
+| <a href="14-15-01-vertical-cave-descent.png"><img src="14-15-01-vertical-cave-descent.png" alt="14-15 — variation 01" width="300"></a><br><code>14-15-01-vertical-cave-descent.png</code> | <a href="14-15-02-vertical-cave-descent.png"><img src="14-15-02-vertical-cave-descent.png" alt="14-15 — variation 02" width="300"></a><br><code>14-15-02-vertical-cave-descent.png</code> |  |
 
-<a id="14-17"></a>
-## 14-17 — Cave descent with expedition haul bags
 
-Prompt: [14-17 — Cave descent with expedition haul bags](../../framework/prompts/14-17-cave-descent-with-haul-bags.md)
+<a id="14-16"></a>
+## 14-16 — Cave descent with expedition haul bags
+
+Prompt: [14-16 — Cave descent with expedition haul bags](../../framework/prompts/14-16-cave-descent-with-haul-bags.md)
 
 | Variation 01 |  |  |
 | --- | --- | --- |
-| <a href="14-17-01-cave-descent-with-haul-bags.png"><img src="14-17-01-cave-descent-with-haul-bags.png" alt="14-17 — variation 01" width="300"></a><br><code>14-17-01-cave-descent-with-haul-bags.png</code> |  |  |
+| <a href="14-16-01-cave-descent-with-haul-bags.png"><img src="14-16-01-cave-descent-with-haul-bags.png" alt="14-16 — variation 01" width="300"></a><br><code>14-16-01-cave-descent-with-haul-bags.png</code> |  |  |
+
+
+<a id="14-17"></a>
+## 14-17 — Dive staging
+
+Prompt: [14-17 — Dive staging](../../framework/prompts/14-17-dive-staging.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-17-01-dive-staging.png"><img src="14-17-01-dive-staging.png" alt="14-17 — variation 01" width="300"></a><br><code>14-17-01-dive-staging.png</code> | <a href="14-17-02-dive-staging.png"><img src="14-17-02-dive-staging.png" alt="14-17 — variation 02" width="300"></a><br><code>14-17-02-dive-staging.png</code> | <a href="14-17-03-dive-staging.png"><img src="14-17-03-dive-staging.png" alt="14-17 — variation 03" width="300"></a><br><code>14-17-03-dive-staging.png</code> |
+
 
 <a id="14-18"></a>
-## 14-18 — The underwater traverse
+## 14-18 — Wide underwater traverse
 
-Prompt: [14-18 — The underwater traverse](../../framework/prompts/14-18-underwater-traverse.md)
+Prompt: [14-18 — Wide underwater traverse](../../framework/prompts/14-18-underwater-traverse.md)
 
 | Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
 | <a href="14-18-01-underwater-traverse.png"><img src="14-18-01-underwater-traverse.png" alt="14-18 — variation 01" width="300"></a><br><code>14-18-01-underwater-traverse.png</code> | <a href="14-18-02-underwater-traverse.png"><img src="14-18-02-underwater-traverse.png" alt="14-18 — variation 02" width="300"></a><br><code>14-18-02-underwater-traverse.png</code> | <a href="14-18-03-underwater-traverse.png"><img src="14-18-03-underwater-traverse.png" alt="14-18 — variation 03" width="300"></a><br><code>14-18-03-underwater-traverse.png</code> |
 
-| Variation 04 | Variation 05 |  |
+| Variation 04 |  |  |
 | --- | --- | --- |
-| <a href="14-18-04-underwater-traverse.png"><img src="14-18-04-underwater-traverse.png" alt="14-18 — variation 04" width="300"></a><br><code>14-18-04-underwater-traverse.png</code> | <a href="14-18-05-underwater-traverse.png"><img src="14-18-05-underwater-traverse.png" alt="14-18 — variation 05" width="300"></a><br><code>14-18-05-underwater-traverse.png</code> |  |
+| <a href="14-18-04-underwater-traverse.png"><img src="14-18-04-underwater-traverse.png" alt="14-18 — variation 04" width="300"></a><br><code>14-18-04-underwater-traverse.png</code> |  |  |
 
 
-
-| Variation 06 | Variation 07 |  |
-| --- | --- | --- |
-| <a href="14-18-06-underwater-traverse.png"><img src="14-18-06-underwater-traverse.png" alt="14-18 — variation 06" width="300"></a><br><code>14-18-06-underwater-traverse.png</code> | <a href="14-18-07-underwater-traverse.png"><img src="14-18-07-underwater-traverse.png" alt="14-18 — variation 07" width="300"></a><br><code>14-18-07-underwater-traverse.png</code> |  |
 <a id="14-19"></a>
-## 14-19 — Far-side emergence
+## 14-19 — Close underwater traverse
 
-Prompt: [14-19 — Far-side emergence](../../framework/prompts/14-19-far-side-emergence.md)
+Prompt: [14-19 — Close underwater traverse](../../framework/prompts/14-19-underwater-close-traverse.md)
 
-| Variation 01 | Variation 02 |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-19-01-far-side-emergence.png"><img src="14-19-01-far-side-emergence.png" alt="14-19 — variation 01" width="300"></a><br><code>14-19-01-far-side-emergence.png</code> | <a href="14-19-02-far-side-emergence.png"><img src="14-19-02-far-side-emergence.png" alt="14-19 — variation 02" width="300"></a><br><code>14-19-02-far-side-emergence.png</code> |  |
+| <a href="14-19-01-underwater-traverse.png"><img src="14-19-01-underwater-traverse.png" alt="14-19 — variation 01" width="300"></a><br><code>14-19-01-underwater-traverse.png</code> | <a href="14-19-02-underwater-traverse.png"><img src="14-19-02-underwater-traverse.png" alt="14-19 — variation 02" width="300"></a><br><code>14-19-02-underwater-traverse.png</code> | <a href="14-19-03-underwater-traverse.png"><img src="14-19-03-underwater-traverse.png" alt="14-19 — variation 03" width="300"></a><br><code>14-19-03-underwater-traverse.png</code> |
+
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-19-04-underwater-close-traverse.png"><img src="14-19-04-underwater-close-traverse.png" alt="14-19 — variation 04" width="300"></a><br><code>14-19-04-underwater-close-traverse.png</code> |  |  |
+
 
 <a id="14-20"></a>
-## 14-20 — Far-side logistics point
+## 14-20 — Far-side emergence
 
-Prompt: [14-20 — Far-side logistics point](../../framework/prompts/14-20-far-side-logistics-point.md)
+Prompt: [14-20 — Far-side emergence](../../framework/prompts/14-20-far-side-emergence.md)
 
-| Variation 01 | Variation 02 | Variation 03 |
+| Variation 01 | Variation 02 |  |
 | --- | --- | --- |
-| <a href="14-20-01-far-side-logistics-point.png"><img src="14-20-01-far-side-logistics-point.png" alt="14-20 — variation 01" width="300"></a><br><code>14-20-01-far-side-logistics-point.png</code> | <a href="14-20-02-far-side-logistics-point.png"><img src="14-20-02-far-side-logistics-point.png" alt="14-20 — variation 02" width="300"></a><br><code>14-20-02-far-side-logistics-point.png</code> | <a href="14-20-03-far-side-logistics-point.png"><img src="14-20-03-far-side-logistics-point.png" alt="14-20 — variation 03" width="300"></a><br><code>14-20-03-far-side-logistics-point.png</code> |
+| <a href="14-20-01-far-side-emergence.png"><img src="14-20-01-far-side-emergence.png" alt="14-20 — variation 01" width="300"></a><br><code>14-20-01-far-side-emergence.png</code> | <a href="14-20-02-far-side-emergence.png"><img src="14-20-02-far-side-emergence.png" alt="14-20 — variation 02" width="300"></a><br><code>14-20-02-far-side-emergence.png</code> |  |
 
-| Variation 04 |  |  |
-| --- | --- | --- |
-| <a href="14-20-04-far-side-logistics-point.png"><img src="14-20-04-far-side-logistics-point.png" alt="14-20 — variation 04" width="300"></a><br><code>14-20-04-far-side-logistics-point.png</code> |  |  |
 
 <a id="14-21"></a>
-## 14-21 — Tropical cave ascent
+## 14-21 — Far-side logistics point
 
-Prompt: [14-21 — Tropical cave ascent](../../framework/prompts/14-21-tropical-cave-ascent.md)
-
-| Variation 01 | Variation 02 | Variation 03 |
-| --- | --- | --- |
-| <a href="14-21-01-tropical-cave-ascent.png"><img src="14-21-01-tropical-cave-ascent.png" alt="14-21 — variation 01" width="300"></a><br><code>14-21-01-tropical-cave-ascent.png</code> | <a href="14-21-02-tropical-cave-ascent.png"><img src="14-21-02-tropical-cave-ascent.png" alt="14-21 — variation 02" width="300"></a><br><code>14-21-02-tropical-cave-ascent.png</code> | <a href="14-21-03-tropical-cave-ascent.png"><img src="14-21-03-tropical-cave-ascent.png" alt="14-21 — variation 03" width="300"></a><br><code>14-21-03-tropical-cave-ascent.png</code> |
-
-<a id="14-22"></a>
-## 14-22 — The jungle footpath
-
-Prompt: [14-22 — The jungle footpath](../../framework/prompts/14-22-jungle-footpath.md)
+Prompt: [14-21 — Far-side logistics point](../../framework/prompts/14-21-far-side-logistics-point.md)
 
 | Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-22-01-jungle-footpath.png"><img src="14-22-01-jungle-footpath.png" alt="14-22 — variation 01" width="300"></a><br><code>14-22-01-jungle-footpath.png</code> | <a href="14-22-02-jungle-footpath.png"><img src="14-22-02-jungle-footpath.png" alt="14-22 — variation 02" width="300"></a><br><code>14-22-02-jungle-footpath.png</code> | <a href="14-22-03-jungle-footpath.png"><img src="14-22-03-jungle-footpath.png" alt="14-22 — variation 03" width="300"></a><br><code>14-22-03-jungle-footpath.png</code> |
-
-<a id="14-23"></a>
-## 14-23 — Waiting beside the railway
-
-Prompt: [14-23 — Waiting beside the railway](../../framework/prompts/14-23-waiting-beside-railway.md)
-
-| Variation 01 | Variation 02 |  |
-| --- | --- | --- |
-| <a href="14-23-01-waiting-beside-railway.png"><img src="14-23-01-waiting-beside-railway.png" alt="14-23 — variation 01" width="300"></a><br><code>14-23-01-waiting-beside-railway.png</code> | <a href="14-23-02-waiting-beside-railway.png"><img src="14-23-02-waiting-beside-railway.png" alt="14-23 — variation 02" width="300"></a><br><code>14-23-02-waiting-beside-railway.png</code> |  |
-
-<a id="14-24"></a>
-## 14-24 — Mini-train pickup
-
-Prompt: [14-24 — Mini-train pickup](../../framework/prompts/14-24-mini-train-pickup.md)
-
-| Variation 01 | Variation 02 |  |
-| --- | --- | --- |
-| <a href="14-24-01-mini-train-pickup.png"><img src="14-24-01-mini-train-pickup.png" alt="14-24 — variation 01" width="300"></a><br><code>14-24-01-mini-train-pickup.png</code> | <a href="14-24-02-mini-train-pickup.png"><img src="14-24-02-mini-train-pickup.png" alt="14-24 — variation 02" width="300"></a><br><code>14-24-02-mini-train-pickup.png</code> |  |
-
-
-
-| Variation 03 |  |  |
-| --- | --- | --- |
-| <a href="14-24-03-mini-train-pickup.png"><img src="14-24-03-mini-train-pickup.png" alt="14-24 — variation 03" width="300"></a><br><code>14-24-03-mini-train-pickup.png</code> |  |  |
-<a id="14-25"></a>
-## 14-25 — Ride to the gathering
-
-Prompt: [14-25 — Ride to the gathering](../../framework/prompts/14-25-ride-to-the-gathering.md)
-
-| Variation 01 | Variation 02 |  |
-| --- | --- | --- |
-| <a href="14-25-01-ride-to-the-gathering.png"><img src="14-25-01-ride-to-the-gathering.png" alt="14-25 — variation 01" width="300"></a><br><code>14-25-01-ride-to-the-gathering.png</code> | <a href="14-25-02-ride-to-the-gathering.png"><img src="14-25-02-ride-to-the-gathering.png" alt="14-25 — variation 02" width="300"></a><br><code>14-25-02-ride-to-the-gathering.png</code> |  |
-
-
-
-| Variation 03 |  |  |
-| --- | --- | --- |
-| <a href="14-25-03-ride-to-the-gathering.png"><img src="14-25-03-ride-to-the-gathering.png" alt="14-25 — variation 03" width="300"></a><br><code>14-25-03-ride-to-the-gathering.png</code> |  |  |
-<a id="14-26"></a>
-## 14-26 — Arrival and gathering
-
-Prompt: [14-26 — Arrival and gathering](../../framework/prompts/14-26-arrival-and-gathering.md)
-
-| Variation 01 | Variation 02 | Variation 03 |
-| --- | --- | --- |
-| <a href="14-26-01-arrival-and-gathering.png"><img src="14-26-01-arrival-and-gathering.png" alt="14-26 — variation 01" width="300"></a><br><code>14-26-01-arrival-and-gathering.png</code> | <a href="14-26-02-arrival-and-gathering.png"><img src="14-26-02-arrival-and-gathering.png" alt="14-26 — variation 02" width="300"></a><br><code>14-26-02-arrival-and-gathering.png</code> | <a href="14-26-03-arrival-and-gathering.png"><img src="14-26-03-arrival-and-gathering.png" alt="14-26 — variation 03" width="300"></a><br><code>14-26-03-arrival-and-gathering.png</code> |
-
+| <a href="14-21-01-far-side-logistics-point.png"><img src="14-21-01-far-side-logistics-point.png" alt="14-21 — variation 01" width="300"></a><br><code>14-21-01-far-side-logistics-point.png</code> | <a href="14-21-02-far-side-logistics-point.png"><img src="14-21-02-far-side-logistics-point.png" alt="14-21 — variation 02" width="300"></a><br><code>14-21-02-far-side-logistics-point.png</code> | <a href="14-21-03-far-side-logistics-point.png"><img src="14-21-03-far-side-logistics-point.png" alt="14-21 — variation 03" width="300"></a><br><code>14-21-03-far-side-logistics-point.png</code> |
 
 | Variation 04 |  |  |
 | --- | --- | --- |
-| <a href="14-26-04-arrival-and-gathering.png"><img src="14-26-04-arrival-and-gathering.png" alt="14-26 — variation 04" width="300"></a><br><code>14-26-04-arrival-and-gathering.png</code> |  |  |
+| <a href="14-21-04-far-side-logistics-point.png"><img src="14-21-04-far-side-logistics-point.png" alt="14-21 — variation 04" width="300"></a><br><code>14-21-04-far-side-logistics-point.png</code> |  |  |
+
+
+<a id="14-22"></a>
+## 14-22 — Tropical cave ascent
+
+Prompt: [14-22 — Tropical cave ascent](../../framework/prompts/14-22-tropical-cave-ascent.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-22-01-tropical-cave-ascent.png"><img src="14-22-01-tropical-cave-ascent.png" alt="14-22 — variation 01" width="300"></a><br><code>14-22-01-tropical-cave-ascent.png</code> | <a href="14-22-02-tropical-cave-ascent.png"><img src="14-22-02-tropical-cave-ascent.png" alt="14-22 — variation 02" width="300"></a><br><code>14-22-02-tropical-cave-ascent.png</code> | <a href="14-22-03-tropical-cave-ascent.png"><img src="14-22-03-tropical-cave-ascent.png" alt="14-22 — variation 03" width="300"></a><br><code>14-22-03-tropical-cave-ascent.png</code> |
+
+
+<a id="14-23"></a>
+## 14-23 — Jungle footpath
+
+Prompt: [14-23 — Jungle footpath](../../framework/prompts/14-23-jungle-footpath.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-23-01-jungle-footpath.png"><img src="14-23-01-jungle-footpath.png" alt="14-23 — variation 01" width="300"></a><br><code>14-23-01-jungle-footpath.png</code> | <a href="14-23-02-jungle-footpath.png"><img src="14-23-02-jungle-footpath.png" alt="14-23 — variation 02" width="300"></a><br><code>14-23-02-jungle-footpath.png</code> | <a href="14-23-03-jungle-footpath.png"><img src="14-23-03-jungle-footpath.png" alt="14-23 — variation 03" width="300"></a><br><code>14-23-03-jungle-footpath.png</code> |
+
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-23-04-jungle-footpath.png"><img src="14-23-04-jungle-footpath.png" alt="14-23 — variation 04" width="300"></a><br><code>14-23-04-jungle-footpath.png</code> |  |  |
+
+
+<a id="14-24"></a>
+## 14-24 — Waiting beside railway
+
+Prompt: [14-24 — Waiting beside railway](../../framework/prompts/14-24-waiting-beside-railway.md)
+
+| Variation 01 | Variation 02 |  |
+| --- | --- | --- |
+| <a href="14-24-01-waiting-beside-railway.png"><img src="14-24-01-waiting-beside-railway.png" alt="14-24 — variation 01" width="300"></a><br><code>14-24-01-waiting-beside-railway.png</code> | <a href="14-24-02-waiting-beside-railway.png"><img src="14-24-02-waiting-beside-railway.png" alt="14-24 — variation 02" width="300"></a><br><code>14-24-02-waiting-beside-railway.png</code> |  |
+
+
+<a id="14-25"></a>
+## 14-25 — Mini-train pickup
+
+Prompt: [14-25 — Mini-train pickup](../../framework/prompts/14-25-mini-train-pickup.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-25-01-mini-train-pickup.png"><img src="14-25-01-mini-train-pickup.png" alt="14-25 — variation 01" width="300"></a><br><code>14-25-01-mini-train-pickup.png</code> | <a href="14-25-02-mini-train-pickup.png"><img src="14-25-02-mini-train-pickup.png" alt="14-25 — variation 02" width="300"></a><br><code>14-25-02-mini-train-pickup.png</code> | <a href="14-25-03-mini-train-pickup.png"><img src="14-25-03-mini-train-pickup.png" alt="14-25 — variation 03" width="300"></a><br><code>14-25-03-mini-train-pickup.png</code> |
+
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-25-04-mini-train-pickup.png"><img src="14-25-04-mini-train-pickup.png" alt="14-25 — variation 04" width="300"></a><br><code>14-25-04-mini-train-pickup.png</code> |  |  |
+
+
+<a id="14-26"></a>
+## 14-26 — Ride to the gathering
+
+Prompt: [14-26 — Ride to the gathering](../../framework/prompts/14-26-ride-to-the-gathering.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-26-01-ride-to-the-gathering.png"><img src="14-26-01-ride-to-the-gathering.png" alt="14-26 — variation 01" width="300"></a><br><code>14-26-01-ride-to-the-gathering.png</code> | <a href="14-26-02-ride-to-the-gathering.png"><img src="14-26-02-ride-to-the-gathering.png" alt="14-26 — variation 02" width="300"></a><br><code>14-26-02-ride-to-the-gathering.png</code> | <a href="14-26-03-ride-to-the-gathering.png"><img src="14-26-03-ride-to-the-gathering.png" alt="14-26 — variation 03" width="300"></a><br><code>14-26-03-ride-to-the-gathering.png</code> |
+
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-26-04-ride-to-the-gathering.png"><img src="14-26-04-ride-to-the-gathering.png" alt="14-26 — variation 04" width="300"></a><br><code>14-26-04-ride-to-the-gathering.png</code> |  |  |
+
+
+<a id="14-27"></a>
+## 14-27 — Arrival and gathering
+
+Prompt: [14-27 — Arrival and gathering](../../framework/prompts/14-27-arrival-and-gathering.md)
+
+| Variation 01 | Variation 02 | Variation 03 |
+| --- | --- | --- |
+| <a href="14-27-01-arrival-and-gathering.png"><img src="14-27-01-arrival-and-gathering.png" alt="14-27 — variation 01" width="300"></a><br><code>14-27-01-arrival-and-gathering.png</code> | <a href="14-27-02-arrival-and-gathering.png"><img src="14-27-02-arrival-and-gathering.png" alt="14-27 — variation 02" width="300"></a><br><code>14-27-02-arrival-and-gathering.png</code> | <a href="14-27-03-arrival-and-gathering.png"><img src="14-27-03-arrival-and-gathering.png" alt="14-27 — variation 03" width="300"></a><br><code>14-27-03-arrival-and-gathering.png</code> |
+
+| Variation 04 | Variation 05 |  |
+| --- | --- | --- |
+| <a href="14-27-04-arrival-and-gathering.png"><img src="14-27-04-arrival-and-gathering.png" alt="14-27 — variation 04" width="300"></a><br><code>14-27-04-arrival-and-gathering.png</code> | <a href="14-27-05-arrival-and-gathering.png"><img src="14-27-05-arrival-and-gathering.png" alt="14-27 — variation 05" width="300"></a><br><code>14-27-05-arrival-and-gathering.png</code> |  |

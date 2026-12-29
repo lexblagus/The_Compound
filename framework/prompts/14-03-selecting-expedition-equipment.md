@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Selecting expedition equipment. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-03](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-03-selecting-expedition-equipment.png)
+**Outputs:** [14-03](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-03-selecting-expedition-equipment.png), [14-03-04-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png)
 
 ## Prompt — variation 01
 
@@ -41,3 +41,15 @@ Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrob
 ## Hair continuity
 
 Hair continuity: a neat high bun/updo, with the familiar front fringe clearly visible.
+
+## New prompt — variation 04
+
+Create a new horizontal 3:2 cinematic documentary photograph in the enormous downtown adventure-gear market. Several parked, independently motorized freight wagons are opened as separate maintained shops with clear aisles: surfing, sailing, caving, diving, climbing, trekking, desert touring and companion robots. In the foreground I compare a folded chart, rugged GPS, foldable tablet and communicator at a navigation counter. Other shoppers plan over maps on café sofas or browse equipment. I wear an elegant modern dress and the established black pointed stiletto heels, naturally focused on shopping rather than posing. Make the market feel spacious, useful and socially lived-in; no readable store signs, brand logos or fantasy clutter.
+
+### Reference guidance for variation 04
+
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [train-family-06](../references/trains/train-family-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-03-02-selecting-expedition-equipment](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for the relevant identity, scene, wardrobe, train or equipment details.

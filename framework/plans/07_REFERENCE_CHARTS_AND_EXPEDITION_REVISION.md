@@ -2,91 +2,105 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** The body-derived `me-shadow-01` and current train charts are in place. `train-family-06` is the current family reference; `expedition-mini-train-04` and `mini-train-cabin-04` define the Expedition train. The next image pass covers all 26 Expedition scenes. No Expedition images have been regenerated for this pass.
+**Status:** Complete. The reference organization is committed separately. The prompts, story order and catalog now cover 27 scenes and 90 images, including 13 new candidates. All pre-pass images remain in the catalog.
 
 ## Purpose
 
-Use the approved visual references to prepare a coherent, full-series refresh of the Expedition. Update prompts and story guidance first, resolve the train-chart gap below, then freeze the output list and batch plan before generating.
+Apply the approved train and people references to the selected Expedition scenes. Preserve all earlier generations, put every scene and variation in narrative order, separate the wide and close underwater views, and update prompts, story links and the lightbox catalog.
 
-## Reference library and active charts
+## Reference library
 
-Keep the reference library flat within three categories:
+The root [Visual references page](../references/README.md) is the index. Its subpages are [People](../references/people.md), [Trains](../references/trains.md) and [Other](../references/etc.md). Canon pages show canonical sheets only; historical generations remain in the category-folder READMEs.
 
-- `framework/references/people/` — identity, body, paired-body, wardrobe and personal technical-gear sheets.
-- `framework/references/trains/` — standard train family, coupler, Expedition exterior and cabin charts.
-- `framework/references/etc/` — environmental and other one-off references.
-
-Do not create subfolders. The root reference page is the index; the detail pages are `people.md`, `trains.md` and `etc.md`. Preserve older numbered sheets as history and attach the actual current sheets to image prompts.
-
-- Personal identity and body: `me-face-10`, `me-body-08`, `me-shadow-01`.
+- Identity and proportions: `me-face-10`, `me-body-08`, `me-shadow-01`.
 - Flexible city wardrobe: `me-wardrobe-06`.
 - Activity-specific technical gear: `me-technical-gear-04`.
-- Current standard train family: `train-family-06`.
-- Current Expedition exterior and narrow cabin: `expedition-mini-train-04` and `mini-train-cabin-04`.
-- The mechanical/service coupler chart `train-coupler-00` remains approved and unchanged.
+- Standard vehicle family: `train-family-06`.
+- Expedition consist and narrow sleeper cabin: `expedition-mini-train-04` and `mini-train-cabin-04`.
+- The approved mechanical/service coupler: `train-coupler-00`.
 
-`train-family-06` uses the photorealistic catalog treatment preferred in 01 and 02, a featureless 1.8 m silhouette derived from `me-body-08`, and the corrected end-on front/rear orientation. Its labels specify a 0.5 m micro-freight pod, a 2 m × 1 m × 2 m city mini-train, a 10 m × 5 m × 2.5 m standard wagon and a 20 m × 10 m × 2.5 m large carrier. The large carrier must read as twice the standard wagon’s length and width, with the same height. There must be no stray 5 m label on the large carrier.
+Use each chart only for the feature it defines. Keep the standard city mini-train distinct from the longer Expedition sleeper cabin. Keep train ends orthographic and wheels correctly oriented. Do not invent transfer ramps, transfer decks or lateral couplings before the owner supplies connection drawings.
 
-### Known train-family chart gaps and deferred transfer design
+## Confirmed continuity
 
-The current `train-family-06` does not communicate one shared true scale reliably across every vehicle. Its labeled dimensions are the engineering authority; do not infer exact dimensions from rendered pixels. If the family chart is revised, keep the same 1.8 m silhouette beside each relevant class and use one shared drawing scale where the layout allows. If a scale break is necessary, mark it plainly. Keep the large carrier visibly twice the standard wagon’s length and width, with the same height.
+- **Identity and proportions:** Attach the current face and body sheets whenever I am visible. Preserve the approved face proportions and aligned eyes, dark-brown eyes, subtle auburn-red hair color, and opaque matte-black eyeliner. Do not let equipment requirements expose hair or face where the equipment should cover them.
+- The Expedition train is one dark-charcoal enclosed passenger car and exactly two matching open freight cars. Every car has its own motors and autonomous controls. The sleeper passenger car is longer than the standard city car but keeps the standard width and height.
+- Exactly two identical cargo mules appear in the expedition, matching in model and size. Do not add a third mule or a smaller quadruped survey robot. Fixed survey/localization routers can mark mapped routes.
+- Scene 14-01’s home is a personal hall inside the coastal-cliff compound, roughly 300 m above the shoreline. Its lake-facing glazing is about 20 m tall. Keep the already-selected image; this detail guides future versions only.
+- Scene 14-01 is the only barefoot scene. The same black pointed stilettos continue through 14-02–14-05. Hair remains scene-specific: loose in 14-01, high bun with fringe in 14-02–14-05, loose in 14-06–14-12, then the previously established styling through the remaining scenes. The sealed hood covers all hair underwater in 14-18–14-19; emergence at 14-20 shows wet hair.
+- The desert mantle is a generous, light, integrated layer over a sand-colored technical base, not ragged fabric thrown over a contrasting suit. Keep the approved look and oversized feminine sunglasses where appropriate.
+- Scene 14-07 uses a full-size technical tent with room for a tall adult and a proper vestibule, not a small igloo tent. Water rides in a discreet belly-chassis tank on each cargo mule, never in external bottles. The desert has bare sand and rock, without greenery.
+- Constructed halls in 14-11–14-13 are old carved spaces, not a powered settlement. No wires, pipes, ducts or technical tubes; only sparse fiber-optic lighting and small survey/localization routers. At 14-13, the route reaches the outdoor railway through a carved corridor and a small cave exit, not an elevator.
+- Underwater scenes 14-18 and 14-19 show a sealed diving hood and mask; only the eyes are visible. The tablet screen faces inward toward the diver, and the camera sees its rear casing and straps. The wide scene is 14-18; close-framed views belong to 14-19. Keep varied geological forms and localize color to the material and torchlight.
+- The far-side logistics stop is natural rock with a few discrete survey sensors and lights, no tables or built structures.
+- The tropical footpath uses the relaxed floral mini dress, no cap or head accessory, and a genuinely large multi-day backpack with secured cave gear. Keep the established outfit continuity while waiting for the railway.
+- Do not redesign the established backpack. Keep the already approved design; size and load should fit each scene.
 
-A micro-freight loading ramp/deck for a standard wagon and a mini-train landing/transfer deck on a large carrier were requested. A later instruction said to remove the attachment concept until the owner supplies connection drawings. Therefore, do not invent or depict either transfer interface yet; keep lateral train coupling out, and use the current charts for vehicle appearance only. Once the owner provides the drawings, add the transfer details as a separate chart revision. Until then, avoid depicting a ramp, transfer deck or side connection in new images. Train-to-train couplers remain at vehicle ends only. Keep front and rear views orthographic, isolated and end-on, with wheelsets oriented correctly; keep side views true side elevations. Any revised family sheet becomes canonical only after review.
+## Final 27-scene order
 
-### Coupler
+| Scene | Story beat | Prompt |
+|---|---|---|
+| 14-01 | Bedroom and route planning | [Prompt](../prompts/14-01-bedroom-and-route-planning.md) |
+| 14-02 | Mini-train to downtown | [Prompt](../prompts/14-02-mini-train-to-downtown.md) |
+| 14-03 | Selecting expedition equipment | [Prompt](../prompts/14-03-selecting-expedition-equipment.md) |
+| 14-04 | Train and equipment setup | [Prompt](../prompts/14-04-train-and-equipment-setup.md) |
+| 14-05 | Train cabin route review | [Prompt](../prompts/14-05-train-cabin-route-review.md) |
+| 14-06 | Arrival in the desert | [Prompt](../prompts/14-06-arrival-in-the-desert.md) |
+| 14-07 | Desert camp | [Prompt](../prompts/14-07-desert-camp.md) |
+| 14-08 | Desert walk with cargo mule | [Prompt](../prompts/14-08-desert-walk-with-cargo-mule.md) |
+| 14-09 | Sandstone slot canyons | [Prompt](../prompts/14-09-sandstone-slot-canyons.md) |
+| 14-10 | Porous sandstone cave network | [Prompt](../prompts/14-10-porous-sandstone-caves.md) |
+| 14-11 | The rock-cut refuge | [Prompt](../prompts/14-11-rock-cut-refuge.md) |
+| 14-12 | From constructed halls to natural caves | [Prompt](../prompts/14-12-from-constructed-halls-to-natural-caves.md) |
+| 14-13 | Cargo robot handoff | [Prompt](../prompts/14-13-cargo-robot-handoff.md) |
+| 14-14 | The underground lake camp | [Prompt](../prompts/14-14-underground-lake-camp.md) |
+| 14-15 | Vertical cave descent | [Prompt](../prompts/14-15-vertical-cave-descent.md) |
+| 14-16 | Cave descent with expedition haul bags | [Prompt](../prompts/14-16-cave-descent-with-haul-bags.md) |
+| 14-17 | Dive staging | [Prompt](../prompts/14-17-dive-staging.md) |
+| 14-18 | Wide underwater traverse | [Prompt](../prompts/14-18-underwater-traverse.md) |
+| 14-19 | Close underwater traverse | [Prompt](../prompts/14-19-underwater-close-traverse.md) |
+| 14-20 | Far-side emergence | [Prompt](../prompts/14-20-far-side-emergence.md) |
+| 14-21 | Far-side logistics point | [Prompt](../prompts/14-21-far-side-logistics-point.md) |
+| 14-22 | Tropical cave ascent | [Prompt](../prompts/14-22-tropical-cave-ascent.md) |
+| 14-23 | Jungle footpath | [Prompt](../prompts/14-23-jungle-footpath.md) |
+| 14-24 | Waiting beside railway | [Prompt](../prompts/14-24-waiting-beside-railway.md) |
+| 14-25 | Mini-train pickup | [Prompt](../prompts/14-25-mini-train-pickup.md) |
+| 14-26 | Ride to the gathering | [Prompt](../prompts/14-26-ride-to-the-gathering.md) |
+| 14-27 | Arrival and gathering | [Prompt](../prompts/14-27-arrival-and-gathering.md) |
 
-Keep the approved compact end coupler. Its load-bearing mechanical lock is distinct from a retractable, automatically managed service connector for data, energy, potable/white water, gray water and black water on compatible standard wagons and large carriers. The service connector is protected and nearly flush when uncoupled. Do not draw lateral train coupling or a prominent hose bundle.
+The sequence is: inspect the vertical landing (15), move the expedition haul bags (16), then finish dive preparation (17).
 
-### Expedition train and cabin
+## Refresh set and preserved images
 
-Keep the Expedition consist distinct from the standard family: one dark-charcoal enclosed passenger car, approximately 2.6 m long × 1 m wide × 2 m high, coupled to exactly two matching open freight wagons. The passenger car is slightly longer than the standard city mini-train, not wider or taller. It has one seat that folds into a berth long enough for a tall adult. Every car is independently motorized and autonomous. City scenes generally use the standard single fixed seat; Expedition interiors use the extended berth cabin. Use the exterior and cabin charts consistently in train scenes.
+The repository had 77 images across 26 scenes before this pass. The scene split creates 27 scenes without removing or replacing any image. The refresh adds exactly 13 candidates: one per selected scene, appended after its current highest serial. The final catalog will therefore contain 90 images across 27 scenes.
 
-## Expedition-wide continuity
+| New candidate | Scene |
+|---|---|
+| `14-02-02-mini-train-to-downtown.png` | 14-02 |
+| `14-03-04-selecting-expedition-equipment.png` | 14-03 |
+| `14-04-03-train-and-equipment-setup.png` | 14-04 |
+| `14-06-07-arrival-in-the-desert.png` | 14-06 |
+| `14-07-06-desert-camp.png` | 14-07 |
+| `14-11-04-rock-cut-refuge.png` | 14-11 |
+| `14-12-03-from-constructed-halls-to-natural-caves.png` | 14-12 |
+| `14-13-04-cargo-robot-handoff.png` | 14-13 |
+| `14-19-04-underwater-close-traverse.png` | 14-19 |
+| `14-23-04-jungle-footpath.png` | 14-23 |
+| `14-25-04-mini-train-pickup.png` | 14-25 |
+| `14-26-04-ride-to-the-gathering.png` | 14-26 |
+| `14-27-05-arrival-and-gathering.png` | 14-27 |
 
-- **Identity and proportions:** Attach the current face and body sheets whenever I am visible. Preserve the approved face proportions, aligned eyes, dark-brown eyes, cherry-red hair and opaque matte-black eyeliner. Do not let equipment requirements expose hair or face where the equipment should cover them.
-- **Hair progression:** 14-01 hair loose; 14-02–14-05 high bun/updo with the familiar fringe; 14-06–14-12 loose; 14-13–14-21 retain the established scene-specific styling, including the approved 14-19-02; 14-22–14-26 retain their established styling. Vary only where this map permits.
-- **Footwear:** 14-01 is the only barefoot scene. In 14-02–14-05, use the same black pointed stiletto high heels shown in 14-03-02 and 14-04-01. Do not show slippers, flats, boots or bare feet in those four city/train scenes. Carry the 14-04 footwear through 14-05.
-- **Downtown market:** Keep 14-03 a large, spacious gear market built from specialist freight-wagon shops for surfing, sailing, caving, diving, climbing, trekking, desert touring and companion robots. Include the navigation counter with charts, GPS, foldable tablets and communicators, plus shoppers planning at cafés and sofas.
-- **Me and the trains:** Reuse `train-family-06` for the city vehicle and the Expedition exterior/cabin charts for the recurring personal consist. Maintain the same charcoal finish, dimensions, window and coupler design, car order and supported track perspective across 14-02, 14-04–14-06, 14-13 and 14-24–14-26. Do not mix the standard commuter cabin with the longer Expedition sleeper cabin.
-- **Cargo mules:** Use exactly two identical faceless quadruped cargo mules, the same model and size. Do not add a third or a smaller survey robot. Sensors on either mule can survey a waypoint. One mule may be secured in a freight wagon with its legs folded and restrained while its identical partner stays beside me.
-- **Packs and equipment:** Give visible packs a slightly geometric, structured silhouette, useful compartments and a few color accents. Use the Black Diamond Creek 50 only as loose inspiration; do not copy logos or exact product details.
-- **Sand wardrobe:** Use a sand/taupe technical base suit integrated with a very light, generous wind-catching mantle and head scarf. The outer layer has coherent attachment points, seams and construction with the base suit; it is not heavy, ragged or simply thrown over a contrasting black suit. Preserve the airy volume of 14-06-04. Keep oversized feminine sunglasses where the sand-gear look is appropriate.
-- **Desert terrain and support:** The 14-06–14-08 desert is harsh, bare sand and sandstone with distant canyon walls; no greenery in 14-08. A few subtle cave openings may appear where sand meets rock. Each cargo mule carries water in a discreet belly-chassis tank of about 10 litres, never external bottles or jugs. The 14-07 tent is a full-size technical backpacking tent inspired loosely by a Manaslu Discovery: room for a tall adult, elongated sleeping compartment, proper vestibule and technical structure, not a small igloo-style tent.
-- **Constructed caves:** In 14-11–14-13, old spider-cut halls gradually give way to natural geology. These are carved places, not powered settlements: no wiring, pipes, ducts or built service infrastructure. Sparse fiber-optic lighting and small survey/localization routers are the exceptions. At 14-13, reach the outdoor railway through the carved corridor and small cave-exit portal, with the train line just outside; align that view with the established portal viewpoint from 14-02. No elevator or artificial station inside the cavern. Preserve the gear exchange and folded-leg mule transfer.
-- **Underwater traverse:** All underwater depictions use a sealed hood and diving mask/goggles; only the eyes show through the lenses. The left-forearm tablet screen faces inward toward me; the camera sees its rear casing and straps, never a viewer-facing screen. Use a wide sense of scale in selected images, with the diver small against the cave. Vary geological forms. Localize color to material and lighting: pale calcite, iron-stained ochre, cool gray rock and dark green-blue water, not a uniform rainbow wash. Keep the established powerful torch beams, guideline and believable water clarity.
-- **Far-side cave:** At the 14-20 logistics point, rest on natural rock. Small survey sensors and individual lights may be fixed to the cave here and there, but there is no table, shelf, chair, station, shelter or built platform. Keep heavy gear on uneven natural stone and add restrained mud/mineral silt to boots, gloves, lower suit and pack at 14-20–14-21.
-- **Tropical exit:** 14-22 and 14-23 share the relaxed light floral mini dress and practical footwear; 14-22 carries the genuinely heavy multi-day backpack and secured cave gear. No cap or head accessory. The relaxed wardrobe replaces the technical suit after the cave ascent. Preserve the dress continuity while waiting for the train.
-- Preserve other approved story choices that are not contradicted by this plan, including the physically continuous route and the scale of the underwater chamber.
-
-## Prompt and narrative updates before generation
-
-### Edits already applied
-
-- The 14-01-only barefoot rule and matching black pointed stilettos for 14-02–14-05 are now recorded in the story, prompt index and scene prompts.
-- Underwater prompts 14-18-05 and 14-18-07 now specify an inward-facing tablet screen, rear casing toward camera, and the sealed mask/hood. The known faulty 14-18-05 image is no longer a visual input for 14-18-07.
-- The reference index and its People, Trains and Other pages now use the requested breadcrumb pattern.
-
-### Remaining prompt audit
-
-1. Check all 26 scene prompts against this plan and the active train/people/gear charts, especially reference inputs that show a known mistake. Keep images as references only for the features they get right.
-2. Ensure the parked/remote loading interface is not invented in scenes until the owner’s train-connection drawings define it.
-3. Update story and catalog links only after regenerated images are reviewed. Retain earlier numbered images and their lightbox links as history.
-
-## Full-series generation gate
-
-All 26 scenes are in scope for the next refresh. The repository currently contains 77 numbered Expedition images across those scenes. Do not overwrite or delete them. The number of new outputs is not yet frozen: choose whether the pass creates one new canon candidate per scene or refreshes every current variation. Add new generation serials after each scene’s existing maximum and update canonical catalog links only after review.
-
-A prior instruction explicitly exempted the 14-10 image from regeneration. The latest request to regenerate all Expedition images may supersede that exception; resolve it when freezing the output list. Keep batch sizes open until the output count is settled. The train-family scale and transfer-interface questions are recorded but do not block scenes that do not show those interfaces: use the current charts for appearance, use written dimensions in prompts, and do not depict a transfer ramp/deck until the owner’s drawings are available. Generate nothing until the prompt audit and output list are reviewed.
+All other existing images stay in their scene history. In particular, 14-18-04 remains the selected wide underwater image. Existing 14-18 variations 05–07 are now numbered 14-19-01–03 and remain historical close-scene candidates. The refresh exceptions, by the pre-reorder scene meanings, are: bedroom/planning (01), route review (05), desert walk (08), sandstone canyons (09), porous caves (10), underground lake camp (14), vertical descent (old 16), haul-bag descent (old 17), dive staging (old 15), far-side emergence (old 19), logistics point (old 20), tropical cave ascent (old 21), and waiting beside railway (old 23). Their files remain unchanged apart from the explicitly approved numbering.
 
 ## Work order
 
-1. Finish the prompt/story audit, including footwear, hair, train consistency, mule count, desert tent and water, cave construction, underwater tablet/mask, far-side natural logistics and tropical wardrobe continuity.
-2. Freeze the exact output matrix, including the 14-10 exception decision and generation serials. Keep batch size open for review.
-3. Use the current train charts for appearance and written dimensions for scale. Keep transfer ramps/decks deferred until the owner provides drawings; do not invent side attachments.
-4. Generate the approved full-series refresh, inspect each image for continuity and model errors, then update the narrative links and catalog/lightbox. After the drawings are available, revise the family chart separately and review it before making it canonical.
+1. Audit prompts against the references and this continuity list; retain feature-specific references and avoid known errors.
+2. Separate 14-18’s four wide views from 14-19’s close views; ensure the new close prompt keeps the mask on and the tablet facing inward.
+3. Generate the 13 listed images, one candidate per scene, without overwriting old files.
+4. Inspect each new image for visible generation mistakes and continuity. Choose a new candidate for the story where it meets the prompt; otherwise keep the existing image selected. The 14-04 candidate received a targeted dress correction; 14-26 received a targeted footwear correction to restore the 14-01-only barefoot rule.
+5. Update the story, prompt index, image catalog and cross-links. Keep all thumbnails at three columns or fewer and every preview opening the full-size file in the lightbox.
+6. Record completion in this plan and Spool, then commit the full Expedition pass separately from the already committed reference-page organization.
 
-## Narrative and additional reference recommendations
+## Deferred work
 
-The current route already moves coherently through preparation, desert, connected caves, the solo dive, tropical exit and gathering. No new narrative leg is needed for this refresh. A return-home coda could be a later extension.
-
-A cargo-mule reference chart is useful but not a blocker: if the first refreshed batch shows drift in the two identical robots, make a compact front/side/rear sheet that fixes their silhouette, belly tank, load frame and folded-leg transport posture before continuing.
+Do not revise train dimensions, couplers or transfer interfaces in this pass. The coupler chart remains approved. The train charts are references; do not add ramps, decks or lateral coupling without the owner's drawings. A cargo-mule reference chart may be considered later if the two identical robots drift in future images.

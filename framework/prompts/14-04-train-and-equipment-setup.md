@@ -1,6 +1,6 @@
 # 14-04 — Train and equipment setup
 
-**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png)
+**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png), [14-04-03-train-and-equipment-setup.png](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)
 
 ## Prompt
 
@@ -28,3 +28,16 @@ Create one horizontal 3:2 documentary photograph of me preparing the expedition 
 ## Train continuity reference
 
 The [Expedition train chart](../references/trains/expedition-mini-train-04.png) governs the exterior consist; use the [Expedition cabin chart](../references/trains/mini-train-cabin-04.png) for interior scenes and [coupler detail](../references/trains/train-coupler-00.png) when a connection is visible.
+
+## New prompt — variation 03
+
+Create a new horizontal 3:2 documentary photograph of the Expedition consist at its departure platform. Show exactly one dark-charcoal enclosed passenger car and exactly two matching open freight cars, each an independently motorized wagon, with a realistic narrow end-to-end coupling. I am beside the cars making a final equipment check, wearing the same black pointed stiletto heels as in 14-03-02. Keep the consist consistent with the Expedition train chart: compact but comfortable extended passenger cabin, not an oversized passenger carriage. The platform and rails follow a coherent perspective. Do not invent a lateral coupling, ramp or transfer deck; keep the coupler small and at the vehicle ends. No extra cars, text or logos.
+
+### Reference guidance for variation 03
+
+- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-03-02-selecting-expedition-equipment](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for the black pointed stilettos and [14-04-02-train-and-equipment-setup](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png) for the relevant identity, scene, wardrobe, train or equipment details.

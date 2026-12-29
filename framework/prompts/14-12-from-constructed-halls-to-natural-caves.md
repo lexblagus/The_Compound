@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — From constructed halls to natural caves. This scene illustrates the canonical route.
 
-**Outputs:** [14-12](../../generated/14-the-expedition/14-12-01-from-constructed-halls-to-natural-caves.png), [14-12](../../generated/14-the-expedition/14-12-02-from-constructed-halls-to-natural-caves.png)
+**Outputs:** [14-12](../../generated/14-the-expedition/14-12-01-from-constructed-halls-to-natural-caves.png), [14-12](../../generated/14-the-expedition/14-12-02-from-constructed-halls-to-natural-caves.png), [14-12-03-from-constructed-halls-to-natural-caves.png](../../generated/14-the-expedition/14-12-03-from-constructed-halls-to-natural-caves.png)
 
 ## Prompt — variation 01
 
@@ -27,3 +27,14 @@ Create one horizontal 3:2 cinematic documentary photograph looking from the fini
 ## Hair continuity
 
 Hair continuity: keep the hair untied and loose if visible; environmental composition remains the focus.
+
+## New prompt — variation 03
+
+Create a new horizontal 3:2 cinematic documentary photograph at the transition from old constructed cave halls into natural geology. In one continuous view, precise spider-carved walls and broad halls gradually erode into irregular sandstone and limestone vaults, fissures and natural chambers. A few small constructed connectors remain farther back. Sparse fiber-optic lighting fades from a few visible threads into darkness; small survey/localization routers appear only at selected junctions. No cables, pipes, ducts, mechanical structures or active settlement. I am a modest figure walking deeper along the connected route with practical expedition gear. Let the geological transition and maze-like depth carry the image; no text or overlays.
+
+### Reference guidance for variation 03
+
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-12-02-from-constructed-halls-to-natural-caves](../../generated/14-the-expedition/14-12-02-from-constructed-halls-to-natural-caves.png) for the relevant identity, scene, wardrobe, train or equipment details.

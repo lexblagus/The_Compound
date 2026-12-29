@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Desert camp. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-07](../../generated/14-the-expedition/14-07-01-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-02-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-03-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-04-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-05-desert-camp.png)
+**Outputs:** [14-07](../../generated/14-the-expedition/14-07-01-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-02-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-03-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-04-desert-camp.png), [14-07](../../generated/14-the-expedition/14-07-05-desert-camp.png), [14-07-06-desert-camp.png](../../generated/14-the-expedition/14-07-06-desert-camp.png)
 
 ## Prompt — variation 01
 
@@ -56,3 +56,14 @@ Variation 05 is the planned night-camp interpretation. Earlier variations remain
 ## Hair continuity
 
 Hair continuity: keep the hair loose and untied beneath any light sun wrap; show loose strands where practical.
+
+## New prompt — variation 06
+
+Create a new horizontal 3:2 cinematic documentary photograph of my desert camp at dusk. Show a full-size technical backpacking tent with enough length and height for a tall adult to sit and sleep comfortably, a properly shaped vestibule and taut modern poles; avoid a small igloo dome. The tent is pitched on bare sand near sandstone, with distant canyon silhouettes and no greenery. I am organizing a few practical supplies beside it, wearing the integrated sand-colored technical suit and light generous mantle. A cargo mule is nearby with water carried discreetly in its belly chassis, not in external bottles. Quiet expedition documentary mood, realistic scale, no labels or logos.
+
+### Reference guidance for variation 06
+
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-07-05-desert-camp](../../generated/14-the-expedition/14-07-05-desert-camp.png) for the relevant identity, scene, wardrobe, train or equipment details.

@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — The rock-cut refuge. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-11](../../generated/14-the-expedition/14-11-01-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-02-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png)
+**Outputs:** [14-11](../../generated/14-the-expedition/14-11-01-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-02-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png), [14-11-04-rock-cut-refuge.png](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png)
 
 ## Prompt — variation 01
 
@@ -36,3 +36,13 @@ Create one horizontal 3:2 cinematic documentary photograph of the completed rock
 ## Hair continuity
 
 Hair continuity: keep the hair untied and loose if visible; the monumental environment remains the focus.
+
+## New prompt — variation 04
+
+Create a new horizontal 3:2 cinematic documentary photograph approaching the monumental entrance to the rock-cut refuge. Give the entrance close attention: enormous carved portal, layered threshold, deeply recessed openings and several shadowed constructed halls visible beyond, suggesting a whole maze of chambers continues into the mountain. The oldest spider-cut geometry gradually meets weathered natural rock. Sparse fiber-optic strands and a few small survey/localization routers are the only modern features. No active utilities, wires, pipes, tables or inhabited station. Place me small near the threshold for scale, exploring rather than posing. Make the interior feel discoverable and deep, with believable stone and restrained light.
+
+### Reference guidance for variation 04
+
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-11-03-rock-cut-refuge](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png) for the relevant identity, scene, wardrobe, train or equipment details.

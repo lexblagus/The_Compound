@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Cargo robot handoff. This scene illustrates the canonical route.
 
-**Outputs:** [14-13](../../generated/14-the-expedition/14-13-01-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-02-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png)
+**Outputs:** [14-13](../../generated/14-the-expedition/14-13-01-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-02-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png), [14-13-04-cargo-robot-handoff.png](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)
 
 ## Expedition train continuity
 
@@ -39,3 +39,15 @@ Create one horizontal 3:2 documentary photograph at a small carved cave-exit por
 ## Train continuity reference
 
 Use the current [Expedition train chart](../references/trains/expedition-mini-train-04.png) for the exterior cab and wagons, and [coupler detail](../references/trains/train-coupler-00.png) for the compact mechanical lock and retractable service connector.
+
+## New prompt — variation 04
+
+Create a new horizontal 3:2 cinematic documentary photograph at the carved corridor's small cave-exit portal, with an outdoor railway immediately beyond. Show me beside the recurring dark-charcoal Expedition train during the equipment exchange. Exactly two identical cargo mules of one model and size are present: one is secured in an open freight wagon with its legs folded under its chassis and restrained for transport; its matching partner stands beside me. Their loads are practical and consistent. The cave has carved stone, sparse fiber-optic light and small survey/localization routers only—no elevator, station furniture, wires, pipes, table or built platform. Align the portal, outdoor train line and viewpoint plausibly. Do not show lateral couplings, invented ramps or transfer decks.
+
+### Reference guidance for variation 04
+
+- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-13-03-cargo-robot-handoff](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png) for the relevant identity, scene, wardrobe, train or equipment details.

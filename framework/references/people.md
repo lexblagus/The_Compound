@@ -6,11 +6,15 @@
 
 These are the current canonical visual references. Earlier generations remain in the [people folder](people/) and are cataloged in the [people generation history](people/README.md). Use the sheets for the feature named below; do not copy their studio pose, background or unrelated clothing into a scene.
 
+<a id="personal-appearance-references"></a>
+
 ## Identity, proportions and scale
 
 | Me · face and makeup | Me · body proportions | Me · scale silhouette |
 |---|---|---|
 | <a href="people/me-face-10.png"><img src="people/me-face-10.png" alt="Current face identity and makeup guide: cherry-red hair, dark-brown eyes and opaque matte-black eyeliner." width="260"></a><br><small><a href="people/me-face-10.png">me-face-10.png</a></small> | <a href="people/me-body-08.png"><img src="people/me-body-08.png" alt="Current body-proportion guide with the approved slender build and slightly slimmer arms." width="260"></a><br><small><a href="people/me-body-08.png">me-body-08.png</a></small> | <a href="people/me-shadow-01.png"><img src="people/me-shadow-01.png" alt="Featureless 1.8 m scale silhouette derived from me-body-08." width="220"></a><br><small><a href="people/me-shadow-01.png">me-shadow-01.png</a></small> |
+
+<a id="her"></a>
 
 | Her · face identity | Her · body proportions | Together · relative build |
 |---|---|---|

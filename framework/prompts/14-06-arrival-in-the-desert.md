@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Arrival in the desert. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-06](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png)
+**Outputs:** [14-06](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png), [14-06-07-arrival-in-the-desert.png](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png)
 
 ## Expedition train continuity
 
@@ -73,3 +73,15 @@ Create one horizontal 3:2 documentary photograph at the remote, harsh desert rai
 ## Train continuity reference
 
 Use [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the recurring cab, freight cars, windows and couplings.
+
+## New prompt — variation 07
+
+Create a new horizontal 3:2 cinematic documentary photograph of my arrival at the remote desert railhead. The same dark-charcoal Expedition mini-train—one enclosed passenger car and two matching freight cars—waits beside a harsh, vegetation-free expanse of sand and sandstone. I step down and orient toward the distant canyon country in a sand-colored technical suit integrated with a generous, lightweight wind-catching mantle and head scarf. The fabric is constructed as part of the outfit, with coherent seams and attachment points, not loose rags over a black suit. Include oversized feminine fashion sunglasses. Keep the landscape dry and immense, with no greenery. Natural dust, candid movement, no text or logos.
+
+### Reference guidance for variation 07
+
+- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [14-06-04-arrival-in-the-desert](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png) for the relevant identity, scene, wardrobe, train or equipment details.
