@@ -16,13 +16,15 @@ These are the current canonical train charts. Earlier generations remain in the 
 
 [![The dark-charcoal Expedition mini-train: one extended passenger car and two matching freight wagons.](trains/expedition-mini-train-04.png)](trains/expedition-mini-train-04.png)
 
-[expedition-mini-train-04.png](trains/expedition-mini-train-04.png) is the current long-distance consist reference: one enclosed personal passenger car and exactly two identical open freight wagons. The passenger car is 2.6 m long × 1 m wide × 2 m high; it is longer than the standard commuter car, not wider or taller, and retains the same mini-train gauge. Each car is independently motorized and autonomous. Use this chart for Expedition scenes; do not use it to redefine the standard city carrier.
+[expedition-mini-train-04.png](trains/expedition-mini-train-04.png) is the long-distance consist reference: one enclosed personal passenger car and exactly two identical open freight wagons. Use it for the recurring charcoal finish and consist arrangement. Its passenger-car proportions predate the approved wider cabin; use the current cabin pair and written dimensions for the passenger car. Each car is independently motorized and autonomous. This Expedition variant does not redefine the standard city carrier.
 
 ## Expedition cabin
 
-[![Narrow technical cabin for the Expedition mini-train, with upright seat and folding berth views.](trains/mini-train-cabin-04.png)](trains/mini-train-cabin-04.png)
+| Cabin 29 · front-left, seat mode | Cabin 31 · rear-right, berth mode |
+|---|---|
+| [![Front-left isometric cutaway with the seat upright and berth stowed.](trains/mini-train-cabin-29.png)](trains/mini-train-cabin-29.png) | [![Opposite rear-right isometric cutaway with the berth deployed and dashboard at lower right.](trains/mini-train-cabin-31.png)](trains/mini-train-cabin-31.png) |
 
-[mini-train-cabin-04.png](trains/mini-train-cabin-04.png) applies only to the extended Expedition passenger car. It fixes the narrow 1 m width and 2 m height, and shows the 2.6 m berth with a matching featureless 1.8 m silhouette lying fully extended. The cabin has one seat that folds into the berth, a route/control tablet, one or two levers, a few tactile buttons, outlets, task lighting and secured storage. There is no steering wheel. The finish is modern and technical with enough warmth for long travel, not vintage or Victorian.
+Cabin 29 and 31 are the canonical paired views of the same Expedition passenger car. Cabin 29 shows the front-left seat-mode view; cabin 31 shows the opposite rear-right berth-mode view, with the dashboard at lower right. They establish a single 3.0 m long × 1.5 m wide × 2.0 m high shell, a clear interior about 2.8 m × 1.3 m, and a 2.3 m × 0.8 m berth. Both long walls have a side-entry door and a full-size operable window. The two sides have different physical cabinets with different contents; do not mirror the entire interior when changing camera angle. The cabin has one seat that folds into the berth, a route/control tablet, one or two short levers, a few tactile buttons, outlets, task lighting and secured storage. A fold-away toilet is used only when the berth is stowed and remains hidden in ordinary views. There is no steering wheel. The finish is modern and technical with enough warmth for long travel, not vintage or Victorian. Earlier cabin generations remain in the [train history](trains/README.md).
 
 ## Coupling detail
 
@@ -35,6 +37,6 @@ Across train classes, chassis, running gear and mechanical coupling interfaces a
 ## Use boundaries
 
 - Use train-family-06 for standard vehicle classes and the featureless 1.8 m scale marker.
-- Use expedition-mini-train-04 for the recurring Expedition exterior consist, and mini-train-cabin-04 whenever its interior is visible.
+- Use expedition-mini-train-04 for the recurring Expedition exterior consist, and cabin-29 plus cabin-31 for its interior, matching the seat or berth state and camera side.
 - Use train-coupler-00 only for compact end couplers and the retractable service connector.
 - Browse the [complete train generation history](trains/README.md) for earlier versions; do not use historical sheets as default references.

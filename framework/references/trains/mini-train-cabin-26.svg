@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1455" height="1081" viewBox="0 0 1455 1081"><defs><style>text{font-family:Arial,sans-serif;fill:#26323a}.title{font-size:27px;font-weight:700;letter-spacing:.3px}.sub{font-size:14px;fill:#46545d}.label{font-size:14px;font-weight:700}.note{font-size:12px;fill:#46545d}</style></defs><rect width="1455" height="1081" fill="#fff"/><image href="mini-train-cabin-22.png" x="0" y="0" width="1455" height="1081"/><rect width="1455" height="1081" fill="#fff" fill-opacity=".06"/><text x="54" y="48" class="title">OUTSIDE-IN PERSPECTIVE BLOCKOUT · CABIN 26</text><text x="56" y="73" class="sub">Trace the outer shell → carry its vectors into the interior → fit the berth and service volumes</text>
+<polygon points="274.0,285.0 1014.0,165.0 1275.0,195.0 200.0,340.0" fill="#946bc9" fill-opacity="0.035" stroke="#754bae" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="274.0" y1="285.0" x2="1014.0" y2="165.0" stroke="#754bae" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1014.0" y1="165.0" x2="1275.0" y2="195.0" stroke="#754bae" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="1275.0" y1="195.0" x2="200.0" y2="340.0" stroke="#754bae" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="200.0" y1="340.0" x2="274.0" y2="285.0" stroke="#754bae" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="274.0" y1="285.0" x2="275.0" y2="720.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<line x1="1014.0" y1="165.0" x2="1000.0" y2="570.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<line x1="1275.0" y1="195.0" x2="1210.0" y2="640.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="340.0" x2="155.0" y2="795.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<line x1="155.0" y1="795.0" x2="275.0" y2="720.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<line x1="1000.0" y1="570.0" x2="1295.0" y2="600.0" stroke="#d28c18" stroke-width="3" stroke-linecap="round"/>
+<polyline points="155.0,795.0 510.0,945.0 1210.0,700.0 1295.0,600.0" fill="none" stroke="#177f91" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="275.0,720.0 1000.0,570.0 1210.0,640.0 510.0,875.0" fill="#30b8c5" fill-opacity="0.055" stroke="#178591" stroke-width="3.5" stroke-linejoin="round"/>
+<polygon points="327.7,720.3 998.1,577.4 1181.3,639.2 532.3,849.6" fill="#fff" fill-opacity="0.02" stroke="#df9e25" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<line x1="388.2" y1="696.6" x2="626.4" y2="835.9" stroke="#efb643" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="422.8" y1="689.4" x2="661.5" y2="824.2" stroke="#efb643" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="954.6" y1="579.4" x2="1169.2" y2="653.7" stroke="#efb643" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="970.2" y1="576.2" x2="1183.2" y2="649.0" stroke="#efb643" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="7 6"/>
+<line x1="382.0" y1="790.6" x2="1099.6" y2="603.2" stroke="#d42d7b" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 7"/>
+<line x1="274.0" y1="285.0" x2="275.0" y2="720.0" stroke="#87949d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="1014.0" y1="165.0" x2="1000.0" y2="570.0" stroke="#87949d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="1275.0" y1="195.0" x2="1210.0" y2="640.0" stroke="#87949d" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 6"/>
+<polygon points="436.5,697.1 643.0,813.7 643.0,721.9 436.5,594.5" fill="#c8e84d" fill-opacity="0.27" stroke="#627c1c" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="643.0,813.7 532.3,849.6 532.3,755.7 643.0,721.9" fill="#c8e84d" fill-opacity="0.4" stroke="#627c1c" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="327.7,615.4 436.5,594.5 643.0,721.9 532.3,755.7" fill="#c8e84d" fill-opacity="0.36" stroke="#627c1c" stroke-width="2.3" stroke-linejoin="round"/>
+<line x1="327.7" y1="720.3" x2="327.7" y2="615.4" stroke="#627c1c" stroke-width="2" stroke-linecap="round"/>
+<line x1="436.5" y1="697.1" x2="436.5" y2="594.5" stroke="#627c1c" stroke-width="2" stroke-linecap="round"/>
+<line x1="643.0" y1="813.7" x2="643.0" y2="721.9" stroke="#627c1c" stroke-width="2" stroke-linecap="round"/>
+<line x1="532.3" y1="849.6" x2="532.3" y2="755.7" stroke="#627c1c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="967.6,583.9 1077.8,622.0 1077.8,559.2 967.6,516.7" fill="#ed5d9e" fill-opacity="0.27" stroke="#a52b63" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="1077.8,622.0 556.5,764.9 556.5,688.9 1077.8,559.2" fill="#ed5d9e" fill-opacity="0.4" stroke="#a52b63" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="436.5,615.9 967.6,516.7 1077.8,559.2 556.5,688.9" fill="#ed5d9e" fill-opacity="0.36" stroke="#a52b63" stroke-width="2.3" stroke-linejoin="round"/>
+<line x1="436.5" y1="697.1" x2="436.5" y2="615.9" stroke="#a52b63" stroke-width="2" stroke-linecap="round"/>
+<line x1="967.6" y1="583.9" x2="967.6" y2="516.7" stroke="#a52b63" stroke-width="2" stroke-linecap="round"/>
+<line x1="1077.8" y1="622.0" x2="1077.8" y2="559.2" stroke="#a52b63" stroke-width="2" stroke-linecap="round"/>
+<line x1="556.5" y1="764.9" x2="556.5" y2="688.9" stroke="#a52b63" stroke-width="2" stroke-linecap="round"/>
+<polygon points="1106.8,614.1 1181.3,639.2 1181.3,456.0 1106.8,422.7" fill="#38bfd0" fill-opacity="0.27" stroke="#167c87" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="1181.3,639.2 1083.9,670.7 1083.9,476.5 1181.3,456.0" fill="#38bfd0" fill-opacity="0.4" stroke="#167c87" stroke-width="2.3" stroke-linejoin="round"/>
+<polygon points="1005.6,438.8 1106.8,422.7 1181.3,456.0 1083.9,476.5" fill="#38bfd0" fill-opacity="0.36" stroke="#167c87" stroke-width="2.3" stroke-linejoin="round"/>
+<line x1="1005.6" y1="641.8" x2="1005.6" y2="438.8" stroke="#167c87" stroke-width="2" stroke-linecap="round"/>
+<line x1="1106.8" y1="614.1" x2="1106.8" y2="422.7" stroke="#167c87" stroke-width="2" stroke-linecap="round"/>
+<line x1="1181.3" y1="639.2" x2="1181.3" y2="456.0" stroke="#167c87" stroke-width="2" stroke-linecap="round"/>
+<line x1="1083.9" y1="670.7" x2="1083.9" y2="476.5" stroke="#167c87" stroke-width="2" stroke-linecap="round"/>
+<rect x="56" y="927" width="1342" height="112" rx="12" fill="#fff" fill-opacity=".94" stroke="#d0d7dc"/>
+<text x="80" y="958" class="label">OUTER SHELL: 3.0 m × 1.5 m × 2.0 m · CLEAR INSIDE: 2.8 m × 1.3 m</text>
+<text x="80" y="985" class="note">Top-edge projections: length near/far 1,085 / 750 px · width near/far 263 / 92 px</text>
+<text x="80" y="1012" class="note">Lime: front 0.3 m console zone · Pink: 2.3 × 0.8 m berth · Cyan: service cabinet in 0.5 m lane</text>
+<text x="1370" y="1012" class="note" text-anchor="end">Geometry follows the visible outer silhouette.</text></svg>

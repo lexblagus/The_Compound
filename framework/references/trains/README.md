@@ -34,9 +34,82 @@ This catalog keeps every generated train reference in its numbered history. The 
 |---|---|---|
 | <a href="mini-train-cabin-00.png"><img src="mini-train-cabin-00.png" alt="Early Expedition mini-train cabin reference." width="300"></a><br><small><a href="mini-train-cabin-00.png">mini-train-cabin-00.png</a></small><br><small>Archived draft.</small> | <a href="mini-train-cabin-01.png"><img src="mini-train-cabin-01.png" alt="Earlier Expedition mini-train cabin reference." width="300"></a><br><small><a href="mini-train-cabin-01.png">mini-train-cabin-01.png</a></small><br><small>Archived draft.</small> | <a href="mini-train-cabin-02.png"><img src="mini-train-cabin-02.png" alt="Earlier Expedition mini-train cabin reference." width="300"></a><br><small><a href="mini-train-cabin-02.png">mini-train-cabin-02.png</a></small><br><small>Archived draft.</small> |
 
-| Cabin 03 · archive | Cabin 04 · current canon |  |
+| Cabin 03 · archive | Cabin 04 · superseded canon | Cabin 05 · provisional |
 |---|---|---|
-| <a href="mini-train-cabin-03.png"><img src="mini-train-cabin-03.png" alt="Earlier Expedition mini-train cabin reference." width="300"></a><br><small><a href="mini-train-cabin-03.png">mini-train-cabin-03.png</a></small><br><small>Archived draft.</small> | <a href="mini-train-cabin-04.png"><img src="mini-train-cabin-04.png" alt="Current narrow technical cabin with a seat that folds into a berth." width="300"></a><br><small><a href="mini-train-cabin-04.png">mini-train-cabin-04.png</a></small><br><small>Current canonical cabin chart.</small> |  |
+| <a href="mini-train-cabin-03.png"><img src="mini-train-cabin-03.png" alt="Earlier Expedition mini-train cabin reference." width="300"></a><br><small><a href="mini-train-cabin-03.png">mini-train-cabin-03.png</a></small><br><small>Archived draft.</small> | <a href="mini-train-cabin-04.png"><img src="mini-train-cabin-04.png" alt="Current narrow technical cabin with a seat that folds into a berth." width="300"></a><br><small><a href="mini-train-cabin-04.png">mini-train-cabin-04.png</a></small><br><small>Superseded narrow cabin chart; retained for history.</small> | <a href="mini-train-cabin-05.png"><img src="mini-train-cabin-05.png" alt="Provisional centered forward-looking cabin perspective study." width="300"></a><br><small><a href="mini-train-cabin-05.png">mini-train-cabin-05.png</a></small><br><small>Single-vanishing-point study; not canon.</small> |
+
+| Cabin 06 · provisional | Cabin 07 · provisional |  |
+|---|---|---|
+| <a href="mini-train-cabin-06.png"><img src="mini-train-cabin-06.png" alt="Provisional side-on cabin view testing window and camera geometry." width="300"></a><br><small><a href="mini-train-cabin-06.png">mini-train-cabin-06.png</a></small><br><small>Camera and window study; not canon.</small> | <a href="mini-train-cabin-07.png"><img src="mini-train-cabin-07.png" alt="Provisional over-shoulder cabin view with a shadow-like passenger." width="300"></a><br><small><a href="mini-train-cabin-07.png">mini-train-cabin-07.png</a></small><br><small>Camera study; not canon.</small> |  |
+
+| Cabin 08 · provisional | Cabin 09 · provisional |  |
+|---|---|---|
+| <a href="mini-train-cabin-08.png"><img src="mini-train-cabin-08.png" alt="Provisional exterior side elevation with a full-size side window and side-entry door." width="300"></a><br><small><a href="mini-train-cabin-08.png">mini-train-cabin-08.png</a></small><br><small>Exterior side and window study; not canon.</small> | <a href="mini-train-cabin-09.png"><img src="mini-train-cabin-09.png" alt="Provisional longitudinal side cutaway with a berth and full-size opposite-side window." width="300"></a><br><small><a href="mini-train-cabin-09.png">mini-train-cabin-09.png</a></small><br><small>Interior section and side-door study; not canon.</small> |  |
+
+| Cabin 10 · provisional |  |  |
+|---|---|---|
+| <a href="mini-train-cabin-10.png"><img src="mini-train-cabin-10.png" alt="Provisional axonometric cutaway of the compact Expedition mini-train cabin." width="300"></a><br><small><a href="mini-train-cabin-10.png">mini-train-cabin-10.png</a></small><br><small>Layout and presentation study; verify seat/berth geometry before canon.</small> |  |  |
+
+| Cabin 11 · provisional | Cabin 12 · provisional |  |
+|---|---|---|
+| <a href="mini-train-cabin-11.png"><img src="mini-train-cabin-11.png" alt="First high-angle axonometric cutaway exposing the cabin floor and width." width="300"></a><br><small><a href="mini-train-cabin-11.png">mini-train-cabin-11.png</a></small><br><small>First width-revealing cutaway; near-side window needs work.</small> | <a href="mini-train-cabin-12.png"><img src="mini-train-cabin-12.png" alt="Revised high-angle cutaway with a visible near-side window and side door." width="300"></a><br><small><a href="mini-train-cabin-12.png">mini-train-cabin-12.png</a></small><br><small>Preferred cutaway study so far; not canon.</small> |  |
+
+## Expedition cabin development history (13–31)
+
+Cabin 29 and cabin 31 are the current canonical two-angle reference. Cabin 04 remains in the history as a superseded, narrower cabin. Cabins 13–28 preserve the measured blockout and visual development that led to the approved 3.0 × 1.5 × 2.0 m shell.
+
+| Cabin 13 · first blockout | Cabin 14 · seat-view correction | Cabin 15 · raw seat render |
+|---|---|---|
+| <a href="mini-train-cabin-13.png"><img src="mini-train-cabin-13.png" alt="Initial colored-box cabin blockout with a 2.0 m berth." width="300"></a><br><small><a href="mini-train-cabin-13.svg">SVG source</a> · initial 2.0 m berth layout.</small> | <a href="mini-train-cabin-14.png"><img src="mini-train-cabin-14.png" alt="Corrected blockout with consistent seat placeholder geometry." width="300"></a><br><small><a href="mini-train-cabin-14.svg">SVG source</a> · seat placeholder aligned across views.</small> | <a href="mini-train-cabin-15.png"><img src="mini-train-cabin-15.png" alt="First raw seat-mode interior render with a dashed floor guide." width="300"></a><br><small>First seat-mode render; guide mark retained.</small> |
+
+| Cabin 16 · raw berth render | Cabin 17 · cleaned seat render | Cabin 18 · cleaned berth render |
+|---|---|---|
+| <a href="mini-train-cabin-16.png"><img src="mini-train-cabin-16.png" alt="First raw berth-mode interior render with a dashed floor guide." width="300"></a><br><small>First berth-mode render; guide mark retained.</small> | <a href="mini-train-cabin-17.png"><img src="mini-train-cabin-17.png" alt="Seat-mode render after removal of the dashed floor guide." width="300"></a><br><small>Cleanup edit; floor guide removed.</small> | <a href="mini-train-cabin-18.png"><img src="mini-train-cabin-18.png" alt="Berth-mode render after removal of the dashed floor guide." width="300"></a><br><small>Cleanup edit; floor guide removed.</small> |
+
+| Cabin 19 · long-berth blockout | Cabin 20 · revised seat render | Cabin 21 · revised berth render |
+|---|---|---|
+| <a href="mini-train-cabin-19.png"><img src="mini-train-cabin-19.png" alt="Revised blockout with a 2.3 m berth occupying most of the cabin length." width="300"></a><br><small><a href="mini-train-cabin-19.svg">SVG source</a> · 2.3 m berth and side-lane service cabinet.</small> | <a href="mini-train-cabin-20.png"><img src="mini-train-cabin-20.png" alt="Revised seat-mode cabin render with the longer convertible zone." width="300"></a><br><small>Long-berth layout; luggage remains movable.</small> | <a href="mini-train-cabin-21.png"><img src="mini-train-cabin-21.png" alt="Revised berth-mode cabin render with a longer berth." width="300"></a><br><small>Long-berth layout; luggage shifted to stowage.</small> |
+
+| Cabin 22 · empty-shell test |  |  |
+|---|---|---|
+| <a href="mini-train-cabin-22.png"><img src="mini-train-cabin-22.png" alt="Empty isometric cutaway shell of the expedition passenger wagon." width="300"></a><br><small>Painted from the cabin 19 SVG geometry; no seat, dashboard, or service storage.</small> |  |  |
+
+| Cabin 23 · proportion guide | Cabin 24 · geometry-guided berth render |  |
+|---|---|---|
+| <a href="mini-train-cabin-23.png"><img src="mini-train-cabin-23.png" alt="SVG proportion guide over the empty cabin shell, with transparent console, berth, and service volumes." width="300"></a><br><small><a href="mini-train-cabin-23.svg">SVG source</a> · 3.0 × 1.5 × 2.0 m shell; 2:1 floor axes.</small> | <a href="mini-train-cabin-24.png"><img src="mini-train-cabin-24.png" alt="Geometry-guided isometric cutaway of the expedition cabin in berth mode." width="300"></a><br><small>Polished berth-mode render guided by cabin 23; provisional.</small> |  |
+
+| Cabin 25 · background-matched vector guide |  |  |
+|---|---|---|
+| <a href="mini-train-cabin-25.png"><img src="mini-train-cabin-25.png" alt="Corrected perspective guide aligned to the visible floor corners in cabin 22." width="300"></a><br><small><a href="mini-train-cabin-25.svg">SVG source</a> · floor and furniture vectors mapped to the cabin 22 background.</small> |  |  |
+
+| Cabin 26 · outside-in perspective blockout |  |  |
+|---|---|---|
+| <a href="mini-train-cabin-26.png"><img src="mini-train-cabin-26.png" alt="Outer silhouette, projected shell edges, interior perspective guides, and transparent furniture volumes traced over cabin 22." width="300"></a><br><small><a href="mini-train-cabin-26.svg">SVG source</a> · outer shell traced first; interior and furniture projected inward.</small> |  |  |
+
+
+| Cabin 27 · user perspective scaffold | Cabin 28 · dimension-mapped blockout |  |
+|---|---|---|
+| <a href="mini-train-cabin-27.png"><img src="mini-train-cabin-27.png" alt="User annotation over cabin 24: red outer silhouette, yellow secondary perspective lines, and green tertiary lines." width="300"></a><br><small>Annotated perspective reference; the color-coded outside-in construction order is the user's.</small> | <a href="mini-train-cabin-28.png"><img src="mini-train-cabin-28.png" alt="Cabin 24 background with the annotated perspective scaffold and dimension-mapped transparent furniture blockout." width="300"></a><br><small><a href="mini-train-cabin-28.svg">SVG source</a> · furniture volumes projected from the 3.0 × 1.5 × 2.0 m shell onto the user-marked perspective planes; provisional.</small> |  |
+
+
+| Cabin 29 · front-left, seat mode | Cabin 30 · first reverse-view attempt | Cabin 31 · corrected rear-right, berth mode |
+|---|---|---|
+| <a href="mini-train-cabin-29.png"><img src="mini-train-cabin-29.png" alt="Front-left isometric cutaway of the Expedition cabin with the seat upright and berth stowed." width="300"></a><br><small>Front-left view; the berth footprint is available for secured travel luggage.</small> | <a href="mini-train-cabin-30.png"><img src="mini-train-cabin-30.png" alt="First generated reverse-side berth view of the Expedition cabin." width="300"></a><br><small>Preserved as a historical attempt; its dashboard orientation and mirrored cabinet layout are superseded by 31.</small> | <a href="mini-train-cabin-31.png"><img src="mini-train-cabin-31.png" alt="Corrected rear-right isometric cutaway with the dashboard at lower right, deployed berth, and distinct opposite-side cabinet contents." width="300"></a><br><small>Corrected opposite view: dashboard lower-right, side doors on both long walls, and different contents in the opposite-side cabinets. Current canonical pair is 29 + 31.</small> |
+
+## Layered cabin illustration process
+
+This workflow turns a dimensioned blueprint into a polished pair of cabin reference images while keeping perspective and furniture proportions under human control. Cabin 23–28 record the geometry studies; cabin 27 is the owner's color-coded perspective scaffold; cabin 29 and 31 are the current proposed finished views. Cabin 30 remains in the serial history as the first reverse-view attempt.
+
+1. **Set the dimensional authority.** Start from the approved blueprint and written envelope: outer shell 3.0 × 1.5 × 2.0 m, clear interior about 2.8 × 1.3 m, and a 2.3 × 0.8 m berth. Mark front, rear, left and right. Treat the blueprint dimensions as authority; generated pixels are not a measuring tool.
+2. **Register the chosen image plane.** If tracing a generated render, use its clean image as the background and map any screenshot or markup back to that image, removing screenshot chrome and scaling offsets before drawing.
+3. **Trace the outer silhouette first.** Mark the shell's visible top, floor and end corners in red. This establishes the camera's outer projected box and reveals which physical end and side are nearest.
+4. **Build the secondary plane.** Infer the long-axis and cross-axis edges from those corners and mark the next plane in yellow. Keep each edge tied to the same physical axis across the image.
+5. **Build the tertiary plane.** Infer the inner/floor depth lines and verticals in green. Check that the three axis families converge consistently with the background perspective.
+6. **Calibrate dimensions in the projection.** Map blueprint coordinates to the traced quadrilaterals with a single perspective transform. Derive the projected lengths, width and height from that mapping rather than estimating each furniture edge independently.
+7. **Place simple translucent furniture volumes.** Draw the console, convertible seat/berth footprint and service/storage volume inside the clear shell, respecting wall thickness, the 0.5 m side lane, and clearances. Keep seat mode and berth mode as separate states. In seat mode, luggage can temporarily occupy the reserved berth footprint; in berth mode, clear it and stow luggage.
+8. **Polish from the measured guide.** Feed the clean cabin and dimension-mapped guide to the image generator as geometry and material references. Remove construction colors from the polished render, but preserve the shell ratio, furniture footprints, windows, doors and camera direction.
+9. **Make the paired reverse view a true rotation.** The front-left view puts the forward dashboard in the lower-left. The rear-right view must put that same dashboard in the lower-right and show the cabin from the opposite end. Keep one coherent cabin layout; do not mirror the whole interior. Both long walls have a side-entry door and full-size operable window. Opposite-side cabinets are distinct physical units and carry different items; do not duplicate the same cabinet inventory across the wagon.
+10. **Review and preserve history.** Check the image against dimensions, perspective, seat/berth state, door/window placement, dashboard position and cabinet contents. Save each new attempt under the next serial number, retain superseded images, and update this catalog. Promote a pair to the canon page only after approval.
 
 ## Coupling detail
 

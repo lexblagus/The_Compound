@@ -17,6 +17,7 @@ Together, the plans aim for agent-compatible source documents that also read as 
 - **[05 — Prompt Image Refresh](05_PROMPT_IMAGE_REFRESH.md)** — Record the completed one-image-per-prompt refresh across 43 prompts.
 - **[06 — Expedition Narrative and Image Revision](06_EXPEDITION_IMAGE_REVISION.md)** — Record the completed first Expedition sequence and image pass.
 - **[07 — Reference Charts and Expedition Revision](07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md)** — Organize references, specify train charts and prepare selected Expedition fixes for review.
+- **[08 — Expedition Continuity and Cabin Reference](08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md)** — Refine the Expedition cabin viewpoint before the next scene refresh, then apply continuity fixes and split the final gathering into arrival and workshop scenes.
 
 ## Order and dependencies
 

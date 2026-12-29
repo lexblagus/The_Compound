@@ -28,6 +28,19 @@ Plan 07 is greenlit and the reference-page organization was committed first as `
 - The previous no-regeneration exceptions remain intact. The backpack redesign was canceled.
 - The story, prompt index and three-column lightbox catalog now follow all 27 scenes.
 
+## Series 14 continuity follow-up
+
+Plan 08 records the next Expedition corrections. The cabin reference is approved; no Expedition scenes have been regenerated yet.
+
+- The canonical cabin pair is [cabin 29](framework/references/trains/mini-train-cabin-29.png) and [cabin 31](framework/references/trains/mini-train-cabin-31.png), with the full layered process in the [train history](framework/references/trains/README.md). Cabin 29 is front-left seat mode; 31 is the opposite rear-right berth mode, with the dashboard at lower right. Cabin 30 remains historical and is superseded.
+- The approved long-distance cabin is 3 m × 1.5 m × 2 m outside, about 2.8 m × 1.3 m clear inside, with a 2.3 m × 0.8 m berth and 0.5 m side lane. Both long walls have a side door and full-size operable window; opposite cabinets hold different items. The fold-away toilet stays hidden and is used only with the berth stowed.
+- Before regenerating scenes, update the affected prompts and exterior train dimensions. The Expedition passenger car remains paired with exactly two identical freight wagons; the standard city mini-train envelope remains 2 m × 1 m × 2 m.
+- Correct 14-04/05 footwear and train interior continuity; preserve the 14-04-02 equipment-loading action and match the stilettos' heel height.
+- In 14-11/12, make the cave triangulation beacons small and unobtrusive, without Wi-Fi-router styling or antennas. Remove the table and lamp from the wild camp in 14-14.
+- Select 14-20-02 and 14-21-04 in the narrative. Rework 14-25 with 01's framing and 02/03's loading action, and 14-26 with the landscape/consist framing of 01–03; no shoes in the relaxed cabin scene.
+- Split the ending: 14-27 arrival and reunion in the red dress and heels; new 14-28 workshop with gear and two matching cargo mules, without requiring the train in frame.
+- Keep the canceled backpack redesign canceled and preserve the approved mesh-like sand-garment texture.
+
 ## The Expedition (very first draft)
 
 ### Preface
