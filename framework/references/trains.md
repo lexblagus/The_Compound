@@ -14,9 +14,15 @@ These are the current canonical train charts. Earlier generations remain in the 
 
 ## Expedition train exterior
 
-[![The dark-charcoal Expedition mini-train: one extended passenger car and two matching freight wagons.](trains/expedition-mini-train-04.png)](trains/expedition-mini-train-04.png)
+| Side elevation · 05 | Front and rear end elevations · 06 |
+|---|---|
+| [![Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon.](trains/expedition-mini-train-05.png)](trains/expedition-mini-train-05.png) | [![Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure.](trains/expedition-mini-train-06.png)](trains/expedition-mini-train-06.png) |
 
-[expedition-mini-train-04.png](trains/expedition-mini-train-04.png) is the long-distance consist reference: one enclosed personal passenger car and exactly two identical open freight wagons. Use it for the recurring charcoal finish and consist arrangement. Its passenger-car proportions predate the approved wider cabin; use the current cabin pair and written dimensions for the passenger car. Each car is independently motorized and autonomous. This Expedition variant does not redefine the standard city carrier.
+The paired charts establish the recurring dark-charcoal Expedition consist and its passenger-car envelope. Chart 05 shows one enclosed passenger car followed by two matching open freight wagons. The first freight wagon is the variable gear carrier; the second is the mule carrier. All three cars are independently motorized and autonomous.
+
+The passenger car is 3.0 m long × 1.5 m wide × 2.0 m high, with the same shell shown from both ends in chart 06. Use cabin charts 29 and 31 for its interior and view-specific details. The two freight wagons share the standard mini-train freight envelope and running gear, but carry different roles. The gear wagon's load changes with the expedition stage; the chart's secured equipment is illustrative, not a fixed inventory. In transit, the mule wagon can carry the two identical mules with their legs folded and restrained. When the mules are deployed, it can carry one or be empty. The expedition still has exactly two matching mules.
+
+Exterior chart 04 remains in the history as the earlier consist study; its passenger-car proportions predate the approved wider cabin. The Expedition configuration does not redefine the standard city carrier.
 
 ## Expedition cabin
 
@@ -37,6 +43,6 @@ Across train classes, chassis, running gear and mechanical coupling interfaces a
 ## Use boundaries
 
 - Use train-family-06 for standard vehicle classes and the featureless 1.8 m scale marker.
-- Use expedition-mini-train-04 for the recurring Expedition exterior consist, and cabin-29 plus cabin-31 for its interior, matching the seat or berth state and camera side.
+- Use expedition-mini-train-05 for the side elevation, consist order, and sample freight roles; use expedition-mini-train-06 for the passenger-car front and rear proportions. Use cabin-29 plus cabin-31 for the interior, matching the seat or berth state and camera side.
 - Use train-coupler-00 only for compact end couplers and the retractable service connector.
 - Browse the [complete train generation history](trains/README.md) for earlier versions; do not use historical sheets as default references.

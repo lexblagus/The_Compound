@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** Cabin reference approved and updated. The canonical paired views are mini-train-cabin-29 and mini-train-cabin-31; no Expedition scene images have been regenerated. Commit this reference work before revising the affected prompts and generating the selected scene updates.
+**Status:** Cabin reference approved and updated. Exterior charts 05 and 06 are now the canonical side and end views of the Expedition train, with the passenger shell dimensions and freight payload roles recorded. No Expedition scene images have been regenerated. Commit this reference work before revising the affected prompts and generating the selected scene updates.
 
 ## Purpose
 
@@ -41,7 +41,7 @@ For scenes 14-02 and 14-05, test an interior view from just behind and to one si
 Use a small set of feature-specific references and explicit prompt constraints rather than creating a chart for every detail.
 
 - The people references continue to govern identity and proportions; the current wardrobe references govern outfit style. Keep the approved mesh-like texture and believable layering of the sand garment, especially the look visible in the existing desert images.
-- The Expedition train exterior and the approved cabin geometry should govern all train appearances. Add a compact payload/consist view only if the current exterior chart does not make the repeatable arrangement clear: one passenger car, two identical freight cars, coupling ends, and what each car carries at departure, desert railhead, cave terminal, pickup and ride.
+- Use exterior chart 05 for the side elevation, consist order and payload roles, and chart 06 for passenger-car end proportions. The first freight wagon carries variable secured gear; the second is the mule carrier. It can hold two folded and restrained mules in transit, one while its partner is deployed, or be empty while both are deployed. The total remains exactly two identical mules. Treat illustrated gear as a sample load, not a fixed inventory.
 - The same train and its payload must read consistently in 14-04, 14-05, 14-06, 14-13, 14-25, 14-26 and 14-27: departure loading, route review, desert arrival, cave-side handoff, jungle pickup, ride and gathering arrival. Show where the two matching mules and staged expedition cases are at each beat; the workshop in 14-28 can show the gear unpacked without the train in frame.
 - A cargo-mule sheet may be useful if the two identical mules or their packed payload drift. The two mules remain the same size and model. The shopping mall is currently a one-scene setting and does not need a dedicated chart.
 - Small cave localization beacons need a written description, not a fixed design sheet: low-profile, subtle triangulation devices installed by earlier survey robots, with varied shapes and no conspicuous antenna. A flush, sealed puck or small smoke-detector-like form is a loose inspiration, not a prescribed design. Sparse fiber-optic illumination and these beacons are the only visible electrical elements in the old constructed caves.
@@ -63,8 +63,8 @@ Use a small set of feature-specific references and explicit prompt constraints r
 
 ## Later refresh order
 
-1. Use canonical cabin views 29 and 31 for the matching seat or berth state and camera side.
-2. Update affected prompt references and any exterior train proportions that still use the earlier narrow passenger-car design; keep the standard city mini-train envelope unchanged.
+1. Use canonical cabin views 29 and 31 for the matching seat or berth state and camera side, with exterior charts 05 and 06 for the train shell and consist.
+2. Update affected prompt references and payload states from the new exterior charts; keep the standard city mini-train envelope unchanged.
 3. Apply the planned continuity corrections to the affected prompts, including action, footwear, cave beacons, camp equipment, train payload, and the ending scene split.
 4. Regenerate only the approved affected Expedition scenes. Preserve existing images and catalog each new version. Do not regenerate other scenes merely to apply the canceled backpack redesign.
 5. Split the ending into 14-27 and 14-28, then update the narrative, prompt index, catalog, links and image-lightbox targets.

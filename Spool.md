@@ -30,11 +30,11 @@ Plan 07 is greenlit and the reference-page organization was committed first as `
 
 ## Series 14 continuity follow-up
 
-Plan 08 records the next Expedition corrections. The cabin reference is approved; no Expedition scenes have been regenerated yet.
+Plan 08 records the next Expedition corrections. The cabin pair and exterior train charts 05–06 are approved; no Expedition scenes have been regenerated yet.
 
 - The canonical cabin pair is [cabin 29](framework/references/trains/mini-train-cabin-29.png) and [cabin 31](framework/references/trains/mini-train-cabin-31.png), with the full layered process in the [train history](framework/references/trains/README.md). Cabin 29 is front-left seat mode; 31 is the opposite rear-right berth mode, with the dashboard at lower right. Cabin 30 remains historical and is superseded.
 - The approved long-distance cabin is 3 m × 1.5 m × 2 m outside, about 2.8 m × 1.3 m clear inside, with a 2.3 m × 0.8 m berth and 0.5 m side lane. Both long walls have a side door and full-size operable window; opposite cabinets hold different items. The fold-away toilet stays hidden and is used only with the berth stowed.
-- Before regenerating scenes, update the affected prompts and exterior train dimensions. The Expedition passenger car remains paired with exactly two identical freight wagons; the standard city mini-train envelope remains 2 m × 1 m × 2 m.
+- Exterior charts 05–06 now establish the updated 3 m × 1.5 m × 2 m passenger shell, consist order, and load roles: variable secured gear in the first freight wagon; the two matching mules folded and restrained in the second during transit. The mule wagon can carry one mule or be empty while the pair is deployed; the total remains two. Next, update affected prompts from these references. The standard city mini-train envelope remains 2 m × 1 m × 2 m.
 - Correct 14-04/05 footwear and train interior continuity; preserve the 14-04-02 equipment-loading action and match the stilettos' heel height.
 - In 14-11/12, make the cave triangulation beacons small and unobtrusive, without Wi-Fi-router styling or antennas. Remove the table and lamp from the wild camp in 14-14.
 - Select 14-20-02 and 14-21-04 in the narrative. Rework 14-25 with 01's framing and 02/03's loading action, and 14-26 with the landscape/consist framing of 01–03; no shoes in the relaxed cabin scene.

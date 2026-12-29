@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2095" height="751" viewBox="0 0 2095 751">
+<defs><style>.h{font:700 30px Arial,sans-serif;fill:#262b2e;letter-spacing:1.5px}.s{font:500 18px Arial,sans-serif;fill:#4b5357}.d{font:700 21px Arial,sans-serif;fill:#303639}.c{font:700 17px Arial,sans-serif;fill:#303639;letter-spacing:.25px}.line{stroke:#4d565a;stroke-width:2.2;fill:none}</style></defs>
+<image x="0" y="0" width="2095" height="751" preserveAspectRatio="none" xlink:href="expedition-mini-train-05-generated.png"/>
+<text x="48" y="42" class="h">EXPEDITION TRAIN · SIDE ELEVATION</text>
+<text x="50" y="72" class="s">Passenger body: 3.0 × 1.5 × 2.0 m · two identical autonomous freight wagons</text>
+<!-- dimensioned passenger body -->
+<path d="M135 128v-18m0 9h722m0-9v18" class="line"/>
+<text x="496" y="103" class="d" text-anchor="middle">3.0 m body length</text>
+<path d="M106 150h-18v485h18m-9-485v485" class="line"/>
+<text x="70" y="395" class="d" transform="rotate(-90 70 395)" text-anchor="middle">2.0 m body height</text>
+<!-- the body width runs perpendicular to the side elevation -->
+<text x="496" y="695" class="s" text-anchor="middle">1.5 m body width · see end elevations</text>
+<!-- canonical me-shadow-01, sized to 1.8 m against the 2.0 m passenger body -->
+<image x="1877" y="214" width="222.5" height="445" preserveAspectRatio="none" xlink:href="../people/me-shadow-01.png"/>
+<path d="M2045 218v436m-8 0h16m-16-436h16" class="line"/>
+<text x="2068" y="436" class="s" transform="rotate(-90 2068 436)" text-anchor="middle">1.8 m</text>
+<path d="M110 705h1730" stroke="#909597" stroke-width="1.3" opacity=".65"/>
+<text x="485" y="731" class="c" text-anchor="middle">PASSENGER CAR · 3.0 × 1.5 × 2.0 m</text>
+<text x="1120" y="731" class="c" text-anchor="middle">GEAR WAGON · SECURED LOAD VARIES BY SCENE</text>
+<text x="1645" y="731" class="c" text-anchor="middle">MULE WAGON · TWO MATCHING MULES SECURED FOR TRANSIT</text>
+</svg>

@@ -44,7 +44,7 @@ Compact, boxy load-carrying robots take the packed cases from the displays to th
 
 The wider market view shows the wagon-based specialist shops, navigation counter and people planning together.
 
-When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The consist is a compact, dark-charcoal mini-train with one enclosed passenger car for me and two freight cars for supplies and equipment. Its chassis, couplers and running gear use the standard components for its class; the practical freight bodies can be adapted to this expedition. I load it for the full route, arranging gear in practical backpacks with useful compartments. I take exactly two identical faceless four-legged cargo mules of the same model and size. Their sensors, load frames and articulated legs are practical and plainly mechanical. One mule can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
+When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The dark-charcoal consist has one enclosed passenger car followed by two open freight wagons. The first is the gear wagon, loaded with a changing selection of secured cases, packs and expedition equipment; the second is the mule wagon. Its chassis, couplers and running gear use the standard components for its class, and every car is independently powered and autonomous. I take exactly two identical faceless four-legged cargo mules of the same model and size. For departure, both are folded and restrained in the mule wagon. Their sensors, load frames and articulated legs are practical and plainly mechanical. One can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
 
 [![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)
 
@@ -52,7 +52,7 @@ When I return to my personal adventure wagon inside the Compound, I assemble the
 
 This is the train I will use throughout the expedition. It can continue along the surveyed railway while I walk a connected foot route, then meet me at designated terminals and sidings for supplies and changes of gear. Where the railway ends, a dispatched quadruped can reach a surveyed meeting point beyond the tracks.
 
-Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the two freight wagons and the equipment secured inside them. A large central tablet shows the route and railway-line management diagram; one or two levers and a few tactile mechanical controls sit beside it, with no steering wheel. The cabin keeps the standard mini-train width and height—1 m wide and 2 m high—but is about 2.6 m long so the single seat can fold into a berth long enough for me to stretch out and nap. Outlets and secured storage make it practical for a long ride. The paper chart, GPS and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
+Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the gear secured in the first freight wagon and both folded mules restrained in the second. A large central tablet shows the route and railway-line management diagram; one or two levers and a few tactile mechanical controls sit beside it, with no steering wheel. The passenger car is 3 m long × 1.5 m wide × 2 m high; its walls leave about 2.8 m × 1.3 m clear inside. The single seat folds into a 2.3 m × 0.8 m berth, with a 0.5 m side service lane. Outlets and secured storage make it practical for a long ride. The paper chart, GPS and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
 
 [![I review the route inside the passenger cabin with the loaded freight wagons behind me.](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)
 
@@ -110,7 +110,7 @@ Just inside, the spiders’ precise cut halls gradually yield to rough natural v
 
 From the hybrid halls in 14-12, I walk along a carved corridor to a smaller cave-exit portal. Just beyond the opening, an outdoor rail line follows the rock face; the train waits on this connected route, not inside an elevator or an artificial station set in the cavern. I return the desert layers and bulk provisions to the freight cars, check in for food, and prepare for narrower cave routes. Between technical outfits I wear a plain, very light gym jumpsuit. The red vertical-caving suit and dark blue-gray diving suit are laid out for their separate activities.
 
-I secure one cargo mule in a freight wagon, its legs folded beneath the chassis and restrained for transport. Its identical partner remains at my side with the cave load. After the exchange, I continue on foot through the connected hybrid cave toward the underground lake and dive route. The carved halls have no utility wiring, pipes or tubes; only sparse fiber-optic light and small survey/localization routers remain.
+I secure one cargo mule in the mule wagon, its legs folded beneath the chassis and restrained for transport. Its identical partner remains at my side with the cave load. The first freight wagon carries the changing selection of cases and provisions for this stage. After the exchange, I continue on foot through the connected hybrid cave toward the underground lake and dive route. The carved halls have no utility wiring, pipes or tubes; only sparse fiber-optic light and small survey/localization beacons remain.
 
 [![The cargo robot transfers to a freight carrier at the rendezvous.](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)
 
@@ -118,7 +118,7 @@ I secure one cargo mule in a freight wagon, its legs folded beneath the chassis 
 
 The dry cave section starts with walkable galleries and gradually narrows into more demanding passages. The mapped route includes underground lakes and large halls, but not every passage is open, lit or safe. In selected built areas, optical daylight reaches a few chambers from the surface. Farther in, my headlamp is essential. Local beacons and the surveyed route help me orient myself; they are not underground GPS, and a map cannot predict every change in water or rock.
 
-At the shore of a vast underground lake, I make camp. The temperature is comfortable, and my red vertical-caving suit is flexible enough for the approach while reinforced at abrasion points. The first mule is returning in the freight wagon; its identical partner stays with me at the dry camp and carries part of the load. The rest of my supplies are organized in my established multi-day backpack and the train’s freight cars. Carrying the gear I need myself is tiring. The isolation feels sharper. That, too, is part of the expedition I chose.
+At the shore of a vast underground lake, I make camp. The temperature is comfortable, and my red vertical-caving suit is flexible enough for the approach while reinforced at abrasion points. One mule rides folded and restrained in the mule wagon; its identical partner stays with me at the dry camp and carries part of the load. The remaining supplies are organized in my established multi-day backpack and the gear wagon. Carrying the gear I need myself is tiring. The isolation feels sharper. That, too, is part of the expedition I chose.
 
 [![A broad underground lake and a camp lit by a headlamp.](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)
 
@@ -182,7 +182,7 @@ I have not reserved a mini-train to be waiting at the exact moment I arrive. At 
 
 ## The encounter
 
-A short, multi-car mini-train arrives: a passenger car for me and freight-configured cars for the packed expedition equipment. I secure the cases, then look back toward the trail and the country I have crossed.
+A short, multi-car mini-train arrives: my passenger car, the gear wagon and the mule wagon. I secure the changing collection of packed expedition cases in the first wagon, then fold and restrain both matching mules in the second for the ride. I look back toward the trail and the country I have crossed.
 
 [![The mini-train arrives to collect me and my packed cases.](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png)](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png)
 
@@ -241,6 +241,7 @@ The prompts and image catalog follow the route in narrative order. Every retaine
 ## Continuity notes
 
 - The route is one continuous mapped journey. Its surface and cave legs connect physically; no turnstile is involved.
+- The recurring train has one 3 m × 1.5 m × 2 m passenger car, then a variable-load gear wagon, then a mule wagon. The first freight car's contents change with the expedition stage; the second can carry two folded, restrained mules, one while the other is deployed, or be empty when both are working. The pair always consists of exactly two identical mules.
 - The far-side “quartz caves” intentionally remain open to both quartzite geology and crystal-lined chambers.
 - The rock-cut refuge is associated with construction spiders. Whether its construction belongs specifically to the Planetary Exodus, the Temporal Exodus, or a later period is not established here.
 - Planet-wide communication, underground repeaters, local beacons and prior survey data reduce uncertainty but do not guarantee access, safety or rescue.

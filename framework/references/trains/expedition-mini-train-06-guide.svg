@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2400" height="1500" viewBox="0 0 2400 1500">
+<defs>
+ <linearGradient id="body" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#6b7074"/><stop offset=".5" stop-color="#343a3e"/><stop offset="1" stop-color="#1d2226"/></linearGradient>
+ <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9ab6c1"/><stop offset=".42" stop-color="#44565e"/><stop offset="1" stop-color="#172026"/></linearGradient>
+ <style>.title{font:700 46px Arial,sans-serif;fill:#24292c;letter-spacing:2px}.sub{font:500 22px Arial,sans-serif;fill:#545c60}.view{font:700 34px Arial,sans-serif;fill:#2b3033;letter-spacing:2px}.dim{font:700 25px Arial,sans-serif;fill:#343a3d}.small{font:500 19px Arial,sans-serif;fill:#51585c}.line{stroke:#555d62;stroke-width:3;fill:none}.thin{stroke:#8a9194;stroke-width:2;fill:none}</style>
+</defs>
+<rect width="2400" height="1500" fill="#f1f0ed"/>
+<text x="120" y="100" class="title">EXPEDITION PASSENGER CAR · FRONT AND REAR END ELEVATIONS</text>
+<text x="120" y="142" class="sub">SAME 3.0 m × 1.5 m × 2.0 m SHELL · ORTHOGRAPHIC · ME-SHADOW SCALE FIGURE</text>
+<path d="M1200 205v1170" stroke="#c4c7c6" stroke-width="3"/>
+<text x="600" y="230" class="view" text-anchor="middle">FRONT END</text>
+<text x="1800" y="230" class="view" text-anchor="middle">REAR END</text>
+<!-- both end silhouettes use exactly 1.5 m width × 2.0 m body height, scale 320 px/m -->
+<!-- FRONT: wide forward glazing, headlamps and compact centered end coupler -->
+<g>
+ <path d="M330 390Q330 350 370 350H810Q850 350 850 390V990H330Z" fill="url(#body)" stroke="#171b1f" stroke-width="12"/>
+ <path d="M360 405Q360 380 390 380H790Q820 380 820 405V765H360Z" fill="#252b2f" stroke="#858d90" stroke-width="7"/>
+ <rect x="390" y="420" width="400" height="290" rx="24" fill="url(#glass)" stroke="#b6bdbd" stroke-width="12"/>
+ <path d="M405 438h370M405 692h370" stroke="#c8cfcd" stroke-width="6" opacity=".7"/>
+ <path d="M590 423v285" stroke="#778286" stroke-width="4"/>
+ <rect x="390" y="785" width="115" height="64" rx="10" fill="#e7e1d3" stroke="#121619" stroke-width="8"/>
+ <rect x="675" y="785" width="115" height="64" rx="10" fill="#e7e1d3" stroke="#121619" stroke-width="8"/>
+ <path d="M360 875h460v88H360Z" fill="#252b2f" stroke="#14181b" stroke-width="7"/>
+ <path d="M380 910h420M405 880v80M775 880v80" stroke="#4e565b" stroke-width="4"/>
+ <!-- compact end coupler, no side or lateral attachment -->
+ <rect x="557" y="935" width="66" height="70" rx="4" fill="#111619" stroke="#7b8386" stroke-width="5"/>
+ <rect x="574" y="951" width="32" height="38" fill="#343a3e" stroke="#a1a8a9" stroke-width="3"/>
+ <!-- edge-on wheelsets; two rails at 0.35 m gauge -->
+ <path d="M365 995h450" stroke="#171b1f" stroke-width="18"/>
+ <g fill="#171b1f" stroke="#737b7e" stroke-width="6"><rect x="510" y="988" width="25" height="54" rx="10"/><rect x="648" y="988" width="25" height="54" rx="10"/></g>
+ <path d="M285 1055h610" stroke="#363c40" stroke-width="9"/><path d="M285 1090h610" stroke="#363c40" stroke-width="9"/>
+ <g stroke="#8e7657" stroke-width="12"><path d="M330 1044v56M420 1044v56M510 1044v56M600 1044v56M690 1044v56M780 1044v56M870 1044v56"/></g>
+ <!-- me shadow exactly 1.8 m -->
+ <image x="840" y="414" width="288" height="576" preserveAspectRatio="xMidYMax meet" xlink:href="../people/me-shadow-01.png"/>
+ <!-- dimensions -->
+ <path d="M330 315v-35M850 315v-35M330 295h520" class="line"/>
+ <text x="590" y="278" class="dim" text-anchor="middle">1.5 m wide</text>
+ <path d="M285 350h-42v640h42M220 350v640" class="line"/>
+ <text x="203" y="675" class="dim" transform="rotate(-90 203 675)" text-anchor="middle">2.0 m body</text>
+ <path d="M1145 414v576m-16 0h32m-32-576h32" class="thin"/>
+ <text x="1173" y="712" class="small" transform="rotate(-90 1113 712)" text-anchor="middle">1.8 m human</text>
+ <text x="590" y="1165" class="dim" text-anchor="middle">FORWARD WINDSCREEN · HEADLAMPS · END COUPLER</text>
+ <text x="590" y="1200" class="small" text-anchor="middle">Wheelsets are edge-on in this end view.</text>
+</g>
+<!-- REAR: rear glazing, red tail lamps, same width/height and compact end coupler -->
+<g>
+ <path d="M1530 390Q1530 350 1570 350H2010Q2050 350 2050 390V990H1530Z" fill="url(#body)" stroke="#171b1f" stroke-width="12"/>
+ <path d="M1560 405Q1560 380 1590 380H1990Q2020 380 2020 405V765H1560Z" fill="#252b2f" stroke="#858d90" stroke-width="7"/>
+ <rect x="1590" y="420" width="400" height="290" rx="24" fill="url(#glass)" stroke="#b6bdbd" stroke-width="12"/>
+ <path d="M1605 438h370M1605 692h370" stroke="#c8cfcd" stroke-width="6" opacity=".7"/>
+ <path d="M1790 423v285" stroke="#778286" stroke-width="4"/>
+ <rect x="1590" y="785" width="115" height="64" rx="10" fill="#a5463e" stroke="#121619" stroke-width="8"/>
+ <rect x="1875" y="785" width="115" height="64" rx="10" fill="#a5463e" stroke="#121619" stroke-width="8"/>
+ <path d="M1560 875h460v88H1560Z" fill="#252b2f" stroke="#14181b" stroke-width="7"/>
+ <path d="M1580 910h420M1605 880v80M1975 880v80" stroke="#4e565b" stroke-width="4"/>
+ <rect x="1757" y="935" width="66" height="70" rx="4" fill="#111619" stroke="#7b8386" stroke-width="5"/>
+ <rect x="1774" y="951" width="32" height="38" fill="#343a3e" stroke="#a1a8a9" stroke-width="3"/>
+ <path d="M1565 995h450" stroke="#171b1f" stroke-width="18"/>
+ <g fill="#171b1f" stroke="#737b7e" stroke-width="6"><rect x="1710" y="988" width="25" height="54" rx="10"/><rect x="1848" y="988" width="25" height="54" rx="10"/></g>
+ <path d="M1485 1055h610" stroke="#363c40" stroke-width="9"/><path d="M1485 1090h610" stroke="#363c40" stroke-width="9"/>
+ <g stroke="#8e7657" stroke-width="12"><path d="M1530 1044v56M1620 1044v56M1710 1044v56M1800 1044v56M1890 1044v56M1980 1044v56M2070 1044v56"/></g>
+ <image x="2040" y="414" width="288" height="576" preserveAspectRatio="xMidYMax meet" xlink:href="../people/me-shadow-01.png"/>
+ <path d="M1530 315v-35M2050 315v-35M1530 295h520" class="line"/>
+ <text x="1790" y="278" class="dim" text-anchor="middle">1.5 m wide</text>
+ <path d="M1485 350h-42v640h42M1420 350v640" class="line"/>
+ <text x="1403" y="675" class="dim" transform="rotate(-90 1403 675)" text-anchor="middle">2.0 m body</text>
+ <path d="M2330 414v576m-16 0h32m-32-576h32" class="thin"/>
+ <text x="2358" y="712" class="small" transform="rotate(-90 2293 712)" text-anchor="middle">1.8 m human</text>
+ <text x="1790" y="1165" class="dim" text-anchor="middle">REAR GLAZING · TAIL LAMPS · END COUPLER</text>
+ <text x="1790" y="1200" class="small" text-anchor="middle">Same shell width and height as the front view.</text>
+</g>
+<text x="1200" y="1400" class="small" text-anchor="middle">Passenger-car body dimensions exclude the running gear. Each car retains its independently motorized wheelsets.</text>
+</svg>

@@ -24,9 +24,9 @@ This catalog keeps every generated train reference in its numbered history. The 
 |---|---|---|
 | <a href="expedition-mini-train-01.png"><img src="expedition-mini-train-01.png" alt="First Expedition mini-train reference chart." width="300"></a><br><small><a href="expedition-mini-train-01.png">expedition-mini-train-01.png</a></small><br><small>Archived draft.</small> | <a href="expedition-mini-train-02.png"><img src="expedition-mini-train-02.png" alt="Second Expedition mini-train reference chart." width="300"></a><br><small><a href="expedition-mini-train-02.png">expedition-mini-train-02.png</a></small><br><small>Archived draft.</small> | <a href="expedition-mini-train-03.png"><img src="expedition-mini-train-03.png" alt="Third Expedition mini-train reference chart." width="300"></a><br><small><a href="expedition-mini-train-03.png">expedition-mini-train-03.png</a></small><br><small>Archived draft.</small> |
 
-| Exterior 04 · current canon |  |  |
+| Exterior 04 · archive | Exterior 05 · current canon | Exterior 06 · current canon |
 |---|---|---|
-| <a href="expedition-mini-train-04.png"><img src="expedition-mini-train-04.png" alt="Current long-distance Expedition consist with one enclosed passenger car and two matching freight wagons." width="300"></a><br><small><a href="expedition-mini-train-04.png">expedition-mini-train-04.png</a></small><br><small>Current canonical Expedition exterior.</small> |  |  |
+| <a href="expedition-mini-train-04.png"><img src="expedition-mini-train-04.png" alt="Earlier Expedition consist study with the superseded narrow passenger-car proportions." width="300"></a><br><small><a href="expedition-mini-train-04.png">expedition-mini-train-04.png</a></small><br><small>Archived; passenger shell predates the approved wider cabin.</small> | <a href="expedition-mini-train-05.png"><img src="expedition-mini-train-05.png" alt="Canonical side elevation of the passenger car, variable gear wagon, and mule wagon." width="300"></a><br><small><a href="expedition-mini-train-05.svg">SVG source</a> · <a href="expedition-mini-train-05-guide.svg">geometry guide</a> · <a href="expedition-mini-train-05-generated.png">unoverlaid generated render</a></small><br><small>Current side and payload-role canon.</small> | <a href="expedition-mini-train-06.png"><img src="expedition-mini-train-06.png" alt="Canonical front and rear end elevations of the passenger car with shadow figures." width="300"></a><br><small><a href="expedition-mini-train-06.svg">SVG source</a> · <a href="expedition-mini-train-06-guide.svg">geometry guide</a> · <a href="expedition-mini-train-06-generated.png">unoverlaid generated render</a></small><br><small>Current passenger-car end-view canon.</small> |
 
 ## Expedition cabin
 
@@ -110,6 +110,16 @@ This workflow turns a dimensioned blueprint into a polished pair of cabin refere
 8. **Polish from the measured guide.** Feed the clean cabin and dimension-mapped guide to the image generator as geometry and material references. Remove construction colors from the polished render, but preserve the shell ratio, furniture footprints, windows, doors and camera direction.
 9. **Make the paired reverse view a true rotation.** The front-left view puts the forward dashboard in the lower-left. The rear-right view must put that same dashboard in the lower-right and show the cabin from the opposite end. Keep one coherent cabin layout; do not mirror the whole interior. Both long walls have a side-entry door and full-size operable window. Opposite-side cabinets are distinct physical units and carry different items; do not duplicate the same cabinet inventory across the wagon.
 10. **Review and preserve history.** Check the image against dimensions, perspective, seat/berth state, door/window placement, dashboard position and cabinet contents. Save each new attempt under the next serial number, retain superseded images, and update this catalog. Promote a pair to the canon page only after approval.
+
+## Layered exterior illustration process
+
+Exterior charts 05 and 06 use the same controlled workflow as the cabin cutaways, with orthographic guides for the train shell and consist.
+
+1. **Set the dimensions and camera.** Use the Transportation specification and cabin references for the passenger shell: 3.0 m × 1.5 m × 2.0 m. Keep the side view truly lateral and the front/rear views end-on. Use the featureless 1.8 m me-shadow as the scale marker.
+2. **Block out the silhouette and consist in SVG.** Establish shell boundaries, wheel direction, coupler positions and the order of cars before adding materials. Chart 05 places the variable gear wagon first after the passenger car and the mule wagon second.
+3. **Render the materials and representative load.** Use the SVG blockout and established train references to guide a polished image pass. Keep the charcoal shells and standardized running gear coherent. Freight contents are examples: gear varies by expedition stage; the mule wagon can show two restrained folded mules in transit.
+4. **Apply exact overlays.** Register the render behind the SVG and overlay the canonical shadow silhouette and measured dimension labels. Keep the silhouette at 1.8 m relative to the 2.0 m passenger shell.
+5. **Inspect and retain each layer.** Check side/end orientation, wheel direction, shell proportions, wagon order, and payload roles. Save the final chart, SVG source, geometry guide and unoverlaid generated image under the same next serial. Preserve prior charts as history.
 
 ## Coupling detail
 

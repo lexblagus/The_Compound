@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3072" height="1100" viewBox="0 0 3072 1100">
+<defs>
+  <linearGradient id="body" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#666b70"/><stop offset=".48" stop-color="#33383d"/><stop offset="1" stop-color="#1c2024"/></linearGradient>
+  <linearGradient id="window" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#97b7c2"/><stop offset=".3" stop-color="#34434a"/><stop offset="1" stop-color="#13181c"/></linearGradient>
+  <linearGradient id="cargo" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#484d51"/><stop offset="1" stop-color="#202428"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="10"/></filter>
+  <style>.title{font:700 42px Arial,sans-serif;fill:#23272a;letter-spacing:2px}.sub{font:500 22px Arial,sans-serif;fill:#51585c}.label{font:700 25px Arial,sans-serif;fill:#31373b}.small{font:500 19px Arial,sans-serif;fill:#51585c}.dim{font:700 24px Arial,sans-serif;fill:#343a3d}.line{stroke:#555d62;stroke-width:3;fill:none}.thin{stroke:#7a8185;stroke-width:2;fill:none}.bodyline{stroke:#171b1f;stroke-width:7;stroke-linejoin:round}.</style>
+</defs>
+<rect width="3072" height="1100" fill="#f1f0ed"/>
+<text x="150" y="90" class="title">EXPEDITION MINI-TRAIN · SIDE ELEVATION</text>
+<text x="150" y="130" class="sub">ONE LONG-DISTANCE PASSENGER CAR · TWO MATCHING AUTONOMOUS FREIGHT WAGONS</text>
+<!-- measured envelope: passenger shell is 3.0 m long × 2.0 m high; scale 350 px/m -->
+<g stroke="#373d41" stroke-width="3" fill="none">
+ <path d="M210 235V170H1260V235"/><path d="M210 180h1050"/>
+ <path d="M140 235h-42v700h42M90 235v700"/>
+</g>
+<text x="630" y="160" class="dim" text-anchor="middle">3.0 m passenger-car body</text>
+<text x="80" y="575" class="dim" transform="rotate(-90 80 575)" text-anchor="middle">2.0 m body height</text>
+<text x="1490" y="170" class="small" text-anchor="middle">Freight wagons shown within standard mini-train envelope; payload configuration varies.</text>
+<!-- soft floor shadow -->
+<ellipse cx="1475" cy="950" rx="1275" ry="23" fill="#9a9b98" opacity=".28" filter="url(#shadow)"/>
+<!-- Passenger shell: 3.0 × 2.0 body, side elevation -->
+<path d="M210 280 Q210 235 255 235 H1215 Q1260 235 1260 280 V935 H210 Z" fill="url(#body)" class="bodyline"/>
+<path d="M235 290 Q235 260 270 260 H1195 Q1235 260 1235 292 V895 H235 Z" fill="#292e32" stroke="#7c8386" stroke-width="4"/>
+<!-- fixed side window, operated slider indicated -->
+<rect x="300" y="330" width="475" height="272" rx="26" fill="url(#window)" stroke="#aab2b4" stroke-width="12"/>
+<path d="M322 350h432M322 582h432" stroke="#bac1c1" stroke-width="7" opacity=".75"/>
+<path d="M560 338v255" stroke="#697477" stroke-width="5"/>
+<path d="M541 348h40" stroke="#d3d6d4" stroke-width="5"/>
+<!-- side-entry door -->
+<rect x="850" y="292" width="250" height="483" rx="20" fill="#343a3e" stroke="#a6adaf" stroke-width="10"/>
+<rect x="880" y="320" width="190" height="275" rx="20" fill="url(#window)" stroke="#778184" stroke-width="7"/>
+<rect x="1060" y="590" width="13" height="54" rx="6" fill="#e4b746"/>
+<path d="M866 667h218" stroke="#171b1f" stroke-width="5"/>
+<!-- technical interior glow barely visible -->
+<path d="M305 315h470" stroke="#f4c163" stroke-width="8" opacity=".8"/>
+<!-- lower body panel + running gear -->
+<rect x="210" y="815" width="1050" height="95" fill="#272c30" stroke="#161a1d" stroke-width="6"/>
+<path d="M255 850h960M430 815v95M710 815v95M1010 815v95" stroke="#4d5459" stroke-width="3"/>
+<rect x="620" y="855" width="210" height="45" rx="5" fill="#151a1d" stroke="#6e7679" stroke-width="3"/>
+<!-- undercarriage and wheels -->
+<rect x="290" y="900" width="890" height="30" rx="12" fill="#181c20" stroke="#111518" stroke-width="5"/>
+<g fill="#171b1f" stroke="#798084" stroke-width="7">
+ <circle cx="390" cy="925" r="38"/><circle cx="1070" cy="925" r="38"/>
+</g><g fill="#6b7377" stroke="#202428" stroke-width="5"><circle cx="390" cy="925" r="16"/><circle cx="1070" cy="925" r="16"/></g>
+<rect x="230" y="887" width="1010" height="18" fill="#111518"/>
+<!-- narrow end coupler -->
+<rect x="1245" y="792" width="35" height="34" fill="#24292d" stroke="#090c0e" stroke-width="4"/>
+<!-- wagon 1: secure but variable expedition gear load -->
+<g>
+ <rect x="1300" y="760" width="700" height="135" rx="8" fill="url(#cargo)" stroke="#171b1f" stroke-width="7"/>
+ <path d="M1322 775h655M1335 790v80M1965 790v80" stroke="#747b7e" stroke-width="5"/>
+ <path d="M1325 775v-240h650v240" fill="#353a3e" stroke="#15191c" stroke-width="8"/>
+ <path d="M1335 566h625M1360 540v228M1935 540v228" stroke="#777e81" stroke-width="10" fill="none"/>
+ <!-- mixed cases, rope and expedition gear -->
+ <rect x="1360" y="450" width="235" height="190" rx="18" fill="#343a3e" stroke="#161a1d" stroke-width="8"/>
+ <path d="M1385 480h185M1385 605h185M1420 450v190" stroke="#71787b" stroke-width="6"/>
+ <rect x="1615" y="500" width="290" height="135" rx="18" fill="#565044" stroke="#191d20" stroke-width="8"/>
+ <path d="M1650 500v135M1872 500v135M1630 530h260" stroke="#978553" stroke-width="6"/>
+ <path d="M1460 443c-30-85 82-92 130-38 28 31 10 66-18 76-36 12-64-9-112-6" fill="none" stroke="#a64f35" stroke-width="24"/>
+ <rect x="1740" y="414" width="124" height="86" rx="15" fill="#3d4748" stroke="#1b2022" stroke-width="7"/>
+ <path d="M1765 430v55M1790 430v55M1815 430v55" stroke="#778a82" stroke-width="5"/>
+ <!-- visible tie-down straps -->
+ <path d="M1355 430L1415 677M1915 415L1850 677" stroke="#d7ad47" stroke-width="12"/>
+ <path d="M1348 432h30M1900 417h30" stroke="#e0bc5d" stroke-width="6"/>
+ <!-- wagon running gear -->
+ <rect x="1350" y="895" width="600" height="32" rx="10" fill="#181c20" stroke="#111518" stroke-width="5"/>
+ <g fill="#171b1f" stroke="#798084" stroke-width="7"><circle cx="1410" cy="925" r="38"/><circle cx="1900" cy="925" r="38"/></g>
+ <g fill="#6b7377" stroke="#202428" stroke-width="5"><circle cx="1410" cy="925" r="16"/><circle cx="1900" cy="925" r="16"/></g>
+ <rect x="1275" y="792" width="32" height="34" fill="#24292d" stroke="#090c0e" stroke-width="4"/>
+ <rect x="1998" y="792" width="32" height="34" fill="#24292d" stroke="#090c0e" stroke-width="4"/>
+</g>
+<!-- wagon 2: exactly two identical robotic mules folded and secured for transit -->
+<g>
+ <rect x="2030" y="684" width="700" height="137" rx="8" fill="url(#cargo)" stroke="#171b1f" stroke-width="7"/>
+ <path d="M2052 775h655M2065 790v80M2695 790v80" stroke="#747b7e" stroke-width="5"/>
+ <path d="M2055 566h650v202" stroke="#777e81" stroke-width="10" fill="none"/>
+ <path d="M2055 566v202M2705 566v202" stroke="#353a3e" stroke-width="16"/>
+ <!-- two repeated compact folded machine silhouettes -->
+ <g transform="translate(2090 0)">
+  <path d="M0 655h245l-18-52 33-74-35-36h-82l-40 34-52 9z" fill="#444b4e" stroke="#15191c" stroke-width="9"/>
+  <path d="M72 597l-14 58M122 591l-3 64M177 593l31 62M213 583l28 72" stroke="#626d70" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="69" cy="655" r="20" fill="#1a1f22" stroke="#9c8a57" stroke-width="6"/><circle cx="220" cy="655" r="20" fill="#1a1f22" stroke="#9c8a57" stroke-width="6"/>
+  <rect x="76" y="520" width="118" height="62" rx="15" fill="#262d30" stroke="#879092" stroke-width="7"/>
+  <path d="M91 530h91M96 568h82" stroke="#a08c54" stroke-width="6"/>
+ </g>
+ <g transform="translate(2395 0)">
+  <path d="M0 655h245l-18-52 33-74-35-36h-82l-40 34-52 9z" fill="#444b4e" stroke="#15191c" stroke-width="9"/>
+  <path d="M72 597l-14 58M122 591l-3 64M177 593l31 62M213 583l28 72" stroke="#626d70" stroke-width="17" stroke-linecap="round"/>
+  <circle cx="69" cy="655" r="20" fill="#1a1f22" stroke="#9c8a57" stroke-width="6"/><circle cx="220" cy="655" r="20" fill="#1a1f22" stroke="#9c8a57" stroke-width="6"/>
+  <rect x="76" y="520" width="118" height="62" rx="15" fill="#262d30" stroke="#879092" stroke-width="7"/>
+  <path d="M91 530h91M96 568h82" stroke="#a08c54" stroke-width="6"/>
+ </g>
+ <path d="M2100 430L2180 760M2660 430L2580 760" stroke="#d7ad47" stroke-width="12"/>
+ <rect x="2080" y="895" width="600" height="32" rx="10" fill="#181c20" stroke="#111518" stroke-width="5"/>
+ <g fill="#171b1f" stroke="#798084" stroke-width="7"><circle cx="2160" cy="925" r="38"/><circle cx="2600" cy="925" r="38"/></g>
+ <g fill="#6b7377" stroke="#202428" stroke-width="5"><circle cx="2160" cy="925" r="16"/><circle cx="2600" cy="925" r="16"/></g>
+ <rect x="2728" y="792" width="32" height="34" fill="#24292d" stroke="#090c0e" stroke-width="4"/>
+</g>
+<!-- rails and ties -->
+<path d="M145 963H2800" stroke="#373d41" stroke-width="10"/>
+<g stroke="#8e7657" stroke-width="14"><path d="M210 951v40M350 951v40M490 951v40M630 951v40M770 951v40M910 951v40M1050 951v40M1190 951v40M1330 951v40M1470 951v40M1610 951v40M1750 951v40M1890 951v40M2030 951v40M2170 951v40M2310 951v40M2450 951v40M2590 951v40M2730 951v40"/></g>
+<!-- exact human scale figure, 1.8 m -->
+<image x="2725" y="330" width="315" height="630" preserveAspectRatio="xMidYMax meet" xlink:href="../people/me-shadow-01.png"/>
+<path d="M2985 330v630m-18 0h36m-36-630h36" class="line"/>
+<text x="3000" y="590" class="dim" transform="rotate(-90 3000 590)" text-anchor="middle">1.8 m human scale</text>
+<!-- car captions -->
+<path d="M210 990v14h1050v-14M1300 990v14h700v-14M2030 990v14h700v-14" class="thin"/>
+<text x="735" y="1060" class="label" text-anchor="middle">PASSENGER CAR · 3.0 × 1.5 × 2.0 m</text>
+<text x="1650" y="1060" class="label" text-anchor="middle">GEAR WAGON · VARIABLE SECURED LOAD</text>
+<text x="2380" y="1060" class="label" text-anchor="middle">MULE WAGON · TWO MATCHING ROBOTS</text>
+</svg>
