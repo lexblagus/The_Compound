@@ -20,7 +20,7 @@ Documentary photographs of working infrastructure integrated into lived landscap
 
 ### Prompt
 
-Create one wide documentary photograph of a compact single-person mini-train traveling through a remote green mountain valley toward a small, clearly connected platform. The car is approximately 2 m long, 1 m wide and 2 m high, with four wheels and an enclosed, practical cab; it is not a full-size train or road vehicle. Show one continuous pair of narrow rails at 0.35 m gauge, supported on sleepers and a stable track bed that follows the terrain with gentle, engineered curves. The platform meets the same rails at matching height; no branching track. Landscape includes a river, forest and distant highland under passing cloud. Keep the railway modest within the vast environment, physically supported and maintained. Natural light, realistic materials, quiet exploratory mood. No rail crossings, extra tracks, giant train, roads used as rails or text.
+Create one wide documentary photograph of a compact single-person mini-train traveling through a remote green mountain valley toward a small, clearly connected platform. The car is approximately 2 m long, 1 m wide and 2 m high, with four wheels and an enclosed, practical cab; it is not a full-size train or road vehicle. Show one continuous pair of narrow rails at 0.70 m gauge, supported on sleepers and a stable track bed that follows the terrain with gentle, engineered curves. The platform meets the same rails at matching height; no branching track. Landscape includes a river, forest and distant highland under passing cloud. Keep the railway modest within the vast environment, physically supported and maintained. Natural light, realistic materials, quiet exploratory mood. No rail crossings, extra tracks, giant train, roads used as rails or text.
 
 ### Reference guidance
 
@@ -90,12 +90,12 @@ Apply **Private domestic railway** and **The owner's dispersed personal railway 
 
 - **Output:** [10-03-05-railway-scale-comparison.png](../../generated/10-specs/10-03-05-railway-scale-comparison.png)
 - **Placement:** 06 · Transportation — Standard dimensions and gauges.
-- **Alt text:** Four railway vehicles stand side by side on separate supported track pairs, from a micro-freight pod to a large carrier.
-- **Caption:** Distinct vehicle classes and gauges make the railway system legible at a glance.
+- **Alt text:** Four railway vehicles are shown at separate stations with their supported track pairs, from a micro-freight pod to a large carrier.
+- **Caption:** Distinct vehicle classes and gauge choices make the railway system legible at a glance.
 
 ### Prompt
 
-Create a clean, label-free product-catalog photograph of four real-scale railway vehicles arranged side by side on four separate, straight, parallel track pairs in a spacious industrial test hall. Show, in order: a 0.5 m micro-freight rail pod on its 0.35 m-gauge pair; a single-person mini-train car about 2 m long, 1 m wide and 2 m high on its own 0.35 m pair; a standard room module on a heavy 5 m-gauge carrier wagon; and a large carrier wagon about 20 m long and 10 m wide, also on the heavy gauge, carrying one standard module. Use one adult standing safely beside the vehicles as an unlabelled scale cue. Keep each vehicle fully visible and its proportions distinct; there is no need to fit every 20 m length into a forced frontal view—use a slight elevated three-quarter view along the parallel tracks. Clearly separate small-gauge and heavy-gauge routes. Exact continuous paired rails, sleepers and supported track beds. No labels, text, dimensions, logos, roads, cars, intersecting rails, impossible gauge changes, stacked modules or miniature-looking carrier.
+Create a clean, label-free product-catalog photograph of four real-scale railway vehicles shown at separate longitudinal stations in a spacious industrial test hall, with each track pair clearly supported and its swept envelope unobstructed. Show, in order: a 0.5 m micro-freight rail pod on its 0.35 m-gauge pair; a single-person mini-train car about 2 m long, 1 m wide and 2 m high on its own 0.70 m pair; a standard room module on a 4.75 m-gauge carrier wagon; and a large carrier wagon about 20 m long and 10 m wide on a 10 m A–H gauge, carrying one standard module. Use one adult standing safely beside the vehicles as an unlabelled scale cue. Keep each vehicle fully visible and its proportions distinct; there is no need to fit every 20 m length into a forced frontal view—use a slight elevated three-quarter view that keeps each vehicle and its rail pair legible without placing overlapping route choices at the same level. Follow the A–H centerline layout in 06 · Transportation: micro-freight 0.35 m, mini-train 0.70 m, standard-module 4.75 m, large-carrier 10 m. Do not imply overlapping pairs are simultaneously occupied at one level. Exact continuous paired rails, sleepers and supported track beds. No labels, text, dimensions, logos, roads, cars, intersecting rails, impossible gauge changes, stacked modules or miniature-looking carrier.
 
 ### Reference guidance
 
@@ -108,16 +108,16 @@ Apply **Standard dimensions and gauges**, **Visual continuity for railway depict
 
 - **Output:** [10-03-06-module-carrier-side-guideways.png](../../generated/10-specs/10-03-06-module-carrier-side-guideways.png)
 - **Placement:** 06 · Transportation — Heavy module and carrier gauge.
-- **Alt text:** A wide carrier supports one room module while narrow mini-train guideways occupy the side zones.
-- **Caption:** The carrier’s wide deck provides clearance for the module and separate small-rail access along both sides.
+- **Alt text:** Historical generated view of a wide carrier and room module; its old track arrangement is superseded.
+- **Caption:** Retained as a carrier-shape study only; use hybrid-rail-layout-00 and train-transfer-00 for current track and ramp geometry.
 
 ### Prompt
 
-Photograph one standard 20 m by 10 m large-carrier wagon moving slowly through a broad, straight, well-supported mountain transfer corridor. A single 20 m room module, 5 m wide and 2.5 m high, sits centered on the heavy-gauge deck. Preserve the 2.5 m side zones on both sides; show narrow, separate 0.35 m-gauge mini-train guideways there, with a single-person mini-train parked securely on one guideway. The main carrier rails are one continuous 5 m-gauge pair beneath the platform sides, visibly supported by sleepers and a structural bed. Include a human technician safely on a side walkway for scale. Concrete, steel, service lighting and a visible tunnel curve ahead only if the rails remain broad and continuous. No other vehicles, no track overlap, no tiny module, no carrier legs or road wheels, no impossible track transition, no labels.
+Photograph one standard 20 m by 10 m large-carrier wagon moving slowly through a broad, straight, well-supported mountain transfer corridor. A single 20 m room module, 5 m wide and 2.5 m high, sits centered on the heavy-gauge deck. Preserve the 2.5 m side zones as clear deck structure and access envelope; do not add a same-level mini-train guideway beneath the occupied carrier. The main carrier rails are one continuous 10 m A–H gauge pair beneath the platform sides, visibly supported by sleepers and a structural bed. Include a human technician safely on a side walkway for scale. Concrete, steel, service lighting and a visible tunnel curve ahead only if the rails remain broad and continuous. No other vehicles, no track overlap, no tiny module, no carrier legs or road wheels, no impossible track transition, no labels.
 
 ### Reference guidance
 
-Apply **Standard dimensions and gauges**, **Large carrier**, **Visual continuity for railway depictions**, and **Rail surface by context** in 06 · Transportation. Maintain the stated relative sizes and do not merge the heavy and mini-train gauges.
+Apply **Standard dimensions and gauges**, **Large carrier**, **Hybrid rail-centerline layout**, **Visual continuity for railway depictions**, and **Rail surface by context** in 06 · Transportation. Follow the A–H rail-centerline diagram in 06 · Transportation and maintain its 0.35 m micro, 0.70 m mini, 4.75 m standard-module and 10.00 m large-carrier gauges.
 
 
 ## Output record

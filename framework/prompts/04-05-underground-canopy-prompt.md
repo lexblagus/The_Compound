@@ -169,11 +169,11 @@ Show a variety of railway scales:
 
 **Mini-trains**
 
-Compact mini-train cars are approximately 2 m × 1 m × 2 m, use a 0.35 m-gauge paired track and carry at most one seated passenger each. Short coupled consists may travel on guideways specifically engineered for their loads; show continuous rails and visible bridge or cable support.
+Compact mini-train cars are approximately 2 m × 1 m × 2 m, use a 0.70 m-gauge paired track and carry at most one seated passenger each. Short coupled consists may travel on guideways specifically engineered for their loads; show continuous rails and visible bridge or cable support.
 
 **Module trams**
 
-A module tram carries one standardized room module on its 5 m-gauge support pair. Use this vehicle only on a level, engineered route with clear structural capacity and module-sized clearances.
+A module tram carries one standardized room module on its 4.75 m-gauge support pair. Use this vehicle only on a level, engineered route with clear structural capacity and module-sized clearances.
 
 **Large carriers**
 

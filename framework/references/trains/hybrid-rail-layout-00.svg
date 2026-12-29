@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040">
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#566273"/></marker>
+  <style>
+    .title{font:700 30px Arial,sans-serif;fill:#202833}
+    .sub{font:16px Arial,sans-serif;fill:#586473}
+    .label{font:700 17px Arial,sans-serif;fill:#26313d}
+    .body{font:15px Arial,sans-serif;fill:#26313d}
+    .small{font:13px Arial,sans-serif;fill:#586473}
+    .rail{stroke:#384553;stroke-width:5}
+    .railMinor{stroke:#6b7784;stroke-width:3}
+    .dim{stroke:#566273;stroke-width:1.5;marker-start:url(#arrow);marker-end:url(#arrow)}
+    .guide{stroke:#b2bac3;stroke-width:1;stroke-dasharray:5 5}
+  </style>
+</defs>
+<rect width="1500" height="1040" fill="#fbfcfd"/>
+<text x="55" y="58" class="title">HYBRID RAIL LAYOUT · TOP VIEW</text>
+<text x="55" y="87" class="sub">Eight longitudinal rail centerlines across a 10 m corridor · dimensions in metres</text>
+<line x1="155" y1="128" x2="1155" y2="128" class="dim"/>
+<text x="655" y="118" text-anchor="middle" class="label">A–H = 10.00 m</text>
+
+<!-- Eight physical rail centerlines: 100 px = 1 m -->
+<g>
+  <line x1="155" y1="190" x2="155" y2="746" class="rail"/>
+  <line x1="190" y1="190" x2="190" y2="746" class="railMinor"/>
+  <line x1="225" y1="190" x2="225" y2="746" class="railMinor"/>
+  <line x1="630" y1="190" x2="630" y2="746" class="rail"/>
+  <line x1="680" y1="190" x2="680" y2="746" class="rail"/>
+  <line x1="1085" y1="190" x2="1085" y2="746" class="railMinor"/>
+  <line x1="1120" y1="190" x2="1120" y2="746" class="railMinor"/>
+  <line x1="1155" y1="190" x2="1155" y2="746" class="rail"/>
+  <g class="label" text-anchor="middle">
+    <text x="155" y="178">A</text><text x="190" y="178">B</text><text x="225" y="178">C</text>
+    <text x="630" y="178">D</text><text x="680" y="178">E</text>
+    <text x="1085" y="178">F</text><text x="1120" y="178">G</text><text x="1155" y="178">H</text>
+  </g>
+  <line x1="155" y1="190" x2="1155" y2="190" class="guide"/>
+  <line x1="155" y1="746" x2="1155" y2="746" class="guide"/>
+</g>
+
+<!-- Vehicle footprints at distinct longitudinal stations, not a shared cross-section -->
+<text x="55" y="248" class="label">MICRO-FREIGHT · two 0.35 m pairs share rail B</text>
+<rect x="130" y="265" width="50" height="40" rx="5" fill="#d5e9df" stroke="#43876c" stroke-width="2"/>
+<text x="155" y="291" text-anchor="middle" class="small">pod</text>
+<text x="250" y="289" class="body">A–B · 0.35 m</text>
+<rect x="200" y="318" width="50" height="40" rx="5" fill="#d5e9df" stroke="#43876c" stroke-width="2"/>
+<text x="225" y="344" text-anchor="middle" class="small">pod</text>
+<text x="250" y="342" class="body">B–C · 0.35 m</text>
+<text x="55" y="378" class="small">The 0.5 m pod envelopes overlap laterally; adjacent pods are longitudinally staggered.</text>
+
+<text x="55" y="418" class="label">MINI-TRAIN · A–C = 0.70 m</text>
+<rect x="105" y="432" width="150" height="48" rx="7" fill="#dceaf5" stroke="#4d83ad" stroke-width="2"/>
+<text x="180" y="462" text-anchor="middle" class="body">mini-train · 1.0 m body</text>
+<rect x="1035" y="432" width="150" height="48" rx="7" fill="#dceaf5" stroke="#4d83ad" stroke-width="2"/>
+<text x="1110" y="462" text-anchor="middle" class="body">mirrored · F–H</text>
+
+<text x="55" y="520" class="label">STANDARD MODULE · 5.0 m body on 4.75 m gauge</text>
+<rect x="142.5" y="534" width="500" height="54" rx="7" fill="#e9e3d8" stroke="#9a7952" stroke-width="2"/>
+<text x="392.5" y="568" text-anchor="middle" class="body">A–D · 4.75 m rail gauge</text>
+<rect x="667.5" y="610" width="500" height="54" rx="7" fill="#e9e3d8" stroke="#9a7952" stroke-width="2"/>
+<text x="917.5" y="644" text-anchor="middle" class="body">E–H · mirrored 4.75 m rail gauge</text>
+<text x="55" y="686" class="small">D–E = 0.50 m between inner rail centerlines · nominal module-to-module body gap = 0.25 m.</text>
+
+<text x="55" y="728" class="label">LARGE CARRIER · A–H = 10.00 m</text>
+<rect x="155" y="742" width="1000" height="58" rx="7" fill="#e2e5e9" stroke="#4f5e6e" stroke-width="2"/>
+<text x="655" y="778" text-anchor="middle" class="body">10.0 m-wide carrier platform · outer support rails A and H</text>
+
+<rect x="55" y="836" width="1390" height="150" rx="10" fill="#f0f3f6" stroke="#d1d7de"/>
+<text x="78" y="870" class="label">CENTERLINE SPACING</text>
+<text x="78" y="900" class="body">A–B 0.35 m  ·  B–C 0.35 m  ·  A–C 0.70 m</text>
+<text x="78" y="927" class="body">A–D 4.75 m  ·  D–E 0.50 m  ·  E–H 4.75 m</text>
+<text x="78" y="954" class="body">F–G 0.35 m  ·  G–H 0.35 m  ·  F–H 0.70 m  ·  A–H 10.00 m</text>
+<line x1="760" y1="855" x2="760" y2="967" stroke="#d1d7de"/>
+<text x="790" y="878" class="label">READING THE MAP</text>
+<text x="790" y="906" class="body">Vehicle boxes occupy separate longitudinal stations for legibility.</text>
+<text x="790" y="932" class="body">The A–H carrier envelope overlaps the inner standard and light-rail choices;</text>
+<text x="790" y="957" class="body">those cannot run independently at the same elevation in the same section.</text>
+<text x="55" y="1014" class="small">Diagram defines rail centerlines and pair selection; it does not establish simultaneous occupancy, swept clearances, or civil-structure dimensions.</text>
+</svg>

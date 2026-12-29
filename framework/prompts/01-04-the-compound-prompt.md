@@ -269,7 +269,7 @@ It does not merely transport objects.
 
 It moves modules.
 
-Compact single-person mini-trains and standard 0.5 m micro-freight pods use distinct light-rail routes; larger room modules travel on separate 5 m-gauge module trams and carriers.
+Compact single-person mini-trains and standard 0.5 m micro-freight pods use distinct light-rail routes; larger room modules travel on separate 4.75 m-gauge standard-module trams and 10 m-gauge large carriers.
 
 Each route has continuous paired rails of one consistent gauge, visible support or a clear integrated track bed, and physically connected platforms. Show a mechanical turnout where routes branch, and clear structural separation at grade crossings. In dense public areas, embed light rails flush into walkable paving; in yards, tunnels, private blocks and remote routes, use conventional supported track.
 

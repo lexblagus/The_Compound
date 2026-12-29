@@ -10,7 +10,7 @@ The carrier consist is a personal house distributed across several platform wago
 
 Show both module lengths in the same consist: a 10 m-long standard module and a 20 m-long double module, each 5 m wide × 2.5 m high. The 20 m module and its platform are visibly twice as long as the standard one, with both oriented lengthwise along the railway. Each carrier is 10 m wide; module-carrying wagons are 10 m or 20 m long to match their load. A large-carrier wagon is 20 m long × 10 m wide × 2.5 m high. Include one unmistakable double-height unit with two separate structural deck levels, each carrying one complete module; visible load-bearing columns connect both levels to the running gear. The two module levels together reach 5 m. Keep each module level, secured and aligned. Make the 5 m heavy support gauge, 10 m total width, and 2.5 m side zones beside a centered 5 m-wide module legible through near-broadside perspective and human-scale references.
 
-The consist is moving steadily across the plateau, not parked. Convey motion through the passing ground, wheels and landscape while keeping the modules level. Include a mini-train guideway along a carrier's side; a small occupied mini-train may be travelling with the home for a short visit. Preserve clear rail continuity and broad, gradual track curves.
+The consist is moving steadily across the plateau, not parked. Convey motion through the passing ground, wheels and landscape while keeping the modules level. Include a designated ramp receiving bay on one carrier; a small occupied mini-train may be crossing the locked bridge for a short visit. Preserve clear rail continuity and broad, gradual track curves.
 
 ## The private standard module beside the route
 
@@ -18,7 +18,7 @@ Near the railway, set one separate standard 10 m × 5 m × 2.5 m room module on 
 
 ## Railway design and physical clarity
 
-Large carriers are 10 m wide, with 10 m or 20 m wagon lengths to match the module. A standard form is 20 m long × 10 m wide × 2.5 m high. A double-height unit has two distinct structural deck levels, each carrying one 2.5 m-high module, for a combined 5 m module stack. The carrier uses its 5 m-gauge heavy support pair, mini-train guideways along both sides and a protected micro-freight channel below. Show practical articulated joints between wagons and visible load paths from both decks to the running gear. Mini-trains stay on their side guideways; do not place them beneath the carrier.
+Large carriers are 10 m wide, with 10 m or 20 m wagon lengths to match the module. A standard form is 20 m long × 10 m wide × 2.5 m high. A double-height unit has two distinct structural deck levels, each carrying one 2.5 m-high module, for a combined 5 m module stack. The large carrier uses the 10 m A–H support gauge. Mini-train ramps connect only at designated, interlocked receiving bays; protected micro-freight channels are separate and grade-separated. Show practical articulated joints between wagons and visible load paths from both decks to the running gear. Mini-trains enter only through a designated, interlocked ramp receiving bay; do not place them beneath the carrier.
 
 Show only the main carrier route and the single connected turnout to the private module's parallel spur. Both are supported and clearly separated. The curve is gradual; modules remain level and secured. The nearby private module is stationary on its spur and connected to the same railway.
 

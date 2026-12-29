@@ -64,7 +64,7 @@ Show several large freight vehicles and modular transport systems operating with
 
 A particularly important visual element is a large carrier stopped on an engineered transfer platform anchored to suitable rock.
 
-Each carrier wagon carries one standardized room module; keep the 10 m overall width, 5 m-gauge support pair, platform load path and approach clear. The platform must visibly connect to the cavern structure and provide safe clearance. Avoid making a heavy carrier appear to float from an unsupported cave wall or hang from a light pedestrian bridge.
+Each carrier wagon carries one standardized room module; keep the 10 m overall width and 10 m A–H support gauge, platform load path and approach clear. The platform must visibly connect to the cavern structure and provide safe clearance. Avoid making a heavy carrier appear to float from an unsupported cave wall or hang from a light pedestrian bridge.
 
 Other freight vehicles should be visible on underground railway tracks, waiting at transfer stations or moving through distant tunnels.
 
@@ -82,12 +82,12 @@ Freight-configured mini-trains carry only secured small goods within their stand
 
 Show different configurations:
 
-- Open or enclosed single-person cars, each approximately 2 m × 1 m × 2 m on 0.35 m gauge and carrying at most one seated person.
+- Open or enclosed single-person cars, each approximately 2 m × 1 m × 2 m on 0.70 m gauge and carrying at most one seated person.
 - Short coupled consists of those cars, with freight loads kept within the same vehicle envelope.
 - Standard 0.5 m micro-freight pods on distinct light-rail pairs.
 - Larger autonomous service robots on suitable floor-running or dedicated routes.
 
-Some mini-trains should be visible on supported tracks crossing selected chambers, while others disappear into natural karst passages or engineered galleries. Keep each route as a continuous paired track of consistent gauge, with explicit turnouts and structurally supported grade crossings; separate the 5 m carrier route from 0.35 m mini-train and micro-freight pairs.
+Some mini-trains should be visible on supported tracks crossing selected chambers, while others disappear into natural karst passages or engineered galleries. Keep each route as a continuous paired track of consistent gauge, with explicit turnouts and structurally supported grade crossings; separate the 10 m A–H carrier route from 0.70 m mini-train and 0.35 m micro-freight pairs.
 
 The trains should be relatively small compared with the geological environment.
 

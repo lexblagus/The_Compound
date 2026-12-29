@@ -14,11 +14,11 @@ Make the delivery interactions unmistakable within this one scene:
 - A second pod follows a dedicated protected pair beside the mini-train, aligns flush with its side delivery port, locks and hands over a parcel. The mini-train has one seated passenger; no one crosses a gap.
 - The third pod passes through the protected lower channel beneath the stationary room module and aligns with its lower delivery port. The underframe clearance is visible around the pod.
 
-Show the infrastructure clearly enough that the pod routes do not appear to be pedestrian lanes. Keep the three visible tracks straight and parallel, at separate clear levels where needed. Do not show any track crossing, merge or switch in the image. The pod delivering to the mini-train uses an extra protected pair beyond the mini-train's swept envelope, never the occupied inner pair of the standard four-rail corridor. Include enough rail under each chassis to make the 0.35 m gauge believable.
+Show the infrastructure clearly enough that the pod routes do not appear to be pedestrian lanes. Keep the three visible tracks straight and parallel, at separate clear levels where needed. Do not show any track crossing, merge or switch in the image. The pod delivering to the mini-train uses an extra protected pair beyond the mini-train's swept envelope, never either occupied rail pair in the A–B–C shared group. Include enough rail under each chassis to make the 0.35 m gauge believable.
 
 ## Scale and connected vehicles
 
-The mini-train is a compact single-person car, approximately 2 m long × 1 m wide × 2 m high, on the same 0.35 m gauge. Show only one seated person in it. The module above the lower delivery channel is 5 m wide × 2.5 m high and may be either 10 m or 20 m long. Its heavy support rails are 5 m apart. Keep its mass and scale obviously different from the tiny pods.
+The mini-train is a compact single-person car, approximately 2 m long × 1 m wide × 2 m high, on a 0.70 m gauge. Show only one seated person in it. The module above the lower delivery channel is 5 m wide × 2.5 m high and may be either 10 m or 20 m long. Its standard-module support rails are 4.75 m apart. Keep its mass and scale obviously different from the tiny pods.
 
 The delivery district belongs to the larger integrated network, but keep its visible geometry simple: a building receiving lane, a dedicated mini-train docking pair, and the protected micro channel under the module. Show straight, parallel tracks and visible clearances rather than a maze of switches. Make contact points flush and physically understandable, not diagrammatic.
 

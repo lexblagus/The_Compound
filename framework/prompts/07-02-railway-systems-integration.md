@@ -8,8 +8,8 @@ Show a monumental railway district built into a natural mountain cave. From an e
 
 Compose the image in readable layers:
 
-- **Foreground:** a four-rail micro/mini corridor, a single-person mini-train, and tiny micro-freight pods.
-- **Center:** the 10 m-wide large carrier, its side-running mini-trains, lower micro-freight route, and the special rotary bogie-transfer pocket.
+- **Foreground:** the three-rail A–B–C micro/mini group, a single-person mini-train using A–C, and staggered micro-freight pods.
+- **Center:** the 10 m-wide large carrier, its receiving deck and retractable mini-train ramp, a grade-separated lower micro-freight route, and the special rotary bogie-transfer pocket.
 - **Background:** a module transfer court where one room module is being slid onto a parking spur near the cave opening.
 
 Use one continuous architectural space with bridges, level courts, shafts, tunnels and sightlines to connect these activities. Preserve open areas around each mechanism so the viewer can understand how it works.
@@ -18,22 +18,22 @@ Use one continuous architectural space with bridges, level courts, shafts, tunne
 
 Use metric dimensions and maintain clear, consistent scale relationships:
 
-- A micro-freight pod is a compact 0.5 m × 0.5 m × 0.5 m unit on a two-rail track with 0.35 m gauge.
-- Each mini-train car is about 2 m long × 1 m wide × 2 m high, with four wheels and one seated person at most. It uses the same 0.35 m gauge.
-- The micro/mini corridor has four rails arranged as two adjacent two-rail tracks. The track centre lines are 0.75 m apart. Show the mini-train on the outer pair; leave the neighboring inner pair clear because the mini car's 1 m-wide body occupies its safety envelope. Do not depict another mini-train or a micro-freight pod passing beside it in this same section.
-- A standard room module is 10 m long × 5 m wide × 2.5 m high. It sits on a matching 10 m-long × 10 m-wide carrier platform. Each platform carries one module; several platforms couple into a long consist. The two main support rails are 5 m apart.
-- The large carrier is 10 m wide overall. In addition to its 5 m-gauge support pair, show a 0.35 m-gauge mini-train pair along each side and a protected 0.35 m-gauge micro-freight pair below the modules. These are eight physical rails in three distinct vertical or lateral systems, not one crowded level track.
+- A micro-freight pod is a compact 0.5 m × 0.5 m × 0.5 m unit on a 0.35 m-gauge two-rail track.
+- Each mini-train car is about 2 m long × 1 m wide × 2 m high, with four wheels and one seated person at most. It uses a 0.70 m gauge.
+- Rails A–B and B–C each form a 0.35 m micro-freight pair and share rail B. The mini-train uses A–C at 0.70 m. The mirrored group F–G–H uses the same arrangement. Neighboring 0.5 m pods must be longitudinally staggered or grade-separated.
+- A standard room module is 10 m or 20 m long × 5 m wide × 2.5 m high. Its support pair uses 4.75 m gauge on A–D or mirrored E–H.
+- The 20 m × 10 m large carrier uses the full 10 m A–H gauge. The inner light and standard-module pairs are alternatives or grade-separated routes; they cannot carry independent vehicles at the same level inside an occupied carrier envelope.
 - A 0.8 m-high protected underframe channel lets the 0.5 m micro-freight pod pass beneath a module and reach a secure lower delivery port. Mini-trains cannot pass beneath module trams.
 
-Show a few micro-freight pods travelling side by side on a separate, clear micro-only stretch of the network. A pod may make a speed-matched delivery to a mini-train only at a designated dock where an extra pair of rails lies beyond the mini-train's swept envelope. The pod aligns, locks to a delivery port and transfers its parcel; no vehicle jumps across a gap.
+Show a few micro-freight pods on adjacent pairs only when they are longitudinally staggered or grade-separated. A pod may make a speed-matched delivery to a mini-train only at a designated dock where an extra pair of rails lies beyond the mini-train's swept envelope. The pod aligns, locks to a delivery port and transfers its parcel; no vehicle jumps across a gap.
 
 ## Mechanisms visibly in operation
 
 ### Large carrier and mini-train access
 
-The main scale anchor is a moving, articulated large carrier with at least two connected platform wagons, each carrying one 10 m × 5 m × 2.5 m room module. Make the 10 m overall width and the broad 5 m support gauge legible through the platform structure and human scale.
+The main scale anchor is a moving, articulated large carrier with at least two connected platform wagons, each carrying one 10 m × 5 m × 2.5 m room module. Make the 10 m overall width and the 10 m A–H outer support gauge legible through the platform structure and human scale.
 
-Show mini-train access on both sides of the carrier. One mini-train is docked to a side rail; the opposite side's mini-track and synchronized transfer bridge are also visible. The docking is a controlled crawl, no faster than 0.5 m/s, with the vehicles aligned and mechanically locked. Passengers stay seated during docking. Do not show people crossing an open gap while moving.
+Show a mini-train entering a carrier receiving bay across a retractable side ramp bridge. The bridge's 0.70 m rails align with the approach and deck rails, then mechanically lock; edge guides are visible. The mini-train and carrier move in the same direction at a controlled crawl, no faster than 0.5 m/s, with relative speed at the receiving interface no greater than 0.05 m/s. Passengers stay seated during docking. Do not show people crossing an open gap while moving.
 
 ### Individual wheel-train rotation
 

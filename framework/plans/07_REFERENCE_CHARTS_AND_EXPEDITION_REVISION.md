@@ -19,7 +19,7 @@ The root [Visual references page](../references/README.md) is the index. Its sub
 - Expedition consist and narrow sleeper cabin: `expedition-mini-train-04` and `mini-train-cabin-04`.
 - The approved mechanical/service coupler: `train-coupler-00`.
 
-Use each chart only for the feature it defines. Keep the standard city mini-train distinct from the longer Expedition sleeper cabin. Keep train ends orthographic and wheels correctly oriented. Do not invent transfer ramps, transfer decks or lateral couplings before the owner supplies connection drawings.
+Use each chart only for the feature it defines. Keep the standard city mini-train distinct from the longer Expedition sleeper cabin. Keep train ends orthographic and wheels correctly oriented. At the time of Plan 07, transfer ramps, decks and lateral couplings were deferred pending owner drawings. The later hybrid rail layout and ramp-transfer spec in 06 · Transportation supersede that temporary restriction; the ramp is a transfer bridge, not a side-mounted structural coupler.
 
 ## Confirmed continuity
 
@@ -103,4 +103,4 @@ All other existing images stay in their scene history. In particular, 14-18-04 r
 
 ## Deferred work
 
-Do not revise train dimensions, couplers or transfer interfaces in this pass. The coupler chart remains approved. The train charts are references; do not add ramps, decks or lateral coupling without the owner's drawings. A cargo-mule reference chart may be considered later if the two identical robots drift in future images.
+Plan 07 did not revise train dimensions, couplers or transfer interfaces. Its no-ramp instruction was temporary and is superseded by the later A–H hybrid rail layout and ramp-transfer specification in 06 · Transportation. The coupler chart remains the end-coupler reference. A cargo-mule reference chart may be considered later if the two identical robots drift in future images.

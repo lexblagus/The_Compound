@@ -50,7 +50,7 @@ The visitor explores the industrial world using a small personal mini-train.
 
 These vehicles belong to the planetary railway hierarchy described in The Compound specification.
 
-They are practical, compact mini-train cars, not amusement-park rides or conventional locomotive-and-coach trains. Each car is approximately 2 m long × 1 m wide × 2 m high, uses a 0.35 m-gauge paired track and carries at most one seated person. Short consists may use coupled open or enclosed cars with proper wheels, controls and clearances; keep them human-scale and mechanically credible.
+They are practical, compact mini-train cars, not amusement-park rides or conventional locomotive-and-coach trains. Each car is approximately 2 m long × 1 m wide × 2 m high, uses a 0.70 m-gauge paired track and carries at most one seated person. Short consists may use coupled open or enclosed cars with proper wheels, controls and clearances; keep them human-scale and mechanically credible.
 
 The mini-train follows dedicated narrow-gauge routes through the industrial complex.
 

@@ -13,17 +13,17 @@ Use a landscape canvas with a clear title at the top. In the main central axonom
 Keep the scale relationships technically consistent:
 
 - **Micro-freight pod:** 0.5 m × 0.5 m × 0.5 m; two rails, 0.35 m gauge.
-- **Mini-train car:** approximately 2 m long × 1 m wide × 1.6 m high; one seated passenger at most; four wheels; two rails, 0.35 m gauge.
+- **Mini-train car:** approximately 2 m long × 1 m wide × 2 m high; one seated passenger at most; four wheels; two rails, 0.70 m gauge.
 - **Room module:** 10 m long × 5 m wide × 2.5 m high, carried on a support sled.
-- **Large carrier:** a 12 m long × 10 m wide platform wagon, 10 m overall carrier width, carrying one 10 m × 5 m × 2.5 m module. The main support pair has 5 m gauge. Several platform wagons can couple into one consist.
+- **Large carrier:** a 10 m- or 20 m-long × 10 m-wide platform wagon carrying one matching module. The large-carrier support pair has 10 m gauge on A–H. Several platform wagons can couple into one consist.
 
-Show the shared micro/mini corridor accurately: four rails form two adjacent two-rail tracks; each pair has 0.35 m gauge and the pair centre lines are 0.75 m apart. The mini-train uses the **outer** pair. Its 1 m body occupies the neighboring inner-track clearance, so show the inner pair reserved while the mini-train passes. A micro pod may use either pair or two pods may travel side by side on a clear micro-only stretch.
+Show the shared A–B–C group accurately: micro pairs A–B and B–C are each 0.35 m gauge and share rail B; the mini-train uses A–C at 0.70 m. Its body reserves both micro envelopes. The mirrored F–G–H group follows the same layout. Because pods are 0.5 m wide, adjacent pods are longitudinally staggered or grade-separated.
 
 ## Five mechanisms to show
 
 ### 1. Micro-freight docking with a moving mini-train
 
-Show a compact micro-freight pod on its own protected delivery pair alongside or below the mini-train's swept envelope. It matches speed, aligns with a side delivery port, locks, transfers a small parcel, then returns to its route. Make the additional docking pair visible so it cannot be mistaken for the ordinary four-rail corridor. Keep the mini-train occupied by one seated passenger; no person crosses between moving vehicles.
+Show a compact micro-freight pod on its own protected delivery pair alongside or below the mini-train's swept envelope. It matches speed, aligns with a side delivery port, locks, transfers a small parcel, then returns to its route. Make the additional docking pair visible beyond the A–B–C / mini-train swept envelopes. Keep the mini-train occupied by one seated passenger; no person crosses between moving vehicles.
 
 ### 2. Micro-freight delivery to a module
 
@@ -31,7 +31,7 @@ Show another 0.5 m pod passing through the protected underframe channel beneath 
 
 ### 3. Mini-train access to a large carrier
 
-Show a mini-train aligned with and docked to one side of a large carrier. Make mini-train guideways visible on **both** sides of the carrier, with the opposite side also clear and usable. The carrier's 5 m-gauge support rails, side guideways and protected underbody micro-freight pair are distinct systems, not one crowded track plane. Docking is synchronized and interlocked; the passenger stays seated. Do not show a person stepping across an open gap while moving.
+Show a mini-train crossing a retractable ramp bridge into a designated receiving bay on a large carrier. The bridge's aligned 0.70 m rails lock before entry, with edge guides and a load-bearing deck visible. Keep the carrier's 10 m A–H support gauge distinct from the grade-separated underbody micro-freight channel. The passenger stays seated; do not show a person stepping across an open gap while moving.
 
 ### 4. Module sliding to a parking spur
 
@@ -60,8 +60,8 @@ Use these exact labels, large enough to read. Keep other text to a minimum and d
 - `TRANSLATE IN SEQUENCE`
 - `NEVER ROTATE THE WHOLE WAGON`
 
-Use arrows only to indicate actual movement or transfer direction. Distinguish light 0.35 m-gauge rails from the heavy 5 m-gauge support pair. Add a simple legend with four vehicle silhouettes at a shared scale, and keep dimension leaders clear of the track geometry. Make all five requested interactions visually unambiguous without relying on paragraphs of text.
+Use arrows only to indicate actual movement or transfer direction. Distinguish 0.35 m micro-freight, 0.70 m mini-train, 4.75 m standard-module and 10 m large-carrier gauges. Add a simple legend with four vehicle silhouettes at a shared scale, and keep dimension leaders clear of the track geometry. Make all five requested interactions visually unambiguous without relying on paragraphs of text.
 
 ## Exclusions
 
-Do not change the vehicle sizes, gauges, rail count or transfer logic. Do not show the mini-train using the inner pair of the four-rail corridor; do not show a person transferring between moving vehicles; do not show mini-trains beneath modules; do not show a whole wagon turning on a single turntable; and do not show the full carrier sliding sideways. No impossible sharp track bends, rail intersections without switches, unconnected rails, floating hardware, labels that contradict the specified dimensions, or photorealistic image collage.
+Do not change the vehicle sizes, gauges, rail count or transfer logic. Do not show a mini-train sharing the A–B–C micro-freight envelopes; do not show a person transferring between moving vehicles; do not show mini-trains beneath modules; do not show a whole wagon turning on a single turntable; and do not show the full carrier sliding sideways. No impossible sharp track bends, rail intersections without switches, unconnected rails, floating hardware, labels that contradict the specified dimensions, or photorealistic image collage.

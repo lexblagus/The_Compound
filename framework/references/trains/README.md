@@ -18,6 +18,16 @@ This catalog keeps every generated train reference in its numbered history. The 
 |---|---|---|
 | <a href="train-family-05.png"><img src="train-family-05.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-05.png">train-family-05.png</a></small><br><small>Archived draft.</small> | <a href="train-family-06.png"><img src="train-family-06.png" alt="Current four-class train family chart with featureless personal scale silhouette." width="300"></a><br><small><a href="train-family-06.png">train-family-06.png</a></small><br><small>Current canonical standard-family chart.</small> |  |
 
+## Hybrid rail layout and transfer
+
+| Rail layout 00 · current spec | Transfer 00 · illustrative |
+|---|---|
+| <a href="hybrid-rail-layout-00.png"><img src="hybrid-rail-layout-00.png" alt="Dimensioned top-view map of rail centerlines A through H." width="420"></a><br><small><a href="hybrid-rail-layout-00.svg">SVG source</a> · PNG rendering.</small><br><small>Current 10 m A–H centerline layout; dimensions govern.</small> | <a href="train-transfer-00.png"><img src="train-transfer-00.png" alt="Mini-train crossing a supported ramp bridge into a large carrier receiving deck." width="420"></a><br><small>Generated ramp-transfer illustration.</small><br><small>Visual concept only; the written dimensions and interlocks govern.</small> |
+
+The rail map follows the user's A–H sketch and fixes the full outer span at 10.00 m. The standard module tracks use the inward mirrored pairs A–D and E–H at 4.75 m gauge; the micro and mini groups use A–B–C and mirrored F–G–H. Vehicle footprints are shown at separate longitudinal stations so the diagram does not imply simultaneous use of overlapping same-level envelopes.
+
+The ramp illustration was generated as a visual aid for the newly specified mini-train-to-carrier handoff. It is not a precise model of track gauge, ramp angle or clearance.
+
 ## Expedition train exterior
 
 | Exterior 01 · archive | Exterior 02 · archive | Exterior 03 · archive |
