@@ -22,9 +22,9 @@ Before the next plan revision and image pass:
 - Keep current 14-18-01 through 14-18-04 as the wide underwater scene; 14-18-04 stays selected.
 - Move current 14-18-05 through 14-18-07 into a new close-framed 14-19 scene, with its own prompt file and individual variation prompts. Add variation 08 when its image is available; it is not currently in the generated folder.
 - Renumber current scenes 14-19 through 14-26 as 14-20 through 14-27 and update prompts, image names, catalogs, story links and indexes.
-- Put the vertical descent and gear haul-down before dive staging. Confirm the exact 15–17 numbering during the plan revision.
+- Reorder and renumber the dive sequence: current 14-16 vertical descent → 14-15, current 14-17 haul-down → 14-16, current 14-15 dive staging → 14-17.
 - Cancel the backpack redesign; retain the existing regeneration exceptions.
-- Do not generate until Lexa gives the go-ahead.
+- Green light received to update and execute Plan 07; create one new candidate for each scene in scope.
 
 ---
 

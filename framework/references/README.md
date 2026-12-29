@@ -6,8 +6,8 @@ This is the index for visual-reference material. The assets remain in three flat
 
 ## Reference pages
 
-- [People](people.md) — identity, proportions, wardrobe preferences, technical gear and use boundaries.
-- [Trains](trains.md) — standard vehicle family, coupler, Expedition train exterior and cabin.
+- [People](people.md) — current identity, proportions, wardrobe and technical-gear canons; [generation history](people/README.md).
+- [Trains](trains.md) — current standard-family, coupling, Expedition exterior and cabin canons; [generation history](trains/README.md).
 - [Other references](etc.md) — environment and one-off visual references.
 
 ## Shared use rules
