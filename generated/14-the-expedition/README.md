@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-The 27 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 90 images, including 13 candidates added in the Plan 07 refresh. Every preview opens the full-size image in the lightbox.
+The 28 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 100 images, including the Plan 07 and Plan 08 candidates. Every preview opens the full-size image in the lightbox.
 
 <a id="14-01"></a>
 ## 14-01 — Bedroom and route planning
@@ -47,6 +47,9 @@ Prompt: [14-04 — Train and equipment setup](../../framework/prompts/14-04-trai
 | --- | --- | --- |
 | <a href="14-04-01-train-and-equipment-setup.png"><img src="14-04-01-train-and-equipment-setup.png" alt="14-04 — variation 01" width="300"></a><br><code>14-04-01-train-and-equipment-setup.png</code> | <a href="14-04-02-train-and-equipment-setup.png"><img src="14-04-02-train-and-equipment-setup.png" alt="14-04 — variation 02" width="300"></a><br><code>14-04-02-train-and-equipment-setup.png</code> | <a href="14-04-03-train-and-equipment-setup.png"><img src="14-04-03-train-and-equipment-setup.png" alt="14-04 — variation 03" width="300"></a><br><code>14-04-03-train-and-equipment-setup.png</code> |
 
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-04-04-train-and-equipment-setup.png"><img src="14-04-04-train-and-equipment-setup.png" alt="14-04 — variation 04" width="300"></a><br><code>14-04-04-train-and-equipment-setup.png</code> |  |  |
 
 <a id="14-05"></a>
 ## 14-05 — Train cabin route review
@@ -57,6 +60,9 @@ Prompt: [14-05 — Train cabin route review](../../framework/prompts/14-05-train
 | --- | --- | --- |
 | <a href="14-05-01-train-cabin-route-review.png"><img src="14-05-01-train-cabin-route-review.png" alt="14-05 — variation 01" width="300"></a><br><code>14-05-01-train-cabin-route-review.png</code> | <a href="14-05-02-train-cabin-route-review.png"><img src="14-05-02-train-cabin-route-review.png" alt="14-05 — variation 02" width="300"></a><br><code>14-05-02-train-cabin-route-review.png</code> |  |
 
+| Variation 03 |  |  |
+| --- | --- | --- |
+| <a href="14-05-03-train-cabin-route-review.png"><img src="14-05-03-train-cabin-route-review.png" alt="14-05 — variation 03" width="300"></a><br><code>14-05-03-train-cabin-route-review.png</code> |  |  |
 
 <a id="14-06"></a>
 ## 14-06 — Arrival in the desert
@@ -133,6 +139,9 @@ Prompt: [14-11 — The rock-cut refuge](../../framework/prompts/14-11-rock-cut-r
 | --- | --- | --- |
 | <a href="14-11-04-rock-cut-refuge.png"><img src="14-11-04-rock-cut-refuge.png" alt="14-11 — variation 04" width="300"></a><br><code>14-11-04-rock-cut-refuge.png</code> |  |  |
 
+| Variation 05 |  |  |
+| --- | --- | --- |
+| <a href="14-11-05-rock-cut-refuge.png"><img src="14-11-05-rock-cut-refuge.png" alt="14-11 — variation 05" width="300"></a><br><code>14-11-05-rock-cut-refuge.png</code> |  |  |
 
 <a id="14-12"></a>
 ## 14-12 — From constructed halls to natural caves
@@ -143,6 +152,9 @@ Prompt: [14-12 — From constructed halls to natural caves](../../framework/prom
 | --- | --- | --- |
 | <a href="14-12-01-from-constructed-halls-to-natural-caves.png"><img src="14-12-01-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 01" width="300"></a><br><code>14-12-01-from-constructed-halls-to-natural-caves.png</code> | <a href="14-12-02-from-constructed-halls-to-natural-caves.png"><img src="14-12-02-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 02" width="300"></a><br><code>14-12-02-from-constructed-halls-to-natural-caves.png</code> | <a href="14-12-03-from-constructed-halls-to-natural-caves.png"><img src="14-12-03-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 03" width="300"></a><br><code>14-12-03-from-constructed-halls-to-natural-caves.png</code> |
 
+| Variation 04 |  |  |
+| --- | --- | --- |
+| <a href="14-12-04-from-constructed-halls-to-natural-caves.png"><img src="14-12-04-from-constructed-halls-to-natural-caves.png" alt="14-12 — variation 04" width="300"></a><br><code>14-12-04-from-constructed-halls-to-natural-caves.png</code> |  |  |
 
 <a id="14-13"></a>
 ## 14-13 — Cargo robot handoff
@@ -167,6 +179,9 @@ Prompt: [14-14 — The underground lake camp](../../framework/prompts/14-14-unde
 | --- | --- | --- |
 | <a href="14-14-01-underground-lake-camp.png"><img src="14-14-01-underground-lake-camp.png" alt="14-14 — variation 01" width="300"></a><br><code>14-14-01-underground-lake-camp.png</code> | <a href="14-14-02-underground-lake-camp.png"><img src="14-14-02-underground-lake-camp.png" alt="14-14 — variation 02" width="300"></a><br><code>14-14-02-underground-lake-camp.png</code> | <a href="14-14-03-underground-lake-camp.png"><img src="14-14-03-underground-lake-camp.png" alt="14-14 — variation 03" width="300"></a><br><code>14-14-03-underground-lake-camp.png</code> |
 
+| Variation 04 | Variation 05 |  |
+| --- | --- | --- |
+| <a href="14-14-04-underground-lake-camp.png"><img src="14-14-04-underground-lake-camp.png" alt="14-14 — variation 04" width="300"></a><br><code>14-14-04-underground-lake-camp.png</code> | <a href="14-14-05-underground-lake-camp.png"><img src="14-14-05-underground-lake-camp.png" alt="14-14 — variation 05" width="300"></a><br><code>14-14-05-underground-lake-camp.png</code> |  |
 
 <a id="14-15"></a>
 ## 14-15 — Vertical cave descent
@@ -297,6 +312,9 @@ Prompt: [14-25 — Mini-train pickup](../../framework/prompts/14-25-mini-train-p
 | --- | --- | --- |
 | <a href="14-25-04-mini-train-pickup.png"><img src="14-25-04-mini-train-pickup.png" alt="14-25 — variation 04" width="300"></a><br><code>14-25-04-mini-train-pickup.png</code> |  |  |
 
+| Variation 05 |  |  |
+| --- | --- | --- |
+| <a href="14-25-05-mini-train-pickup.png"><img src="14-25-05-mini-train-pickup.png" alt="14-25 — variation 05" width="300"></a><br><code>14-25-05-mini-train-pickup.png</code> |  |  |
 
 <a id="14-26"></a>
 ## 14-26 — Ride to the gathering
@@ -311,11 +329,14 @@ Prompt: [14-26 — Ride to the gathering](../../framework/prompts/14-26-ride-to-
 | --- | --- | --- |
 | <a href="14-26-04-ride-to-the-gathering.png"><img src="14-26-04-ride-to-the-gathering.png" alt="14-26 — variation 04" width="300"></a><br><code>14-26-04-ride-to-the-gathering.png</code> |  |  |
 
+| Variation 05 |  |  |
+| --- | --- | --- |
+| <a href="14-26-05-ride-to-the-gathering.png"><img src="14-26-05-ride-to-the-gathering.png" alt="14-26 — variation 05" width="300"></a><br><code>14-26-05-ride-to-the-gathering.png</code> |  |  |
 
 <a id="14-27"></a>
-## 14-27 — Arrival and gathering
+## 14-27 — Arrival and reunion
 
-Prompt: [14-27 — Arrival and gathering](../../framework/prompts/14-27-arrival-and-gathering.md)
+Prompt: [14-27 — Arrival and reunion](../../framework/prompts/14-27-arrival-and-gathering.md)
 
 | Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
@@ -324,3 +345,16 @@ Prompt: [14-27 — Arrival and gathering](../../framework/prompts/14-27-arrival-
 | Variation 04 | Variation 05 |  |
 | --- | --- | --- |
 | <a href="14-27-04-arrival-and-gathering.png"><img src="14-27-04-arrival-and-gathering.png" alt="14-27 — variation 04" width="300"></a><br><code>14-27-04-arrival-and-gathering.png</code> | <a href="14-27-05-arrival-and-gathering.png"><img src="14-27-05-arrival-and-gathering.png" alt="14-27 — variation 05" width="300"></a><br><code>14-27-05-arrival-and-gathering.png</code> |  |
+
+| Variation 06 |  |  |
+| --- | --- | --- |
+| <a href="14-27-06-arrival-and-gathering.png"><img src="14-27-06-arrival-and-gathering.png" alt="14-27 — variation 06" width="300"></a><br><code>14-27-06-arrival-and-gathering.png</code> |  |  |
+
+<a id="14-28"></a>
+## 14-28 — Expedition workshop
+
+Prompt: [14-28 — Expedition workshop](../../framework/prompts/14-28-expedition-workshop.md)
+
+| Variation 01 |  |  |
+| --- | --- | --- |
+| <a href="14-28-01-expedition-workshop.png"><img src="14-28-01-expedition-workshop.png" alt="14-28 — variation 01" width="300"></a><br><code>14-28-01-expedition-workshop.png</code> |  |  |

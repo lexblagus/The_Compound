@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Ride to the gathering. This scene illustrates the canonical route.
 
-**Outputs:** [14-26](../../generated/14-the-expedition/14-26-01-ride-to-the-gathering.png), [14-26](../../generated/14-the-expedition/14-26-02-ride-to-the-gathering.png), [14-26](../../generated/14-the-expedition/14-26-03-ride-to-the-gathering.png), [14-26-04-ride-to-the-gathering.png](../../generated/14-the-expedition/14-26-04-ride-to-the-gathering.png)
+**Outputs:** [14-26](../../generated/14-the-expedition/14-26-01-ride-to-the-gathering.png), [14-26](../../generated/14-the-expedition/14-26-02-ride-to-the-gathering.png), [14-26](../../generated/14-the-expedition/14-26-03-ride-to-the-gathering.png), [14-26-04-ride-to-the-gathering.png](../../generated/14-the-expedition/14-26-04-ride-to-the-gathering.png), [14-26-05-ride-to-the-gathering](../../generated/14-the-expedition/14-26-05-ride-to-the-gathering.png)
 
 ## Expedition train continuity
 
@@ -18,7 +18,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound's Ex
 
 ### Reference guidance
 
-- Attach [scene reference 1](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) and [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
+- Attach [scene reference 1](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [mini-train-cabin-31](../references/trains/mini-train-cabin-31.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
 
 ## Prompt — variation 02
 
@@ -32,15 +32,15 @@ Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrob
 
 ## Prompt — variation 03
 
-Create one horizontal 3:2 interior documentary photograph inside the same one-person long-distance mini-train cabin shown in [the Expedition train chart](../references/trains/expedition-mini-train-04.png). Keep its single brown folding seat-bed, squared charcoal framing, broad windows and practical tablet-led console. The traveler rides through forested cliffs and river valleys; exactly two coupled freight wagons are visible through rear-side glazing. Keep the current hairstyle and clothing from scene 02 unchanged. No alternate cabin, extra seat, full-size train, extra cars, readable text, logos, collage or overlays.
+Create one horizontal 3:2 interior documentary photograph inside the same one-person long-distance mini-train cabin shown in [the Expedition train chart](../references/trains/expedition-mini-train-05.png). Keep its single brown folding seat-bed, squared charcoal framing, broad windows and practical tablet-led console. The traveler rides through forested cliffs and river valleys; exactly two coupled freight wagons are visible through rear-side glazing. Keep the current hairstyle and clothing from scene 02 unchanged. No alternate cabin, extra seat, full-size train, extra cars, readable text, logos, collage or overlays.
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-26-02-ride-to-the-gathering.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and clothing; use the train sheet for cabin design.
+- Attach [scene 02](../../generated/14-the-expedition/14-26-02-ride-to-the-gathering.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png), [mini-train-cabin-31](../references/trains/mini-train-cabin-31.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and clothing; use the train sheet for cabin design.
 
 ## Train continuity references
 
-Use the [Expedition train chart](../references/trains/expedition-mini-train-04.png) for the exterior carrier and the [mini-train cabin chart](../references/trains/mini-train-cabin-04.png) for the long-distance interior, folding berth, controls and amenities.
+Use the [Expedition train chart](../references/trains/expedition-mini-train-05.png) for the exterior carrier and the [mini-train cabin chart](../references/trains/mini-train-cabin-31.png) for the long-distance interior, folding berth, controls and amenities.
 
 ## New prompt — variation 04
 
@@ -48,9 +48,19 @@ Create a new horizontal 3:2 cinematic documentary photograph inside the recurrin
 
 ### Reference guidance for variation 04
 
-- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
-- Attach [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [mini-train-cabin-31](../references/trains/mini-train-cabin-31.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-26-03-ride-to-the-gathering](../../generated/14-the-expedition/14-26-03-ride-to-the-gathering.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 05
+
+Create one horizontal 3:2 cinematic documentary photograph inside the approved Expedition passenger cabin in berth mode, from a true rear-right camera orientation matching cabin chart 31. Show the real opposite-side cabinet arrangement and the dashboard toward the lower-right of frame; do not mirror cabin chart 29. The cabin is a compact one-person wagon, 3 m × 1.5 m × 2 m outside, with one 2.3 m berth and a broad full-size operable side window. I relax along the berth and look out at a forested river watershed. I am barefoot in this restful private moment; my shoes are not required. Through the side window, the track curves gently so the two coupled freight wagons can be glimpsed following the cabin while the river and forest remain the main landscape. Keep exactly two freight cars, no extra passenger cars, no invented rear-end door or window, and no stretched or oversized cabin. Match the dark-charcoal train, natural window frames and practical interior. Warm late-afternoon light, candid calm, no readable text, logos, collage or overlays.
+
+### Reference guidance for variation 05
+
+- Attach [mini-train-cabin-31](../references/trains/mini-train-cabin-31.png) for berth state, rear-right orientation and distinct cabinet contents; [mini-train-cabin-31](../references/trains/mini-train-cabin-31.png) may be attached only as the opposite-side comparison, never mirror it.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for the exterior train.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and dress style.

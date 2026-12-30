@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Mini-train pickup. This scene illustrates the canonical route.
 
-**Outputs:** [14-25](../../generated/14-the-expedition/14-25-01-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-03-mini-train-pickup.png), [14-25-04-mini-train-pickup.png](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png)
+**Outputs:** [14-25](../../generated/14-the-expedition/14-25-01-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-03-mini-train-pickup.png), [14-25-04-mini-train-pickup.png](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png), [14-25-05-mini-train-pickup](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)
 
 ## Expedition train continuity
 
@@ -18,7 +18,7 @@ Create one horizontal 3:2 cinematic documentary photograph for The Compound's Ex
 
 ### Reference guidance
 
-- Attach [scene reference 1](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) and [train-coupler-00](../references/trains/train-coupler-00.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
+- Attach [scene reference 1](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png), [scene reference 2](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [train-coupler-00](../references/trains/train-coupler-00.png). The scene references guide atmosphere and continuity. Use the face and body sheets for identity and the final sheet for context-appropriate clothing or equipment.
 
 ## Prompt — variation 02
 
@@ -32,15 +32,15 @@ Current reference guidance uses [me-wardrobe-06](../references/people/me-wardrob
 
 ## Prompt — variation 03
 
-Create one horizontal 3:2 candid photograph at the tropical rail stop. Show the exact dark-charcoal long-range one-person passenger cab and two coupled open freight wagons in [the mini-train reference](../references/trains/expedition-mini-train-04.png), with the full consist visible. I load a case before boarding. Keep the current hairstyle and outfit from scene 02 unchanged. Warm wet forest, safe pedestrian access, supported rails, visible couplings and realistic equipment. No extra or missing cars, alternate cab, text, logos, collage or overlays.
+Create one horizontal 3:2 candid photograph at the tropical rail stop. Show the exact dark-charcoal long-range one-person passenger cab and two coupled open freight wagons in [the mini-train reference](../references/trains/expedition-mini-train-05.png), with the full consist visible. I load a case before boarding. Keep the current hairstyle and outfit from scene 02 unchanged. Warm wet forest, safe pedestrian access, supported rails, visible couplings and realistic equipment. No extra or missing cars, alternate cab, text, logos, collage or overlays.
 
 ### Reference guidance for variation 03
 
-- Attach [scene 02](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and outfit from scene 02; the train sheet controls vehicle design.
+- Attach [scene 02](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve current hair and outfit from scene 02; the train sheet controls vehicle design.
 
 ## Train continuity reference
 
-Use [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the recurring exterior and consist.
+Use [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the recurring exterior and consist.
 
 ## New prompt — variation 04
 
@@ -48,9 +48,18 @@ Create a new horizontal 3:2 cinematic documentary photograph at the tropical rai
 
 ### Reference guidance for variation 04
 
-- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
-- Attach [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [mini-train-cabin-29](../references/trains/mini-train-cabin-29.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-24-02-waiting-beside-railway](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 05
+
+Create one horizontal 3:2 cinematic documentary photograph at the remote tropical rail stop. Use a wide, landscape-led framing like variation 01, while showing the active equipment-loading action from variations 02–03: I am lifting the last secured case into the first freight wagon, preparing to board. Show the complete, compact dark-charcoal Expedition consist, exactly one enclosed one-person passenger car followed by exactly two open freight wagons. Match the approved exterior charts and retain a realistic 3 m × 1.5 m × 2 m passenger car, narrow end couplers and straight, continuous supported rails. The first wagon holds expedition cases and bags; the second holds exactly two identical faceless quadruped cargo mules, folded and secured for this ride. I wear my relaxed floral mini dress and practical sandals. Keep me and the train at believable scale, with warm wet forest and a small rail-side camp beyond the platform. No autonomous train waiting empty, no wave, ramp, extra car, full-size carriage, text, logos or overlays.
+
+### Reference guidance for variation 05
+
+- Attach [14-25-02](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png) for loading action, [14-24-02](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png) for the rail-side setting, [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for train design and proportions.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and casual outfit.

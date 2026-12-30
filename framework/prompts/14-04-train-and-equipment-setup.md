@@ -1,6 +1,6 @@
 # 14-04 — Train and equipment setup
 
-**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png), [14-04-03-train-and-equipment-setup.png](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)
+**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png), [14-04-03-train-and-equipment-setup.png](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png), [14-04-04-train-and-equipment-setup](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)
 
 ## Prompt
 
@@ -10,7 +10,7 @@ I wear the same beautiful blue dress and black pointed stiletto high heels from 
 
 ## Reference guidance
 
-- Attach [14-03-02 footwear reference](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) and [train-coupler-00](../references/trains/train-coupler-00.png). Use 14-03-02 for footwear only; use the face and body sheets for identity and proportions, the wardrobe sheet for flexible city clothing, and the technical sheet for practical equipment only.
+- Attach [14-03-02 footwear reference](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png), [me-technical-gear-04](../references/people/me-technical-gear-04.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [train-coupler-00](../references/trains/train-coupler-00.png). Use 14-03-02 for footwear only; use the face and body sheets for identity and proportions, the wardrobe sheet for flexible city clothing, and the technical sheet for practical equipment only.
 - The consist description here defines visual continuity for later travel scenes.
 
 ## Hair continuity
@@ -19,15 +19,15 @@ Hair continuity: a neat high bun/updo, with the familiar front fringe clearly vi
 
 ## Prompt — variation 02
 
-Create one horizontal 3:2 documentary photograph of me preparing the expedition train in the Compound rail hall. Use the current [Expedition train reference](../references/trains/expedition-mini-train-04.png): one dark-charcoal long-range passenger cab, approximately 3 m long × 1.5 m wide × 2 m high, with broad framed windows and a folding seat-bed, coupled to exactly two open freight wagons. I organize expedition cases beside them with exactly two identical faceless quadruped cargo mules of one model and size. I wear the polished navy dress and the same black pointed stiletto high heels shown in 14-04-01, with a neat high bun and front fringe. Keep the shoes visibly on my feet if they are in frame; no bare feet, slippers, flats or boots. Keep the high bun and fringe distinct, natural anatomy and physically plausible rails and couplings. No additional cars, text, logos, collage or overlays.
+Create one horizontal 3:2 documentary photograph of me preparing the expedition train in the Compound rail hall. Use the current [Expedition train reference](../references/trains/expedition-mini-train-05.png): one dark-charcoal long-range passenger cab, approximately 3 m long × 1.5 m wide × 2 m high, with broad framed windows and a folding seat-bed, coupled to exactly two open freight wagons. I organize expedition cases beside them with exactly two identical faceless quadruped cargo mules of one model and size. I wear the polished navy dress and the same black pointed stiletto high heels shown in 14-04-01, with a neat high bun and front fringe. Keep the shoes visibly on my feet if they are in frame; no bare feet, slippers, flats or boots. Keep the high bun and fringe distinct, natural anatomy and physically plausible rails and couplings. No additional cars, text, logos, collage or overlays.
 
 ### Reference guidance for variation 02
 
-- Attach [scene 01](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Use the scene for activity and composition, the train sheet for the vehicle, and personal sheets for identity, proportions and clothing style.
+- Attach [scene 01](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Use the scene for activity and composition, the train sheet for the vehicle, and personal sheets for identity, proportions and clothing style.
 
 ## Train continuity reference
 
-The [Expedition train chart](../references/trains/expedition-mini-train-04.png) governs the exterior consist; use the [Expedition cabin chart](../references/trains/mini-train-cabin-04.png) for interior scenes and [coupler detail](../references/trains/train-coupler-00.png) when a connection is visible.
+The [Expedition train chart](../references/trains/expedition-mini-train-05.png) governs the exterior consist; use the [Expedition cabin chart](../references/trains/mini-train-cabin-29.png) for interior scenes and [coupler detail](../references/trains/train-coupler-00.png) when a connection is visible.
 
 ## New prompt — variation 03
 
@@ -35,9 +35,20 @@ Create a new horizontal 3:2 documentary photograph of the Expedition consist at 
 
 ### Reference guidance for variation 03
 
-- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
-- Attach [mini-train-cabin-04](../references/trains/mini-train-cabin-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [mini-train-cabin-29](../references/trains/mini-train-cabin-29.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-03-02-selecting-expedition-equipment](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for the black pointed stilettos and [14-04-02-train-and-equipment-setup](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 04
+
+Create one horizontal 3:2 cinematic documentary photograph at the Compound rail hall. Keep the active gear-loading action and broad side framing from the referenced earlier scene: I am lifting a compact expedition bag into the first freight wagon, not standing idle. The recurring dark-charcoal consist is exactly one enclosed one-person passenger car followed by exactly two open freight wagons. Match the approved exterior side and end charts: passenger car 3 m long × 1.5 m wide × 2 m high, compact and low, with one long-range cabin; the first wagon holds secured cases, soft bags, rope and dive equipment; the second wagon carries exactly two identical faceless four-legged cargo mules, folded and restrained for departure. Use paired supported rails and compact end couplers. I wear the same polished navy dress and black pointed stiletto pumps as in the shoe reference. Both shoes are on my feet and visible: pointed toes, slim moderate-height heels matching 14-03-04, with no bare feet, boots, flats or sandals. Preserve my identity and natural body proportions. Keep the train plausibly small beside me, with no extra cars, no oversized commuter carriage, no text, logos, collage or overlays.
+
+### Reference guidance for variation 04
+
+- Attach [14-04-02](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png) for the loading action and broad composition only; its footwear is incorrect.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for the exterior dimensions, side elevation, consist order and end proportions.
+- Attach [14-03-04](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png) for the black pointed stiletto shoes only; attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and outfit style.
+- The two mules are the same model and size. The second wagon is the mule carrier; the pictured load is a journey-specific example.

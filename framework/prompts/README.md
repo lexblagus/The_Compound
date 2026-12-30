@@ -85,9 +85,9 @@ Prompts are derived production artifacts. The canonical specification and media 
 <a id="prompt-set-14"></a>
 ## 14 · The Expedition
 
-[14 · The Expedition prompt index](14-00-README.md) — the current 26-scene prompt set. [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records the pending train-chart review and selected visual-continuity revisions. Do not generate from those revisions before the charts are approved.
+[14 · The Expedition prompt index](14-00-README.md) — the current 28-scene prompt set. [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records the reference-chart work, and [Plan 08](../plans/08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md) records the completed continuity refresh.
 
-- [Expedition revision prompt drafts](14-expedition-revision/README.md) — unnumbered new scenes held for the planned narrative and filename remapping.
+- [14-28 — Expedition workshop](14-28-expedition-workshop.md) → [images](../../generated/14-the-expedition/README.md#14-28)
 
 ## Use
 

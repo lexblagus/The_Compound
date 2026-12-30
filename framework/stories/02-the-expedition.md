@@ -8,7 +8,7 @@
 
 **Route:** One physically continuous, surveyed journey from the desert to the tropical railway rendezvous. It includes surface travel, connected natural caves and a short engineered rail branch; there is no turnstile or hidden transport jump.
 
-**Revision note:** The story and prompt set follow the 27-scene order in [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md). That plan records the approved scene split, selected refreshes and reference continuity. Earlier image generations remain in the catalog.
+**Revision note:** The story and prompt set follow the 28-scene order recorded in [Plan 08](../plans/08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md). Earlier image generations remain in the catalog.
 
 **Canon anchors:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Society and Time](../specs/04_SOCIETY_AND_TIME.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), and the [technical gear reference](../references/people/me-technical-gear-04.png).
 
@@ -20,7 +20,7 @@ The route runs from dry, wind-shaped country through sandstone passages and a ma
 
 ## Preparation
 
-I wake in my warm, quiet bedroom inside the mountain. The Compound is perched roughly 300 metres above the lake shoreline. A protected glass wall, about 20 metres high, looks across the water toward the green city on the far shore, so the lake reads like an inland sea from here. The bedroom opens into a vast private hall with the scale of an airport lounge, while my bookshelves, desk, plants and familiar furnishings keep it unmistakably personal. I wear a short, soft home dress and am barefoot as I plan the route. This is the only barefoot scene in the Expedition.
+I wake in my warm, quiet bedroom inside the mountain. The Compound is perched roughly 300 metres above the lake shoreline. A protected glass wall, about 20 metres high, looks across the water toward the green city on the far shore, so the lake reads like an inland sea from here. The bedroom opens into a vast private hall with the scale of an airport lounge, while my bookshelves, desk, plants and familiar furnishings keep it unmistakably personal. I wear a short, soft home dress and am barefoot as I plan the route. This is the only scene where I walk barefoot during the Expedition; later, I take my shoes off while resting in the private train cabin.
 
 [![A spacious mountain bedroom overlooking the lake as I plan the route.](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)
 
@@ -46,7 +46,7 @@ The wider market view shows the wagon-based specialist shops, navigation counter
 
 When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The dark-charcoal consist has one enclosed passenger car followed by two open freight wagons. The first is the gear wagon, loaded with a changing selection of secured cases, packs and expedition equipment; the second is the mule wagon. Its chassis, couplers and running gear use the standard components for its class, and every car is independently powered and autonomous. I take exactly two identical faceless four-legged cargo mules of the same model and size. For departure, both are folded and restrained in the mule wagon. Their sensors, load frames and articulated legs are practical and plainly mechanical. One can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
 
-[![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png)
+[![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)
 
 *14-04 · Train and equipment setup*
 
@@ -54,7 +54,7 @@ This is the train I will use throughout the expedition. It can continue along th
 
 Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the gear secured in the first freight wagon and both folded mules restrained in the second. A large central tablet shows the route and railway-line management diagram; one or two levers and a few tactile mechanical controls sit beside it, with no steering wheel. The passenger car is 3 m long × 1.5 m wide × 2 m high; its walls leave about 2.8 m × 1.3 m clear inside. The single seat folds into a 2.3 m × 0.8 m berth, with a 0.5 m side service lane. Outlets and secured storage make it practical for a long ride. The paper chart, GPS and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
 
-[![I review the route inside the passenger cabin with the loaded freight wagons behind me.](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)](../../generated/14-the-expedition/14-05-02-train-cabin-route-review.png)
+[![I review the route inside the passenger cabin with the loaded freight wagons behind me.](../../generated/14-the-expedition/14-05-03-train-cabin-route-review.png)](../../generated/14-the-expedition/14-05-03-train-cabin-route-review.png)
 
 *14-05 · Train cabin route review*
 
@@ -94,17 +94,17 @@ One narrow branch leads into a porous sandstone cave network. From its mouth the
 
 *14-10 · Porous sandstone cave network*
 
-One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders shaped and linked parts of the refuge long ago, but they have left. Their precise cuts and installed anchors remain among weathered natural surfaces. There is no active utility network here: no electrical wiring, pipes or technical tubes. Sparse fiber-optic light and small survey/localization routers are the only visible modern infrastructure. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
+One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders shaped and linked parts of the refuge long ago, but they have left. Their precise cuts and installed anchors remain among weathered natural surfaces. There is no active utility network here: no electrical wiring, pipes or technical tubes. Sparse fiber-optic light and a few tiny, subdued local triangulation beacons are the only visible modern infrastructure. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
 
-[![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png)](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png)
+[![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png)](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png)
 
 *14-11 · The rock-cut refuge*
 
 The catalog keeps alternate views of the completed refuge and its deep entrance.
 
-Just inside, the spiders’ precise cut halls gradually yield to rough natural vaults and fissures. A few narrow carved connectors remain, while sparse fiber-optic light dwindles into scattered glimmers. Small survey/localization routers mark selected junctions. There are no electrical wires, pipes or technical tubes; the dark geological passages take over.
+Just inside, the spiders’ precise cut halls gradually yield to rough natural vaults and fissures. A few narrow carved connectors remain, while sparse fiber-optic light dwindles into scattered glimmers. A few tiny, subdued local triangulation beacons mark selected junctions. There are no electrical wires, pipes or technical tubes; the dark geological passages take over.
 
-[![Spider-cut halls give way to irregular natural vaults and dark passages.](../../generated/14-the-expedition/14-12-03-from-constructed-halls-to-natural-caves.png)](../../generated/14-the-expedition/14-12-03-from-constructed-halls-to-natural-caves.png)
+[![Spider-cut halls give way to irregular natural vaults and dark passages.](../../generated/14-the-expedition/14-12-04-from-constructed-halls-to-natural-caves.png)](../../generated/14-the-expedition/14-12-04-from-constructed-halls-to-natural-caves.png)
 
 *14-12 · From constructed halls to natural caves*
 
@@ -120,7 +120,7 @@ The dry cave section starts with walkable galleries and gradually narrows into m
 
 At the shore of a vast underground lake, I make camp. The temperature is comfortable, and my red vertical-caving suit is flexible enough for the approach while reinforced at abrasion points. One mule rides folded and restrained in the mule wagon; its identical partner stays with me at the dry camp and carries part of the load. The remaining supplies are organized in my established multi-day backpack and the gear wagon. Carrying the gear I need myself is tiring. The isolation feels sharper. That, too, is part of the expedition I chose.
 
-[![A broad underground lake and a camp lit by a headlamp.](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)](../../generated/14-the-expedition/14-14-03-underground-lake-camp.png)
+[![A broad underground lake and a camp lit by a headlamp.](../../generated/14-the-expedition/14-14-05-underground-lake-camp.png)](../../generated/14-the-expedition/14-14-05-underground-lake-camp.png)
 
 *14-14 · The underground lake camp*
 
@@ -160,6 +160,19 @@ The close views follow details of the same passage. I check the route on the tab
 
 *14-19 · Close underwater traverse*
 
+
+At the far side, I surface onto a wet ledge in a chamber of changed, quartz-rich geology. I pause long enough to confirm the exit and let the immediate strain of the traverse settle before moving into the dry passage.
+
+[![I emerge from the flooded passage onto the far-side quartz ledge.](../../generated/14-the-expedition/14-20-02-far-side-emergence.png)](../../generated/14-the-expedition/14-20-02-far-side-emergence.png)
+
+*14-20 · Far-side emergence*
+
+Beyond the waterline, a natural logistics point gives me room to check the route, sort my equipment and rest. Small local beacons and restrained fiber-optic lighting mark the constructed parts of the cave without turning the ledge into a furnished camp.
+
+[![I check the route and equipment at the far-side logistics point.](../../generated/14-the-expedition/14-21-04-far-side-logistics-point.png)](../../generated/14-the-expedition/14-21-04-far-side-logistics-point.png)
+
+*14-21 · Far-side logistics point*
+
 ## The rise of the explorer
 
 The far-side cave passages rise toward a tropical forest. Water returns in streams and internal waterfalls, and the geology shifts as the route climbs. My red vertical-work suit, boots and pack are visibly marked with cave mud and mineral silt from the ascent, not freshly cleaned. The expedition has now lasted several weeks; by the time I reach the surface, it is approaching two months.
@@ -184,25 +197,27 @@ I have not reserved a mini-train to be waiting at the exact moment I arrive. At 
 
 A short, multi-car mini-train arrives: my passenger car, the gear wagon and the mule wagon. I secure the changing collection of packed expedition cases in the first wagon, then fold and restrain both matching mules in the second for the ride. I look back toward the trail and the country I have crossed.
 
-[![The mini-train arrives to collect me and my packed cases.](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png)](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png)
+[![The mini-train arrives to collect me and my packed cases.](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)
 
 *14-25 · Mini-train pickup*
 
  The next ride takes about a day, carrying me to a rail-connected town where people have organized a gathering.
 
-[![I watch the tropical watershed pass from the mini-train.](../../generated/14-the-expedition/14-26-04-ride-to-the-gathering.png)](../../generated/14-the-expedition/14-26-04-ride-to-the-gathering.png)
+[![I watch the tropical watershed pass from the mini-train.](../../generated/14-the-expedition/14-26-05-ride-to-the-gathering.png)](../../generated/14-the-expedition/14-26-05-ride-to-the-gathering.png)
 
 *14-26 · Ride to the gathering*
 
-I keep a favorite dress and heels in a protected case. After I arrive, I change in private and join the party. People are curious because few explorers spend almost two months alone across desert, cave and underwater terrain. Some recognize me from the café; others have followed the journal. We trade stories and compare routes. The gathering celebrates the journey without turning it into a heroic spectacle.
+I keep my favorite red dress and pointed heels in a protected case. After arriving, I change in private and join the reunion. People are curious because few explorers spend almost two months alone across desert, cave and underwater terrain. Some recognize me from the café; others have followed the journal. We trade stories and compare routes. The gathering celebrates the journey without turning it into a heroic spectacle.
 
-[![I greet other explorers at the gathering in the rail-connected town.](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png)](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png)
+[![I reunite with other explorers as the compact Expedition train waits behind us.](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)
 
-*14-27 · Arrival and gathering*
+*14-27 · Arrival and reunion*
 
-At the gathering, people ask about the route and what the equipment was for. We turn the moment into an informal workshop around the train: photographs and route sketches are shared on a display, and curious explorers and local residents look over the gear arranged in one freight car. People compare their own trips and ask practical questions. There is no stage or heroic speech, just a lively exchange among adventurers and people who enjoy the atmosphere.
+The reunion turns into an informal workshop. I spread route photographs and practical equipment on ground cloths and low crates, then explain what each item was for. Two matching cargo robots stand among the gear as people compare trips and ask questions. There is no train in this view, no stage and no heroic speech—just a curious exchange among adventurers and local residents.
 
-[![We hold an informal route-and-equipment workshop beside the open freight car.](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png)](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png)
+[![I explain the route and equipment to explorers and local residents.](../../generated/14-the-expedition/14-28-01-expedition-workshop.png)](../../generated/14-the-expedition/14-28-01-expedition-workshop.png)
+
+*14-28 · Expedition workshop*
 
 After several days, I take the train home.
 
@@ -236,7 +251,8 @@ The prompts and image catalog follow the route in narrative order. Every retaine
 24. **14-24 — Waiting beside the railway:** Rest at the rail-side camp before pickup.
 25. **14-25 — Mini-train pickup:** The recurring consist returns for the traveler and gear.
 26. **14-26 — Ride to the gathering:** The train carries me through the tropical watershed.
-27. **14-27 — Arrival and gathering:** An informal route-and-equipment workshop beside the freight car.
+27. **14-27 — Arrival and reunion:** The red-dress reunion with the compact Expedition train in the background.
+28. **14-28 — Expedition workshop:** Route photographs, unpacked equipment and the two matching cargo robots.
 
 ## Continuity notes
 

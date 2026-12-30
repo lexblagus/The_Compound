@@ -1,12 +1,14 @@
-# 14-27 — Arrival and gathering
+# 14-27 — Arrival and reunion
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) ← [14 · The Expedition](14-00-README.md) → [Image catalog](../../generated/14-the-expedition/README.md#14-27)
 
 **Canon sources:** [Planetary World](../specs/03_PLANETARY_WORLD.md), [Transportation](../specs/06_TRANSPORTATION.md), [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [Visual Language](../specs/09_VISUAL_LANGUAGE.md).
 
-**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Arrival and gathering. This scene is an illustrative interpretation of the canonical route.
+**Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Arrival and reunion. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-27](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png), [14-27](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [14-27](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [14-27](../../generated/14-the-expedition/14-27-04-arrival-and-gathering.png), [14-27-05-arrival-and-gathering.png](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png)
+**Outputs:** [variation 01](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png), [variation 02](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [variation 03](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [variation 04](../../generated/14-the-expedition/14-27-04-arrival-and-gathering.png), [variation 05](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png), [variation 06](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)
+
+**Current scene definition:** 14-27 is the arrival and reunion in the red dress and heels, with the compact Expedition train behind the group. The workshop is now scene 14-28. Variations 01–05 remain historical images of the earlier combined ending.
 
 ## Prompt — variation 01
 
@@ -38,15 +40,15 @@ Create one horizontal 3:2 candid documentary photograph at the expedition gather
 
 ## Prompt — variation 04
 
-Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact dark-charcoal long-range passenger cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/trains/expedition-mini-train-04.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
+Create one horizontal 3:2 candid photograph at the tropical-town expedition gathering. Preserve the traveler, her current hair and red dress from scene 03. In the midground, show the exact dark-charcoal long-range passenger cab with broad framed windows coupled visibly to exactly two open freight wagons, matching [the mini-train reference](../references/trains/expedition-mini-train-05.png). Keep the complete consist in frame while people continue an informal route-and-equipment discussion nearby. Warm evening light, natural crowd and physically plausible track. No alternate train, extra or missing cars, legible text, logos, collage or overlays.
 
 ### Reference guidance for variation 04
 
-- Attach [scene 03](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
+- Attach [scene 03](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png), [train-coupler-00](../references/trains/train-coupler-00.png), [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png). Preserve the existing traveler appearance; the train sheet defines the train.
 
 ## Train continuity references
 
-Use [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the recurring exterior and consist, plus [train-coupler-00](../references/trains/train-coupler-00.png) for the visible mechanical couplers and secondary service connector.
+Use [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the recurring exterior and consist, plus [train-coupler-00](../references/trains/train-coupler-00.png) for the visible mechanical couplers and secondary service connector.
 
 ## New prompt — variation 05
 
@@ -54,8 +56,18 @@ Create a new horizontal 3:2 cinematic documentary photograph of the final gather
 
 ### Reference guidance for variation 05
 
-- Attach [expedition-mini-train-04](../references/trains/expedition-mini-train-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-27-04-arrival-and-gathering](../../generated/14-the-expedition/14-27-04-arrival-and-gathering.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 06
+
+Create one horizontal 3:2 cinematic documentary photograph at the first reunion in the rail-connected tropical town. Use the warm candid greeting and medium-wide composition of the earlier arrival reference, but make the train unmistakably the compact Expedition consist: one enclosed one-person passenger cab, approximately 3 m × 1.5 m × 2 m, followed by exactly two open freight wagons. Keep the small train visible behind the gathering on physically continuous, straight rails; the first wagon carries secured cases and expedition bags, the second the two matching cargo mules. Do not substitute a full-size commuter train or add passenger coaches. I am wearing the same polished red dress and pointed high heels as the existing arrival reference, greeting familiar people in a mixed crowd. Keep the heel shape and height consistent with that reference. The train remains a background element and does not dominate people or courtyard. Natural evening light, relaxed reunion, believable human and vehicle scale, no stage, text, logos, collage or overlays.
+
+### Reference guidance for variation 06
+
+- Attach [14-27-01](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png) for the dress, heels, crowd and greeting composition; its train is not the target.
+- Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for the exact passenger-car scale and two-wagon consist.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and clothing style.

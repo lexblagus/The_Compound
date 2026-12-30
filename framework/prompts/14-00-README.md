@@ -2,9 +2,9 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) → [Image catalog](../../generated/14-the-expedition/README.md)
 
-The Expedition follows a physically continuous 27-scene route from home through the desert, connected caves, the underwater traverse and tropical railway rendezvous. All original generations remain available in the [image catalog](../../generated/14-the-expedition/README.md), where every preview opens the full image in the lightbox.
+The Expedition follows a physically continuous 28-scene route from home through the desert, connected caves, the underwater traverse and tropical railway rendezvous. All original generations remain available in the [image catalog](../../generated/14-the-expedition/README.md), where every preview opens the full image in the lightbox.
 
-[The canonical story](../stories/02-the-expedition.md) records this journey; future episodes may add places and activities. [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records this refresh. Use the current people sheets for identity, the train charts for vehicles, and the technical wardrobe sheet for activity-specific gear. The wide underwater views are 14-18; close-framed views are 14-19. Scene 14-01 remains the only barefoot scene. Scenes 14-02–14-05 keep the same black pointed stiletto heels. Constructed caves in 14-11–14-13 have only sparse fiber-optic lighting and survey/localization routers. No additional backpack redesign is part of this pass.
+[The canonical story](../stories/02-the-expedition.md) records this journey; future episodes may add places and activities. [Plan 07](../plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md) records the reference-chart revision; [Plan 08](../plans/08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md) records the completed Expedition refresh. Use the current people sheets for identity, the train charts for vehicles, and the technical wardrobe sheet for activity-specific gear. The wide underwater views are 14-18; close-framed views are 14-19. 14-01 is the only scene where I walk barefoot; in 14-26 I take my shoes off while resting in the private cabin. Scenes 14-02–14-05 keep the same black pointed stiletto heels. Constructed caves in 14-11–14-13 have only sparse fiber-optic lighting and subtle local triangulation beacons. No additional backpack redesign is part of this pass.
 
 - [14-01 — Bedroom and route planning](14-01-bedroom-and-route-planning.md) → [images](../../generated/14-the-expedition/README.md#14-01)
 - [14-02 — Mini-train to downtown](14-02-mini-train-to-downtown.md) → [images](../../generated/14-the-expedition/README.md#14-02)
@@ -32,4 +32,5 @@ The Expedition follows a physically continuous 27-scene route from home through 
 - [14-24 — Waiting beside railway](14-24-waiting-beside-railway.md) → [images](../../generated/14-the-expedition/README.md#14-24)
 - [14-25 — Mini-train pickup](14-25-mini-train-pickup.md) → [images](../../generated/14-the-expedition/README.md#14-25)
 - [14-26 — Ride to the gathering](14-26-ride-to-the-gathering.md) → [images](../../generated/14-the-expedition/README.md#14-26)
-- [14-27 — Arrival and gathering](14-27-arrival-and-gathering.md) → [images](../../generated/14-the-expedition/README.md#14-27)
+- [14-27 — Arrival and reunion](14-27-arrival-and-gathering.md) → [images](../../generated/14-the-expedition/README.md#14-27)
+- [14-28 — Expedition workshop](14-28-expedition-workshop.md) → [images](../../generated/14-the-expedition/README.md#14-28)

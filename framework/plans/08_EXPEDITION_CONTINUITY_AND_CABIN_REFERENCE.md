@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** Ready to begin. Cabin 29/31 and exterior charts 05/06 are approved. Plan 07’s 13 candidates are complete. The current reference and transportation-spec baseline is recorded; Plan 08’s prompt updates, the new 14-28 workshop prompt and the additional scene refresh remain pending.
+**Status:** Complete. Prompts and story are updated; 28 scenes and 100 catalogued images preserve the earlier history. Approved cabin 29/31 and exterior charts 05/06 are used in the refreshed prompts. New candidates: 14-04-04, 14-05-03, 14-11-05, 14-12-04, 14-14-04/05, 14-25-05, 14-26-05, 14-27-06 and 14-28-01.
 
 ## Purpose
 
@@ -61,15 +61,13 @@ Use a small set of feature-specific references and explicit prompt constraints r
 | 14-26 | Favor the landscape and consist framing of 14-26-01–03. Keep the relaxed passenger without shoes. For the view through the rear of the car, test the optional rear window and freight-car order described above; retain a clear landscape view and the exact two freight cars. |
 | 14-27 and new 14-28 | Split the current combined ending. 14-27 is the arrival and reunion: the same beautiful red dress and heels, people gathering, Expedition mini-train visible behind. 14-28 is the informal expedition workshop: the same dress and heels, people discussing the journey, equipment and exactly two matching mules arranged nearby; no train needs to be in the background. Preserve every current 14-27 image in history and renumber only as required by the new scene split. |
 
-## Later refresh order
+## Completed refresh record
 
-1. Use canonical cabin views 29 and 31 for the matching seat or berth state and camera side, with exterior charts 05 and 06 for the train shell and consist.
-2. Update affected prompt references and payload states from the new exterior charts; keep the standard city mini-train envelope unchanged.
-3. Apply the planned continuity corrections to the affected prompts, including action, footwear, cave beacons, camp equipment, train payload, and the ending scene split.
-4. Regenerate only the approved affected Expedition scenes. Preserve existing images and catalog each new version. Do not regenerate other scenes merely to apply the canceled backpack redesign.
-5. Split the ending into 14-27 and 14-28, then update the narrative, prompt index, catalog, links and image-lightbox targets.
-6. Validate the site and review all selected images for train geometry, shoes, gear, camera direction and scene logic before committing.
+- Cabin 29 defines 14-05 seat mode; cabin 31 defines 14-26 berth mode. Exterior charts 05/06 govern the recurring train.
+- Refreshed and saved numbered candidates for 14-04, 14-05, 14-11, 14-12, 14-14, 14-25, 14-26, and 14-27. Created the separate 14-28 workshop scene. Kept all earlier images, including 14-14-04 as the first camp correction attempt; 14-14-05 is the corrected no-table/no-lamp robot version.
+- Updated the narrative and selected links, including 14-20-02 and 14-21-04. The ending now separates arrival/reunion (14-27) from the no-train workshop (14-28).
+- Updated prompt index and image catalog. Selected scene candidates were reviewed for train scale, footwear, cabin direction, payload and camp logic. No scenes outside the planned correction set were regenerated.
 
-## Not part of this pass
+## Scope notes
 
-The cabin reference is approved. Do not generate the Expedition scene refresh until its affected prompts and selected-image links are updated and this reference work has been committed. The already approved train coupler and standard train-family chart remain unchanged. The canceled backpack redesign stays canceled.
+The already approved train coupler and standard train-family chart remain unchanged. The canceled backpack redesign stays canceled. Earlier generations remain in the catalog as history.
