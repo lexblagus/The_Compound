@@ -14,19 +14,35 @@ This catalog keeps every generated train reference in its numbered history. The 
 |---|---|---|
 | <a href="train-family-03.png"><img src="train-family-03.png" alt="Earlier hand-drawn train family chart." width="300"></a><br><small><a href="train-family-03.png">train-family-03.png</a></small><br><small>Rejected hand-drawn version.</small> | <a href="train-family-03.svg">Open SVG source</a><br><small>train-family-03.svg</small><br><small>Source for the rejected hand-drawn version.</small> | <a href="train-family-04.png"><img src="train-family-04.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-04.png">train-family-04.png</a></small><br><small>Archived draft.</small> |
 
-| Family 05 · archive | Family 06 · current canon |  |
+| Family 05 · archive | Family 06 · archive (old dimensions) |  |
 |---|---|---|
-| <a href="train-family-05.png"><img src="train-family-05.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-05.png">train-family-05.png</a></small><br><small>Archived draft.</small> | <a href="train-family-06.png"><img src="train-family-06.png" alt="Current four-class train family chart with featureless personal scale silhouette." width="300"></a><br><small><a href="train-family-06.png">train-family-06.png</a></small><br><small>Current canonical standard-family chart.</small> |  |
+| <a href="train-family-05.png"><img src="train-family-05.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-05.png">train-family-05.png</a></small><br><small>Archived draft.</small> | <a href="train-family-06.png"><img src="train-family-06.png" alt="Current four-class train family chart with featureless personal scale silhouette." width="300"></a><br><small><a href="train-family-06.png">train-family-06.png</a></small><br><small>Historical appearance sheet; dimension labels and proportions are superseded.</small> |  |
 
 ## Hybrid rail layout and transfer
 
-| Rail layout 00 · current spec | Transfer 00 · illustrative |
+| Rail layout 04 · current canon | Transfer 04 · inception-era engineering study |
 |---|---|
-| <a href="hybrid-rail-layout-00.png"><img src="hybrid-rail-layout-00.png" alt="Dimensioned top-view map of rail centerlines A through H." width="420"></a><br><small><a href="hybrid-rail-layout-00.svg">SVG source</a> · PNG rendering.</small><br><small>Current 10 m A–H centerline layout; dimensions govern.</small> | <a href="train-transfer-00.png"><img src="train-transfer-00.png" alt="Mini-train crossing a supported ramp bridge into a large carrier receiving deck." width="420"></a><br><small>Generated ramp-transfer illustration.</small><br><small>Visual concept only; the written dimensions and interlocks govern.</small> |
+| <a href="hybrid-rail-layout-04.png"><img src="hybrid-rail-layout-04.png" alt="Canonical dimensioned top view of the 16 rail centerlines." width="420"></a><br><small><a href="hybrid-rail-layout-04.svg">SVG source</a> · PNG rendering.</small><br><small>Current rail-centerline canon.</small> | <a href="train-transfer-04.png"><img src="train-transfer-04.png" alt="Early planetary railway engineering study of a side-ramp transfer." width="420"></a><br><small><a href="train-transfer-04-prompt.md">Generation prompt</a> · <a href="train-transfer-04-layout.svg">plan and section guide</a>.</small><br><small>Historical visual context; written Transportation rules govern current operation.</small> |
 
-The rail map follows the user's A–H sketch and fixes the full outer span at 10.00 m. The standard module tracks use the inward mirrored pairs A–D and E–H at 4.75 m gauge; the micro and mini groups use A–B–C and mirrored F–G–H. Vehicle footprints are shown at separate longitudinal stations so the diagram does not imply simultaneous use of overlapping same-level envelopes.
+### Earlier transfer generations
 
-The ramp illustration was generated as a visual aid for the newly specified mini-train-to-carrier handoff. It is not a precise model of track gauge, ramp angle or clearance.
+| Transfer 00 · archive | Transfer 01 · first side-ramp study | Transfer 02 · second study |
+|---|---|---|
+| <a href="train-transfer-00.png"><img src="train-transfer-00.png" alt="Earlier transfer illustration with an elevated center ramp." width="300"></a><br><small>Centered elevated ramp; conflicts with the side-bay arrangement.</small> | <a href="train-transfer-01.png"><img src="train-transfer-01.png" alt="First side-ramp transfer attempt." width="300"></a><br><small><a href="train-transfer-01-prompt.md">Prompt</a> · preferred side-ramp placement and below-deck train, but track geometry needs correction.</small> | <a href="train-transfer-02.png"><img src="train-transfer-02.png" alt="Second side-ramp transfer attempt." width="300"></a><br><small><a href="train-transfer-02-prompt.md">Prompt</a> · closer carrier scale, but pavement under the carrier and an unrelated crossing track.</small> |
+
+| Transfer 03 · third study | Transfer 04 · latest study |  |
+|---|---|---|
+| <a href="train-transfer-03.png"><img src="train-transfer-03.png" alt="Third transfer attempt, with rail geometry still too busy." width="300"></a><br><small><a href="train-transfer-03-prompt.md">Prompt</a> · carrier rails are visible, but the foreground route remains ambiguous.</small> | <a href="train-transfer-04.png"><img src="train-transfer-04.png" alt="Fourth transfer attempt, following a plan and side-section geometry guide." width="300"></a><br><small><a href="train-transfer-04-prompt.md">Prompt</a> · <a href="train-transfer-04-layout.svg">SVG guide</a> · retained as an exploratory inception-era concept, not an operating drawing.</small> |  |
+
+The transfer images are visual studies, not dimensional drawings. Transfer 04 is framed as an exploratory engineering study from the planetary railway’s inception. The written Transportation rules and layout 04 govern current operation; use this history image only for the early design concept.
+
+### 16-line nested layout development (01–04)
+
+| Layout 01 · initial paired arrangement | Layout 02 · 8–4–2–1 family | Layout 03 · spacing refinement | Layout 04 · current canon |
+|---|---|---|---|
+| <a href="hybrid-rail-layout-01.png"><img src="hybrid-rail-layout-01.png" alt="Initial top-view hybrid rail arrangement." width="260"></a><br><small><a href="hybrid-rail-layout-01.svg">SVG source</a></small> | <a href="hybrid-rail-layout-02.png"><img src="hybrid-rail-layout-02.png" alt="Top-view 8–4–2–1 nested rail family diagram." width="260"></a><br><small><a href="hybrid-rail-layout-02.svg">SVG source</a></small> | <a href="hybrid-rail-layout-03.png"><img src="hybrid-rail-layout-03.png" alt="Top-view rail spacing refinement." width="260"></a><br><small><a href="hybrid-rail-layout-03.svg">SVG source</a></small> | <a href="hybrid-rail-layout-04.png"><img src="hybrid-rail-layout-04.png" alt="Top-view diagram labeling all 16 rail centerlines and their adjacent distances." width="260"></a><br><small><a href="hybrid-rail-layout-04.svg">SVG source</a></small> |
+
+Layout 04 is the canonical spacing chart. It labels all 15 adjacent rail-centerline gaps for eight pods, four mini trains, two standard carriers, or one large carrier on two standard-gauge pairs. The canonical edge inset is `e = 0.125 m`, yielding gauges of 0.25 m, 1.25 m and 4.75 m. The inactive-rail clearance/retraction mechanism remains an engineering detail to resolve. The six common installed rail-ID sets and their overlap rules are documented in [Transportation](../../specs/06_TRANSPORTATION.md#canonical-16-line-rail-layout).
 
 ## Expedition train exterior
 

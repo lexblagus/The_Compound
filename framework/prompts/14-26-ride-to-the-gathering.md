@@ -10,7 +10,7 @@
 
 ## Expedition train continuity
 
-Use the same compact dark-charcoal consist throughout the expedition: one enclosed passenger car approximately 2.6 m long × 1 m wide × 2 m high for a single person, coupled to exactly two freight cars. Keep the car shapes, finish, window arrangement and couplings visually consistent with the train-setup draft. The consist follows connected rails and meets me at surveyed railway stops. Do not substitute a full-size passenger train.
+Use the same compact dark-charcoal consist throughout the expedition: one enclosed passenger car approximately 3 m long × 1.5 m wide × 2 m high for a single person, coupled to exactly two freight cars. Keep the car shapes, finish, window arrangement and couplings visually consistent with the train-setup draft. The consist follows connected rails and meets me at surveyed railway stops. Do not substitute a full-size passenger train.
 
 ## Prompt — variation 01
 

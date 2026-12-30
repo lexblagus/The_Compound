@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 Z" fill="#405366"/></marker>
+  <pattern id="sleepers" width="44" height="1" patternUnits="userSpaceOnUse"><path d="M0 0 V16" stroke="#626a70" stroke-width="8"/></pattern>
+</defs>
+<rect width="1600" height="1160" fill="#f7f8fa"/>
+<text x="65" y="55" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172b3a">TRAIN TRANSFER 04 · GEOMETRY GUIDE</text>
+<text x="65" y="88" font-family="Arial,sans-serif" font-size="17" fill="#51616d">Plan and side section · topology is intentional; vertical clearance exaggerated for legibility</text>
+<!-- PLAN -->
+<text x="65" y="132" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#253b4b">A · TOP VIEW</text>
+<text x="65" y="163" font-family="Arial,sans-serif" font-size="16" fill="#51616d">Illustrative carrier footprint; 12 m width is canonical, length is schematic</text>
+<rect x="300" y="180" width="1000" height="600" rx="18" fill="#e7edf1" fill-opacity="0.48" stroke="#2d4354" stroke-width="4"/>
+<text x="800" y="246" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#324959">EMPTY DECK · DASHED SUPPORT RAILS ARE BELOW</text>
+<!-- carrier support pair 1, rails at .625 and 5.375m from near edge -->
+<g stroke="#284e68" stroke-width="8" stroke-dasharray="20 13" opacity="0.9">
+  <line x1="300" y1="211.25" x2="1300" y2="211.25"/>
+  <line x1="300" y1="448.75" x2="1300" y2="448.75"/>
+  <line x1="300" y1="511.25" x2="1300" y2="511.25"/>
+  <line x1="300" y1="748.75" x2="1300" y2="748.75"/>
+</g>
+<text x="330" y="336" font-family="Arial,sans-serif" font-size="17" fill="#1d4058">Support pair 1 below deck · 4.75 m gauge</text>
+<text x="330" y="634" font-family="Arial,sans-serif" font-size="17" fill="#1d4058">Support pair 2 below deck · 4.75 m gauge</text>
+<!-- mini ramp pair, straight in plan, entering from near side -->
+<g stroke="#d37b18" stroke-width="12" stroke-linecap="round">
+  <line x1="836.25" y1="1010" x2="836.25" y2="620"/>
+  <line x1="898.75" y1="1010" x2="898.75" y2="620"/>
+</g>
+<g stroke="#fff3d6" stroke-width="3">
+  <line x1="836.25" y1="1010" x2="836.25" y2="620"/>
+  <line x1="898.75" y1="1010" x2="898.75" y2="620"/>
+</g>
+<rect x="824" y="795" width="87" height="150" rx="12" fill="#293b48" stroke="#142b3a" stroke-width="5"/>
+<rect x="838" y="816" width="59" height="43" rx="7" fill="#80a8bc" stroke="#101c27" stroke-width="4"/>
+<text x="945" y="900" font-family="Arial,sans-serif" font-size="17" fill="#8a510e">Mini-train route · paired 1.25 m gauge</text>
+<line x1="897" y1="875" x2="930" y2="875" stroke="#8a510e" stroke-width="2"/>
+<circle cx="867.5" cy="748.75" r="17" fill="#fff" stroke="#d14c29" stroke-width="5"/>
+<circle cx="867.5" cy="748.75" r="5" fill="#d14c29"/>
+<text x="930" y="745" font-family="Arial,sans-serif" font-size="16" fill="#a33820">Intentional Z-axis crossing:</text>
+<text x="930" y="768" font-family="Arial,sans-serif" font-size="16" fill="#a33820">ramp pair passes above carrier rail</text>
+<!-- dimension -->
+<line x1="1360" y1="330" x2="1360" y2="630" stroke="#405366" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="1382" y="475" font-family="Arial,sans-serif" font-size="18" fill="#263e50">6 m pair</text>
+<text x="1382" y="499" font-family="Arial,sans-serif" font-size="18" fill="#263e50">center spacing</text>
+<!-- section -->
+<line x1="65" y1="825" x2="1535" y2="825" stroke="#c5cdd3" stroke-width="2"/>
+<text x="65" y="865" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#253b4b">B · SIDE SECTION THROUGH THE RAMP CROSSING</text>
+<text x="65" y="895" font-family="Arial,sans-serif" font-size="16" fill="#51616d">Carrier rail remains at floor level; the paired mini ramp rises over it and enters the carrier side bay.</text>
+<!-- section scale y coordinate as horizontal; carrier rail at x=520 -->
+<line x1="175" y1="1080" x2="1450" y2="1080" stroke="#364d5d" stroke-width="4"/>
+<rect x="520" y="945" width="720" height="135" fill="#dce3e8" stroke="#2d4354" stroke-width="4"/>
+<text x="1000" y="978" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#324959">CARRIER DECK · EMPTY ABOVE</text>
+<!-- carrier side running rail at floor height -->
+<line x1="175" y1="1080" x2="1450" y2="1080" stroke="#284e68" stroke-width="10"/>
+<rect x="548" y="1056" width="20" height="24" rx="3" fill="#284e68" stroke="#142b3a" stroke-width="3"/>
+<line x1="548" y1="1080" x2="568" y2="1080" stroke="#172b3a" stroke-width="8"/>
+<text x="545" y="1120" font-family="Arial,sans-serif" font-size="16" fill="#21445b">Carrier rail cross-section at floor level</text>
+<!-- ramp section starts outside, climbs, overlays rail with clear z gap -->
+<path d="M220 1080 L560 950 L700 945" fill="none" stroke="#d37b18" stroke-width="12" stroke-linecap="round"/>
+<path d="M220 1065 L560 935 L700 930" fill="none" stroke="#e8a43e" stroke-width="7" stroke-linecap="round"/>
+<rect x="405" y="978" width="112" height="63" rx="10" fill="#293b48" stroke="#142b3a" stroke-width="4" transform="rotate(-21 461 1010)"/>
+<text x="215" y="948" font-family="Arial,sans-serif" font-size="16" fill="#8a510e">Paired mini ramp rises toward side bay</text>
+<line x1="578" y1="965" x2="578" y2="1078" stroke="#d14c29" stroke-width="3" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="590" y="1030" font-family="Arial,sans-serif" font-size="16" fill="#a33820">clear Z-height</text>
+<text x="1180" y="1115" font-family="Arial,sans-serif" font-size="15" fill="#51616d">Ramp rail pair is the only raised approach track.</text>
+</svg>

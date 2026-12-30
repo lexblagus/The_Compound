@@ -146,8 +146,8 @@ They are:
 - quiet
 - highly maneuverable
 - designed to carry complete modules
-- built around a 5 m-wide × 2.5 m-high module envelope, in 10 m standard or 20 m double lengths
-- fitted with a protected 0.8 m-high underframe channel for the 0.35 m-gauge micro-freight pair
+- built around a 5 m-wide × 2.5 m-high module envelope, in 5 m standard or 10 m double lengths
+- fitted with a protected 0.8 m-high underframe channel for the 0.25 m-gauge micro-freight pair
 
 A tram can:
 
@@ -500,7 +500,7 @@ Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, an
 
 #### 11-02 · Mini-trains approaching beneath the freight deck
 
-These variations show one-person mini-trains approaching the dedicated 0.35 m-gauge side guideway beneath the large carrier's platform edge. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers); the generated views are not technical references for the exact docking interface.
+These variations show one-person mini-trains approaching the dedicated 1.25 m-gauge mini-train approach and side receiving ramp beside the large carrier. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers); the generated views are not technical references for the exact docking interface.
 
 | Side arrival · 02 | Side arrival · 03 |
 |---|---|

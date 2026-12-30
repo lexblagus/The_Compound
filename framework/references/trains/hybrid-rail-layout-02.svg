@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1190" viewBox="0 0 1600 1190">
+<defs>
+  <marker id="dim" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 0 L0 4 L8 8" fill="none" stroke="#52616b" stroke-width="1.35"/></marker>
+  <style>
+    text { font-family: Inter, Arial, sans-serif; fill: #24303a; }
+    .title { font-size: 30px; font-weight: 750; letter-spacing: .8px; }
+    .subtitle { font-size: 14px; fill: #596873; }
+    .section { font-size: 17px; font-weight: 700; letter-spacing: .3px; }
+    .label { font-size: 13px; font-weight: 700; }
+    .body { font-size: 12px; fill: #465660; }
+    .small { font-size: 11px; fill: #60717c; }
+    .tiny { font-size: 10px; fill: #60717c; }
+    .dimtxt { font-size: 12px; font-weight: 700; fill: #52616b; }
+  </style>
+</defs>
+<rect width="1600" height="1190" fill="#f3f6f7"/>
+<text x="58" y="52" class="title">HYBRID RAIL LAYOUT · SHARED WIDTH FAMILY</text>
+<text x="60" y="80" class="subtitle">Top view · alternate parallel-lane arrangements inside the same nominal 12 m width · diagram not to scale</text>
+<text x="1540" y="80" class="small" text-anchor="end">PROPOSED GEOMETRY · NOT CANON</text>
+<line x1="58" y1="101" x2="1542" y2="101" stroke="#cbd4d9" stroke-width="1.2"/>
+
+<!-- Legend -->
+<line x1="68" y1="124" x2="101" y2="124" stroke="#c83e55" stroke-width="5" stroke-linecap="round"/>
+<text x="111" y="128" class="small">rail centerline</text>
+<rect x="239" y="115" width="27" height="17" rx="3" fill="#dce5e9" stroke="#65747d"/>
+<text x="275" y="128" class="small">vehicle body envelope</text>
+<rect x="438" y="115" width="27" height="17" rx="3" fill="#7b9eaa" stroke="#38515d"/>
+<text x="474" y="128" class="small">running unit / bogie group</text>
+<rect x="668" y="115" width="27" height="17" rx="3" fill="#f0c95b" fill-opacity=".6" stroke="#b48a1d"/>
+<text x="704" y="128" class="small">large-carrier load bridge</text>
+<text x="1535" y="128" class="tiny" text-anchor="end">Each row is an alternative, not simultaneous traffic.</text>
+
+<!-- Common horizontal span -->
+<line x1="292" y1="157" x2="1444" y2="157" stroke="#52616b" stroke-width="1.2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="868" y="150" class="dimtxt" text-anchor="middle">12.0 m nominal system width (large-carrier body width)</text>
+
+<!-- Row backgrounds and labels -->
+<rect x="55" y="176" width="1490" height="170" rx="10" fill="#fff" stroke="#d2dade"/>
+<rect x="55" y="358" width="1490" height="170" rx="10" fill="#fff" stroke="#d2dade"/>
+<rect x="55" y="540" width="1490" height="190" rx="10" fill="#fff" stroke="#d2dade"/>
+<rect x="55" y="742" width="1490" height="210" rx="10" fill="#fff" stroke="#d2dade"/>
+
+<text x="78" y="218" class="section">MICRO FREIGHT</text>
+<text x="78" y="241" class="label">× 8 units</text>
+<text x="78" y="267" class="small">narrow pairs</text>
+<text x="78" y="284" class="small">width TBD</text>
+
+<text x="78" y="400" class="section">MINI TRAIN</text>
+<text x="78" y="423" class="label">× 4 units</text>
+<text x="78" y="449" class="small">1.5 m body</text>
+<text x="78" y="466" class="small">pair pitch TBD</text>
+
+<text x="78" y="583" class="section">STANDARD</text>
+<text x="78" y="606" class="label">× 2 modules</text>
+<text x="78" y="632" class="small">5 m body each</text>
+<text x="78" y="649" class="small">paired rails</text>
+
+<text x="78" y="786" class="section">LARGE CARRIER</text>
+<text x="78" y="809" class="label">× 1 carrier</text>
+<text x="78" y="835" class="small">12 m body</text>
+<text x="78" y="852" class="small">twin running sets</text>
+
+<!-- Micro freight row: eight schematic bodies, each on an independent pair -->
+<g fill="#e6edf0" stroke="#65747d" stroke-width="1.4">
+  <rect x="302" y="206" width="128" height="108" rx="5"/><rect x="443" y="206" width="128" height="108" rx="5"/>
+  <rect x="584" y="206" width="128" height="108" rx="5"/><rect x="725" y="206" width="128" height="108" rx="5"/>
+  <rect x="866" y="206" width="128" height="108" rx="5"/><rect x="1007" y="206" width="128" height="108" rx="5"/>
+  <rect x="1148" y="206" width="128" height="108" rx="5"/><rect x="1289" y="206" width="128" height="108" rx="5"/>
+</g>
+<g stroke="#c83e55" stroke-width="4" stroke-linecap="round">
+  <line x1="318" y1="196" x2="318" y2="324"/><line x1="414" y1="196" x2="414" y2="324"/>
+  <line x1="459" y1="196" x2="459" y2="324"/><line x1="555" y1="196" x2="555" y2="324"/>
+  <line x1="600" y1="196" x2="600" y2="324"/><line x1="696" y1="196" x2="696" y2="324"/>
+  <line x1="741" y1="196" x2="741" y2="324"/><line x1="837" y1="196" x2="837" y2="324"/>
+  <line x1="882" y1="196" x2="882" y2="324"/><line x1="978" y1="196" x2="978" y2="324"/>
+  <line x1="1023" y1="196" x2="1023" y2="324"/><line x1="1119" y1="196" x2="1119" y2="324"/>
+  <line x1="1164" y1="196" x2="1164" y2="324"/><line x1="1260" y1="196" x2="1260" y2="324"/>
+  <line x1="1305" y1="196" x2="1305" y2="324"/><line x1="1401" y1="196" x2="1401" y2="324"/>
+</g>
+<g fill="#384851">
+  <circle cx="318" cy="245" r="5"/><circle cx="414" cy="245" r="5"/><circle cx="318" cy="279" r="5"/><circle cx="414" cy="279" r="5"/>
+  <circle cx="459" cy="245" r="5"/><circle cx="555" cy="245" r="5"/><circle cx="459" cy="279" r="5"/><circle cx="555" cy="279" r="5"/>
+  <circle cx="600" cy="245" r="5"/><circle cx="696" cy="245" r="5"/><circle cx="600" cy="279" r="5"/><circle cx="696" cy="279" r="5"/>
+  <circle cx="741" cy="245" r="5"/><circle cx="837" cy="245" r="5"/><circle cx="741" cy="279" r="5"/><circle cx="837" cy="279" r="5"/>
+  <circle cx="882" cy="245" r="5"/><circle cx="978" cy="245" r="5"/><circle cx="882" cy="279" r="5"/><circle cx="978" cy="279" r="5"/>
+  <circle cx="1023" cy="245" r="5"/><circle cx="1119" cy="245" r="5"/><circle cx="1023" cy="279" r="5"/><circle cx="1119" cy="279" r="5"/>
+  <circle cx="1164" cy="245" r="5"/><circle cx="1260" cy="245" r="5"/><circle cx="1164" cy="279" r="5"/><circle cx="1260" cy="279" r="5"/>
+  <circle cx="1305" cy="245" r="5"/><circle cx="1401" cy="245" r="5"/><circle cx="1305" cy="279" r="5"/><circle cx="1401" cy="279" r="5"/>
+</g>
+<text x="1430" y="334" class="tiny" text-anchor="end">rail count / pitch schematic</text>
+
+<!-- Mini train row: four vehicles; known body width labeled, line pitch unresolved -->
+<g fill="#dce9ed" stroke="#65747d" stroke-width="1.4">
+  <rect x="333" y="390" width="170" height="108" rx="6"/><rect x="594" y="390" width="170" height="108" rx="6"/>
+  <rect x="855" y="390" width="170" height="108" rx="6"/><rect x="1116" y="390" width="170" height="108" rx="6"/>
+</g>
+<g stroke="#c83e55" stroke-width="4" stroke-linecap="round">
+  <line x1="354" y1="380" x2="354" y2="508"/><line x1="482" y1="380" x2="482" y2="508"/>
+  <line x1="615" y1="380" x2="615" y2="508"/><line x1="743" y1="380" x2="743" y2="508"/>
+  <line x1="876" y1="380" x2="876" y2="508"/><line x1="1004" y1="380" x2="1004" y2="508"/>
+  <line x1="1137" y1="380" x2="1137" y2="508"/><line x1="1265" y1="380" x2="1265" y2="508"/>
+</g>
+<g fill="#384851">
+  <circle cx="354" cy="420" r="6"/><circle cx="482" cy="420" r="6"/><circle cx="354" cy="468" r="6"/><circle cx="482" cy="468" r="6"/>
+  <circle cx="615" cy="420" r="6"/><circle cx="743" cy="420" r="6"/><circle cx="615" cy="468" r="6"/><circle cx="743" cy="468" r="6"/>
+  <circle cx="876" cy="420" r="6"/><circle cx="1004" cy="420" r="6"/><circle cx="876" cy="468" r="6"/><circle cx="1004" cy="468" r="6"/>
+  <circle cx="1137" cy="420" r="6"/><circle cx="1265" cy="420" r="6"/><circle cx="1137" cy="468" r="6"/><circle cx="1265" cy="468" r="6"/>
+</g>
+<text x="418" y="449" class="label" text-anchor="middle">1.5 m</text>
+<text x="679" y="449" class="label" text-anchor="middle">1.5 m</text>
+<text x="940" y="449" class="label" text-anchor="middle">1.5 m</text>
+<text x="1201" y="449" class="label" text-anchor="middle">1.5 m</text>
+<text x="1430" y="516" class="tiny" text-anchor="end">vehicle body width shown · spacing schematic</text>
+
+<!-- Standard row: exact transverse arithmetic for two 5 m modules in 12 m -->
+<line x1="292" y1="558" x2="1444" y2="558" stroke="#52616b" stroke-width="1.1" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="868" y="552" class="dimtxt" text-anchor="middle">12.0 m overall</text>
+<rect x="340" y="576" width="480" height="112" rx="6" fill="#dce5e9" stroke="#65747d" stroke-width="1.5"/>
+<rect x="916" y="576" width="480" height="112" rx="6" fill="#dce5e9" stroke="#65747d" stroke-width="1.5"/>
+<text x="580" y="617" class="label" text-anchor="middle">STANDARD MODULE 01</text>
+<text x="580" y="640" class="body" text-anchor="middle">5.0 m body width</text>
+<text x="1156" y="617" class="label" text-anchor="middle">STANDARD MODULE 02</text>
+<text x="1156" y="640" class="body" text-anchor="middle">5.0 m body width</text>
+<line x1="292" y1="705" x2="340" y2="705" stroke="#52616b" stroke-width="1.2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="820" y1="705" x2="916" y2="705" stroke="#52616b" stroke-width="1.2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<line x1="1396" y1="705" x2="1444" y2="705" stroke="#52616b" stroke-width="1.2" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="316" y="723" class="tiny" text-anchor="middle">0.5 m edge</text>
+<text x="868" y="723" class="dimtxt" text-anchor="middle">1.0 m clear</text>
+<text x="1420" y="723" class="tiny" text-anchor="middle">0.5 m edge</text>
+<!-- Symbolic rail pairs for both modules -->
+<line x1="390" y1="566" x2="390" y2="694" stroke="#c83e55" stroke-width="4"/>
+<line x1="770" y1="566" x2="770" y2="694" stroke="#c83e55" stroke-width="4"/>
+<line x1="966" y1="566" x2="966" y2="694" stroke="#c83e55" stroke-width="4"/>
+<line x1="1346" y1="566" x2="1346" y2="694" stroke="#c83e55" stroke-width="4"/>
+<text x="868" y="716" class="tiny" text-anchor="middle"></text>
+
+<!-- Large carrier row: same rail pairs, one wide load frame -->
+<line x1="292" y1="760" x2="1444" y2="760" stroke="#52616b" stroke-width="1.1" marker-start="url(#dim)" marker-end="url(#dim)"/>
+<text x="868" y="754" class="dimtxt" text-anchor="middle">12.0 m carrier body width</text>
+<rect x="292" y="779" width="1152" height="137" rx="8" fill="#dce5e9" stroke="#65747d" stroke-width="1.6"/>
+<line x1="390" y1="770" x2="390" y2="925" stroke="#c83e55" stroke-width="4"/>
+<line x1="770" y1="770" x2="770" y2="925" stroke="#c83e55" stroke-width="4"/>
+<line x1="966" y1="770" x2="966" y2="925" stroke="#c83e55" stroke-width="4"/>
+<line x1="1346" y1="770" x2="1346" y2="925" stroke="#c83e55" stroke-width="4"/>
+<rect x="356" y="802" width="448" height="89" rx="10" fill="#7b9eaa" fill-opacity=".77" stroke="#38515d" stroke-width="2"/>
+<rect x="932" y="802" width="448" height="89" rx="10" fill="#7b9eaa" fill-opacity=".77" stroke="#38515d" stroke-width="2"/>
+<rect x="770" y="826" width="196" height="42" rx="7" fill="#f0c95b" fill-opacity=".88" stroke="#b48a1d" stroke-width="1.8"/>
+<text x="580" y="839" class="label" text-anchor="middle">RUNNING UNIT 1</text>
+<text x="580" y="861" class="small" text-anchor="middle">local standard gauge pair</text>
+<text x="1156" y="839" class="label" text-anchor="middle">RUNNING UNIT 2</text>
+<text x="1156" y="861" class="small" text-anchor="middle">local standard gauge pair</text>
+<text x="868" y="852" class="tiny" text-anchor="middle">load bridge</text>
+<text x="868" y="938" class="small" text-anchor="middle">One carrier uses both pairs; the two standard modules are not present in this mode.</text>
+
+<!-- Measurement notes -->
+<rect x="55" y="979" width="1490" height="168" rx="10" fill="#fff" stroke="#d2dade"/>
+<text x="80" y="1013" class="section">MEASURED RELATIONSHIPS</text>
+<text x="80" y="1042" class="body">Standard pair: 0.5 m outside edge + 5 m body + 1 m clear + 5 m body + 0.5 m outside edge = 12 m.</text>
+<text x="80" y="1068" class="body">Large carrier: 12 m body over two standard track pairs; pair centers are 6 m apart. Each local gauge is g_standard = 5 m − 2e.</text>
+<text x="80" y="1094" class="body">e = body edge to rail-centerline inset. Mini train: 1.5 m body width; micro-freight width and lane pitch remain open.</text>
+<text x="80" y="1122" class="small">The draft’s 8–4–2–1 counts are shown as a capacity concept. Dimensions are callouts, not drawing scale; each row is an alternate layout.</text>
+<text x="1530" y="1122" class="small" text-anchor="end">A 1.5 m mini train inserted between the two standards needs at least 12.5 m with 0.5 m clearance each side.</text>
+</svg>

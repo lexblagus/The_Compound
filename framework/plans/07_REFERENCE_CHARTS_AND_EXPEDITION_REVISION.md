@@ -103,4 +103,4 @@ All other existing images stay in their scene history. In particular, 14-18-04 r
 
 ## Deferred work
 
-Plan 07 did not revise train dimensions, couplers or transfer interfaces. Its no-ramp instruction was temporary and is superseded by the later A–H hybrid rail layout and ramp-transfer specification in 06 · Transportation. The coupler chart remains the end-coupler reference. A cargo-mule reference chart may be considered later if the two identical robots drift in future images.
+Plan 07 did not revise train dimensions, couplers or transfer interfaces. Its no-ramp instruction was temporary and is superseded by canonical hybrid-rail-layout-04 and the side-ramp transfer specification in 06 · Transportation. The coupler chart remains the end-coupler reference. A cargo-mule reference chart may be considered later if the two identical robots drift in future images.

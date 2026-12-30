@@ -16,6 +16,16 @@ Retrofufura: I would like to go back discussing the Retrofutura YouTube channel;
 
 ---
 
+Hohoho that new large carrier ramp to mini train is great (train-transfer-01)!!! But make the rails straigh. The ramp rail is depicted as a single track while it must "adapt" to the track on the floor, meaning the ramp have a overlaping track that connects to the mini train railroad over it. Its like a railroad intersection, but in the Z axys. The tracks are not matching our R system exactly (this depicts a 3 parallel boogie system; ors is two). I always imagined the incoming mini train to be bellow the carriage floor line, so that is perfect! So this train-transfer-01 picture is halfway between the slopiest train-transfer-00. Can we reach perfection on the next one? Ah! No need for those rails in the LC carriage platform, make it just empty. Now I saw the new train-transfer-02 which is more faithful in measurements but slopiest in the rail; the carriage is over a pavement flor, not rails. The mini train is in a dead-end railway and there is a crossing empty railway with no purpouse. Lets try one more time?
+
+There is another change I want to do:
+Standard wagon and large carrier height floor to ceiling height instead of 2.5m lets make 3 meters. They can be double-stacked reaching 5.5 meters. The floor height of the wagon is (usually) 0.5m, so each carriage over the boogies are 2.5m.
+Make sense?
+
+We are close to regenerate those Expedition pictures, aren't we?
+
+---
+
 ## Series 14 refresh
 
 Plan 07 is greenlit and the reference-page organization was committed first as `11ab675`. The Expedition pass is now complete: 27 scenes, 90 cataloged images and 13 new candidates.
@@ -28,13 +38,18 @@ Plan 07 is greenlit and the reference-page organization was committed first as `
 - The previous no-regeneration exceptions remain intact. The backpack redesign was canceled.
 - The story, prompt index and three-column lightbox catalog now follow all 27 scenes.
 
+## Current rail-transfer context
+
+- Keep train-transfer-04 as an inception-era engineering study and historical visual reference; the written Transportation rules and hybrid-rail-layout-04 define current operation.
+- The lower rails at the side-ramp Z-crossing are the carrier’s continuous support pair. The current image remains illustrative; the transfer geometry is still being redesigned.
+
 ## Series 14 continuity follow-up
 
 Plan 08 records the next Expedition corrections. The cabin pair and exterior train charts 05–06 are approved; no Expedition scenes have been regenerated yet.
 
 - The canonical cabin pair is [cabin 29](framework/references/trains/mini-train-cabin-29.png) and [cabin 31](framework/references/trains/mini-train-cabin-31.png), with the full layered process in the [train history](framework/references/trains/README.md). Cabin 29 is front-left seat mode; 31 is the opposite rear-right berth mode, with the dashboard at lower right. Cabin 30 remains historical and is superseded.
 - The approved long-distance cabin is 3 m × 1.5 m × 2 m outside, about 2.8 m × 1.3 m clear inside, with a 2.3 m × 0.8 m berth and 0.5 m side lane. Both long walls have a side door and full-size operable window; opposite cabinets hold different items. The fold-away toilet stays hidden and is used only with the berth stowed.
-- Exterior charts 05–06 now establish the updated 3 m × 1.5 m × 2 m passenger shell, consist order, and load roles: variable secured gear in the first freight wagon; the two matching mules folded and restrained in the second during transit. The mule wagon can carry one mule or be empty while the pair is deployed; the total remains two. Next, update affected prompts from these references. The standard city mini-train envelope remains 2 m × 1 m × 2 m.
+- Exterior charts 05–06 now establish the updated 3 m × 1.5 m × 2 m passenger shell, consist order, and load roles: variable secured gear in the first freight wagon; the two matching mules folded and restrained in the second during transit. The mule wagon can carry one mule or be empty while the pair is deployed; the total remains two. Next, update affected prompts from these references. The standard city mini-train envelope is 2 m × 1.5 m × 2 m.
 - Correct 14-04/05 footwear and train interior continuity; preserve the 14-04-02 equipment-loading action and match the stilettos' heel height.
 - In 14-11/12, make the cave triangulation beacons small and unobtrusive, without Wi-Fi-router styling or antennas. Remove the table and lamp from the wild camp in 14-14.
 - Select 14-20-02 and 14-21-04 in the narrative. Rework 14-25 with 01's framing and 02/03's loading action, and 14-26 with the landscape/consist framing of 01–03; no shoes in the relaxed cabin scene.

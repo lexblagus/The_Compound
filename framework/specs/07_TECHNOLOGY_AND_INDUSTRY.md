@@ -37,7 +37,7 @@ Robot types include spider-like construction machines for caves, hills and bridg
 
 They have sensors, not eyes: cameras, lidar, depth sensors, inspection optics, proximity sensors and restrained status indicators are acceptable. Faces, mouths, paired expressive eyes, humanoid heads, human hands, human torsos, smiles, pet behavior and implied facial emotion are not.
 
-The standard 0.5 m rail pod in the railway system is distinct from the larger mobile service robots below. Do not place a 1 m × 1 m or 1 m × 2 m service robot on the standard 0.35 m-gauge pod track without explicitly establishing a compatible guideway.
+The standard 0.5 m rail pod in the railway system is distinct from the larger mobile service robots below. Do not place a 1 m × 1 m or 1 m × 2 m service robot on the standard 0.25 m-gauge pod track without explicitly establishing a compatible guideway.
 
 ### Micro-freight service robots
 

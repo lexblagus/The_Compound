@@ -57,19 +57,19 @@ They branch away from the main routes and penetrate areas where large trains wou
 
 **Miniature personal railways**
 
-At the smallest passenger scale, an extensive 0.70 m-gauge network carries compact 2 m × 1 m × 2 m mini-train cars, with at most one seated person per car. Short coupled consists connect individuals to local stations, destinations and designated carrier transfer docks.
+At the smallest passenger scale, an extensive 1.25 m-gauge network carries compact 2 m × 1.5 m × 2 m mini-train cars, with at most one seated person per car. Short coupled consists connect individuals to local stations, destinations and designated carrier transfer docks.
 
 These miniature railways are especially important. They reach secluded places, connect remote homes, provide access to local stations, and allow people to move freely around their surroundings.
 
 Different vehicle classes meet at designed transfer stations, interlocked docking points and loading platforms. Each track keeps its assigned gauge; vehicles do not change gauge on an ordinary route.
 
-The hierarchy ranges from 10 m-wide large carriers and 4.75 m-gauge standard-module trams to single-person mini-trains and 0.5 m micro-freight pods, each on a distinct, legible route.
+The hierarchy ranges from 12 m-wide large carriers and 4.75 m-gauge standard-module trams to single-person mini-trains and 0.5 m micro-freight pods, each on a distinct, legible route.
 
 ## 3. The nomads
 
 The nomads are one of the defining elements of this civilization.
 
-They are people who have chosen not to live in a conventional permanent house. Their homes are standardized 5 m-wide, 2.5 m-high room modules, 10 m or 20 m long, carried on matching support wagons or large-carrier consists; a mini-train is not the locomotive for a home.
+They are people who have chosen not to live in a conventional permanent house. Their homes are standardized 5 m × 5 m × 2.5 m room modules, with a 10 m double-length version, carried on matching support wagons or large-carrier consists; a mini-train is not the locomotive for a home.
 
 Each nomad has a different configuration.
 

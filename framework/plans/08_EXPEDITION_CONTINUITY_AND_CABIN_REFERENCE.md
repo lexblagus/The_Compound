@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** Cabin reference approved and updated. Exterior charts 05 and 06 are now the canonical side and end views of the Expedition train, with the passenger shell dimensions and freight payload roles recorded. No Expedition scene images have been regenerated. Commit this reference work before revising the affected prompts and generating the selected scene updates.
+**Status:** Ready to begin. Cabin 29/31 and exterior charts 05/06 are approved. Plan 07’s 13 candidates are complete. The current reference and transportation-spec baseline is recorded; Plan 08’s prompt updates, the new 14-28 workshop prompt and the additional scene refresh remain pending.
 
 ## Purpose
 

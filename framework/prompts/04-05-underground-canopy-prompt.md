@@ -169,7 +169,7 @@ Show a variety of railway scales:
 
 **Mini-trains**
 
-Compact mini-train cars are approximately 2 m × 1 m × 2 m, use a 0.70 m-gauge paired track and carry at most one seated passenger each. Short coupled consists may travel on guideways specifically engineered for their loads; show continuous rails and visible bridge or cable support.
+Compact mini-train cars are approximately 2 m × 1.5 m × 2 m, use a 1.25 m-gauge paired track and carry at most one seated passenger each. Short coupled consists may travel on guideways specifically engineered for their loads; show continuous rails and visible bridge or cable support.
 
 **Module trams**
 
@@ -177,11 +177,11 @@ A module tram carries one standardized room module on its 4.75 m-gauge support p
 
 **Large carriers**
 
-A 10 m-wide large carrier may appear only in a chamber or transfer structure explicitly engineered for its width and load. Each carrier wagon carries one matching module; do not put large carriers on narrow suspended bridges or slender cable platforms.
+A 12 m-wide large carrier may appear only in a chamber or transfer structure explicitly engineered for its width and load. Each carrier wagon carries one matching module; do not put large carriers on narrow suspended bridges or slender cable platforms.
 
 **Micro-freight**
 
-Standard 0.5 m micro-freight rail pods use their own 0.35 m-gauge paired route or a protected channel; larger floor-running service robots use separate compatible lanes. Keep these routes distinct from occupied mini-train clearance.
+Standard 0.5 m micro-freight rail pods use their own 0.25 m-gauge paired route or a protected channel; larger floor-running service robots use separate compatible lanes. Keep these routes distinct from occupied mini-train clearance.
 
 Show only a few legible railway routes connecting chambers, tunnels, observation areas, parking structures and underground terminals. Each route uses continuous paired rails with a consistent gauge and visible support. Branches need explicit turnouts; grade-separated crossings need clear structural separation. Do not let rails float, overlap, or silently change gauge.
 
