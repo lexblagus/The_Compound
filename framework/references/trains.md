@@ -24,11 +24,11 @@ Transfer 04 is presented as an early engineering study from the planetary railwa
 
 ## Expedition train exterior
 
-| Side elevation · 05 | Front and rear end elevations · 06 |
-|---|---|
-| [![Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon.](trains/expedition-mini-train-05.png)](trains/expedition-mini-train-05.png) | [![Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure.](trains/expedition-mini-train-06.png)](trains/expedition-mini-train-06.png) |
+| Side elevation · 05 | Front and rear end elevations · 06 | Exterior perspective · 07 |
+|---|---|---|
+| [![Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon.](trains/expedition-mini-train-05.png)](trains/expedition-mini-train-05.png) | [![Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure.](trains/expedition-mini-train-06.png)](trains/expedition-mini-train-06.png) | [![Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette.](trains/expedition-mini-train-07.png)](trains/expedition-mini-train-07.png) |
 
-The paired charts establish the recurring dark-charcoal Expedition consist and its passenger-car envelope. Chart 05 shows one enclosed passenger car followed by two matching open freight wagons. The first freight wagon is the variable gear carrier; the second is the mule carrier. All three cars are independently motorized and autonomous.
+Charts 05 and 06 establish the recurring dark-charcoal Expedition consist and its passenger-car envelope. Perspective 07 is an appearance and camera reference, not a dimensional drawing. Chart 05 shows one enclosed passenger car followed by two matching open freight wagons. The first freight wagon is the variable gear carrier; the second is the mule carrier. All three cars are independently motorized and autonomous.
 
 The passenger car is 3.0 m long × 1.5 m wide × 2.0 m high, with the same shell shown from both ends in chart 06. Use cabin charts 29 and 31 for its interior and view-specific details. The two freight wagons share the standard mini-train freight envelope and running gear, but carry different roles. The gear wagon's load changes with the expedition stage; the chart's secured equipment is illustrative, not a fixed inventory. In transit, the mule wagon can carry the two identical mules with their legs folded and restrained. When the mules are deployed, it can carry one or be empty. The expedition still has exactly two matching mules.
 

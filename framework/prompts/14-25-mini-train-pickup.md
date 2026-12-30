@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Mini-train pickup. This scene illustrates the canonical route.
 
-**Outputs:** [14-25](../../generated/14-the-expedition/14-25-01-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-03-mini-train-pickup.png), [14-25-04-mini-train-pickup.png](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png), [14-25-05-mini-train-pickup](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)
+**Outputs:** [14-25](../../generated/14-the-expedition/14-25-01-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png), [14-25](../../generated/14-the-expedition/14-25-03-mini-train-pickup.png), [14-25-04-mini-train-pickup.png](../../generated/14-the-expedition/14-25-04-mini-train-pickup.png), [14-25-05-mini-train-pickup](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png), [variation 06](../../generated/14-the-expedition/14-25-06-mini-train-pickup.png), [variation 07](../../generated/14-the-expedition/14-25-07-mini-train-pickup.png), [variation 08](../../generated/14-the-expedition/14-25-08-mini-train-pickup.png), [variation 09](../../generated/14-the-expedition/14-25-09-mini-train-pickup.png), [variation 10](../../generated/14-the-expedition/14-25-10-mini-train-pickup.png)
 
 ## Expedition train continuity
 
@@ -63,3 +63,48 @@ Create one horizontal 3:2 cinematic documentary photograph at the remote tropica
 
 - Attach [14-25-02](../../generated/14-the-expedition/14-25-02-mini-train-pickup.png) for loading action, [14-24-02](../../generated/14-the-expedition/14-24-02-waiting-beside-railway.png) for the rail-side setting, [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for train design and proportions.
 - Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and casual outfit.
+
+
+## Train-model correction — variation 06
+
+Edit the provided tropical rail-stop pickup image. Preserve the traveler, floral dress and sandals, active case-loading action, equipment, camp, forest, wet track bed, lighting, camera and composition. Correct the visible train model using the canonical exterior side and end charts. The passenger car is the compact one-person dark-charcoal Expedition pod, 3.0 m long × 1.5 m wide × 2.0 m high, with softly rounded upper corners, low clean roof, broad framed side window and one narrow side door near the end. Match the chart silhouette and simple panel layout, not a larger utility trolley, van or full-size coach. The two freight cars are shorter, low open wagons with simple guard rails and compact wheels. Keep exactly one passenger car followed by two freight wagons: first with secured cases and gear, second with two matching folded cargo robots. Match the model’s scale beside the traveler. Do not change anything beyond the train. No text or overlays.
+
+### Reference guidance
+
+- [14-25-05](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png) for scene and loading action; exterior charts 05/06 define the train.
+
+
+## Train-model correction — variation 07
+
+Refine this tropical pickup image using the clean side and end elevation guide drawings as exact train geometry. Preserve the traveler, clothing, case and loading pose, campsite, forest, wet rails, light, camera and composition. The passenger body is 3.0 m long × 1.5 m wide × 2.0 m high; each freight-wagon body is about 2.0 m long × 1.5 m wide. Each wagon should appear about two-thirds the length of the passenger body, clearly shorter than the cabin. Use compact independent wheelsets and short couplers. The passenger car is a clean charcoal pod with softly rounded upper corners, a low roof, broad side glazing and one narrow side door. Freight cars are short, low open platforms with simple guard rails, not long flatcars or heavy multi-axle bogies. Keep exactly two freight wagons: gear in the first and two matching folded robots in the second. Keep cargo within the shorter wagon bodies. Do not change non-train content. No text or overlays.
+
+### Reference guidance
+
+- [14-25-06](../../generated/14-the-expedition/14-25-06-mini-train-pickup.png) for scene/action; guide drawings 05/06 control train geometry.
+
+
+## Train-model correction — variation 08
+
+Redraw the entire train in this tropical rail-stop image to match the attached side and end elevation guides. Use the source photo for the woman, exact case-loading action, campsite, forest, wet track bed, light, camera and scene composition only; do not preserve conflicting train lengths or styling. The passenger body is 3.0 m long × 1.5 m wide × 2.0 m high; each freight-wagon body is about 2.0 m long × 1.5 m wide. Each wagon must appear visibly about two-thirds the passenger-body length, and both must be clearly shorter than the cabin. Match the guide silhouette, wheelset placement and small couplers. The passenger car is a clean charcoal rectangular pod with softly rounded upper corners, broad framed side glazing, a low roof and a narrow side door. Freight cars are low open short platforms with simple guard rails, not long flatcars, tall paneled cars or heavy bogies. Keep exactly two freight wagons: packed gear in the first, two folded cargo robots in the second. Keep cargo within each short body and preserve all non-train content. Prioritize the 3:2 body-length ratio over detail. No text or overlays.
+
+### Reference guidance
+
+- [14-25-07](../../generated/14-the-expedition/14-25-07-mini-train-pickup.png) for scene composition; guide drawings 05/06 control vehicle geometry.
+
+
+## Human-scale correction — variation 09
+
+Recompose this tropical pickup image as a three-quarter front-left view with the passenger cabin near the traveler and the two freight wagons receding diagonally behind it. Preserve the woman’s identity, floral dress and sandals, the exact action of loading the case, the forest rail stop, wet track, light and candid documentary mood. Use the attached passenger-car interior reference and both elevation guides as the physical model. The passenger shell is 3.0 m long × 1.5 m wide × 2.0 m high. Put the cabin and traveler at roughly the same camera distance: the shell height should read about 1.1 times her 1.8 m standing height, slightly above her head, and the 3.0 m side length about 1.65 times her height. Show its front end in three-quarter view so the 1.5 m external width is legible and the cabin does not look narrow. Keep the low dark-charcoal rounded rectangular shell, broad framed side window, narrow side door and compact wheelsets exactly as in the guide. Running gear sits beneath the 2.0 m body. The two freight bodies are each about 2.0 m long and 1.5 m wide, each visibly two-thirds the passenger-car body length. Keep the wagons low and open, with simple guard rails and short couplers. First wagon carries secured expedition gear; second carries exactly two matching folded cargo robots. Let the consist recede along the rails so all vehicles and the loading action fit in frame without scaling down the near cabin. No extra cars, oversized bogies, text or overlays.
+
+### Reference guidance
+
+- [14-25-08](../../generated/14-the-expedition/14-25-08-mini-train-pickup.png) for the scene and action; [mini-train-cabin-29](../references/trains/mini-train-cabin-29.png) for interior volume; guide drawings 05/06 control shell geometry and human scale.
+
+
+## Exterior-model update — variation 10
+
+Use the source image as the edit target. Replace only the train exterior, matching perspective reference 07 for appearance and charts 05/06 for dimensions and end geometry. Keep the one compact passenger car followed by exactly two shorter low open wagons: gear in the first, two matching folded faceless mules in the second. Preserve the traveler, floral mini dress and sandals, case-loading action, camp, tropical vegetation, wet track, lighting, current apparent scale and composition. Do not enlarge or reposition the train; do not alter anything else. No text or overlays.
+
+### Reference guidance
+
+- [Previous scene image](../../generated/14-the-expedition/14-25-09-mini-train-pickup.png) for identity, scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides the appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern dimensions and geometry.

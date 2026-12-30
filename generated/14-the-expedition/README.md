@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-The 28 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 100 images, including the Plan 07 and Plan 08 candidates. Every preview opens the full-size image in the lightbox.
+The 28 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 117 images, including the Plan 07 and Plan 08 candidates. Every preview opens the full-size image in the lightbox.
 
 <a id="14-01"></a>
 ## 14-01 — Bedroom and route planning
@@ -51,6 +51,18 @@ Prompt: [14-04 — Train and equipment setup](../../framework/prompts/14-04-trai
 | --- | --- | --- |
 | <a href="14-04-04-train-and-equipment-setup.png"><img src="14-04-04-train-and-equipment-setup.png" alt="14-04 — variation 04" width="300"></a><br><code>14-04-04-train-and-equipment-setup.png</code> |  |  |
 
+| Variation 05 | Variation 06 | Variation 07 |
+| --- | --- | --- |
+| <a href="14-04-05-train-and-equipment-setup.png"><img src="14-04-05-train-and-equipment-setup.png" alt="14-04 — variation 05" width="300"></a><br><code>14-04-05-train-and-equipment-setup.png</code> | <a href="14-04-06-train-and-equipment-setup.png"><img src="14-04-06-train-and-equipment-setup.png" alt="14-04 — variation 06" width="300"></a><br><code>14-04-06-train-and-equipment-setup.png</code> | <a href="14-04-07-train-and-equipment-setup.png"><img src="14-04-07-train-and-equipment-setup.png" alt="14-04 — variation 07" width="300"></a><br><code>14-04-07-train-and-equipment-setup.png</code> |
+
+| Variation 08 |  |  |
+| --- | --- | --- |
+| <a href="14-04-08-train-and-equipment-setup.png"><img src="14-04-08-train-and-equipment-setup.png" alt="14-04 — variation 08" width="300"></a><br><code>14-04-08-train-and-equipment-setup.png</code> |  |  |
+
+| Variation 09 |  |  |
+| --- | --- | --- |
+| <a href="14-04-09-train-and-equipment-setup.png"><img src="14-04-09-train-and-equipment-setup.png" alt="14-04 — variation 09" width="300"></a><br><code>14-04-09-train-and-equipment-setup.png</code> |  |  |
+
 <a id="14-05"></a>
 ## 14-05 — Train cabin route review
 
@@ -81,6 +93,10 @@ Prompt: [14-06 — Arrival in the desert](../../framework/prompts/14-06-arrival-
 | --- | --- | --- |
 | <a href="14-06-07-arrival-in-the-desert.png"><img src="14-06-07-arrival-in-the-desert.png" alt="14-06 — variation 07" width="300"></a><br><code>14-06-07-arrival-in-the-desert.png</code> |  |  |
 
+
+| Variation 08 |  |  |
+| --- | --- | --- |
+| <a href="14-06-08-arrival-in-the-desert.png"><img src="14-06-08-arrival-in-the-desert.png" alt="14-06 — variation 08" width="300"></a><br><code>14-06-08-arrival-in-the-desert.png</code> |  |  |
 
 <a id="14-07"></a>
 ## 14-07 — Desert camp
@@ -169,6 +185,18 @@ Prompt: [14-13 — Cargo robot handoff](../../framework/prompts/14-13-cargo-robo
 | --- | --- | --- |
 | <a href="14-13-04-cargo-robot-handoff.png"><img src="14-13-04-cargo-robot-handoff.png" alt="14-13 — variation 04" width="300"></a><br><code>14-13-04-cargo-robot-handoff.png</code> |  |  |
 
+| Variation 05 | Variation 06 | Variation 07 |
+| --- | --- | --- |
+| <a href="14-13-05-cargo-robot-handoff.png"><img src="14-13-05-cargo-robot-handoff.png" alt="14-13 — variation 05" width="300"></a><br><code>14-13-05-cargo-robot-handoff.png</code> | <a href="14-13-06-cargo-robot-handoff.png"><img src="14-13-06-cargo-robot-handoff.png" alt="14-13 — variation 06" width="300"></a><br><code>14-13-06-cargo-robot-handoff.png</code> | <a href="14-13-07-cargo-robot-handoff.png"><img src="14-13-07-cargo-robot-handoff.png" alt="14-13 — variation 07" width="300"></a><br><code>14-13-07-cargo-robot-handoff.png</code> |
+
+| Variation 08 |  |  |
+| --- | --- | --- |
+| <a href="14-13-08-cargo-robot-handoff.png"><img src="14-13-08-cargo-robot-handoff.png" alt="14-13 — variation 08" width="300"></a><br><code>14-13-08-cargo-robot-handoff.png</code> |  |  |
+
+
+| Variation 09 |  |  |
+| --- | --- | --- |
+| <a href="14-13-09-cargo-robot-handoff.png"><img src="14-13-09-cargo-robot-handoff.png" alt="14-13 — variation 09, with one mule beside the traveler and one secured in the train." width="300"></a><br><code>14-13-09-cargo-robot-handoff.png</code> |  |  |
 
 <a id="14-14"></a>
 ## 14-14 — The underground lake camp
@@ -316,6 +344,18 @@ Prompt: [14-25 — Mini-train pickup](../../framework/prompts/14-25-mini-train-p
 | --- | --- | --- |
 | <a href="14-25-05-mini-train-pickup.png"><img src="14-25-05-mini-train-pickup.png" alt="14-25 — variation 05" width="300"></a><br><code>14-25-05-mini-train-pickup.png</code> |  |  |
 
+| Variation 06 | Variation 07 | Variation 08 |
+| --- | --- | --- |
+| <a href="14-25-06-mini-train-pickup.png"><img src="14-25-06-mini-train-pickup.png" alt="14-25 — variation 06" width="300"></a><br><code>14-25-06-mini-train-pickup.png</code> | <a href="14-25-07-mini-train-pickup.png"><img src="14-25-07-mini-train-pickup.png" alt="14-25 — variation 07" width="300"></a><br><code>14-25-07-mini-train-pickup.png</code> | <a href="14-25-08-mini-train-pickup.png"><img src="14-25-08-mini-train-pickup.png" alt="14-25 — variation 08" width="300"></a><br><code>14-25-08-mini-train-pickup.png</code> |
+
+| Variation 09 |  |  |
+| --- | --- | --- |
+| <a href="14-25-09-mini-train-pickup.png"><img src="14-25-09-mini-train-pickup.png" alt="14-25 — variation 09" width="300"></a><br><code>14-25-09-mini-train-pickup.png</code> |  |  |
+
+| Variation 10 |  |  |
+| --- | --- | --- |
+| <a href="14-25-10-mini-train-pickup.png"><img src="14-25-10-mini-train-pickup.png" alt="14-25 — variation 10" width="300"></a><br><code>14-25-10-mini-train-pickup.png</code> |  |  |
+
 <a id="14-26"></a>
 ## 14-26 — Ride to the gathering
 
@@ -349,6 +389,10 @@ Prompt: [14-27 — Arrival and reunion](../../framework/prompts/14-27-arrival-an
 | Variation 06 |  |  |
 | --- | --- | --- |
 | <a href="14-27-06-arrival-and-gathering.png"><img src="14-27-06-arrival-and-gathering.png" alt="14-27 — variation 06" width="300"></a><br><code>14-27-06-arrival-and-gathering.png</code> |  |  |
+
+| Variation 07 |  |  |
+| --- | --- | --- |
+| <a href="14-27-07-arrival-and-gathering.png"><img src="14-27-07-arrival-and-gathering.png" alt="14-27 — variation 07" width="300"></a><br><code>14-27-07-arrival-and-gathering.png</code> |  |  |
 
 <a id="14-28"></a>
 ## 14-28 — Expedition workshop

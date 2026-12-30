@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Arrival and reunion. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [variation 01](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png), [variation 02](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [variation 03](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [variation 04](../../generated/14-the-expedition/14-27-04-arrival-and-gathering.png), [variation 05](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png), [variation 06](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)
+**Outputs:** [variation 01](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png), [variation 02](../../generated/14-the-expedition/14-27-02-arrival-and-gathering.png), [variation 03](../../generated/14-the-expedition/14-27-03-arrival-and-gathering.png), [variation 04](../../generated/14-the-expedition/14-27-04-arrival-and-gathering.png), [variation 05](../../generated/14-the-expedition/14-27-05-arrival-and-gathering.png), [variation 06](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png), [variation 07](../../generated/14-the-expedition/14-27-07-arrival-and-gathering.png)
 
 **Current scene definition:** 14-27 is the arrival and reunion in the red dress and heels, with the compact Expedition train behind the group. The workshop is now scene 14-28. Variations 01–05 remain historical images of the earlier combined ending.
 
@@ -71,3 +71,12 @@ Create one horizontal 3:2 cinematic documentary photograph at the first reunion 
 - Attach [14-27-01](../../generated/14-the-expedition/14-27-01-arrival-and-gathering.png) for the dress, heels, crowd and greeting composition; its train is not the target.
 - Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for the exact passenger-car scale and two-wagon consist.
 - Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and clothing style.
+
+
+## Exterior-model update — variation 07
+
+Use the source image as the edit target. Replace only the small distant train exterior, matching perspective reference 07 for appearance and charts 05/06 for dimensions and end geometry. Keep the one passenger cabin and exactly two low open freight wagons. Preserve its current distance, approximate pixel size, and position behind the gathering. Preserve the traveler in the red dress and heels, the people and their poses, flowers, station, rails, sunset and framing. Do not enlarge the train or change any other scene element. No text or overlays.
+
+### Reference guidance
+
+- [Previous scene image](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png) for identity, scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides the appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern dimensions and geometry.

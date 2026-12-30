@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Cargo robot handoff. This scene illustrates the canonical route.
 
-**Outputs:** [14-13](../../generated/14-the-expedition/14-13-01-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-02-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png), [14-13-04-cargo-robot-handoff.png](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)
+**Outputs:** [14-13](../../generated/14-the-expedition/14-13-01-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-02-cargo-robot-handoff.png), [14-13](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png), [14-13-04-cargo-robot-handoff.png](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png), [variation 05](../../generated/14-the-expedition/14-13-05-cargo-robot-handoff.png), [variation 06](../../generated/14-the-expedition/14-13-06-cargo-robot-handoff.png), [variation 07](../../generated/14-the-expedition/14-13-07-cargo-robot-handoff.png), [variation 08](../../generated/14-the-expedition/14-13-08-cargo-robot-handoff.png), [variation 09](../../generated/14-the-expedition/14-13-09-cargo-robot-handoff.png)
 
 ## Expedition train continuity
 
@@ -51,3 +51,48 @@ Create a new horizontal 3:2 cinematic documentary photograph at the carved corri
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-13-03-cargo-robot-handoff](../../generated/14-the-expedition/14-13-03-cargo-robot-handoff.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+
+## Train-model correction — variation 05
+
+Edit the provided cave-entrance cargo-robot handoff image. Preserve the woman, caving clothes, backpack, crouched interaction with the robot, cave opening, daylight landscape, rails, lighting, camera and composition. Correct only the train model visible in the background, using the canonical exterior side and end charts as strict references. Make the passenger car the compact dark-charcoal one-person pod, 3.0 m × 1.5 m × 2.0 m, with rounded upper corners, broad framed side glazing and one narrow side door. The visible freight wagon model is a low open platform with simple guard rails, compact wheels and short couplers, not a long paneled industrial car. Preserve train placement and perspective; keep it small and secondary. Do not alter any person, robot or environment. No text or overlays.
+
+### Reference guidance
+
+- [14-13-04](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png) for scene composition; exterior charts 05/06 define the train model.
+
+
+## Train-model correction — variation 06
+
+Refine this cave-entrance handoff image using the clean side and end elevation guides as exact train geometry. Preserve the woman, clothing, backpack, crouched pose, cargo robot, cave opening, landscape, rails, lighting, camera and composition. Adjust the train only. The passenger-car body is 3.0 m × 1.5 m × 2.0 m. Each freight-wagon body is about 2.0 m long × 1.5 m wide, visibly around two-thirds the passenger-body length wherever they share a perspective plane. Keep the passenger shell simple and charcoal with softly rounded upper corners, broad side glazing, one side door and compact wheelsets. Freight wagons are low, open, short, with simple rails, small wheelsets and short couplers. Keep the train in the same background location and small in frame. No long flatcars or heavy bogies. Preserve all foreground elements. No text or overlays.
+
+### Reference guidance
+
+- [14-13-05](../../generated/14-the-expedition/14-13-05-cargo-robot-handoff.png) for the scene; guide drawings 05/06 control the train geometry.
+
+
+## Train-model correction — variation 07
+
+Redraw the background train in this cave-entrance handoff image to match the attached side and end elevation guides. Use the source photo to preserve the woman, caving gear, backpack, crouched interaction, standing cargo robot and load, cave opening, landscape, rails, lighting, camera and composition only; replace the train design and proportions where they differ. Passenger body: 3.0 m × 1.5 m × 2.0 m. Each freight-wagon body: about 2.0 m long × 1.5 m wide, visibly around two-thirds the passenger-body length in side view. Match the compact charcoal passenger shell with rounded upper corners, broad side glazing, one side door and compact wheelsets. Use low open short freight wagons with simple rails and small independent wheelsets. Keep the train in the same background location and small in frame. No long flatcars or heavy multi-axle bogies. Preserve all foreground elements. Photorealistic materials, no text or overlays.
+
+### Reference guidance
+
+- [14-13-06](../../generated/14-the-expedition/14-13-06-cargo-robot-handoff.png) for scene composition; guide drawings 05/06 control the train model.
+
+
+## Exterior-model update — variation 08
+
+Use the source image as the edit target. Replace only the distant train exterior, matching perspective reference 07 for appearance and charts 05/06 for dimensions and end geometry. Keep the one passenger cabin followed by exactly two low open freight wagons; first with secured gear, second with two matching folded faceless mules. Preserve its current small distant scale and position, and preserve the traveler, caving outfit, cargo mule, handoff action, cave opening, landscape, rails, light and composition. No enlarging the distant train and no other scene changes. No text or overlays.
+
+### Reference guidance
+
+- [Previous scene image](../../generated/14-the-expedition/14-13-07-cargo-robot-handoff.png) for identity, scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides the appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern dimensions and geometry.
+
+
+## Exterior width and payload correction — variation 09
+
+Edit variation 08. Keep the passenger cabin at the same distant location and approximate scale, but angle it enough toward the camera that its 1.5 m end width is visible; do not leave it as a thin side elevation. Retain the 3.0 m × 1.5 m × 2.0 m passenger shell and the exact exterior model from perspective reference 07. Keep exactly one passenger cabin and two open wagons. The gear wagon has expedition bags and cases. The mule wagon has exactly one folded, secured cargo mule. The matching second mule is with me in the foreground. There must be exactly two mules visible total: one with me and one aboard the train. Preserve my cave-climbing clothes, pose, the handoff, the foreground mule, cave mouth, landscape, track, light and composition. No added robots or cars, no other edits, text or overlays.
+
+### Reference guidance
+
+- [14-13-08](../../generated/14-the-expedition/14-13-08-cargo-robot-handoff.png) for scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern geometry. The scene-specific payload is one folded mule in the train, because its partner is with me.

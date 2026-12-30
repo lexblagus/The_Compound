@@ -1,6 +1,6 @@
 # 14-04 — Train and equipment setup
 
-**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png), [14-04-03-train-and-equipment-setup.png](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png), [14-04-04-train-and-equipment-setup](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)
+**Outputs:** [14-04](../../generated/14-the-expedition/14-04-01-train-and-equipment-setup.png), [14-04](../../generated/14-the-expedition/14-04-02-train-and-equipment-setup.png), [14-04-03-train-and-equipment-setup.png](../../generated/14-the-expedition/14-04-03-train-and-equipment-setup.png), [14-04-04-train-and-equipment-setup](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png), [variation 05](../../generated/14-the-expedition/14-04-05-train-and-equipment-setup.png), [variation 06](../../generated/14-the-expedition/14-04-06-train-and-equipment-setup.png), [variation 07](../../generated/14-the-expedition/14-04-07-train-and-equipment-setup.png), [variation 08](../../generated/14-the-expedition/14-04-08-train-and-equipment-setup.png), [variation 09](../../generated/14-the-expedition/14-04-09-train-and-equipment-setup.png)
 
 ## Prompt
 
@@ -52,3 +52,48 @@ Create one horizontal 3:2 cinematic documentary photograph at the Compound rail 
 - Attach [expedition-mini-train-05](../references/trains/expedition-mini-train-05.png) and [expedition-mini-train-06](../references/trains/expedition-mini-train-06.png) for the exterior dimensions, side elevation, consist order and end proportions.
 - Attach [14-03-04](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png) for the black pointed stiletto shoes only; attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-wardrobe-06](../references/people/me-wardrobe-06.png) for identity, proportions and outfit style.
 - The two mules are the same model and size. The second wagon is the mule carrier; the pictured load is a journey-specific example.
+
+
+## Train-model correction — variation 05
+
+Create one horizontal 3:2 cinematic documentary photograph inside the Compound rail hall. Preserve the active bag-loading moment, traveler, navy dress, pointed black heels, expedition gear, two folded cargo robots and station atmosphere. Correct the train exterior using the attached canonical side and end charts as strict shape and proportion references. The passenger car is a compact dark-charcoal one-person cabin, 3.0 m long × 1.5 m wide × 2.0 m high, with a clean low roof, softly rounded upper corners, a broad framed side window and one narrow side door near the end. Its body and running gear should match the chart rather than read as a bulky utility vehicle or full-size railcar. Exactly two low, open freight wagons follow: first with secured gear, second with two identical folded robots. Use compact wheels, short couplers and the chart’s restrained panel seams. Keep the wagons smaller and lower than the passenger cabin. Do not change the person, cargo, action, setting or camera. No text or overlays.
+
+### Reference guidance
+
+- [14-04-04](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png) for composition and action only; [exterior chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) control the train model.
+
+
+## Train-model correction — variation 06
+
+Refine the train in this Expedition preparation image using the attached clean side and end elevation guide drawings as exact geometry. Preserve the woman, outfit, loading pose, gear, robots, station, lighting, camera, and overall composition. The passenger-car body stays 3.0 m long × 1.5 m wide × 2.0 m high; each open freight-wagon body is about 2.0 m long and 1.5 m wide, visibly only two-thirds the passenger-car body length. Both freight wagons must look clearly shorter than the cabin. Keep two wagons connected with short end couplers and compact independent wheelsets. The passenger car has a simple charcoal rectangular body with softly rounded upper corners, a large framed side window and a narrow side door near one end. The freight cars are low open platforms with simple guard rails; cargo stays within their short bodies. Keep exactly one passenger car followed by two freight wagons: first with packed gear, second with two folded robots. Change no other scene elements. No text, graphics or overlays.
+
+### Reference guidance
+
+- [14-04-05](../../generated/14-the-expedition/14-04-05-train-and-equipment-setup.png) for composition; [side guide 05](../references/trains/expedition-mini-train-05-guide.png) and [end guide 06](../references/trains/expedition-mini-train-06-guide.png) control geometry.
+
+
+## Train-model correction — variation 07
+
+Redraw the entire train in this image to match the attached side and end elevation guides. Use the source photo for the woman, loading action, gear, robots, station, light, camera and scene composition only; do not retain the current train car lengths or styling where they conflict with the guides. Passenger body: 3.0 m long × 1.5 m wide × 2.0 m high. Each freight-wagon body: about 2.0 m long and 1.5 m wide, visibly about two-thirds the passenger-body length. Show both wagons distinctly shorter than the passenger car. Match compact wheelset locations and small end couplers. The passenger car has a simple charcoal rectangular cabin with softly rounded upper corners, a large side window and a narrow side door near one end. Freight cars are low open platforms with simple guard rails and cargo contained within each short body. Exactly one passenger car followed by exactly two freight wagons; first with gear, second with two folded robots. No long flatcars, heavy multi-axle bogies or invented vehicles. Prioritize the guide’s visible 3:2 length ratio over added detail. Preserve photorealistic materials and existing scene lighting. No text or overlays.
+
+### Reference guidance
+
+- [14-04-06](../../generated/14-the-expedition/14-04-06-train-and-equipment-setup.png) for scene composition; guide drawings 05/06 control exact vehicle silhouette and proportions.
+
+
+## Human-scale correction — variation 08
+
+Recompose this image as a slightly wider three-quarter front-left documentary view so the passenger cabin reads at its real size next to the woman and the full consist still fits. Preserve her identity, navy dress, black pointed heels, active gear-loading moment, payload, station architecture, warm lighting and overall atmosphere. Use the attached passenger-car interior reference to keep the exterior shell large enough to contain that cabin; use the two elevation guides as dimensional authority. The passenger shell is 3.0 m long × 1.5 m wide × 2.0 m high. Place the woman and near side of the cabin at roughly the same camera distance: its 2.0 m shell height should appear about 1.1 times her 1.8 m standing height, slightly taller than her, and its 3.0 m side length should read about 1.65 times her standing height. Show enough of the front end that the 1.5 m width is visible and the cabin doesn’t read as a thin narrow box. Running gear is below the 2.0 m body. Keep the exact dark-charcoal rounded rectangular shell, broad side window, narrow side door, and compact wheelsets from the chart. Two low open freight wagons follow in perspective, each about 2.0 m long, visibly two-thirds the passenger body length; first with secured bags and gear, second with exactly two folded matching cargo robots. The wagons recede behind the cabin to keep the whole consist in frame. Keep compact short couplers and small running gear; no trucklike bogies, oversized utility car or extra cars. Do not shrink the cabin to fit the old side-on framing. No text or overlays.
+
+### Reference guidance
+
+- [14-04-07](../../generated/14-the-expedition/14-04-07-train-and-equipment-setup.png) for the scene and action; [mini-train-cabin-29](../references/trains/mini-train-cabin-29.png) for interior volume; guide drawings 05/06 control shell geometry and human scale.
+
+
+## Exterior-model update — variation 09
+
+Use the source image as the edit target. Replace only the train exterior, matching the front-left three-quarter appearance, cabin shell, window and door treatment, lights, wheelsets, short couplers, and freight-wagon construction in perspective reference 07. Charts 05 and 06 control exact dimensions and front/rear geometry. Keep the same one passenger cabin followed by exactly two freight wagons; first carries variable expedition gear, second carries two matching folded faceless mules. Preserve the traveler, navy dress, pointed black heels, loading pose, cargo, rail hall, lighting, scale, and composition. Do not enlarge the train or change any non-train element. No text or overlays.
+
+### Reference guidance
+
+- [Previous scene image](../../generated/14-the-expedition/14-04-08-train-and-equipment-setup.png) for identity, scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides the appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern dimensions and geometry.

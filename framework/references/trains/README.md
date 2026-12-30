@@ -54,6 +54,12 @@ Layout 04 is the canonical spacing chart. It labels all 15 adjacent rail-centerl
 |---|---|---|
 | <a href="expedition-mini-train-04.png"><img src="expedition-mini-train-04.png" alt="Earlier Expedition consist study with the superseded narrow passenger-car proportions." width="300"></a><br><small><a href="expedition-mini-train-04.png">expedition-mini-train-04.png</a></small><br><small>Archived; passenger shell predates the approved wider cabin.</small> | <a href="expedition-mini-train-05.png"><img src="expedition-mini-train-05.png" alt="Canonical side elevation of the passenger car, variable gear wagon, and mule wagon." width="300"></a><br><small><a href="expedition-mini-train-05.svg">SVG source</a> · <a href="expedition-mini-train-05-guide.svg">geometry guide</a> · <a href="expedition-mini-train-05-generated.png">unoverlaid generated render</a></small><br><small>Current side and payload-role canon.</small> | <a href="expedition-mini-train-06.png"><img src="expedition-mini-train-06.png" alt="Canonical front and rear end elevations of the passenger car with shadow figures." width="300"></a><br><small><a href="expedition-mini-train-06.svg">SVG source</a> · <a href="expedition-mini-train-06-guide.svg">geometry guide</a> · <a href="expedition-mini-train-06-generated.png">unoverlaid generated render</a></small><br><small>Current passenger-car end-view canon.</small> |
 
+
+| Exterior 07 · current perspective appearance reference |  |  |
+|---|---|---|
+| <a href="expedition-mini-train-07.png"><img src="expedition-mini-train-07.png" alt="Front-left three-quarter exterior view of the complete Expedition train, with a 1.8 m scale silhouette, gear wagon, and mule wagon." width="300"></a><br><small><a href="expedition-mini-train-07-prompt.md">Generation prompt</a></small><br><small>Appearance and camera reference; dimensions remain governed by 05/06.</small> |  |  |
+Exterior perspective 07 shows the full three-car consist from the front-left without a cutaway. Use it to keep the visual design consistent across scenes; use charts 05 and 06 whenever dimensions or end geometry matter. Its neutral studio setup and featureless silhouette make the cabin shell and wagon payload roles easy to compare.
+
 ## Expedition cabin
 
 | Cabin 00 · archive | Cabin 01 · archive | Cabin 02 · archive |

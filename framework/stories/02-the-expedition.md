@@ -46,7 +46,7 @@ The wider market view shows the wagon-based specialist shops, navigation counter
 
 When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The dark-charcoal consist has one enclosed passenger car followed by two open freight wagons. The first is the gear wagon, loaded with a changing selection of secured cases, packs and expedition equipment; the second is the mule wagon. Its chassis, couplers and running gear use the standard components for its class, and every car is independently powered and autonomous. I take exactly two identical faceless four-legged cargo mules of the same model and size. For departure, both are folded and restrained in the mule wagon. Their sensors, load frames and articulated legs are practical and plainly mechanical. One can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
 
-[![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-04-train-and-equipment-setup.png)
+[![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-09-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-09-train-and-equipment-setup.png)
 
 *14-04 · Train and equipment setup*
 
@@ -64,7 +64,7 @@ I intend to spend most of the journey alone, then join a celebration after I rea
 
 The same dark-charcoal three-car train brings me to a railhead on a broad desert flatland. I leave the passenger car there and continue on foot with one cargo mule while its identical partner carries another part of the load. The train follows its assigned railway route toward our next meeting point. Low amber sunlight reaches across the dunes, and wind works constantly against my progress. The immense dunes have an Arrakis-like austerity, but the setting, clothes and equipment remain original. Both mules use the same visible load frame, practical sensors and four articulated legs; neither has a face or pet features. My sand-colored technical one-piece has articulated reinforcement, breathable woven panels and compact cooling and hydration support. Over it, a generous, very lightweight sun mantle and head scarf attach cleanly at the collar and shoulders. Broad, airy woven panels catch the wind and trail behind me, sharing the suit’s warm tones and construction details. The cinematic desert silhouette still leaves me needing rest and water.
 
-[![The desert railhead, the cargo mule and my integrated sand-colored attire.](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png)](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png)
+[![The desert railhead, the cargo mule and my integrated sand-colored attire.](../../generated/14-the-expedition/14-06-08-arrival-in-the-desert.png)](../../generated/14-the-expedition/14-06-08-arrival-in-the-desert.png)
 
 *14-06 · Arrival in the desert*
 
@@ -112,7 +112,7 @@ From the hybrid halls in 14-12, I walk along a carved corridor to a smaller cave
 
 I secure one cargo mule in the mule wagon, its legs folded beneath the chassis and restrained for transport. Its identical partner remains at my side with the cave load. The first freight wagon carries the changing selection of cases and provisions for this stage. After the exchange, I continue on foot through the connected hybrid cave toward the underground lake and dive route. The carved halls have no utility wiring, pipes or tubes; only sparse fiber-optic light and small survey/localization beacons remain.
 
-[![The cargo robot transfers to a freight carrier at the rendezvous.](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png)
+[![The cargo robot transfers to a freight carrier at the rendezvous.](../../generated/14-the-expedition/14-13-09-cargo-robot-handoff.png)](../../generated/14-the-expedition/14-13-09-cargo-robot-handoff.png)
 
 *14-13 · Cave rail terminal and gear exchange*
 
@@ -197,7 +197,7 @@ I have not reserved a mini-train to be waiting at the exact moment I arrive. At 
 
 A short, multi-car mini-train arrives: my passenger car, the gear wagon and the mule wagon. I secure the changing collection of packed expedition cases in the first wagon, then fold and restrain both matching mules in the second for the ride. I look back toward the trail and the country I have crossed.
 
-[![The mini-train arrives to collect me and my packed cases.](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)](../../generated/14-the-expedition/14-25-05-mini-train-pickup.png)
+[![The mini-train arrives to collect me and my packed cases.](../../generated/14-the-expedition/14-25-10-mini-train-pickup.png)](../../generated/14-the-expedition/14-25-10-mini-train-pickup.png)
 
 *14-25 · Mini-train pickup*
 
@@ -209,7 +209,7 @@ A short, multi-car mini-train arrives: my passenger car, the gear wagon and the 
 
 I keep my favorite red dress and pointed heels in a protected case. After arriving, I change in private and join the reunion. People are curious because few explorers spend almost two months alone across desert, cave and underwater terrain. Some recognize me from the café; others have followed the journal. We trade stories and compare routes. The gathering celebrates the journey without turning it into a heroic spectacle.
 
-[![I reunite with other explorers as the compact Expedition train waits behind us.](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)](../../generated/14-the-expedition/14-27-06-arrival-and-gathering.png)
+[![I reunite with other explorers as the compact Expedition train waits behind us.](../../generated/14-the-expedition/14-27-07-arrival-and-gathering.png)](../../generated/14-the-expedition/14-27-07-arrival-and-gathering.png)
 
 *14-27 · Arrival and reunion*
 

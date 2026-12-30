@@ -484,7 +484,7 @@ Purpose: explore the owner's passion for cinema and the quiet domestic character
 
 ### O. Rail Nomad Gatherings
 
-Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, and synchronized mini-train docking to a moving carrier are established in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers). These images explore one possible social event and its visual setting; a party aboard a carrier is not a new universal rule or dress code. The lower-side view illustrates the canon docking system, not a new transfer procedure.
+Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, and synchronized mini-train docking to a moving carrier are established in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-side-transfers). These images explore one possible social event and its visual setting; a party aboard a carrier is not a new universal rule or dress code. The lower-side view illustrates the canon docking system, not a new transfer procedure.
 
 | Fjord-side arrival | Gathering in motion | Saloon portrait |
 |---|---|---|
@@ -500,7 +500,7 @@ Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, an
 
 #### 11-02 · Mini-trains approaching beneath the freight deck
 
-These variations show one-person mini-trains approaching the dedicated 1.25 m-gauge mini-train approach and side receiving ramp beside the large carrier. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers); the generated views are not technical references for the exact docking interface.
+These variations show one-person mini-trains approaching the dedicated 1.25 m-gauge mini-train approach and side receiving ramp beside the large carrier. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-side-transfers); the generated views are not technical references for the exact docking interface.
 
 | Side arrival · 02 | Side arrival · 03 |
 |---|---|

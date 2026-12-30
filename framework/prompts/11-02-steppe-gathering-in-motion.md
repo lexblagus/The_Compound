@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) ← [11 · Rail Nomad Gatherings](README.md#prompt-set-11) → [11 · Rail Nomad Gatherings catalog](../../generated/11-rail-nomad-gatherings/README.md#11-02)
 
-**Canon sources:** [06 · Transportation — The Nomadic Railway World](../specs/06_TRANSPORTATION.md#the-nomadic-railway-world), [06 · Large carriers and transfers](../specs/06_TRANSPORTATION.md#module-trams-large-carriers-and-transfers), [06 · Transfer speeds](../specs/06_TRANSPORTATION.md#transfer-speeds-and-autonomous-operation), [08 · People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [09 · Visual Language](../specs/09_VISUAL_LANGUAGE.md), [03 · Planetary World](../specs/03_PLANETARY_WORLD.md).
+**Canon sources:** [06 · Transportation — The Nomadic Railway World](../specs/06_TRANSPORTATION.md#the-nomadic-railway-world), [06 · Large carriers and transfers](../specs/06_TRANSPORTATION.md#module-trams-large-carriers-and-side-transfers), [06 · Transfer speeds](../specs/06_TRANSPORTATION.md#transfer-speeds-and-autonomous-operation), [08 · People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), [09 · Visual Language](../specs/09_VISUAL_LANGUAGE.md), [03 · Planetary World](../specs/03_PLANETARY_WORLD.md).
 
 **Proposal context:** [11 · Future Explorations — Rail Nomad Gatherings](../specs/11_FUTURE_EXPLORATIONS.md#o-rail-nomad-gatherings). Rail nomadism and synchronized mini-train docking to a moving carrier are canon; the party setting and this particular lower-side camera view are exploratory.
 

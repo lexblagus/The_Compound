@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Arrival in the desert. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-06](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png), [14-06-07-arrival-in-the-desert.png](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png)
+**Outputs:** [14-06](../../generated/14-the-expedition/14-06-01-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-02-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-03-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-05-arrival-in-the-desert.png), [14-06](../../generated/14-the-expedition/14-06-06-arrival-in-the-desert.png), [14-06-07-arrival-in-the-desert.png](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png), [variation 08](../../generated/14-the-expedition/14-06-08-arrival-in-the-desert.png)
 
 ## Expedition train continuity
 
@@ -85,3 +85,12 @@ Create a new horizontal 3:2 cinematic documentary photograph of my arrival at th
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-06-04-arrival-in-the-desert](../../generated/14-the-expedition/14-06-04-arrival-in-the-desert.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+
+## Exterior-model update — variation 08
+
+Use the source image as the edit target. Replace only the train exterior, matching perspective reference 07 for appearance and charts 05/06 for dimensions and end geometry. Keep one compact passenger cabin and exactly two low open freight wagons. Preserve the desert railhead composition, existing crop and train scale, traveler, sand technical outfit, mantle, pose, cliffs, sunset, dust and track. Do not enlarge or reposition the train, and do not change any non-train element. No text or overlays.
+
+### Reference guidance
+
+- [Previous scene image](../../generated/14-the-expedition/14-06-07-arrival-in-the-desert.png) for identity, scene and staging. [Exterior perspective 07](../references/trains/expedition-mini-train-07.png) guides the appearance; [side/consist chart 05](../references/trains/expedition-mini-train-05.png) and [end chart 06](../references/trains/expedition-mini-train-06.png) govern dimensions and geometry.
