@@ -2,18 +2,28 @@
 
 ## Prompt
 
-Direct first-person documentary photograph from my bed in my personal Compound, just after waking. The bedroom is a single large, intimate hall—or one of a small set of linked private halls—carved deep inside the mountain, with warm timber, matte plaster, woven textiles, books, a bedside lamp and personal objects. The bedroom does not open to an outdoor fjord or jungle view: privacy and intimacy require a closed cave interior, with no exposed exterior window; use a small interior opening, frosted panel, curtain or indirect light only if needed. Immediately beyond the bedroom is a cozy private-platform hall resembling a small subway station, reached by conventional supported rails from locked tunnels. A bathing, wardrobe or makeup wagon may be stabled or arriving inside this private underground block, but no public train or passerby can enter. A small cat is curled on the bed or near the private platform as a biological companion, never a robot. My hands, phone, breakfast order interface, and the edge of a blanket may appear naturally in the foreground. A compact micro-freight delivery robot has just arrived with a proper breakfast on a tray; it is a plain floor-running service unit approximately 1 × 1 metre, with a boxy body, wheels or short tracks, cargo access and sensors, but no eyes, face, mouth or humanoid posture; it is not the separate 0.5 m standard rail pod. Use warm localized morning light, condensation or moisture on the rock, subtle domestic disorder, realistic materials and a calm lived-in atmosphere rather than a luxury-resort or science-fiction showroom. Any private track visible in this scene uses one continuous paired alignment, consistent gauge, conventional sleepers or supported track bed, physically connected platform interfaces and no flush downtown tram treatment. Generate three related variations or continuations that preserve the private bedroom hall, locked railway block, personal viewpoint and breakfast routine while changing the breakfast moment, interior light or wagon activity.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+Direct first-person view from my pillow across the rumpled cream duvet and rust throw, early morning. She sits cross-legged on the far side of the bed in a loose faded charcoal short-sleeved sleep shirt and pyjama trousers, already halfway through toast and fruit, glancing down at a real striped tabby taking up my space. At the near bedside a plain wheeled floor carrier about one metre square raises my breakfast tray level with the mattress, with coffee, bread and a small bowl. Show the actual base on the floor beside the bed. Keep my own body out of frame, and omit any other people. Use the Expedition bedroom for the room only. Keep its rough carved stone vault, crowded bookshelves, brass lamps, greenery, leather chairs and tall metal-framed protected glazing facing the lake, the inhabited green cliff and cascades beyond. The private passage at the back leads away from the glass into the sealed underground domestic railway. It stays out of view. The carrier moves on the floor independently of rails.
+
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Do not substitute a generic male body or a recurring dark-haired Asian man. Keep the private bedroom closed to outdoor views; privacy and intimacy are firm scene requirements.
+Use the bedroom photograph for the lake-facing glazing and domestic finishes. My viewpoint is in bed, with the sheltered passage to the railway behind me. Keep the cat biological and the delivery mechanism plainly mechanical.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- Use Direct POV from the bed. The bedroom is a lived-in carved domestic chamber inside a closed private cave hall; the extraordinary context is the protected underground railway platform, locked tunnels, private trainset and domestic infrastructure, not an exposed public vista. Do not make it a generic cozy bedroom or resort suite.
-- The breakfast robot is a larger floor-running service unit of approximately `1 m × 1 m`, not the separate `0.5 m` standard rail pod. It is boxy and useful, with sensors and cargo access but no eyes, face, mouth, humanoid posture or pet behavior.
-- The private railway is ordinary supported infrastructure. If visible, keep one continuous paired track with consistent gauge, sleepers or a clear track bed, a physically connected platform and no floating, merging, decorative or flush-tram rails.
-- Keep the phone/order interface subordinate and unreadable; the human routine, condensation, materials, weather and breakfast remain the focus.
-- The private block is permission-controlled. Show a gate, protected approach, locked tunnel geometry or alert hardware subtly; no public train or unauthorized walker is present.
-- If clothing is visible, it is personal and practical, with modern tailored sleepwear or technical layers rather than a generic costume.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Bedroom and lake](../../generated/14-the-expedition/14-01-03-bedroom-and-route-planning.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Private domestic railway](../specs/06_TRANSPORTATION.md#private-domestic-railway) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the private bedroom hall, locked railway block, personal viewpoint and breakfast routine while changing the breakfast moment, interior light or wagon activity.

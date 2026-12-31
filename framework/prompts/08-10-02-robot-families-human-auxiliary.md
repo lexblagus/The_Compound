@@ -2,17 +2,30 @@
 
 ## Prompt
 
-Candid photograph in my engineering workshop showing a human-scale auxiliary robot helping with a real task. The robot is smaller than an adult human and built from entirely square, articulated, modular sections: a compact rectangular core, two or three hinged blocks, short mechanical manipulators, tool sockets, flat panels, and a stable base that can fold, rotate or brace against a workbench. Its design language is vintage Bang & Olufsen industrial equipment translated into rugged workshop machinery: restrained proportions, tactile switches, carefully machined surfaces, muted dark and warm neutral materials, and precise seams, with no organic curves or decorative face. It is TARS-like only in the sense of rectangular articulation and mechanical reconfiguration, never a humanoid body. The unit holds a circuit board or illuminates an inspection area while I make the important engineering decision. A cat crosses the room or rests on a warm shelf as a biological companion, clearly separate from the admired machine. The workshop is assembled from carrier wagons inside my personal Compound and opens toward a vast cave, elevated railway and planted cliff infrastructure; human tools, drinks, cable routing, dust and unfinished work keep it lived in. Sensors and inspection optics are embedded in panels, never arranged as eyes. No face, mouth, humanoid head, human hands, pet behavior or android silhouette. If my hands, arms or partial body appear, attach my current appearance references for identity and proportion continuity rather than using a generic male substitute. Realistic documentary photography, believable ergonomics, diverse human style in the background, no showroom polish. Generate three variations or continuations that keep the same auxiliary design and workshop geography while changing its tool, posture or stage of the human task.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+External intimate close photograph from just above and behind my left shoulder in the same lab as the first attached image, later that afternoon. My cherry hair bun, ear, clear safety glasses and rolled graphite sleeve frame the leftmost quarter of the scene. I’m working alone now. Look down past my cheek at the same half-built green circuit board. The graphite square device previously folded to the right of the mat is now deployed and supporting the board at an angle under the same cream enamel lamp. Its heavy rectangular base, two hinged graphite blocks and short machine clamps with insulated jaws visibly support the board at its edges. Panel seams, recessed sensor strip, pivot pins and brushed metal. I’ve just tilted the board slightly and am indicating a hairline crack beside a solder joint with a fine probe. Focus on the board and angled mechanical grip. Behind them show the familiar scope, the rust seat now empty and a soft suggestion of the viaduct through the glass. Real intimate bench scale, no second person or human-shaped machine.
+
+Our permanent lab is built from linked carrier wagons inside the mountain. Wide metal doorframes and a ribbed floor joint link the rooms. A green antistatic mat on a scarred oak bench, an ivory enamel swing-arm light, an oscilloscope with a yellow trace, red and black probe leads and one half-built green board with a copper coil and a blue terminal block. Precision tools, an old tea mug, a jacket slung over a chair, small fridge, rust-coloured reading nook beside a planted window onto a gigantic cavern with a sunlit waterfall and a high railway viaduct. I wear a fitted graphite work shirt with rolled cuffs, hair pinned back in a low knot, clear protective glasses.
+
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour.
+
+I am the slim adult woman in me-face-10 and me-body-08, 1.80 m tall, with deep cherry-red hair, dark brown eyes and precise opaque matte-black winged eyeliner. Preserve my features and build.
 
 ## Reference guidance
 
-The robot taxonomy and design constraints are defined in [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design); apply these scene-specific rules directly:
+Match the lab photograph for equipment, clothes and light. The auxiliary unfolds from the unit beside the mat and braces the board. I locate the faulty joint.
 
-- The auxiliary is smaller than an adult human and entirely square and articulated: rectangular blocks, hinged sections, manipulators, tool sockets and a stable base. “TARS-like” means rectangular articulation only, never a humanoid body.
-- Use a rugged vintage Bang & Olufsen interpretation—precise, tactile, restrained and mechanical—with sensors and inspection optics embedded in panels, never arranged as eyes. No face, mouth, human hands, pet behavior or android silhouette.
-- The human remains the engineer making the important decision. The cat is a biological companion and must remain visually separate from the admired machine.
-- The workshop is assembled from carrier wagons inside the personal Compound and opens toward a monumental cave, railway and planted infrastructure. Show tools, cables, dust, drinks and unfinished work rather than showroom polish.
-- Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background.
-- Keep the Bang & Olufsen-inspired instruments and auxiliary robot gorgeous through restrained materials, precise mechanisms and tactile engineering—not organic curves, faces or humanoid styling.
-- Technical clothing is modern, well-cut and practical: tailored panels, durable textiles and useful closures, never latex, transparent or hyper-sexualized sci-fi bodywear.
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
+Attach these references.
+
+- [The same laboratory before the close-up](../../generated/08-daily-closeups/08-03-09-engineering-lab.png)
+- [My face, hair and makeup](../references/people/me-face-10.png)
+- [My proportions](../references/people/me-body-08.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same auxiliary design and workshop geography while changing its tool, posture or stage of the human task.

@@ -2,19 +2,32 @@
 
 ## Prompt
 
-Direct first-person photograph from my viewpoint at a small human-run café inside the mutable downtown shopping district. I am seated or standing at the counter while a real person prepares a carefully made drink with visible attention and small human irregularities; the café exists because the maker loves the craft, not because it is the fastest option. Through the open shop front, show a botanical shop wagon arranged organically by its creator, with living plants, tools, and changing seasonal details. The wagon retains practical freight elements such as a shutter, couplers, service access, ventilation and drainage. Nearby technical shops are more standardized and partly serviced by boxy, purpose-built robots with sensors and tool interfaces, never faces, eyes or humanoid anatomy, creating a quiet contrast without turning the image into a technological exhibit. People come to drink, browse, talk, and meet; a temporary shop may be closing or being assembled in the background. Concrete, cave rock, rails, foliage, handmade furniture, steam, and practical lighting should feel physically present and slightly imperfect. In this people-populated district, any visible rails are tram-like, embedded flush or near-flush in level walkable pavement with drainage and continuous paired alignment. Warm social documentary photography, realistic faces and gestures, natural depth of field, no logos, no readable fake signage, no sterile autonomous-coffee aesthetic. Generate three related variations or continuations that preserve the café, botanical wagon and public cave geography while changing the drink, maker's task, seasonal plants or nearby social activity.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+From my stool at a human-run café counter I watch an older grey-haired café worker on the left. She wears a linen apron and grates a small solid block of dark chocolate over the nearer of two matching ivory cups. Catch tiny shavings falling onto the foam. Beside me on the right, my short-haired partner is a customer. She glances sideways at the grater and nudges her saucer closer with the fingertips of her left hand. Her forearm and wrist rest in a straight line along the counter. Her tattooed right arm hangs at her side. She wears a loose cream camp shirt with a dark botanical print and rolled sleeves. Keep my body out of frame. Intimate eye-level photography over a worn walnut counter, soft steam in slanting light. Through the open side of this café wagon, show a greenhouse wagon across the promenade packed with seedlings, hanging baskets and customers. Wet cavern limestone and a high aqueduct recede above their roofs.
+
+Use my direct point of view. I remain behind the camera.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Ground the cave, public circulation, market density and tropical landscape in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below.
+The older maker handles the chocolate and grater. My partner handles only her own cup and saucer. Across the way, keep the plants inside a separate wagon.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- The café survives because a human maker values craft and social presence, not because it is the fastest automated service. Keep attention, irregularity, tools and preparation visible.
-- The café and botanical business occupy sliding shop wagons. Preserve freight logic—shutters, couplers, service access, ventilation, drainage and a clear human threshold—while allowing the maker to customize the interior.
-- “Shopping” is browsing, choosing, sharing and allocating available goods in a moneyless society; avoid monetary transaction cues or retail-advertising composition.
-- Nearby robots are boxy, purpose-built tools with sensors and interfaces, never faces, eyes, mouths, humanoid bodies or pet behavior. Human conversation and browsing remain central.
-- In this dense public district, visible passenger or wagon rails are embedded tram-like rails: flush or near-flush, drained, walkable and still a continuous paired alignment with a consistent gauge. Keep passenger and freight circulation related but separate.
-- People beside the wagons should have genuinely varied practical, vintage, modern, rural, urban, grayscale and colorful clothing; avoid a uniformly brown hipster crowd.
-- Because this is Direct POV, keep me behind the camera and place her discreetly among the café customers or passing residents, absorbed in an ordinary activity rather than posed. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the café, botanical wagon and public cave geography while changing the drink, maker's task, seasonal plants or nearby social activity.

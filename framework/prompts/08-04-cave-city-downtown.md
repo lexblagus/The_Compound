@@ -2,19 +2,33 @@
 
 ## Prompt
 
-Direct first-person street-level photograph from my viewpoint while I walk through the downtown of a city built inside a monumental natural cave district centered on a large collapse chamber. A broad, irregular roof opening (a doline or karst window) admits sky, tropical daylight and rain; connected side passages continue into fully roofed cave passages. The camera is at human eye height in a busy but ordinary concourse: monumental brutalist terraces and bridges follow the cave walls, a small personal train station opens onto the path, suspended vertical-elevator cabins move between levels, and sliding shop wagons form changing clusters rather than a fixed mall. Residents are commuting, carrying chosen groceries, meeting friends, or waiting for trains; varied ages, bodies, skin tones, hair, hair colors and personal styles should feel like an ordinary multicultural population, not a uniform crowd. Boxy, purpose-built robots and maintenance equipment work in the background as unremarkable public infrastructure, with sensors and tool interfaces but no eyes, faces, mouths or humanoid bodies. Any visible public track is a continuous paired rail alignment with a consistent gauge embedded flush or near-flush into level walkable pavement, with drainage and a physically connected platform; crossings and turnouts are mechanically explicit. Make the geology and construction physically convincing: damp rock, joints in the concrete, drainage, cables, handrails, planted pockets, reflected light, and atmospheric distance. The scale should be impressive without becoming a spectacle, with a few close human details anchoring the image. Natural mixed lighting, realistic exposure, documentary photography, subtle imperfections, no aerial view, no generic cyberpunk neon, no concept-art surfaces. Generate three related variations or continuations that preserve the same cave-city geography and human-scale circulation while changing the route, shop-wagon arrangement, weather or time of day.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+At street level just inside a deep dry rock eave, look past a rain-beaded steel handrail close enough to see drops splash. Across the wet civic square a tram platform stands in a shaft of rain from the jagged open sky high above an enormous roof collapse. A parked broad rail carriage and actual people hurrying under coats and umbrellas give scale. High inhabited cliffs, planted brutalist galleries, public lifts, streams overflowing into grates, wet stairs and bridges vanishing into mist, warm shop interiors reflected on paving. The shelter line cuts the foreground. One small incidental figure in the middle distance is her, in a tobacco-coloured rain jacket among the people under cover, looking across the square, easy to miss. Prioritize weather and space. No body in the foreground.
+
+Use my direct point of view. I remain behind the camera.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Ground the cave materials, tropical landscape, public-market circulation and elevated infrastructure in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md), applying the scene-specific canon below.
+Make the dry threshold and the weather unmistakable. Her cameo belongs among the waiting passengers across the square.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- This district occupies a roof-open collapse chamber connected to fully roofed passages. Show an irregular geological opening and realistic daylight, weather and runoff; keep the whole city from reading as one unsupported roofless void. The city and permanent brutalist infrastructure adapt to the geology, with maintained concrete, drainage, handrails, planted pockets, bridges and utilities. See [Caves and Tunnels](../specs/05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) and [Geology and natural cave systems](../specs/03_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
-- Shop wagons are sliding, coupling and reservable freight-based businesses. Keep human pedestrian routes distinct from loading and micro-freight routes, with visible service clearances and practical thresholds.
-- Residents are genuinely varied in age, body, skin tone, hair, clothing and personal style. Show ordinary multicultural life without stereotypes, uniform crowds or fashion-catalogue posing.
-- Robots are purposeful infrastructure with sensors and tool interfaces, never eyes, faces, mouths, humanoid bodies or pet behavior.
-- In this dense people-populated downtown, public rails are tram-like and embedded flush or near-flush in a level walkable surface. Keep paired rails, consistent gauge, drainage and physically connected platforms legible without creating a trip hazard. Crossings and turnouts need explicit mechanical logic.
-- Crowd wardrobe is intentionally varied: practical jeans and shirts, technical workwear, vintage pieces, rural and urban clothing, grayscale outfits, color accents and occasional restrained formality. Avoid a uniformly brown, hipster or fashion-editorial crowd.
-- Because this is Direct POV, keep me behind the camera and place her discreetly somewhere in the crowd—beside a shop wagon, crossing a bridge or waiting near the station—without making her a focal portrait. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Rail spacing and supported pairs](../references/trains/hybrid-rail-layout-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same cave-city geography and human-scale circulation while changing the route, shop-wagon arrangement, weather or time of day.

@@ -18,7 +18,10 @@ Together, the plans aim for agent-compatible source documents that also read as 
 - **[06 — Expedition Narrative and Image Revision](06_EXPEDITION_IMAGE_REVISION.md)** — Record the completed first Expedition sequence and image pass.
 - **[07 — Reference Charts and Expedition Revision](07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md)** — Organize references, specify train charts and prepare selected Expedition fixes for review.
 - **[08 — Expedition Continuity and Cabin Reference](08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md)** — Refine the Expedition cabin viewpoint before the next scene refresh, then apply continuity fixes and split the final gathering into arrival and workshop scenes.
+- **[09 — Daily Closeups Story Page and Image Refresh](09_DAILY_CLOSEUPS_STORY_AND_IMAGE_REFRESH.md)** — Read the [illustrated story](../stories/01-daily-closeups.md) and trace the refresh of all 20 prompts and photographs.
 
 ## Order and dependencies
 
 Plan 01 established the chapter map. Plan 02 is complete: 52 selected chapter and exploratory illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs. Plan 05 records 43 generated images across 43 audited prompts. Visual review remains open.
+
+Plan 09 is complete and ready for review. The Daily Closeups catalog retains all 143 earlier images alongside 20 new story photographs and four alternate takes. The draft passages and images draw on the character, train and setting references developed for The Expedition.

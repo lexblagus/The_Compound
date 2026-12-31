@@ -2,18 +2,29 @@
 
 ## Prompt
 
-Direct first-person photograph during a quiet winter stay in a rented house on an exposed forested fjord cliff, explicitly outside the gigantic cave. The village is reached only by a true Compound mini-train: a compact one-person car approximately 2 m long × 1.5 m wide × 2 m high on a 1.25 m-gauge light track, not a conventional passenger train; if a second car appears, it is one coupled companion car in a maximum two-car consist. Outside the window, show open sky, a far horizon, suspended rail or vertical elevator infrastructure serving neighboring homes, and a narrow climbing route leading to a private ledge; do not turn the retreat into another enclosed cave chamber. Inside, the rental is modest and deeply comfortable: a classic book, a film paused on a small screen, warm clothes, climbing gear and a full haul bag set aside for an adventurous day, and a simple place for two people to rest. My partner may be present naturally—reading, making a drink, or looking out at the weather—without turning the image into a posed couple portrait. Where the mini-train route is visible, keep its paired rails continuous, consistently gauged and conventionally supported. Concrete, timber, exposed rock, moss, rain or cold mist, and dense vegetation should be integrated into one believable dwelling. Cozy human-scale realism, soft winter light, natural textures, quiet intimacy, evidence of temporary use, no luxury-resort gloss, no fantasy chalet, no architectural render. Generate three related variations or continuations that preserve the same rented dwelling, relationship and open cliff geography while changing weather, climbing preparation, light or the small domestic activity.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+My first-person view over the soft edge of an open book from an armchair in a modest rented cliff house. My own body remains out of sight. She sits on the rumpled bed in a burgundy thermal pullover and black hiking trousers, sorting carabiners, harness and coiled orange climbing rope from a canvas haul bag, eyes lifted to the fresh snow line across the fjord. A film paused on a small dark wall screen nearby, partly unpacked suitcase, drying mittens, concrete, old wood and light on woven bedding. Make the warm and slightly messy room feel borrowed. Beyond a broad window in soft winter daylight is a surface village built directly into a steep forested fjord cliff. Show open sky, layered snowy crags, distant water, a narrow route to a climbing ledge and a small one-person village car on a high rail bridge spanning the gap to neighbouring homes. Use the loading reference only for the cabin shell, no expedition party, attached freight or gear outside.
+
+One short village car, 2 m long, 1.5 m wide, 2 m high. Its four wheels run on a 1.25 m paired railway with visible structural deck, continuous lattice truss and cliff anchors. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. Use [Planetary World](../specs/03_PLANETARY_WORLD.md), [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for the open cliff, fjord landscape and elevated circulation; the scene-specific constraints below govern this rented place.
+Keep the room on the exposed winter coast. The village is reached only by mini-train. Show a continuous bridge girder with bearings at the abutments. The loading photograph supplies vehicle detailing only.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- This is a temporary rented place in my distributed Compound. Show evidence of a real stay and personal use without implying permanent ownership or a generic luxury resort.
-- The village connection is a true Compound mini-train: one-person `2 m × 1.5 m × 2 m` car on a `1.25 m`-gauge light track, with no conventional passenger coaches; at most one companion car may be coupled.
-- If the route is visible, keep the paired rails continuous, consistently gauged and physically supported. The suspended elevator and climbing route should have believable structure, clearances and safety logic.
-- She may share the retreat naturally, but the scene should favor quiet relationship and activity over a posed couple portrait. Concrete, timber, exposed rock, moss, weather and dense vegetation should make the dwelling feel specific to its cliff setting.
-- This is the second surface-oriented scene in the set. Favor open air, fjord, distant horizon and surface weather; do not default to a cave interior.
-- For actual climbing or work, use durable, well-cut technical layers with useful closures; studio catsuit sheets are proportion references, not wardrobe. My ordinary style favors dresses, while practical trousers are appropriate for the activity.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Loading bay and vehicle detailing](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same rented dwelling, relationship and open cliff geography while changing weather, climbing preparation, light or the small domestic activity.

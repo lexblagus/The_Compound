@@ -2,20 +2,45 @@
 
 ## Prompt
 
-Third-person architectural street photograph of a labyrinthine commercial district occupying a broad natural collapse chamber with an irregular roof opening to the sky, connected to fully roofed cave passages. Cool daylight and weather enter through the opening, while the deeper market routes remain underground. Do not show a conventional mall: dozens of sliding freight and shop wagons form irregular lanes, courtyards, bridges and small dead ends around the cave's Roman-like vaults, buttresses and gothic rock formations. Some wagons are stacked on engineered terraces, some sit on parallel tracks at floor level, and some have just moved to make a new route. Every visible track is a continuous pair of parallel rails with a consistent gauge, supported bed and clear turnout or grade-separated crossing where routes interact. A public footpath, suspended crossing and miniature passenger train connect the levels; separate micro-freight corridors and loading platforms remain legible but unobtrusive. People browse fabric, food, books, tools, electronics, handmade objects and repair services, stopping to talk or share a table. Human-run businesses coexist with standardized automated services, and the scene feels culturally mixed in the everyday sense: varied ages, skin tones, bodies, clothing, languages implied by gesture, and personal styles with Berlin and São Paulo energy but less punk and no national-costume caricature. Warm shop light meets cool cave daylight, damp stone, brick, concrete, rails, plants, worn thresholds and practical drainage. Robots have sensors and tool interfaces only—no eyes, faces, mouths, humanoid bodies or pet-like behavior. Make the architecture physically plausible and inhabited, not a fantasy concept-art panorama. Generate three variations or continuations that preserve the same cave-market logic while changing the route, weather/light entering the cave, or the wagons currently in motion.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+External wide documentary photograph from a half-level landing twenty metres back looking diagonally across the inner court of the busy fjord mall. We are small figures, under one eighth of the frame height, amidst other people at the foot of the crossing escalators. We meet beside a rectangular cognac sofa and a big fern. A different wagon has taken the berth opposite. The layered shopping streets wind around solid concrete steps at half levels. Daylight falls through a large irregular skylight high in the rock roof above this courtyard, lighting the lounge, mingling with amber storefronts. A distant sliver of fjord between the galleries. Include both inhabited seating and many closely spaced, fully fitted out mobile shop wagons. Show circulation clearly through the scene. Use the Expedition mall for the architecture and the wardrobe sheet for the denim dress.
+
+She wears a loose ochre shirt with thin ivory vertical stripes and rolled cuffs, charcoal pleated trousers, dark lace-ups and a narrow woven bracelet. My hair is up in a loose low bun. I wear a dark indigo belted denim shirt dress with pale topstitching and brown heeled ankle boots. Borrow the place from the Expedition shopping picture, leaving out its characters, clothes, luggage and expedition gear.
+
+The fjord mall sits under a bare rock overhang. Crossing escalators, ramps and glass lifts connect staggered terraces of board-formed concrete. Warm lights pick out brass handrails and rectangular beds of trailing plants. Clusters of lived-in sofas face many tightly spaced rail wagons. Each parked open-sided wagon is a shop. Makers work inside their individually fitted wagons as customers walk between the displays. Reveal a bogie and a rail at a gap. Leave the rock ceiling bare. Avoid blue architectural accents.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+I am the slim adult woman in me-face-10 and me-body-08, 1.80 m tall, with deep cherry-red hair, dark brown eyes and precise opaque matte-black winged eyeliner. Preserve my features and build.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
+
+We are partners of almost equal height. Use me-her-body-04 only for our relative proportions.
 
 ## Reference guidance
 
-Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for the market, cave-city materials and public circulation. The [coastal cliff reference](../references/etc/05-03-03-coastal-cliff.png) may guide broad geological massing only; do not treat it as a market reference or reproduce its location.
+The crowd, split levels and irregular opening above the court set the scale. Use the pair sheet to keep us recognisable at a distance. The sofa is fixed while successive shop wagons occupy the berth opposite.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- Center this district on a natural collapse chamber or karst window with a visible opening to the sky, then let shop lanes and passages continue underground. Keep the opening geological and irregular, manage water and stable edges, and do not make every cavern roofless. See [Caves and Tunnels](../specs/05_ARCHITECTURE_AND_SITES.md#caves-and-tunnels) and [Geology and natural cave systems](../specs/03_PLANETARY_WORLD.md#geology-and-natural-cave-systems).
-- Keep wagon tracks and platforms physically legible: in this dense public market, use continuous paired rails with consistent gauge recessed flush or near-flush into a drained walkable surface, with explicit turnouts or grade separation and no arbitrary rail overlaps. Separate passenger circulation from micro-freight loading.
-- Public life remains central: browsing, food, repair, books, tools, handmade goods, conversation and shared tables. Human-run businesses coexist with automation.
-- Residents are culturally mixed in ordinary ways—varied ages, bodies, skin tones, clothing and personal styles—without national-costume caricature or uniform crowds. Robots use sensors and tools, never faces, eyes, mouths, humanoid bodies or pet behavior.
-- Vary hairstyles, faces, hair colors, silhouettes, epochs and functionality in clothing. Mix simple practical outfits, technical garments, vintage and modern pieces, grayscale and bright accents, rural and urban influence, and occasional formality; avoid a uniformly brownish hipster market.
-- An elevated mini-train may pass above the market lanes when its guideway is visibly supported and separated from pedestrians, wagons and loading routes.
-- Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. If no protagonist is visible, no personal reference is needed.
-- This is an open public crowd scene: place me, her, or both of us discreetly in the background near a wagon, bridge or market route. They must be incidental participants, not a posed couple or focal portrait. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+Attach these references.
 
+- [My face, hair and makeup](../references/people/me-face-10.png)
+- [My proportions](../references/people/me-body-08.png)
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Our relative height and build](../references/people/me-her-body-04.png)
+
+Use the mall and wardrobe references for the terraces and the denim dress.
+
+- [Fjord shopping terraces](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)
+- [Dress cuts and shoes](../references/people/me-wardrobe-06.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same cave-market logic while changing the route, weather and light entering the cave, or the wagons currently in motion.

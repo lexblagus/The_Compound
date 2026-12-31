@@ -2,17 +2,25 @@
 
 ## Prompt
 
-Direct first-person photograph from my viewpoint inside my personal Compound on a quiet evening with my recurring partner. My current identity references define my cherry-red hair, deep-brown eyes and matte-black eyeliner; she is beside me. We are sharing a simple pause after the day: two cups or glasses, an open book, a half-finished conversation, and one of us reaching toward the other across a deep concrete window seat. The large brutalist room feels genuinely lived in, with soft lamps, personal objects, a few imperfectly arranged books, and a broad planted opening into misty cliffs and dense vegetation. A small personal train platform or the end of a bedroom wagon is visible far behind, integrated into the home rather than displayed as a novelty; if the track is visible, it belongs to a protected private railway block with conventional supported rails, not a public flush tram line, and remains a continuous paired alignment with a physically connected platform. The relationship should feel relaxed and affectionate, never posed; the camera is my viewpoint, with a hand, knee, sleeve, or reflection only if it occurs naturally. Warm interior light against cool outdoor air, realistic concrete, wood, glass, fabric, plants, and weather, intimate everyday photography, physically plausible architecture, no architectural-render polish. Generate three related variations or continuations that preserve the same room, relationship and cave or cliff geography while changing the book, drink, weather or small gesture.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+Direct first-person view. I look along a deep concrete window seat in our home at dusk. Opposite me, she turns from her well-used faded ochre paperback to answer me, keeping one finger between the pages as it falls shut. Her tattooed right arm rests on a linen cushion, her forearm crossing her lap to the book. Her left arm slips out of sight behind her raised knee. She wears a soft sleeveless moss knit and loose dark trousers. My own tea mug barely enters the near edge. A warm reading lamp, books in uneven piles, textiles, timber shelves and rooted greenery soften a room carved deep into dark stone. Through the protected panoramic glass beside us, pale waterfalls thread forested vertical walls above a lake, tiny house lamps just coming on in clusters on the opposite cliff in blue-grey twilight. Find the moment of intimacy and keep the enormous distance visible. Keep my own body outside the frame.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background. If a two-shot frames us together, also use [me-her-body-04.png](../references/people/me-her-body-04.png) for relative build and height. The first-person viewpoint can carry the scene without showing either face.
+Keep the reader and her book close, with no visible body for me. Place the seat in the inhabited cliff home and keep any private rail access behind the room.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- This is a shared moment in my personal Compound, not a posed couple portrait. She is my recurring partner; preserve natural interaction, separate activity and lived-in evidence.
-- The personal Compound may be contiguous or distributed. The room should read as a real installed or parked domestic space connected to the wider system, not a generic apartment.
-- If the bedroom platform or wagon is visible, it belongs to a permission-controlled private railway block with a dedicated track and sliding deck. Make the boundary legible through geometry or a gate, not interface text; public trains cannot enter.
-- Keep the intimate foreground in contact with monumental cave, fjord or cliff context. Use believable concrete, timber, glass, plants, weather and localized warm light rather than luxury-resort polish.
-- If people are visible beyond the couple, vary hairstyles, faces, hair colors, ages, bodies and clothing. Avoid a uniformly brown, hipster or coordinated crowd; simple practical clothing and occasional elegance can coexist.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same room, relationship and cave or cliff geography while changing the book, drink, weather or small gesture.

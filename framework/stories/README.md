@@ -6,5 +6,5 @@ This folder brings together personal narratives and travel diaries. Story number
 
 ## Stories
 
-- [01 · Daily Closeups](01-daily-closeups.md) — everyday scenes from life in The Compound, illustrated in image series 08.
+- [01 · Daily Closeups](01-daily-closeups.md) — 20 first-person sketches of home, work, travel and public life, each paired with the latest picture from [image series 08](../../generated/08-daily-closeups/README.md). The passages are drafts for review.
 - [02 · The Expedition](02-the-expedition.md) — a canonical, continuous, mapped multi-week route through desert, caves and a tropical watershed. [Image series 14](../../generated/14-the-expedition/README.md) illustrates the route.

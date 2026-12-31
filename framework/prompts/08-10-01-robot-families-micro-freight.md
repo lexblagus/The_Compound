@@ -2,17 +2,31 @@
 
 ## Prompt
 
-Documentary photograph in a lived-in Compound service corridor showing the micro-freight family at work around human domestic and commercial spaces. Include several distinct compact units, each approximately 1 × 1 metre or 1 × 2 metres and either vertical or horizontal in proportion: a low cargo carrier bringing breakfast, a taller narrow unit carrying folded clothes, a compact cookery machine connected to a kitchen counter, a makeup-making or dispensing unit with a tool interface, and a hand-care unit parked beside a vanity. They should be visibly related as a practical industrial family but not identical copies: different housings, wheel or micro-track arrangements, fold-out trays, grippers, drawers, thermal panels and service doors. These larger service units use floors, hatches or dedicated loading interfaces; the separate 0.5 m rail pod uses a miniature paired guideway, which must remain continuous and physically supported. Give every unit cameras, lidar, proximity sensors, inspection optics and restrained status indicators, but absolutely no eyes, face, mouth, head, limbs shaped like a person or expressive body language. People move around them naturally: a resident collects a parcel, a cook checks ingredients, and a child or cat watches from a safe distance without treating a robot as a pet. The corridor opens onto a monumental cave concourse with planted terraces, rails and waterfalls, so ordinary service work is framed by extraordinary geology. Where pedestrians share a public concourse, visible light rails are embedded flush or near-flush and drained; dedicated service guideways remain physically supported and separated. Realistic industrial design photography, human-scale composition, varied multicultural residents, practical wear, no glossy showroom, no anthropomorphic mascot design. Generate three coordinated variations or continuations that preserve the taxonomy and scale while changing the domestic, shop or laboratory task.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+From my side of a wide domestic delivery hatch I watch her ease a folded cream shirt from halfway down a stack of neatly folded towels on the raised tray of a wheeled laundry carrier at elbow height. She is in profile with a charcoal sleeveless top and relaxed corduroy trousers. Frame both her delicate effort and the complete practical lift mechanism from the floor up. A service corridor leads past a kitchen to a busy planted concourse high above a waterfall. Through a side opening a cook checks a heating drawer. Warm utility lighting and cool daylight. No part of me is visible.
+
+The laundry carrier has a one metre square floor footprint and telescoping tray, inset controls, dark metal shell, rubber wheels and a single narrow instrument strip. Near the kitchen include a longer low 1 × 2 m floor carrier with closed meal drawers. The little 0.5 m cube freight pod is a different vehicle in the back on a protected wall-side guideway, 0.25 m between two continuous supported rails meeting the freight hatch. Keep wheels for the floor machines separate from that guideway. Use my direct point of view. I remain behind the camera.
+
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the robot taxonomy, but apply the following scene-specific boundaries. Use the written canon in [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave materials, circulation and public architecture.
+The little rail pod and the floor carriers have different running gear. Anchor the scale of the tray to her elbows, with the load supported throughout.
 
-- These visible service robots are approximately `1 m × 1 m` or `1 m × 2 m`, vertical or horizontal, and use floors, hatches, trays, drawers or dedicated loading interfaces. They are not the separate `0.5 m` standard rail pods.
-- Their family resemblance comes from practical industrial purpose, not identical shells or personality. Vary housings and tools by task while keeping every unit boxy, sensor-equipped and non-anthropomorphic: no eyes, faces, mouths, human limbs or expressive behavior.
-- Keep people in control of domestic, shop and laboratory decisions. Micro-freight corridors, hatches and loading lanes should be visible but separated from human walking routes.
-- The monumental cave concourse, planted terraces, rails and waterfalls are ordinary infrastructure around the service work, not a robot showroom or spectacle.
-- People are not a uniform brownish hipster crowd: vary faces, ages, bodies, hairstyles, hair colors and practical clothing, including simple shirts and jeans, technical garments, vintage pieces, grayscale and color.
-- If I appear in a POV or partial figure, attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Otherwise no personal reference is needed for anonymous workers or a purely machine-focused frame.
-- In crowded public areas use flush, walkable tram-like rails; in separated service lanes use conventional supported guideways with continuous paired rails and explicit interfaces.
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
+Attach these references.
+
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Rail spacing and supported pairs](../references/trains/hybrid-rail-layout-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the taxonomy and scale while changing the domestic, shop or laboratory task.

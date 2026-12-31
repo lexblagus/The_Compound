@@ -2,17 +2,25 @@
 
 ## Prompt
 
-Original industrial documentary photograph inside a coastal Compound shipyard built partly into a monumental sea cave. A large ship is being assembled from open steel sections in a dry dock. Show the shipyard as a deep, layered workplace with an incomplete hull, overhead gantries, suspended handling rigs, rail-mounted freight platforms, material lifts, welding screens, water channels and a distant harbor opening. Several specialized construction spiders cling to different structural surfaces using engineered magnetic or vacuum foot assemblies and safety tethers; one positions a welding or cutting tool at a seam, another carries a sensor package along a rib, and a third braces a panel while a rail crane aligns a larger section. Their bodies are angular industrial machines with replaceable tools, exposed actuators, cable management, inspection optics and status indicators. They have no eyes, faces, mouths, humanoid heads or animal-like personality. Human shipbuilders work on separated platforms, inspect welds, guide material and confer with each other; micro-freight units deliver fasteners and consumables through marked corridors. Any visible rail-mounted platform runs on continuous paired rails with consistent gauge, supported track bed and physically connected loading interfaces; no rails float, overlap without a turnout or terminate arbitrarily. The emotional tone is admiration for precise non-organic work alongside human craftsmanship, not fear or robot worship. Let sea light, rust, wet steel, paint layers, sparks, haze and cavern acoustics implied by the composition establish a real shipyard; no logos, no readable text, no copied robot chassis or copied camera angle. Generate three variations or continuations that preserve the same shipyard, vessel and robotics ecosystem while changing the assembly task, tide/light, or inspection route.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
 
-## Scene-specific canon
+My eye-level view from a protected dockside inspection gallery in a huge sea cave. The dominant near shapes are two towering curved rust-red ribs of an unfinished steel ship in a dry dock. Through the gap between them a narrow strip of bright harbour and open ocean is still visible. Freeze the moment as a taut four-point crane rig lowers a single great steel hull plate across the upper half of that sightline, about to close it. Preserve a clean view of water underneath the plate. Overhead rough dark cavern rock frames the far opening. A rail gantry in the cavern, rust and old paint, gantry lamps reflected from the deck, distant welding behind screens, maritime haze. On adjacent hull sections, tethered industrial construction spiders with magnetic feet use a seam probe and a bracing tool. Human shipbuilders inspect from a separate railed landing clear of the lift, with a small freight platform supplying parts below. Keep my own body out of view. A photograph about the brief framed view to the sea.
 
-Apply the following established constraints:
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour. Give human inspectors a physically protected route separated from freight traffic and suspended loads. Work clothes vary by task, with real helmets and appropriate eye protection. Use conventional rail on structural supports or sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade.
 
-- The shipyard is a deep, layered coastal workplace inside a huge monumental sea cave, with a dry dock, incomplete hull, gantries, handling rigs, rail freight, material lifts, welding screens, water channels and human inspection platforms. The cave remains visibly primary; do not turn the scene into an ordinary open-air port.
-- Construction spiders are angular task machines with magnetic or vacuum feet, safety tethers, replaceable tools, actuators, cable management and inspection optics. They have no eyes, faces, mouths, humanoid heads or animal personality.
-- Human shipbuilders remain visible and useful. Keep their routes separated from machine surfaces and freight corridors; admiration is for precise non-organic work alongside human craftsmanship, not robot worship.
-- Any visible rail-mounted platform uses continuous paired rails, consistent gauge, supported track bed and physically connected loading interfaces. Do not let rails float, overlap without a turnout or terminate arbitrarily.
-- This is an operational shipyard, so use conventional supported rails and clear structural beds, not flush downtown tram rails.
-- Human shipbuilders should vary in faces, hairstyles, hair colors, bodies and clothing. Use practical modern technical garments, older workwear, jeans and shirts, grayscale and color; avoid a uniform brownish hipster crowd and keep workwear functional, durable and well-cut.
-- If I appear as an inspector, attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Otherwise no personal reference is needed for anonymous shipbuilders.
+## Reference guidance
 
+Look between the hull sections from a protected gallery. Preserve the clear strip of water under the descending plate. Keep workers off the lifting route, with separate access for freight.
+
+Keep the observation point at human height. Use the diagrams only for scale and mechanical relationships.
+
+Attach these references.
+
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Rail spacing and supported pairs](../references/trains/hybrid-rail-layout-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Railway](../specs/06_TRANSPORTATION.md#railway) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same shipyard, vessel and robotics ecosystem while changing the assembly task, tide and light, or inspection route.

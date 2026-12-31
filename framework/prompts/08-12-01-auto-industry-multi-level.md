@@ -2,19 +2,32 @@
 
 ## Prompt
 
-Human-scale industrial documentary photograph from an inspection route inside a vast multi-level transportation and utility manufacturing complex carved into a natural cavern. Do not show a standard road-car factory or rows of conventional automobile bodies. Prioritize world-specific production: train and wagon assembly, rail bogies and guideway components, spider-robot subassemblies, dam turbines and generator housings, glass, garments or durable home goods moving through distinct workshops. The facility is vertically and horizontally intricate but legible: components move on belts and guided platforms; micro-freight corridors carry fasteners, tools and subassemblies through narrow service lanes; rail-integrated carriers move larger frames between floors; human inspection routes cross the plant on protected walkways with handrails, stairs, lifts and viewing windows. Any visible carrier track is a continuous supported pair with consistent gauge; crossings, turnouts and grade transitions are structurally explicit and physically connected. Autonomous systems fill the complex without becoming a robot parade: fixed assembly arms, ceiling gantries, rail-mounted manipulators, compact micro-freight units, square human auxiliaries, common four-legged inspection robots and construction spiders working on the structure itself. Keep the quadrupeds task-focused, with four articulated load-bearing legs, sensors and a practical payload—not pet-like. Each machine is purpose-built and visibly non-anthropomorphic, with sensors and status lights but no eyes, face, mouth, humanoid head or pet behavior. Include a few people making decisions, checking tolerances, adjusting a tool or walking to a work station; automation supports their judgment rather than replacing the lived human scale. Let the cave geology, ventilation, drainage, dust control, planted edges, light wells and distant waterfalls remain visible beyond the industrial layers. The result should feel like a functioning place of world-specific work with maintenance history, not a sterile sci-fi factory, generic car plant or chaotic explosion of machinery. Realistic exposure, steel, concrete, rubber, glass and cable textures, no readable logos or fake text. Generate three variations or continuations that preserve the plant's spatial logic while changing the inspection level, active production stage or flow of freight.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+External eye-level photograph from the side on a guarded steel inspection walkway inside an enormous vertically layered underground factory. I stand at a rail on the near left in three-quarter profile looking down, dressed in graphite and yellow technician’s coveralls from the workwear reference, safety glasses, practical boots and white hard hat over gathered cherry hair. Let the viewer see past my shoulder to precisely what I’m watching. Immediately below, fixed manipulators align a forged flanged railway wheel with a bogie axle on a jig. Behind this assembly line on the floor below, beneath an overhead gantry, a finished room with a window, shelving, chairs and a lamp sits on its own low rail base ready to leave. The square room is huge compared to the people next to it. Separate parts conveyors, a four-legged inspection machine carrying instruments, service lifts and protected catwalks lead back to an immense rough cavern, daylight shaft meeting task lights, honest dust and stains. This plant manufactures railway equipment and habitable modules. Exclude road cars and automobile production.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour. Give human inspectors a physically protected route separated from freight traffic and suspended loads. Work clothes vary by task, with real helmets and appropriate eye protection. Use conventional rail on structural supports or sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade.
+
+I am the slim adult woman in me-face-10 and me-body-08, 1.80 m tall, with deep cherry-red hair, dark brown eyes and precise opaque matte-black winged eyeliner. Preserve my features and build.
 
 ## Reference guidance
 
-Use [Robot ecology and design](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-ecology-and-design) for the distinctions between micro-freight service robots, human auxiliaries, construction spiders and fixed machinery. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [Transportation](../specs/06_TRANSPORTATION.md) for cave and public-infrastructure materials; follow the factory requirements below rather than reproducing a specific composition.
+Use the technician outfit for workwear. A finished furnished room gives the wheel assembly a destination. Show a 3 m rail-to-roof module. A double stack would share one base and reach 5.5 m. A 12 m carrier would use two 4.75 m pairs with centres 6 m apart.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- The plant is vertically and horizontally complex but must remain legible: belts, guided platforms, rail-integrated carriers, micro-freight corridors, protected human routes, ventilation, drainage, dust control and light wells all have practical destinations.
-- Automation supports human judgment. Show inspectors, maintainers or designers checking tolerances, adjusting tools and moving through safe routes rather than a robot parade with no human role.
-- Distinguish fixed machinery, compact service robots, square human auxiliaries and construction spiders by task and morphology. All have sensors and tool interfaces, never eyes, faces, mouths, humanoid heads or pet behavior.
-- Any visible carrier track is a continuous supported pair with consistent gauge; crossings, turnouts, grade transitions and loading interfaces are structurally explicit and physically connected.
-- “Auto industry” here means transportation and useful-machine manufacture, not generic road-car assembly. Prefer train and wagon factories, spider robots, dam turbines, garments, glass, tools and home goods; conventional car body lines are out of scope unless explicitly requested.
-- Workers should vary in faces, hairstyles, hair colors, bodies and clothing. Use modern tailored technical garments, practical workwear, jeans and shirts, vintage pieces, grayscale and color; avoid a brownish hipster default and keep technical clothing functional, durable and well-cut rather than costume-like or revealing.
-- If I am visible on the inspection route, attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Otherwise use no personal reference for anonymous workers.
+Attach these references.
 
+- [My face, hair and makeup](../references/people/me-face-10.png)
+- [My proportions](../references/people/me-body-08.png)
+- [Working clothes](../references/people/me-technical-gear-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Rail spacing and supported pairs](../references/trains/hybrid-rail-layout-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the plant's spatial logic while changing the inspection level, active production stage or flow of freight.

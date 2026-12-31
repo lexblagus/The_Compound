@@ -2,17 +2,28 @@
 
 ## Prompt
 
-Direct first-person documentary photograph from my viewpoint inside one enclosed Compound mini-train car on a journey long enough to take more than a day. This is a true mini-train, not a conventional passenger train: one compact car approximately 2 m long × 1.5 m wide × 2 m high, with four wheels, a 1.25 m-gauge two-rail light track, and at most one seated person. The route is deliberately surface-oriented after leaving a deep cave: the majority of the view crosses open fjords, humid gorges, suspended rail bridges and tropical cascades beneath a far horizon, rather than remaining inside a gigantic cave. The camera looks from its single-person living and sleeping compartment through a broad window. The car has a fold-down berth, folded blanket, travel mug, books, climbing or field gear and compact connection hardware; it is a usable personal mini-train car, not a full-size sleeper coach, locomotive or theme-park vehicle. If a second vehicle appears, it is one coupled companion mini-train car in a maximum two-car, approximately 4 m consist—never a long passenger train or multiple full-size coaches. Outside, show the complete small-car scale and one continuous pair of parallel rails with consistent gauge, visible support or track bed, and physically plausible clearances; another small mini-train, a 0.5 m micro-freight rail pod or a cliffside power plant may appear briefly through mist and water. Do not depict conventional railway rolling stock, a locomotive, full-size passenger doors or a long articulated train. Let the window reflection combine the quiet interior with the open landscape. The journey feels familiar to the inhabitant: contemplative, comfortable, and slightly worn from use. Natural daylight, believable motion, restrained color, realistic glass reflections and atmospheric perspective, cinematic travel photography without fantasy spectacle. Generate three related variations or continuations that preserve the same one-person mini-train, surface route geography and scale while changing weather, light, nearby landscape or the activity inside the car.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+Direct first-person seated photograph inside my sole long-range mini-train car, looking slightly right from the upright single seat out the broad side window in late morning. The book on my trousered knee sits open and out of focus at the bottom. Beyond the near edge of the central route tablet with its faint map and two short levers, a cascade plunges over the lip of a rainforest gorge into the fjord. Side light glances off the glass, near foliage barely motion-blurred. See the long horizon under open sky, river, turbine gallery and a supported suspension bridge carrying a paired light railway to the far cliff. My hands and face stay out of view. Use my body sheet to scale the visible knee.
+
+One overnight car, 3 m long by 1.5 m wide and 2 m high, four wheels on a conventional supported pair of rails 1.25 m apart. Use cabin 29 in its seated configuration, worn graphite trim, small strapped bags in the shallow upper shelf, a mug, amber work lights. The 2.3 m × 0.8 m berth shown in cabin 31 is folded away. The chart’s short city car is only a guide to the cross-section. Put the camera at my seated eye level. Show neither an empty chair nor a cutaway. Side access only. No steering wheel, gangway, extra passengers, freight cars, robots or expedition kit. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade.
 
 ## Reference guidance
 
-This is Direct POV from me. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Use [Railway](../specs/06_TRANSPORTATION.md#railway) as the governing railway reference, but keep the prompt's compact vehicle definition in force: one enclosed `2 m × 1.5 m × 2 m` car, at most one seated person, four wheels and a `1.25 m`-gauge light track. A second car is optional but the consist must not exceed two cars or approximately `4 m`.
+Use cabin 29 for the seat and controls. Cabin 31 explains how the same seat converts for sleep. Allow 2.8 m × 1.3 m inside the 3 m shell, including a 0.5 m service lane. Keep the camera inside the car and the berth stowed.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- The mini-train is a personal, human-scale vehicle, not a conventional passenger train. Do not borrow the proportions, doors, corridors, bogies or multi-car length of ordinary railway rolling stock.
-- The interior must fit inside one compact car: a fold-down berth, small table or ledge, travel gear and connection hardware are enough. Avoid a full-size sleeper compartment or locomotive viewpoint.
-- The visible track is a continuous pair of parallel rails with consistent gauge, supported track bed and plausible clearances. Do not let rails float, overlap arbitrarily, merge with another gauge or branch without a visible turnout.
-- This is one of the set's external landscape scenes. Favor open fjord, suspended railway, gorge, tropical cascade, distant horizon and surface weather; do not default to another enclosed cave chamber.
-- The journey can be long and contemplative while remaining ordinary to the inhabitant: cave exit, gorge, tropical cascade, power infrastructure and railway remain physically connected and documentary rather than theme-park spectacle.
+Attach these references.
 
+- [Upright cabin](../references/trains/mini-train-cabin-29.png)
+- [Berth conversion](../references/trains/mini-train-cabin-31.png)
+- [My proportions](../references/people/me-body-08.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Rail spacing and supported pairs](../references/trains/hybrid-rail-layout-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same one-person mini-train, surface route geography and scale while changing weather, light, nearby landscape or the activity inside the car.

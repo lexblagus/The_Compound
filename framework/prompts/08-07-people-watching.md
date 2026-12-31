@@ -2,19 +2,31 @@
 
 ## Prompt
 
-Direct first-person candid photograph from a bench in a shared Compound concourse, from my viewpoint. I am taking a quiet break and watching people arrive, leave, and continue with their own projects and dreams. In the middle distance, one person is dressed for a party, another carries a carefully packed case, and a small group in technical workwear is accompanied by an orderly cluster of boxy, purpose-built maintenance machines with sensors and tool interfaces, never faces, eyes or humanoid bodies. Others sit with drinks, check a mini-train or carrier departure, repair a bag, or wait for someone. No one is posing for the camera; the scene should feel observed rather than staged. The architecture is a large, generous brutalist public interior inside a cave, with a personal train platform, planted edges, worn seating, indirect daylight, and a changing stream of residents. Any visible public track is tram-like and embedded flush or near-flush into level walkable pavement, with drainage, continuous paired rails, consistent gauge and a physically connected platform; turnouts or crossings are mechanically explicit. Use layered composition, believable scale, ordinary gestures, varied clothing, and subtle evidence of daily maintenance. Realistic documentary photography, natural exposure, human warmth, no dystopian mood, no futuristic spectacle, no fashion-catalog posing. Generate three related variations or continuations that preserve the same concourse and observational viewpoint while changing the passing residents, departure movement, lighting or small everyday action.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+From my seat on a bench at a busy cavern interchange, I watch two strangers a few steps away. An older Black woman with silver braids dressed for a party in shimmering bronze is threading the slipped webbing strap of a canvas travel bag back through its buckle as a man in dusty work boots and coveralls tilts it toward her. Nobody notices me. My waiting little one-person city car with a single side door and one seat is visible just beyond them. Keep my body unseen. Far off, my short-haired partner is barely noticeable among passing commuters by a pillar, in a dark shirt and olive trousers looking away. A high span across bare rock, a lift and the rush of a distant cascade catch afternoon light. Use the Expedition loading image for the dark squared cabin and low chassis only. Here the city car is short, 2 m long, 1.5 m wide, 2 m high on one 1.25 m gauge pair. No luggage cars, robots or expedition kit.
+
+Use my direct point of view. I remain behind the camera.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) and the scene-specific canon below for the cave, public concourse, landscape and circulation.
+Reserve her likeness for a distant pedestrian. Both people at the bag are strangers. Use the loading photograph for the cabin’s finish, adapting the length to the city model.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- This is Direct POV observation at human scale. People should be engaged in their own routines, not posing for the camera or forming a fashion catalogue.
-- The concourse is a generous brutalist public interior inside a cave, with planted edges, worn seating, indirect daylight, a personal platform and visible routes into the wider Compound.
-- The population is genuinely multicultural and varied in age, body, skin tone, hair, clothing and personal style. Avoid token stereotypes, uniform crowds and exaggerated dystopian mood.
-- Maintenance machines are respected utilitarian equipment, not characters: use sensors, cameras or tool interfaces without eyes, faces, mouths, humanoid anatomy or pet behavior.
-- In this people-populated concourse, public rails are embedded tram-like rails that people can step across safely. Keep continuous paired rails, consistent gauge, drainage, physically connected platforms and explicit turnouts or crossings.
-- Make the crowd genuinely varied in hairstyles, faces, hair colors, ages, bodies and clothing: simple practical outfits, technical garments, vintage pieces, grayscale, color and occasional formality can coexist without a brownish hipster default.
-- Because this is Direct POV, keep me behind the camera and place her very discreetly somewhere in the observed crowd, never as the subject of the image. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+- [Loading bay and vehicle detailing](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same concourse and observational viewpoint while changing the passing residents, departure movement, lighting or small everyday action.

@@ -2,17 +2,36 @@
 
 ## Prompt
 
-Direct first-person view from my viewpoint at my electronics and engineering workbench during a project that has already taken several days. The permanent laboratory is assembled from several carrier wagons slid together inside my Compound, with wide internal doors making it easy to move between stations. In front of me: a half-built circuit, precision tools, an oscilloscope, soldering equipment, mechanical parts, a small industrial prototype, diagrams without readable text, and the ordinary mess of a difficult design problem. A compact refrigerator with drinks and snacks, a jacket over a chair, and a separate cozy rest nook are visible at the edges of the frame. A service robot is present in the background but paused or waiting; it is a boxy, purpose-built unit with embedded sensors and tool interfaces, never eyes, a face, human hands or a humanoid body. The important engineering decision is still being made by a human. Practical task lighting, daylight from a planted opening toward a monumental cave and distant rail infrastructure, subtle dust and wear, believable cable management and construction, realistic hands and materials, intimate workshop photography, no futuristic spectacle, no clean showroom, no illegible fake text. If my clothing is visible, use modern, well-cut practical workwear suited to the task; studio catsuit sheets are proportion references, not wardrobe. Generate three related variations or continuations that preserve the same laboratory geography and human-led task while changing the circuit, tool, work stage or light.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+External eye-level view through the wide doorway between two of our laboratory wagons. At the near bench I’m holding an oscilloscope probe against the half-assembled board, eyes on a little blip in the trace. Beside the mat a folded boxy graphite auxiliary waits on a hinged base, short clamp arms tucked in. A few metres beyond me she is curled in the rust-coloured window nook in a loose cream henley with rolled sleeves, engrossed in the last few pages of a small shabby ochre paperback, creased and with a worn spine, no artwork. Both faces in unforced, distinct profiles, doing different things in the same room. Warm spot of task light against overcast cave daylight, clear line of sight between us.
+
+Our permanent lab is built from linked carrier wagons inside the mountain. Wide metal doorframes and a ribbed floor joint link the rooms. A green antistatic mat on a scarred oak bench, an ivory enamel swing-arm light, an oscilloscope with a yellow trace, red and black probe leads and one half-built green board with a copper coil and a blue terminal block. Precision tools, an old tea mug, a jacket slung over a chair, small fridge, rust-coloured reading nook beside a planted window onto a gigantic cavern with a sunlit waterfall and a high railway viaduct. I wear a fitted graphite work shirt with rolled cuffs, hair pinned back in a low knot, clear protective glasses.
+
+Machines are strictly functional and nonhumanoid. Give each a real task, sensors, joints or access panels as needed. No eyes, faces, gestures or pet behaviour.
+
+I am the slim adult woman in me-face-10 and me-body-08, 1.80 m tall, with deep cherry-red hair, dark brown eyes and precise opaque matte-black winged eyeliner. Preserve my features and build.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
+
+We are partners of almost equal height. Use me-her-body-04 only for our relative proportions.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Do not substitute a generic male body.
+The task stays mine. She reads independently. Keep the probe leads, work light and folded auxiliary in positions the later [bench view](08-10-02-robot-families-human-auxiliary.md) can reuse.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- The laboratory is made from carrier wagons slid together inside the permanent Compound framework. Keep wide internal doors, structural interfaces, cable routing, dust, wear and access clearances believable.
-- Human judgment remains the important engineering act. The service robot is auxiliary equipment: boxy and purpose-built, with embedded sensors and tool interfaces, never eyes, a face, human hands, pet behavior or a humanoid body.
-- The lab should feel used over time: unfinished work, tools, drinks, clothing, imperfect organization and practical task lighting are preferable to a sterile showroom.
-- The planted opening should connect the intimate workbench to a monumental cave, rail infrastructure or other extraordinary Compound context while keeping the camera at human scale.
-- Keep the lab instruments, auxiliary robot and bench equipment in the precise, tactile, restrained vintage Bang & Olufsen industrial language already established: gorgeous because of material and engineering quality, never organic or humanoid.
+Attach these references.
 
+- [My face, hair and makeup](../references/people/me-face-10.png)
+- [My proportions](../references/people/me-body-08.png)
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Our relative height and build](../references/people/me-her-body-04.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same laboratory geography and human-led task while changing the circuit, tool, work stage or light.

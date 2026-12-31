@@ -2,18 +2,31 @@
 
 ## Prompt
 
-Direct first-person documentary photograph from my viewpoint inside a small, human-run fashion atelier in the downtown of a vast cave-city. I have stopped to examine a garment on a rack while the maker works nearby; my hands, phone, tote, or the edge of my outfit may appear naturally in the foreground, but the scene must not feel like a fashion advertisement. Show my usual preference for a well-cut dress and clean, confident silhouette, with elegant, slightly theatrical details chosen for an ordinary outing, surrounded by fabric samples, repaired garments, a fitting mirror, handwritten work notes, and warm practical lighting. Through the open front of the sliding shop wagon, reveal fragments of the brutalist cavern concourse, passing residents, a small personal train station, and the occasional suspended elevator. The wagon retains freight logic—visible couplers, shutters, bogies, ventilation, drainage and service access—while the human atelier customizes its interior. Candid human presence, believable clothing construction, lived-in surfaces, natural depth of field, realistic skin and fabric texture, cinematic but un-staged photographic realism, no glossy concept-art finish, no readable brand names or signage. In this people-populated downtown, any visible wagon rails are tram-like, embedded flush or near-flush into a level walkable pavement with drainage and continuous paired alignment; keep crossings and turnouts mechanically explicit. Generate three related variations or continuations that preserve the same atelier wagon and cave geography while changing the garment, maker's task, lighting or passing rail activity.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+Candid external view at the open side of a dressmaker’s parked atelier wagon downtown, facing the fitting mirror obliquely from inside. Frame my full figure in black high heels, a tailored plum knee-length dress with short sleeves and a loose low red bun. As I reach overhead to take the next hanger, the seam pulls, lifting the hem slightly on one side. An older dressmaker leans close at my waist, hand at the pinned side seam, pin cushion on her wrist, eyes on the fabric. Show real tension in cloth, a logically cropped sliver of mirror reflection and floor beneath both shoes. Fabric bolts and pattern pieces spill out of a drawer. Beyond the open wall of this working atelier, walkers and more rail shops under a cliff of inhabited galleries, sun filtered through vines in an immense cave. Wardrobe chart for cut and heels.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+I am the slim adult woman in me-face-10 and me-body-08, 1.80 m tall, with deep cherry-red hair, dark brown eyes and precise opaque matte-black winged eyeliner. Preserve my features and build.
 
 ## Reference guidance
 
-This is Direct POV from my viewpoint. Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background. Do not substitute a generic male body or a recurring dark-haired Asian man.
+Use the wardrobe sheet for tailoring and heel shape. The gesture tests the fit. Keep the maker’s hands, my reflection and the actual seam aligned.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- The atelier is a human-run business installed inside a sliding shop wagon. Keep freight logic visible: couplers, shutters, bogies, ventilation, drainage, service access and a clear pedestrian threshold.
-- The maker's craft remains central. Clothing may be elegant or slightly theatrical, but the image is an ordinary visit rather than a fashion advertisement, showroom or brand campaign.
-- The public setting is a monumental natural cave-city with brutalist terraces, human-scale circulation and occasional suspended elevators. Shop wagons are mutable public infrastructure, not a fixed conventional mall.
-- People walk beside thematic wagons while makers work inside them. Keep the pedestrian threshold safe and legible; downtown rails are embedded and easy to step across, not raised obstacles.
-- If a platform or rail is visible, use continuous paired rails with a consistent gauge, a flush walkable track bed and physically connected interfaces. Avoid floating, decorative or trip-hazard rails.
-- Crowd clothing must vary beyond brownish hipster styling: mix simple practical clothes, vintage and modern pieces, grayscale and color, rural and urban influences, elegance and workwear according to each person's activity.
+Attach these references.
 
+- [My face, hair and makeup](../references/people/me-face-10.png)
+- [My proportions](../references/people/me-body-08.png)
+- [Dress cuts and shoes](../references/people/me-wardrobe-06.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the same atelier wagon and cave geography while changing the garment, maker's task, lighting or passing rail activity.

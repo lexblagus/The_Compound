@@ -2,9 +2,9 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework prompts](README.md) ← [07 · Railway systems](README.md#prompt-set-07) → [10 · Specs image prompts](10-00-README.md) ↗ [08 · Daily Closeups — image catalog](../../generated/08-daily-closeups/README.md)
 
-An additive set of independent image-generation prompts showing the user's first-person life as an inhabitant of The Compound: personal routines, work, relationships, travel, shared places and quiet observation.
+These 20 standalone prompts follow daily life in The Compound. Each asks for one candid photograph. The final section of each prompt saves ideas for three separate pictures on a future visit.
 
-Story overview: [01 · Daily Closeups](../stories/01-daily-closeups.md).
+[01 · Daily Closeups](../stories/01-daily-closeups.md) pairs each scene’s latest picture with a first-person passage. [Plan 09](../plans/09_DAILY_CLOSEUPS_STORY_AND_IMAGE_REFRESH.md) records the viewpoints, references and changes. The catalog links below open the complete history for each scene.
 
 ## Canon and use
 
@@ -15,6 +15,12 @@ Personal references are identity anchors whenever either of us is visible; attac
 Rail surface is contextual: dense public areas use flush, walkable tram-like rails, while private bedroom blocks, remote routes, factories, civic works and shipyards use conventional supported rails. The private bathing, wardrobe and makeup trainset remains inside the closed underground bedroom-platform block and does not expose an intimate bathing wagon to a public or outdoor view. The long mini-train journey and cliffside retreat are surface-oriented scenes, so they should open toward fjords, gorges, suspended routes and distant horizons rather than defaulting to another cave interior.
 
 When a prompt shows an open public space with several people, include a discreet cameo of me, her, or both when composition allows. In Direct POV, I remain behind the camera, so use her rather than duplicating me as a second body; third-person scenes may place either or both of us naturally in the background. Cameos must remain incidental, never posed or the image's focal point.
+
+## Continuity across scenes
+
+The lake-facing bedroom connects to the enclosed railway hall by a private passage. The long-range car in 08-05 is 3 m long and its seat converts to a berth. The short cars in town and at the cliff house are 2 m long. All three use the same 1.25 m gauge.
+
+Follow the worn book from the window seat to the lab and bookbinder. Use the same circuit board and lamp in the two workshop views. The striped shirt from the wardrobe reappears among the shop wagons at the fjord mall.
 
 ## Prompts and matching images
 

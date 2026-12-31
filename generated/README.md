@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **703 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject. The Expedition files were renumbered in travel order while retaining every image.
+This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **733 image files** in PNG, JPEG/JPG and SVG formats. Each local catalog previews its direct files and groups them by prompt or subject. The Expedition files were renumbered in travel order while retaining every image.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -29,7 +29,7 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 | 05 · Planet, Underground World and Coastal Cliffs | [05 · Planet, Underground World and Coastal Cliffs](<./05-planet-underground-world-and-coastal-cliffs/README.md>) | 60 |
 | 06 · Compound atmospheric study | [06-the-compound-prompt/](<./06-the-compound-prompt/README.md>) | 9 |
 | 07 · Railway systems and infographic | [07-railway-systems/](<./07-railway-systems/README.md>) | 33 |
-| 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 143 |
+| 08 · Daily Closeups | [08-daily-closeups/](<./08-daily-closeups/README.md>) | 173 |
 | 09 · Robot ecology infographic | [09-infographs/](<./09-infographs/README.md>) | 4 |
 
 ## Specs illustrations

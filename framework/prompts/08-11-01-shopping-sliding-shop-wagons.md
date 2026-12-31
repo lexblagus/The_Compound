@@ -2,21 +2,36 @@
 
 ## Prompt
 
-Direct first-person documentary photograph from my viewpoint entering a public commercial district where every small shop is a modular freight or shop wagon that can slide, couple, uncouple and be reassigned to another platform. My viewpoint moves along a pedestrian route beside the wagon rails: an open clothing atelier, a tool and electronics wagon, a produce wagon, a book and repair wagon, and a small human-run food counter are arranged with visible service clearances rather than a conventional fixed mall. Each wagon retains the practical language of freight equipment—corner protection, couplers, shutters, wheels or rail bogies, ventilation, drainage, storage racks and maintenance markings—while its interior is customized by its maker. In this people-populated market, all visible wagon tracks are tram-like rails embedded flush or near-flush into level walkable pavement with drainage, continuous paired rails, consistent gauge and physically connected platforms; any turnout or crossing is explicit and mechanically plausible. Residents walk directly beside thematic wagons while people work inside them; micro-freight robots move through separated delivery lanes, never blocking the human route. Show a glimpse of the reservation system as ordinary infrastructure: several empty parking slots in different places, one wagon waiting for a short booking, another locked into a longer-term location, with no readable interface text. The setting is a huge natural cave with Roman-like arches and brutalist terraces grown around the geology, with daylight shafts, vegetation and distant railway movement. Diverse people have distinct styles—practical, elegant, traditional, experimental, relaxed—without turning the scene into a fashion catalogue. No cyberpunk neon, no humanoid robots, no faces on machines, no generic retail signage. Generate three variations or continuations that preserve the wagon-based commerce and public circulation while changing the mix of shops, time of day or resident activity.
+Create one standalone 3:2 landscape documentary photograph for Daily Closeups in The Compound. Use a single candid frame, natural textures, believable scale and light from sources in the scene. Avoid panel layouts, posed portraits, glossy renders, readable signs, logos and watermarks.
+
+Walking at eye level along a long shopping terrace toward the fjord, I spot her close by at the open edge of a bookbinder’s wagon on the left. She and the grey-haired binder bend over the separating cover of a battered small ochre paperback without cover art, its broken spine held over a scarred wooden book press beside linen tape, thread, brushes and rows of loved books. The toolmaker in the next wagon has open drawers full of chisels. Keep the human exchange in the near third of the composition. Across the promenade people rest on sofas and talk beside wagons in use. Perspective carries the eye out to steep green cliffs and falling water beyond the bright cave mouth.
+
+Use my direct point of view. I remain behind the camera. She wears a loose ochre shirt with thin ivory vertical stripes and rolled cuffs, charcoal pleated trousers, dark lace-ups and a narrow woven bracelet. Borrow the place from the Expedition shopping and loading pictures, leaving out their characters, clothes, luggage and expedition gear.
+
+The fjord mall sits under a bare rock overhang. Crossing escalators, ramps and glass lifts connect staggered terraces of board-formed concrete. Warm lights pick out brass handrails and rectangular beds of trailing plants. Clusters of lived-in sofas face many tightly spaced rail wagons. Each parked open-sided wagon is a shop. Makers work inside their individually fitted wagons as customers walk between the displays. Reveal a bogie and a rail at a gap. Leave the rock ceiling bare. Avoid blue architectural accents.
+
+Each standard wagon carries a 5 m square room. Its 2.5 m body sits on a 0.5 m bogie base, reaching 3 m from rail to roof. The two rails are 4.75 m apart.
+
+The busy pedestrian area has straight tram rails recessed flush in drained walkable paving, free of raised sleepers. Keep both rails continuous and at a constant gauge. Show wheel contact, a supported bed, safe clearances and a physical connection at each platform. Use working turnouts at branches and protect crossings or separate them by grade. Vary ages, skin tones, silhouettes, clothing and gestures in the background. No commercial signs, prices, payment counters or humanoid robots.
+
+My partner is the adult woman in her-face-00 and her-body-04, 1.77 m tall, with very short dark side-swept hair, strong brows, dark eyes, a small septum ring, lower lip stud, ear jewellery and small upper-arm tattoos where exposed. Preserve her features and build.
 
 ## Reference guidance
 
-Use [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) and [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md) for public-market circulation, cave architecture and social life. The [coastal cliff reference](../references/etc/05-03-03-coastal-cliff.png) may guide broad architectural massing only; it is not a market layout to reproduce.
+Use the shopping picture for the terraces and the loading picture for wheel and rail details. Keep the book from the [lab](08-03-engineering-lab.md) recognisable and leave the moneyless exchange in the hands of the reader and binder.
 
-For this scene, apply the following canon:
+Use the people sheets for identity and proportions only. Adapt pose, dress, lighting and surroundings to this moment.
 
-- Every business is a sliding freight or shop wagon that can couple, uncouple, move and reserve a parking position. Preserve couplers, shutters, bogies, ventilation, drainage, storage and maintenance access while allowing each maker to customize the interior.
-- “Shopping” is social browsing, choosing, making and allocating available goods in a moneyless society. Do not introduce cash registers, monetary transactions or conventional retail-advertising poses.
-- Keep human pedestrian routes, wagon service clearances and micro-freight delivery lanes visibly related but separate. Any visible wagon track uses continuous paired rails, consistent gauge, supported track bed and physically connected platforms; turnouts and crossings are explicit.
-- The cave's Roman-like or gothic geological forms and brutalist terraces are layered around real circulation, daylight, vegetation and drainage, not a fixed mall or fantasy concept-art panorama.
-- In this dense market, the paired rails are recessed into walkable pavement like a modern tram line. They remain mechanically real but should not be raised obstacles or misstep hazards.
-- An elevated mini-train route may pass above the shop street or wagon district, with clearly supported guideway, safe separation and believable connections. Treat the overhead railway as ordinary daily infrastructure, not spectacle.
-- Keep the people diverse in faces, hairstyles, hair colors, bodies and clothing: practical shirts and jeans, technical workwear, vintage pieces, rural and urban styles, grayscale, color and occasional elegance. Avoid a uniformly brown hipster crowd.
-- Attach [me-body-08.png](../references/people/me-body-08.png) when my hands or body are visible, and [me-face-10.png](../references/people/me-face-10.png) when my face or reflection is visible. Use these as identity and proportion guides only; do not copy pose, outfit, lighting or background.
-- Because this is Direct POV, keep me behind the camera and place her discreetly in the market crowd, walking beside a thematic wagon or browsing without looking posed. When she appears, attach [her-face-00.png](../references/people/her-face-00.png) for identity and [her-body-04.png](../references/people/her-body-04.png) for body proportions. Use them only as identity and proportion guides; do not copy pose, outfit or background.
+Attach these references.
 
+- [Her face, hair and piercings](../references/people/her-face-00.png)
+- [Her build and tattoos](../references/people/her-body-04.png)
+- [Fjord shopping terraces](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)
+- [Loading bay and vehicle detailing](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)
+- [Vehicle dimensions](../references/trains/train-family-07.png)
+
+[Daily Closeups](../specs/10_DAILY_CLOSEUPS.md) · [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) · [Recurring people](../specs/08_PEOPLE_AND_DAILY_LIFE.md#recurring-people-and-companions) · [Railway](../specs/06_TRANSPORTATION.md#railway)
+
+## Future variations
+
+For a later set of three separate photographs, keep the moneyless exchange at the wagons and public circulation while changing the mix of shops, time of day or resident activity.
