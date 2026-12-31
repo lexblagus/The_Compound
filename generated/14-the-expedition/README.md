@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-The 28 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 117 images, including the Plan 07 and Plan 08 candidates. Every preview opens the full-size image in the lightbox.
+The 28 scenes follow the canonical [Expedition](../../framework/stories/02-the-expedition.md). This catalog preserves all 129 images, including the Plan 07 and Plan 08 candidates. Every preview opens the full-size image in the lightbox.
 
 <a id="14-01"></a>
 ## 14-01 — Bedroom and route planning
@@ -19,9 +19,9 @@ Prompt: [14-01 — Bedroom and route planning](../../framework/prompts/14-01-bed
 
 Prompt: [14-02 — Mini-train to downtown](../../framework/prompts/14-02-mini-train-to-downtown.md)
 
-| Variation 01 | Variation 02 |  |
+| Variation 01 | Variation 02 | Variation 03 |
 | --- | --- | --- |
-| <a href="14-02-01-mini-train-to-downtown.png"><img src="14-02-01-mini-train-to-downtown.png" alt="14-02 — variation 01" width="300"></a><br><code>14-02-01-mini-train-to-downtown.png</code> | <a href="14-02-02-mini-train-to-downtown.png"><img src="14-02-02-mini-train-to-downtown.png" alt="14-02 — variation 02" width="300"></a><br><code>14-02-02-mini-train-to-downtown.png</code> |  |
+| <a href="14-02-01-mini-train-to-downtown.png"><img src="14-02-01-mini-train-to-downtown.png" alt="14-02 — variation 01" width="300"></a><br><code>14-02-01-mini-train-to-downtown.png</code> | <a href="14-02-02-mini-train-to-downtown.png"><img src="14-02-02-mini-train-to-downtown.png" alt="14-02 — variation 02" width="300"></a><br><code>14-02-02-mini-train-to-downtown.png</code> | <a href="14-02-03-mini-train-to-downtown.png"><img src="14-02-03-mini-train-to-downtown.png" alt="14-02 — variation 03, scale-corrected mini-train cabin" width="300"></a><br><code>14-02-03-mini-train-to-downtown.png</code> |
 
 
 <a id="14-03"></a>
@@ -33,10 +33,21 @@ Prompt: [14-03 — Selecting expedition equipment](../../framework/prompts/14-03
 | --- | --- | --- |
 | <a href="14-03-01-selecting-expedition-equipment.png"><img src="14-03-01-selecting-expedition-equipment.png" alt="14-03 — variation 01" width="300"></a><br><code>14-03-01-selecting-expedition-equipment.png</code> | <a href="14-03-02-selecting-expedition-equipment.png"><img src="14-03-02-selecting-expedition-equipment.png" alt="14-03 — variation 02" width="300"></a><br><code>14-03-02-selecting-expedition-equipment.png</code> | <a href="14-03-03-selecting-expedition-equipment.png"><img src="14-03-03-selecting-expedition-equipment.png" alt="14-03 — variation 03" width="300"></a><br><code>14-03-03-selecting-expedition-equipment.png</code> |
 
-| Variation 04 |  |  |
+| Variation 04 | Variation 05 | Variation 06 |
 | --- | --- | --- |
-| <a href="14-03-04-selecting-expedition-equipment.png"><img src="14-03-04-selecting-expedition-equipment.png" alt="14-03 — variation 04" width="300"></a><br><code>14-03-04-selecting-expedition-equipment.png</code> |  |  |
+| <a href="14-03-04-selecting-expedition-equipment.png"><img src="14-03-04-selecting-expedition-equipment.png" alt="14-03 — variation 04" width="300"></a><br><code>14-03-04-selecting-expedition-equipment.png</code> | <a href="14-03-05-selecting-expedition-equipment.png"><img src="14-03-05-selecting-expedition-equipment.png" alt="14-03 — variation 05, earlier 5 m shop-module version" width="300"></a><br><code>14-03-05-selecting-expedition-equipment.png</code> | <a href="14-03-06-selecting-expedition-equipment.png"><img src="14-03-06-selecting-expedition-equipment.png" alt="14-03 — variation 06, non-humanoid cargo robot" width="300"></a><br><code>14-03-06-selecting-expedition-equipment.png</code> |
 
+| Variation 07 · Cavern mall | Variation 08 · Railway terraces | Variation 09 · Social terrace |
+| --- | --- | --- |
+| <a href="14-03-07-selecting-expedition-equipment.png"><img src="14-03-07-selecting-expedition-equipment.png" alt="14-03 — variation 07, vast terraced cavern mall study" width="300"></a><br><code>14-03-07-selecting-expedition-equipment.png</code> | <a href="14-03-08-selecting-expedition-equipment.png"><img src="14-03-08-selecting-expedition-equipment.png" alt="14-03 — variation 08, geometric terraced railway mall study" width="300"></a><br><code>14-03-08-selecting-expedition-equipment.png</code> | <a href="14-03-09-selecting-expedition-equipment.png"><img src="14-03-09-selecting-expedition-equipment.png" alt="14-03 — variation 09, social lounge terrace in the cavern mall" width="300"></a><br><code>14-03-09-selecting-expedition-equipment.png</code> |
+
+| Variation 10 · Fjord mall | Variation 11 · Geometric terraces | Variation 12 · Expedition market |
+| --- | --- | --- |
+| <a href="14-03-10-selecting-expedition-equipment.png"><img src="14-03-10-selecting-expedition-equipment.png" alt="14-03 — variation 10, interwoven mall at a green fiord cave" width="300"></a><br><code>14-03-10-selecting-expedition-equipment.png</code> | <a href="14-03-11-selecting-expedition-equipment.png"><img src="14-03-11-selecting-expedition-equipment.png" alt="14-03 — variation 11, geometric wagon mall at a fiord cave" width="300"></a><br><code>14-03-11-selecting-expedition-equipment.png</code> | <a href="14-03-12-selecting-expedition-equipment.png"><img src="14-03-12-selecting-expedition-equipment.png" alt="14-03 — variation 12, full expedition market in the fiord cave" width="300"></a><br><code>14-03-12-selecting-expedition-equipment.png</code> |
+
+| Variation 13 · **Story image** |  |  |
+| --- | --- | --- |
+| <a href="14-03-13-selecting-expedition-equipment.png"><img src="14-03-13-selecting-expedition-equipment.png" alt="A traveler compares a GPS and a chart at a wagon shop overlooking the fjord." width="300"></a><br><code>14-03-13-selecting-expedition-equipment.png</code> |  |  |
 
 <a id="14-04"></a>
 ## 14-04 — Train and equipment setup
@@ -55,13 +66,9 @@ Prompt: [14-04 — Train and equipment setup](../../framework/prompts/14-04-trai
 | --- | --- | --- |
 | <a href="14-04-05-train-and-equipment-setup.png"><img src="14-04-05-train-and-equipment-setup.png" alt="14-04 — variation 05" width="300"></a><br><code>14-04-05-train-and-equipment-setup.png</code> | <a href="14-04-06-train-and-equipment-setup.png"><img src="14-04-06-train-and-equipment-setup.png" alt="14-04 — variation 06" width="300"></a><br><code>14-04-06-train-and-equipment-setup.png</code> | <a href="14-04-07-train-and-equipment-setup.png"><img src="14-04-07-train-and-equipment-setup.png" alt="14-04 — variation 07" width="300"></a><br><code>14-04-07-train-and-equipment-setup.png</code> |
 
-| Variation 08 |  |  |
+| Variation 08 | Variation 09 | Variation 10 · **Story image** |
 | --- | --- | --- |
-| <a href="14-04-08-train-and-equipment-setup.png"><img src="14-04-08-train-and-equipment-setup.png" alt="14-04 — variation 08" width="300"></a><br><code>14-04-08-train-and-equipment-setup.png</code> |  |  |
-
-| Variation 09 |  |  |
-| --- | --- | --- |
-| <a href="14-04-09-train-and-equipment-setup.png"><img src="14-04-09-train-and-equipment-setup.png" alt="14-04 — variation 09" width="300"></a><br><code>14-04-09-train-and-equipment-setup.png</code> |  |  |
+| <a href="14-04-08-train-and-equipment-setup.png"><img src="14-04-08-train-and-equipment-setup.png" alt="14-04 — variation 08" width="300"></a><br><code>14-04-08-train-and-equipment-setup.png</code> | <a href="14-04-09-train-and-equipment-setup.png"><img src="14-04-09-train-and-equipment-setup.png" alt="14-04 — variation 09" width="300"></a><br><code>14-04-09-train-and-equipment-setup.png</code> | <a href="14-04-10-train-and-equipment-setup.png"><img src="14-04-10-train-and-equipment-setup.png" alt="The traveler loads a bag onto the gear wagon beside the two folded cargo mules." width="300"></a><br><code>14-04-10-train-and-equipment-setup.png</code> |
 
 <a id="14-05"></a>
 ## 14-05 — Train cabin route review

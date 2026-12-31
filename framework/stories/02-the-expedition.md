@@ -30,27 +30,33 @@ Behind the rocky bedroom, a private passage reaches my platform and locked domes
 
 After bathing and makeup, I choose a sharply cut, modern dress and black pointed stiletto high heels for the city. I keep the same heels through the equipment market, train setup and cabin route review (14-02–14-05). The mini-train carries me through the tunnels and rolling terrain toward the downtown malls. On the ride, I refine the itinerary and check the weather, water and survey information for each leg.
 
-[![A private mini-train carries me toward the downtown malls.](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png)](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png)
+[![A private mini-train carries me toward the downtown malls.](../../generated/14-the-expedition/14-02-03-mini-train-to-downtown.png)](../../generated/14-the-expedition/14-02-03-mini-train-to-downtown.png)
 
 *14-02 · Mini-train to downtown*
 
-The adventure market occupies a broad concourse, with different parked freight wagons opened as specialist shops. I pass through sectors for surfing, sailing, caving, cave diving, climbing, trekking and desert touring, then inspect the compact companion robots and their load systems. At the navigation counter, I compare printed charts, rugged GPS units, foldable tablets and communicators. The inventory supports a multi-day trekking kit—shelter, stove, headlamps, suitable layers, technical clothing, dehydrated meals, hydration reservoirs, cookware and an inflatable sleeping mat—alongside vertical-caving equipment and specialist cave-diving kit.
+I can always find my favourite sofa in the adventure market. Finding the same shop twice takes a little more work. Each shop is a standard 5 m × 5 m freight wagon with one side open to the promenade. The rail bays stay put, but the wagon I remember from my last visit may be a terrace or two away.
 
-Compact, boxy load-carrying robots take the packed cases from the displays to the waiting freight connection. Around the market, people browse, compare notes, or settle on café sofas with maps and drinks to work through their own buying plans. I join them for coffee and check my route. Some of the people I meet here may turn up again at the gathering near the end of my route.
+The mall fills the mouth of a vast cave overlooking the fjord. From the sofa I can see across several levels at once. Stairs and escalators cross between concrete terraces, glass lifts rise past trailing plants, and the brass handrails catch the warm light. Beyond the footbridges, waterfalls run down the green cliffs on the far shore.
 
-[![I select expedition gear in the downtown outdoor shops.](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png)](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png)
+I pass the surfing and sailing wagons on my way to the trekking and desert gear. For the days on foot, I’ll need a tent, a stove and cookware, headlamps, spare layers, dehydrated meals, hydration reservoirs and an inflatable sleeping mat. I check the climbing ropes and hardware for the vertical caves, the dive kit for the flooded passage and the load frames on the cargo robots.
+
+At the navigation wagon, I try the same stretch of my route on several rugged GPS units and foldable tablets. With the paper chart open in one hand, I zoom in on each screen until I can read the contours and see how much of the route still fits. I choose a GPS and a communicator to take with me.
+
+[![In my navy dress and black heels, I compare a handheld GPS with a paper chart at an open wagon overlooking the fjord.](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)
 
 *14-03 · Selecting expedition equipment*
 
-The wider market view shows the wagon-based specialist shops, navigation counter and people planning together.
+By the time I get back to the sofa with my coffee, a corner of someone else’s map is hanging over the edge of the next table. We compare routes while low, boxy cargo robots ferry the packed cases to the loading bay. I wonder how many of us will meet again at the gathering.
 
-When I return to my personal adventure wagon inside the Compound, I assemble the expedition train beside it. The dark-charcoal consist has one enclosed passenger car followed by two open freight wagons. The first is the gear wagon, loaded with a changing selection of secured cases, packs and expedition equipment; the second is the mule wagon. Its chassis, couplers and running gear use the standard components for its class, and every car is independently powered and autonomous. I take exactly two identical faceless four-legged cargo mules of the same model and size. For departure, both are folded and restrained in the mule wagon. Their sensors, load frames and articulated legs are practical and plainly mechanical. One can scout a mapped waypoint beyond the rails using its own survey sensors; it is not a separate, smaller robot.
+My expedition train is waiting on a siding just below the shops. I can still see the waterfalls through the gap between the escalators and the cave wall. Behind the dark-charcoal passenger cabin are two open freight wagons. I lift the last bag onto the first wagon beside the cases, coiled rope and diving cylinders. Before I pull the straps tight, I turn the bag so I can get at my desert kit without unpacking the rest.
 
-[![I prepare the dark-charcoal expedition train and load its two freight wagons.](../../generated/14-the-expedition/14-04-09-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-09-train-and-equipment-setup.png)
+On the second wagon, my two identical four-legged cargo mules are folded side by side. I check the restraints on each one. Their articulated legs tuck under the load frames, leaving the sensor housings in view. Either mule can use its survey sensors to scout ahead or find me at a mapped point beyond the rails.
+
+[![I secure a bag on the first freight wagon in the mall’s loading bay. Two folded cargo mules ride on the second wagon.](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)
 
 *14-04 · Train and equipment setup*
 
-This is the train I will use throughout the expedition. It can continue along the surveyed railway while I walk a connected foot route, then meet me at designated terminals and sidings for supplies and changes of gear. Where the railway ends, a dispatched quadruped can reach a surveyed meeting point beyond the tracks.
+All three cars use standard chassis, couplers and running gear for their class. Each has its own power and can run autonomously. While I walk, the train can follow the surveyed railway and meet me at designated terminals and sidings for supplies and changes of gear.
 
 Before we depart, I settle into the single-seat passenger cabin and review the final route notes. Through the rear glazing I can see the gear secured in the first freight wagon and both folded mules restrained in the second. A large central tablet shows the route and railway-line management diagram; one or two levers and a few tactile mechanical controls sit beside it, with no steering wheel. The passenger car is 3 m long × 1.5 m wide × 2 m high; its walls leave about 2.8 m × 1.3 m clear inside. The single seat folds into a 2.3 m × 0.8 m berth, with a 0.5 m side service lane. Outlets and secured storage make it practical for a long ride. The paper chart, GPS and communicator are within reach as I check the latest survey and timing details. This is the quiet transition from shopping and preparation into the journey.
 
@@ -227,8 +233,8 @@ The prompts and image catalog follow the route in narrative order. Every retaine
 
 1. **14-01 — Bedroom and route planning:** The vast personal bedroom hall and lake view.
 2. **14-02 — Mini-train to downtown:** The private ride toward the downtown mall.
-3. **14-03 — Selecting expedition equipment:** The wagon-based adventure market and navigation counter.
-4. **14-04 — Train and equipment setup:** The one-person passenger car and two freight wagons at the Compound.
+3. **14-03 — Selecting expedition equipment:** Comparing a GPS with a paper chart at a wagon shop in the terraced fjord mall.
+4. **14-04 — Train and equipment setup:** Loading gear behind the one-person cabin at the mall siding, with both folded mules on the rear wagon.
 5. **14-05 — Train cabin route review:** The final chart and navigation check before departure.
 6. **14-06 — Arrival in the desert:** The recurring train at the railhead and integrated sand mantle.
 7. **14-07 — Desert camp:** A full-size technical tent beneath the two moons.

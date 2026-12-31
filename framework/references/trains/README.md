@@ -14,9 +14,9 @@ This catalog keeps every generated train reference in its numbered history. The 
 |---|---|---|
 | <a href="train-family-03.png"><img src="train-family-03.png" alt="Earlier hand-drawn train family chart." width="300"></a><br><small><a href="train-family-03.png">train-family-03.png</a></small><br><small>Rejected hand-drawn version.</small> | <a href="train-family-03.svg">Open SVG source</a><br><small>train-family-03.svg</small><br><small>Source for the rejected hand-drawn version.</small> | <a href="train-family-04.png"><img src="train-family-04.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-04.png">train-family-04.png</a></small><br><small>Archived draft.</small> |
 
-| Family 05 · archive | Family 06 · archive (old dimensions) |  |
+| Family 05 · archive | Family 06 · archive | Family 07 · current canon |
 |---|---|---|
-| <a href="train-family-05.png"><img src="train-family-05.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-05.png">train-family-05.png</a></small><br><small>Archived draft.</small> | <a href="train-family-06.png"><img src="train-family-06.png" alt="Current four-class train family chart with featureless personal scale silhouette." width="300"></a><br><small><a href="train-family-06.png">train-family-06.png</a></small><br><small>Historical appearance sheet; dimension labels and proportions are superseded.</small> |  |
+| <a href="train-family-05.png"><img src="train-family-05.png" alt="Earlier generated train family chart." width="300"></a><br><small><a href="train-family-05.png">train-family-05.png</a></small><br><small>Archived draft.</small> | <a href="train-family-06.png"><img src="train-family-06.png" alt="Historical four-class train family chart." width="300"></a><br><small><a href="train-family-06.png">train-family-06.png</a></small><br><small>Historical appearance sheet; dimension labels and proportions are superseded.</small> | <a href="train-family-07.png"><img src="train-family-07.png" alt="Current dimensioned orthographic chart of the four train classes." width="300"></a><br><small><a href="train-family-07.svg">SVG source</a> · PNG rendering.</small><br><small>Current measured family chart.</small> |
 
 ## Hybrid rail layout and transfer
 

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1320" viewBox="0 0 2100 1320">
+<defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#53616a"/></marker>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dfe4e6" stroke-width="1"/></pattern>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#26323a}.title{font-size:34px;font-weight:700;letter-spacing:1.5px}.subtitle{font-size:17px;fill:#66747d}.head{font-size:18px;font-weight:700;letter-spacing:1px}.class{font-size:20px;font-weight:700;letter-spacing:.5px}.small{font-size:14px;fill:#5d6a72}.tiny{font-size:12px;fill:#66747d}.measure{font-size:15px;font-weight:700;fill:#34434b}.body{fill:#596168;stroke:#28343a;stroke-width:2}.body2{fill:#707a80;stroke:#28343a;stroke-width:2}.window{fill:#34434a;stroke:#1e282e;stroke-width:1}.amber{fill:#e1a52b}.base{fill:#333b40;stroke:#20282c;stroke-width:2}.wheel{fill:#20282c;stroke:#778087;stroke-width:2}.rail{stroke:#56636a;stroke-width:4}.tie{stroke:#a5adb1;stroke-width:4}.dim{stroke:#53616a;stroke-width:1.5;marker-start:url(#arrow);marker-end:url(#arrow)}.tick{stroke:#53616a;stroke-width:1.3}.separator{stroke:#c7d0d4;stroke-width:1}.figure{fill:#344047;stroke:#344047;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+</defs>
+<rect width="2100" height="1320" fill="#f4f6f5"/>
+<rect width="2100" height="1320" fill="url(#grid)" opacity=".32"/>
+<rect x="0" y="0" width="2100" height="112" fill="#e8edef"/>
+<text x="44" y="51" class="title">TRAIN FAMILY · DIMENSIONAL CHART 07</text>
+<text x="46" y="82" class="subtitle">Orthographic envelopes · metres · current transportation specification</text>
+<text x="315" y="139" class="head" text-anchor="middle">FRONT</text>
+<text x="1150" y="139" class="head" text-anchor="middle">SIDE</text>
+<text x="1850" y="139" class="head" text-anchor="middle">REAR</text>
+<line x1="280" y1="150" x2="2070" y2="150" class="separator"/>
+<line x1="280" y1="344" x2="2070" y2="344" class="separator"/>
+<line x1="280" y1="566" x2="2070" y2="566" class="separator"/>
+<line x1="280" y1="820" x2="2070" y2="820" class="separator"/>
+<line x1="280" y1="1238" x2="2070" y2="1238" class="separator"/>
+<line x1="280" y1="150" x2="280" y2="1238" class="separator"/>
+<line x1="735" y1="150" x2="735" y2="1238" class="separator"/>
+<line x1="1585" y1="150" x2="1585" y2="1238" class="separator"/>
+<!-- micro freight -->
+<text x="38" y="205" class="class">MICRO-FREIGHT</text><text x="38" y="231" class="class">POD</text><text x="38" y="260" class="small">0.5 × 0.5 × 0.5 m</text>
+<line x1="465" y1="285" x2="535" y2="285" class="rail"/><line x1="458" y1="291" x2="542" y2="291" class="tie"/>
+<rect x="489" y="252" width="22" height="22" rx="4" class="body"/><rect x="492" y="255" width="16" height="3" class="amber"/><circle cx="493" cy="277" r="3" class="wheel"/><circle cx="507" cy="277" r="3" class="wheel"/>
+<text x="500" y="318" class="tiny" text-anchor="middle">0.5 m cube</text>
+<line x1="880" y1="285" x2="950" y2="285" class="rail"/><line x1="873" y1="291" x2="957" y2="291" class="tie"/>
+<rect x="906" y="252" width="22" height="22" rx="4" class="body"/><rect x="909" y="255" width="16" height="3" class="amber"/><circle cx="910" cy="277" r="3" class="wheel"/><circle cx="924" cy="277" r="3" class="wheel"/>
+<text x="917" y="318" class="tiny" text-anchor="middle">0.5 m body length</text>
+<line x1="1770" y1="285" x2="1840" y2="285" class="rail"/><line x1="1763" y1="291" x2="1847" y2="291" class="tie"/>
+<rect x="1796" y="252" width="22" height="22" rx="4" class="body"/><rect x="1799" y="255" width="16" height="3" class="amber"/><circle cx="1800" cy="277" r="3" class="wheel"/><circle cx="1814" cy="277" r="3" class="wheel"/>
+<!-- city mini train -->
+<text x="38" y="403" class="class">CITY MINI-TRAIN</text><text x="38" y="431" class="small">one-person car</text><text x="38" y="454" class="small">2.0 L × 1.5 W × 2.0 H m</text>
+<line x1="412" y1="521" x2="588" y2="521" class="rail"/><line x1="402" y1="528" x2="598" y2="528" class="tie"/>
+<rect x="463" y="444" width="54" height="57" rx="8" class="body"/><rect x="480" y="453" width="40" height="34" rx="3" class="window"/><rect x="476" y="448" width="12" height="4" class="amber"/><rect x="512" y="448" width="12" height="4" class="amber"/><rect x="473" y="501" width="54" height="15" class="base"/><circle cx="483" cy="510" r="8" class="wheel"/><circle cx="517" cy="510" r="8" class="wheel"/>
+<line x1="473" y1="432" x2="527" y2="432" class="dim"/><text x="500" y="424" class="measure" text-anchor="middle">1.5 m</text><line x1="552" y1="444" x2="552" y2="516" class="dim"/><text x="565" y="481" class="measure">2.0 m</text>
+<line x1="854" y1="521" x2="1030" y2="521" class="rail"/><line x1="844" y1="528" x2="1040" y2="528" class="tie"/>
+<rect x="870" y="444" width="72" height="57" rx="8" class="body"/><rect x="877" y="452" width="56" height="34" rx="3" class="window"/><path d="M903 492h18v-20q-3-7-10-7t-8 7z" fill="#cbd2d4" stroke="#28343a" stroke-width="1.5"/><rect x="870" y="501" width="72" height="15" class="base"/><circle cx="883" cy="510" r="8" class="wheel"/><circle cx="929" cy="510" r="8" class="wheel"/>
+<line x1="870" y1="432" x2="942" y2="432" class="dim"/><text x="906" y="424" class="measure" text-anchor="middle">2.0 m</text>
+<g class="figure"><circle cx="1025" cy="459" r="7"/><path d="M1025 468v25m0-16-11 12m11-12 11 12m-11 4-10 18m10-18 10 18" fill="none" stroke="#344047" stroke-width="5"/></g><text x="1025" y="543" class="tiny" text-anchor="middle">1.8 m scale</text>
+<line x1="1762" y1="521" x2="1938" y2="521" class="rail"/><line x1="1752" y1="528" x2="1948" y2="528" class="tie"/>
+<rect x="1811" y="444" width="54" height="57" rx="8" class="body"/><rect x="1818" y="453" width="40" height="34" rx="3" class="window"/><rect x="1814" y="448" width="12" height="4" class="amber"/><rect x="1852" y="448" width="12" height="4" class="amber"/><rect x="1811" y="501" width="54" height="15" class="base"/><circle cx="1819" cy="510" r="8" class="wheel"/><circle cx="1857" cy="510" r="8" class="wheel"/>
+<line x1="1811" y1="432" x2="1865" y2="432" class="dim"/><text x="1838" y="424" class="measure" text-anchor="middle">1.5 m</text>
+<!-- standard module carrier -->
+<text x="38" y="622" class="class">STANDARD MODULE</text><text x="38" y="649" class="small">body 5 × 5 × 2.5 m</text><text x="38" y="671" class="small">0.5 m carrier base</text><text x="38" y="693" class="measure">3.0 m rail-to-roof</text><text x="38" y="721" class="small">10 m double-length option</text>
+<line x1="365" y1="800" x2="635" y2="800" class="rail"/><line x1="350" y1="808" x2="650" y2="808" class="tie"/>
+<rect x="410" y="692" width="180" height="90" class="body"/><rect x="424" y="708" width="40" height="29" rx="2" class="window"/><rect x="480" y="708" width="40" height="29" rx="2" class="window"/><rect x="536" y="708" width="40" height="29" rx="2" class="window"/><rect x="410" y="782" width="180" height="18" class="base"/><circle cx="435" cy="790" r="10" class="wheel"/><circle cx="565" cy="790" r="10" class="wheel"/>
+<line x1="410" y1="680" x2="590" y2="680" class="dim"/><text x="500" y="672" class="measure" text-anchor="middle">5.0 m body width</text><line x1="603" y1="692" x2="603" y2="792" class="dim"/><text x="616" y="750" class="measure">2.5 m body</text>
+<text x="760" y="585" class="small">SIDE ELEVATIONS · 2.5 m BODY HEIGHT AND 0.5 m CARRIER BASE</text>
+<rect x="790" y="626" width="180" height="90" class="body"/><rect x="802" y="642" width="38" height="29" rx="2" class="window"/><rect x="852" y="642" width="38" height="29" rx="2" class="window"/><rect x="902" y="642" width="38" height="29" rx="2" class="window"/><rect x="790" y="716" width="180" height="18" class="base"/><circle cx="815" cy="742" r="9" class="wheel"/><circle cx="945" cy="742" r="9" class="wheel"/><line x1="790" y1="614" x2="970" y2="614" class="dim"/><text x="880" y="607" class="measure" text-anchor="middle">5.0 m single</text>
+<rect x="1030" y="626" width="360" height="90" fill="#dce2e3" stroke="#566168" stroke-width="2" stroke-dasharray="8 5"/><rect x="1042" y="642" width="65" height="29" rx="2" class="window"/><rect x="1125" y="642" width="65" height="29" rx="2" class="window"/><rect x="1208" y="642" width="65" height="29" rx="2" class="window"/><rect x="1291" y="642" width="65" height="29" rx="2" class="window"/><rect x="1030" y="716" width="360" height="18" class="base"/><circle cx="1060" cy="742" r="9" class="wheel"/><circle cx="1360" cy="742" r="9" class="wheel"/><line x1="1030" y1="614" x2="1390" y2="614" class="dim"/><text x="1210" y="607" class="measure" text-anchor="middle">10.0 m double length</text>
+<g class="figure"><circle cx="1490" cy="674" r="7"/><path d="M1490 683v25m0-16-11 12m11-12 11 12m-11 4-10 18m10-18 10 18" fill="none" stroke="#344047" stroke-width="5"/></g><text x="1490" y="766" class="tiny" text-anchor="middle">1.8 m scale</text>
+<line x1="1652" y1="800" x2="2048" y2="800" class="rail"/><line x1="1638" y1="808" x2="2062" y2="808" class="tie"/>
+<rect x="1730" y="692" width="180" height="90" class="body"/><rect x="1744" y="708" width="40" height="29" rx="2" class="window"/><rect x="1800" y="708" width="40" height="29" rx="2" class="window"/><rect x="1856" y="708" width="40" height="29" rx="2" class="window"/><rect x="1730" y="782" width="180" height="18" class="base"/><circle cx="1755" cy="790" r="10" class="wheel"/><circle cx="1885" cy="790" r="10" class="wheel"/><line x1="1730" y1="680" x2="1910" y2="680" class="dim"/><text x="1820" y="672" class="measure" text-anchor="middle">5.0 m</text>
+<!-- large carrier -->
+<text x="38" y="881" class="class">LARGE CARRIER</text><text x="38" y="908" class="small">12 m wide · twin running pairs</text><text x="38" y="930" class="small">two 5 m payload lanes</text><text x="38" y="952" class="small">6 m pair-centerline spacing</text><text x="38" y="981" class="measure">3.0 m single / 5.5 m double</text><text x="38" y="1008" class="small">5 m or 10 m carrier length</text><text x="38" y="1034" class="small">lane gap 1 m · outer margins 0.5 m</text>
+<!-- front: double-stack illustrative load -->
+<line x1="292" y1="1208" x2="748" y2="1208" class="rail"/><line x1="282" y1="1216" x2="758" y2="1216" class="tie"/>
+<rect x="304" y="1010" width="432" height="180" class="body"/><rect x="304" y="1190" width="432" height="18" class="base"/>
+<line x1="322" y1="1000" x2="502" y2="1000" class="dim"/><line x1="538" y1="1000" x2="718" y2="1000" class="dim"/><text x="412" y="992" class="measure" text-anchor="middle">5 m</text><text x="628" y="992" class="measure" text-anchor="middle">5 m</text>
+<line x1="502" y1="1014" x2="502" y2="1188" stroke="#34434b" stroke-width="2" stroke-dasharray="5 4"/><line x1="538" y1="1014" x2="538" y2="1188" stroke="#34434b" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="322" y="1010" width="180" height="90" class="body2"/><rect x="322" y="1100" width="180" height="90" class="body2"/><rect x="358" y="1026" width="45" height="28" class="window"/><rect x="421" y="1026" width="45" height="28" class="window"/><rect x="358" y="1116" width="45" height="28" class="window"/><rect x="421" y="1116" width="45" height="28" class="window"/>
+<rect x="538" y="1010" width="180" height="90" class="body2"/><rect x="538" y="1100" width="180" height="90" class="body2"/><rect x="574" y="1026" width="45" height="28" class="window"/><rect x="637" y="1026" width="45" height="28" class="window"/><rect x="574" y="1116" width="45" height="28" class="window"/><rect x="637" y="1116" width="45" height="28" class="window"/>
+<circle cx="330" cy="1198" r="10" class="wheel"/><circle cx="710" cy="1198" r="10" class="wheel"/>
+<line x1="304" y1="980" x2="736" y2="980" class="dim"/><text x="520" y="972" class="measure" text-anchor="middle">12.0 m overall width</text><line x1="751" y1="1010" x2="751" y2="1208" class="dim"/><text x="760" y="1105" class="measure">5.5 m</text>
+<text x="520" y="1227" class="tiny" text-anchor="middle">double-stack example · each lane has two 2.5 m module bodies</text>
+<!-- side: 10 m carrier, double stack -->
+<text x="770" y="854" class="small">SIDE ELEVATION · DOUBLE-STACK CONFIGURATION</text>
+<line x1="790" y1="1190" x2="1242" y2="1190" class="rail"/><line x1="780" y1="1198" x2="1252" y2="1198" class="tie"/>
+<rect x="810" y="990" width="360" height="90" class="body"/><rect x="810" y="1080" width="360" height="90" class="body"/>
+<rect x="822" y="1006" width="58" height="28" class="window"/><rect x="900" y="1006" width="58" height="28" class="window"/><rect x="978" y="1006" width="58" height="28" class="window"/><rect x="1056" y="1006" width="58" height="28" class="window"/>
+<rect x="822" y="1096" width="58" height="28" class="window"/><rect x="900" y="1096" width="58" height="28" class="window"/><rect x="978" y="1096" width="58" height="28" class="window"/><rect x="1056" y="1096" width="58" height="28" class="window"/>
+<rect x="810" y="1170" width="360" height="18" class="base"/><circle cx="845" cy="1180" r="10" class="wheel"/><circle cx="1135" cy="1180" r="10" class="wheel"/>
+<line x1="810" y1="976" x2="1170" y2="976" class="dim"/><text x="990" y="978" class="measure" text-anchor="middle">10.0 m double-length body</text><line x1="1187" y1="990" x2="1187" y2="1188" class="dim"/><text x="1198" y="1100" class="measure">5.5 m</text>
+<g class="figure"><circle cx="1280" cy="1136" r="7"/><path d="M1280 1145v25m0-16-11 12m11-12 11 12m-11 4-10 18m10-18 10 18" fill="none" stroke="#344047" stroke-width="5"/></g><text x="1280" y="1227" class="tiny" text-anchor="middle">1.8 m scale</text>
+<rect x="1360" y="1010" width="190" height="180" rx="5" fill="#e2e7e8" stroke="#8b979d" stroke-width="1.5"/><text x="1455" y="1034" class="small" text-anchor="middle">SINGLE HEIGHT</text><rect x="1382" y="1050" width="146" height="90" class="body2"/><rect x="1382" y="1140" width="146" height="18" class="base"/><line x1="1540" y1="1050" x2="1540" y2="1158" class="dim"/><text x="1548" y="1109" class="tiny">3.0 m</text><text x="1455" y="1178" class="tiny" text-anchor="middle">5 m module length option</text>
+<!-- rear: same two-lane family envelope -->
+<line x1="1620" y1="1208" x2="2076" y2="1208" class="rail"/><line x1="1610" y1="1216" x2="2086" y2="1216" class="tie"/>
+<rect x="1632" y="1010" width="432" height="180" class="body"/><rect x="1632" y="1190" width="432" height="18" class="base"/>
+<rect x="1650" y="1010" width="180" height="90" class="body2"/><rect x="1650" y="1100" width="180" height="90" class="body2"/><rect x="1866" y="1010" width="180" height="90" class="body2"/><rect x="1866" y="1100" width="180" height="90" class="body2"/>
+<rect x="1686" y="1026" width="45" height="28" class="window"/><rect x="1749" y="1026" width="45" height="28" class="window"/><rect x="1686" y="1116" width="45" height="28" class="window"/><rect x="1749" y="1116" width="45" height="28" class="window"/>
+<rect x="1902" y="1026" width="45" height="28" class="window"/><rect x="1965" y="1026" width="45" height="28" class="window"/><rect x="1902" y="1116" width="45" height="28" class="window"/><rect x="1965" y="1116" width="45" height="28" class="window"/>
+<circle cx="1658" cy="1198" r="10" class="wheel"/><circle cx="2038" cy="1198" r="10" class="wheel"/><line x1="1632" y1="980" x2="2064" y2="980" class="dim"/><text x="1848" y="972" class="measure" text-anchor="middle">12.0 m overall width</text><text x="1848" y="1227" class="tiny" text-anchor="middle">two 5 m lanes · 1 m clear gap · 0.5 m outer margins</text>
+<text x="38" y="1284" class="small">Rail pod 0.5 m cube · City mini-train gauge 1.25 m · Standard pair gauge 4.75 m · Layout 04 defines all 16 rail centerlines.</text>
+<text x="2060" y="1284" class="tiny" text-anchor="end">Dimension authority: Transportation canon · 1.8 m human scale</text>
+</svg>

@@ -8,9 +8,9 @@ These are the current canonical train charts. Earlier generations remain in the 
 
 ## Standard train family
 
-[![Four railway vehicle classes in front, side and rear views, with a personal shadow scale figure.](trains/train-family-06.png)](trains/train-family-06.png)
+[![Dimensioned orthographic chart of micro-freight pods, city mini-trains, standard modules, and large carriers.](trains/train-family-07.png)](trains/train-family-07.png)
 
-[train-family-06.png](trains/train-family-06.png) remains a visual-style and orientation reference only. Its mini-train, standard-module length, and large-carrier width labels and drawn proportions are superseded by [Transportation](../specs/06_TRANSPORTATION.md) and the canonical [hybrid rail layout 04](trains/hybrid-rail-layout-04.png). The shadow is derived from [me-body-08](people/me-body-08.png) and marks 1.8 m. A refreshed family chart should use the current dimensions; until then, do not copy the old size labels or apparent ratios.
+[train-family-07.png](trains/train-family-07.png), with its [SVG source](trains/train-family-07.svg), is the current measured family chart. It depicts the dimensions in [Transportation](../specs/06_TRANSPORTATION.md), including the 1.5 m city mini-train width, 5 m standard modules and the 12 m large carrier. The small human silhouettes are 1.8 m scale markers derived from [me-body-08](people/me-body-08.png). Chart 06 remains in the folder as historical imagery; its old labels and proportions are not current.
 
 ## Hybrid rail layout and moving transfer
 
@@ -52,7 +52,7 @@ Across train classes, chassis, running gear and mechanical coupling interfaces a
 
 ## Use boundaries
 
-- Use train-family-06 only for broad finish and view cues; its old dimension labels and proportions are superseded. Use the written dimensions and hybrid-rail-layout-04 for geometry.
+- Use train-family-07 for measured family proportions and train appearance. Use the written dimensions and hybrid-rail-layout-04 for current track geometry.
 - Use expedition-mini-train-05 for the side elevation, consist order, and sample freight roles; use expedition-mini-train-06 for the passenger-car front and rear proportions. Use cabin-29 plus cabin-31 for the interior, matching the seat or berth state and camera side.
 - Use hybrid-rail-layout-04 for canonical track-centerline topology and dimensions; use train-transfer-04 as an inception-era engineering study and historical visual reference, not as an operational track drawing. Treat hybrid-rail-layout-00 and train-transfer-00 as historical.
 - Use train-coupler-00 only for compact end couplers and the retractable service connector.

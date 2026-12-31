@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Mini-train to downtown. This scene illustrates the canonical route.
 
-**Outputs:** [14-02](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png), [14-02-02-mini-train-to-downtown.png](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png)
+**Outputs:** [14-02-01-mini-train-to-downtown.png](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png), [14-02-02-mini-train-to-downtown.png](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png), [14-02-03-mini-train-to-downtown.png](../../generated/14-the-expedition/14-02-03-mini-train-to-downtown.png)
 
 ## Prompt — variation 01
 
@@ -24,7 +24,7 @@ Hair continuity: a neat high bun/updo, with the familiar front fringe clearly vi
 
 ## Train continuity references
 
-Use the [standard train-family chart](../references/trains/train-family-06.png) and [train visual-reference page](../references/trains.md) for the standard commuter exterior and proportions. Do not use the Expedition cabin chart here; the city car has a fixed seat and standard 2 m × 1.5 m × 2 m envelope.
+Use the [standard train-family chart](../references/trains/train-family-07.png) and [train visual-reference page](../references/trains.md) for the standard commuter exterior and proportions. Do not use the Expedition cabin chart here; the city car has a fixed seat and standard 2 m × 1.5 m × 2 m envelope.
 
 ## New prompt — variation 02
 
@@ -32,8 +32,17 @@ Create a new horizontal 3:2 cinematic documentary photograph inside the standard
 
 ### Reference guidance for variation 02
 
-- Attach [train-family-06](../references/trains/train-family-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [train-family-07](../references/trains/train-family-07.png) for measured city-car proportions.
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [14-02-01-mini-train-to-downtown](../../generated/14-the-expedition/14-02-01-mini-train-to-downtown.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 03
+
+Refine variation 02 into a horizontal 3:2 cinematic documentary image. Preserve its woman, face, red hair, navy outfit, seated pose, black heels, warm cabin lighting, dashboard, window framing, downtown concourse and rail view. Keep the same compact one-person city mini-train with one fixed seat. Use the current train-family chart for the vehicle envelope only: 2.0 m long × 1.5 m wide × 2.0 m high externally. Make the cabin feel appropriately compact around a seated adult; it is a personal mini-train, not a full-size passenger railcar. Keep the route tablet and controls plausible at human scale. Do not add a berth, extra seats, text or chart graphics.
+
+### Reference guidance for variation 03
+
+- Attach [14-02-02](../../generated/14-the-expedition/14-02-02-mini-train-to-downtown.png) for the composition, character, clothing and scene to preserve.
+- Attach [train-family-07](../references/trains/train-family-07.png) for the city mini-train's external dimensional envelope only.

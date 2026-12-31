@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** Complete. Prompts and story are updated; 28 scenes and 118 catalogued images preserve the earlier history. Approved cabin 29/31, dimensional exterior charts 05/06, and appearance reference 07 are used in the refreshed prompts. Selected candidates: 14-04-09, 14-05-03, 14-06-08, 14-11-06, 14-12-04, 14-13-09, 14-14-04/05, 14-20-02, 14-21-04, 14-25-10, 14-26-05, 14-27-07 and 14-28-01.
+**Status:** Complete. The catalog includes 129 images across 28 scenes. Approved cabin 29/31, dimensional exterior charts 05/06, appearance reference 07 and standard train-family chart 07 are used in the refreshed prompts. The story features 14-02-03, 14-03-13, 14-04-10, 14-05-03, 14-06-08, 14-11-06, 14-12-04, 14-13-09, 14-14-05, 14-20-02, 14-21-04, 14-25-10, 14-26-05, 14-27-07 and 14-28-01.
 
 ## Purpose
 
@@ -51,7 +51,7 @@ Use a small set of feature-specific references and explicit prompt constraints r
 
 | Scene | Requested correction |
 |---|---|
-| 14-04 | Keep the equipment-loading action from 14-04-02 as the compositional direction. Correct the black pointed stilettos and match their moderate heel height to 14-03-04 and the earlier approved shoe reference. Repair train continuity. The idle pose in 14-04-03 is not the desired story action; retain it in history. |
+| 14-04 | Keep the equipment-loading action from 14-04-02 as the compositional direction. Correct the black pointed stilettos and match their moderate heel height to 14-03-06 and the approved shoe reference. Repair train continuity. The idle pose in 14-04-03 is not the desired story action; retain it in history. |
 | 14-05 | Correct the shoes in 14-05-02. Use the approved cabin geometry and camera direction; keep the same navy dress and pointed stilettos. |
 | 14-06 | Preserve the convincing sand-fabric texture and integrated mantle/base-suit treatment. |
 | 14-11 and 14-12 | Keep the current compositions and cave architecture, but replace visible Wi-Fi-router-looking devices with small, subdued triangulation beacons. No antennas or conspicuous electrical equipment. |
@@ -73,4 +73,6 @@ Use a small set of feature-specific references and explicit prompt constraints r
 
 ## Scope notes
 
-The already approved train coupler and standard train-family chart remain unchanged. The canceled backpack redesign stays canceled. Earlier generations remain in the catalog as history.
+Train-family chart 07 reflects the current transportation dimensions. Chart 06 remains in the archive. The story uses 14-02-03 for the ride downtown. The market studies began with a scale correction in 14-03-05 and a boxy cargo robot in 14-03-06.
+
+The story now pairs 14-03-13 and 14-04-10. The first shows the traveler comparing a GPS with a paper chart among the wagon shops on the fjord terraces. The second follows her to the loading bay in the same mall, where she secures the gear beside the passenger cabin. Earlier variations remain in the catalog. The canceled backpack redesign stays canceled.

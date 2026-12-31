@@ -6,7 +6,9 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Selecting expedition equipment. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-03](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [14-03](../../generated/14-the-expedition/14-03-03-selecting-expedition-equipment.png), [14-03-04-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png)
+**Story image** · [14-03-13](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png) — The navigation wagon in the terraced market overlooking the fjord.
+
+**Outputs:** [14-03-01-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-01-selecting-expedition-equipment.png), [14-03-02-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png), [14-03-03-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-03-selecting-expedition-equipment.png), [14-03-04-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png), [14-03-05-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-05-selecting-expedition-equipment.png), [14-03-06-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-06-selecting-expedition-equipment.png), [14-03-07-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-07-selecting-expedition-equipment.png), [14-03-08-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-08-selecting-expedition-equipment.png), [14-03-09-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-09-selecting-expedition-equipment.png), [14-03-10-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-10-selecting-expedition-equipment.png), [14-03-11-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-11-selecting-expedition-equipment.png), [14-03-12-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-12-selecting-expedition-equipment.png), [14-03-13-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)
 
 ## Prompt — variation 01
 
@@ -51,5 +53,112 @@ Create a new horizontal 3:2 cinematic documentary photograph in the enormous dow
 - Attach [me-face-10](../references/people/me-face-10.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-body-08](../references/people/me-body-08.png) for the relevant identity, scene, wardrobe, train or equipment details.
 - Attach [me-wardrobe-06](../references/people/me-wardrobe-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
-- Attach [train-family-06](../references/trains/train-family-06.png) for the relevant identity, scene, wardrobe, train or equipment details.
+- Attach [train-family-07](../references/trains/train-family-07.png) for measured standard-module proportions.
 - Attach [14-03-02-selecting-expedition-equipment](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for the relevant identity, scene, wardrobe, train or equipment details.
+
+## New prompt — variation 05
+
+Create a horizontal 3:2 cinematic documentary image refining variation 04. Preserve the broad downtown adventure market, the red-haired traveler comparing a map at the navigation counter, her navy dress and black pointed stiletto heels, the people, lighting and equipment displays. Make the opened specialist shops read as separate mobile rail wagons. Each standard shop module has a square 5 m × 5 m plan, a 2.5 m body above a 0.5 m carrier base, and a 3 m total rail-to-roof height. Use the family chart for the standard-module dimensions only. Keep the wagon scale believable beside the 1.8 m traveler and retain visible rail-carrier bases. Do not make the modules long vans or large buildings. No readable signage, logos, dimension marks or chart styling.
+
+### Reference guidance for variation 05
+
+- Attach [14-03-04](../../generated/14-the-expedition/14-03-04-selecting-expedition-equipment.png) for the market composition, traveler, dress, footwear and scene details.
+- Attach [train-family-07](../references/trains/train-family-07.png) for the standard module envelope only.
+- Attach [14-03-02](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for the black pointed stilettos only.
+
+## New prompt — variation 06
+
+Edit variation 05 while preserving its exact market composition, the traveler and her face, red hair, navy dress, black pointed stilettos, map, shoppers, shop modules, lighting, camera and overall color. Replace the single person-shaped robot in the background with a compact, boxy wheeled micro-freight service unit: low rectangular chassis, small wheels, practical sensor panel and a shallow cargo tray. Keep it clearly machine-shaped, task-oriented and non-anthropomorphic. It has no head, face, torso, arms, hands, legs or humanlike stance. Keep the other people as human shoppers. Preserve the believable 5 m × 5 m shop-module scale. No other robots, readable signage, logos, dimension marks or chart graphics.
+
+### Reference guidance for variation 06
+
+- Attach [14-03-05](../../generated/14-the-expedition/14-03-05-selecting-expedition-equipment.png) for the exact scene and all details to preserve; replace only the person-shaped robot.
+- Attach the [robot ecology reference](../../generated/09-infographs/09-01-02-robot-ecology-infographic.png) for non-humanoid robot design. Use the compact micro-freight category only.
+- Attach [train-family-07](../references/trains/train-family-07.png) for standard shop-module scale only.
+
+## Robot continuity
+
+All robots in this scene follow the [Technology and Industry canon](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#robot-taxonomy-and-anti-anthropomorphism). Robots are task-built machines, not artificial people. Do not depict humanoid heads, faces, torsos, arms or hands. For this market, mobile service units should be compact box-shaped wheeled or tracked cargo machines; quadruped utility robots are also acceptable when their task calls for them. Keep ordinary shoppers visibly human.
+
+
+## New prompt — variation 07 · terraced cavern mall study
+
+Create a horizontal 3:2 cinematic documentary image of the downtown adventure market inside a vast natural cave system. Keep me prominent in the foreground, roughly the same size and position as in variation 06, full figure visible beside one open standard rail wagon displaying adventure electronics. Preserve my face, red hair, navy-blue dress, black pointed stilettos, proportions and focused shopping posture. The nearest wagon should read clearly as a 5 m × 5 m rail module with its carrier base; the train-family chart is the dimensional guide.
+
+Build the mall as a monumental sequence of broad, level, stadium-like terraces carved into the cavern, with at least four distinct occupied shopping levels receding into the rock. Use the immense stepped scale of a quarry as spatial inspiration, but show a finished underground civic interior rather than an active quarry. Across the terraces, place standard shop wagons and a few larger carriers adapted as thematic displays for outdoor equipment, climbing, diving, surveying and expedition supplies. Rails run straight and level along each plateau. Make the rail-mounted vehicles themselves the shops; do not turn the scene into a street of permanent storefronts.
+
+Show how people move between levels with long escalators, elevator or platform-lift shafts, broad landings and walkways. Include people browsing on multiple levels, with distant figures and vehicles establishing the cavern scale. Retain natural rock strata, engineered retaining structures, bridges, concrete and steel, layered lighting and atmospheric depth. Keep the traveler large in the frame; show the enormous room through the architecture and repeated terraces rather than shrinking her. Avoid a small plaza, street-market or single-floor-hall appearance. Keep all robots non-humanoid and task-built. No active quarry machinery, readable signs, logos, text, diagrams or overlays.
+
+### Reference guidance for variation 07
+
+- Attach [14-03-06](../../generated/14-the-expedition/14-03-06-selecting-expedition-equipment.png) for the traveler, foreground framing, dress, footwear, electronics display and non-humanoid robot continuity.
+- Attach [train-family-07](../references/trains/train-family-07.png) for standard-module and large-carrier proportions only.
+
+
+## New prompt — variation 08 · geometric railway terraces
+
+Revise the terraced cavern-mall study. Preserve the foreground framing from variation 07: the same red-haired traveler, full figure prominent at the right, wearing the same navy-blue dress and black pointed stilettos, studying a map beside the open adventure-electronics wagon. Keep the wagon close to her and clearly on its rail chassis.
+
+Make the background more planned, geometric and architectural. Build a monumental brutalist railway-retail district into a natural cave: broad, level plateaus with straight retaining walls and repeated horizontal bands, borrowing only the layered organization of ancient hillside cities and the ordered cuts of a quarry. Do not copy an actual ruin or use white marble. Make the train system explicit on every plateau: straight continuous paired rails, visible between parked standard modules and larger carriers that serve as thematic shops. Rails should be the organizing spine of each terrace. Add escalators, elevator shafts or platform lifts and direct pedestrian bridges between levels. Keep the cave rock and huge interior volume visible around the orderly built structure. Retain realistic human scale, engineering and the non-humanoid robot rule. This is a study for review; do not add text or signs.
+
+### Reference guidance for variation 08
+
+- Attach [14-03-07](../../generated/14-the-expedition/14-03-07-selecting-expedition-equipment.png) for the foreground traveler, framing and retail-wagon moment.
+- Use the quarry-terrace and Machu Picchu-like terraced-city images attached with this review as loose references for geometric layering and tier organization only; do not copy their exact scenes or materials.
+- Attach [train-family-07](../references/trains/train-family-07.png) for vehicle proportions.
+
+## New prompt — variation 09 · social terrace
+
+Edit variation 08 while keeping its foreground shopper and electronics wagon, camera framing, monumental stepped cavern, and visible rail system. Add a convincing social mall layer without softening the whole megastructure: make one middle-distance terrace a comfortable public lounge and café landing, with integrated seating, small tables, warm storefront light, a planted trough, and a few people sitting, talking, or looking over the rail levels. Add restrained wayfinding and interior design details. Keep pedestrian promenades distinct from straight, level rail routes, with rail-mounted shop wagons still visible across the terraces. Use dark stone, concrete and exposed structure with timber soffits and warm lighting in the occupied public areas. Preserve the same traveler in her navy-blue dress and the foreground wagon. No white marble, literal ancient ruins, generic glossy mall atrium, clutter, humanoid robots, text-heavy signs, logos or overlays.
+
+### Reference guidance for variation 09
+
+- Attach [14-03-08](../../generated/14-the-expedition/14-03-08-selecting-expedition-equipment.png) for the foreground, cavern terraces, camera framing and railway arrangement.
+- Attach [train-family-07](../references/trains/train-family-07.png) for vehicle proportions only.
+
+## New prompt — variation 10 · fiord-cave mall
+
+Edit variation 09. Preserve the foreground traveler in her navy-blue dress, browsing the open adventure-electronics wagon, and retain the wide composition. Reimagine the setting as a warm, labyrinthine shopping mall at the mouth of a green fiord cave: the mall extends toward a bright fjord opening, while natural rock and a broad protective cave roof remain overhead and around the edges. Suggest that parts of the shelter were woven or grown by spiders over a long timespan through subtle structural webbing integrated into the architecture; no spiders need to appear.
+
+Build a multi-level atrium with overlapping sightlines and distinct shopping neighborhoods rather than neat stacked floors. Connect the levels with crossed stairs, ramps, escalators, lifts and bridges. Use yellow-amber lighting and gold-toned handrails, with greenery, warm timber and comfortable materials. Park rail wagons in clear bays as the individual shops; keep the wagons interspersed with shoppers and pedestrians. Place sofas and small lounge groups along the promenades where people can sit and watch the activity. Preserve clear, safe pedestrian circulation and visible rail routes serving the wagons. Keep the scene lively and social, cozy but functional, and retain the traveler and foreground wagon as the visual anchor.
+
+Use the attached mall photographs only as loose references for layered circulation, warm lighting, greenery and lounge seating; do not reproduce their exact layouts, storefronts, signage or materials. Avoid generic glossy malls, a single open plaza, plain stacked terraces, white marble, literal cave ruins, glass storefronts replacing the wagon shops, humanoid robots, logos or readable text.
+
+### Reference guidance for variation 10
+
+- Attach [14-03-09](../../generated/14-the-expedition/14-03-09-selecting-expedition-equipment.png) for the traveler, foreground wagon and social lounge elements.
+- Attach [train-family-07](../references/trains/train-family-07.png) for vehicle proportions only.
+
+## New prompt — variation 11 · geometric fiord-cave mall
+
+Edit variation 10. Preserve the foreground traveler in her navy-blue dress, the open adventure-electronics wagon, and the interior-to-exterior view toward the green fiord. Make the designed architecture and image composition more geometric: emphasize straight concrete spans, rectangular openings, orthogonal platforms and strong horizontal and diagonal circulation lines. Keep curves mainly in the natural cave edges. Draw loose inspiration from São Paulo metro stations: exposed concrete, practical public circulation, saturated blue wall or lighting accents, and warm gold-toned handrails and yellow lighting.
+
+Increase the density of parked wagon shops across multiple connected levels. Place them in fixed rail bays among shoppers, with lounge sofas and small seating clusters along the same promenades. Keep people browsing and moving around the wagons so the place reads as an active social mall rather than a vehicle showroom. Cross-connected stairs, ramps, escalators, lifts and bridges should make the levels overlap visually while maintaining legible pedestrian routes. Preserve the natural cave shelter, subtle straight-segmented spider-woven roof structure, greenery and clear fjord view.
+
+Use the attached station and mall images only as loose references for geometric concrete architecture, blue accents, circulation and density. Do not reproduce an exact station, mall, sign or storefront. Keep wagon shops distinct from conventional glass storefronts. No giant spiders, humanoid robots, logos, readable text or overlays.
+
+### Reference guidance for variation 11
+
+- Attach [14-03-10](../../generated/14-the-expedition/14-03-10-selecting-expedition-equipment.png) for the traveler, foreground wagon, fiord-cave setting and overall framing.
+- Attach [train-family-07](../references/trains/train-family-07.png) for vehicle proportions only.
+
+## New prompt — variation 12 · story-complete fiord-cave market
+
+Use variation 11 as the environment and composition base. Remove its blue lighting and panels and remove the ceiling webbing. Keep the geometric, straight-line concrete and stone architecture, warm yellow lighting, gold-toned handrails, greenery, and view from the sheltered interior toward the green fiord. Show me full figure in the foreground wearing the established navy-blue city dress and black pointed high heels, actively shopping at an open adventure-electronics wagon and comparing a rugged navigation device with a printed chart.
+
+Make the whole 14-03 narrative visible: parked 5 m × 5 m standard rail wagons serve as distinct specialist shops for climbing and caving, cave diving, trekking, desert touring and navigation; boxy non-humanoid cargo robots move packed cases toward a freight connection; other shoppers browse, compare notes and gather on café sofas with maps and drinks. Keep the wagon stores interwoven with people and lounge spaces across multiple levels. Preserve safe, legible pedestrian circulation among the rails, stairs, ramps, escalators and lifts. Keep natural cave rock around the hall and the fjord opening visible. No blue wash, ceiling web, giant spiders, conventional shopfronts replacing the wagons, humanoid robots, text, logos or overlays.
+
+### Reference guidance for variation 12
+
+- Attach [14-03-11](../../generated/14-the-expedition/14-03-11-selecting-expedition-equipment.png) for the geometric environment and foreground framing.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png) and [14-03-02](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for identity, city-dress style and black pointed heels.
+- Attach [train-family-07](../references/trains/train-family-07.png) for shop-wagon proportions only.
+
+## New prompt — variation 13 · clean fiord-cave market re-render
+
+Regenerate variation 12 with the same story, environment and broad composition, improving visual clarity and object consistency. Keep the full-figure traveler prominent in the foreground in her navy-blue dress and black pointed high heels, actively comparing a rugged navigation device with a printed chart at the open adventure-electronics wagon. Preserve the geometric, warm-lit fiord-cave mall, natural rock roof, green exterior view, gold-toned handrails and greenery. Keep several parked rail wagons as specialist shops for caving, cave diving, climbing, trekking, desert touring and navigation, mixed with shoppers, café sofas and a few boxy non-humanoid freight robots carrying cases. Maintain clear floor-level rail alignments and legible pedestrian circulation. Use restrained, well-separated details and natural anatomy; avoid duplicated figures, tangled rails, fused equipment, malformed hands, shoes or wagon bodies. No blue wash, ceiling webbing, giant spiders, humanoid robots, white marble, logos, readable text or overlays.
+
+### Reference guidance for variation 13
+
+- Attach [14-03-12](../../generated/14-the-expedition/14-03-12-selecting-expedition-equipment.png) for the environment and scene composition.
+- Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png), [me-wardrobe-06](../references/people/me-wardrobe-06.png) and [14-03-02](../../generated/14-the-expedition/14-03-02-selecting-expedition-equipment.png) for identity, proportions, city-dress style and footwear.
