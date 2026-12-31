@@ -96,7 +96,7 @@ One narrow branch leads into a porous sandstone cave network. From its mouth the
 
 One stop is a monumental rock-cut refuge whose entrance recalls Petra. Inside, the scale comes from a sequence of halls, shafts and narrower connections rather than one unsupported cavern. Construction spiders shaped and linked parts of the refuge long ago, but they have left. Their precise cuts and installed anchors remain among weathered natural surfaces. There is no active utility network here: no electrical wiring, pipes or technical tubes. Sparse fiber-optic light and a few tiny, subdued local triangulation beacons are the only visible modern infrastructure. Its exact relationship to an Exodus-era building program is unknown. Smaller, honeycombed clusters of chambers offer shade and shelter along the route.
 
-[![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png)](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png)
+[![A monumental refuge carved into the rock opens into linked halls.](../../generated/14-the-expedition/14-11-06-rock-cut-refuge.png)](../../generated/14-the-expedition/14-11-06-rock-cut-refuge.png)
 
 *14-11 · The rock-cut refuge*
 

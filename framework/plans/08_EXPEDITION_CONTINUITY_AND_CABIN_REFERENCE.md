@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Framework](../README.md) ↖ [Framework plans](00_INDEX.md)
 
-**Status:** Complete. Prompts and story are updated; 28 scenes and 117 catalogued images preserve the earlier history. Approved cabin 29/31, dimensional exterior charts 05/06, and appearance reference 07 are used in the refreshed prompts. Selected candidates: 14-04-09, 14-05-03, 14-06-08, 14-11-05, 14-12-04, 14-13-09, 14-14-04/05, 14-20-02, 14-21-04, 14-25-10, 14-26-05, 14-27-07 and 14-28-01.
+**Status:** Complete. Prompts and story are updated; 28 scenes and 118 catalogued images preserve the earlier history. Approved cabin 29/31, dimensional exterior charts 05/06, and appearance reference 07 are used in the refreshed prompts. Selected candidates: 14-04-09, 14-05-03, 14-06-08, 14-11-06, 14-12-04, 14-13-09, 14-14-04/05, 14-20-02, 14-21-04, 14-25-10, 14-26-05, 14-27-07 and 14-28-01.
 
 ## Purpose
 
@@ -69,6 +69,7 @@ Use a small set of feature-specific references and explicit prompt constraints r
 - Updated prompt index and image catalog. Selected scene candidates were reviewed for train scale, footwear, cabin direction, payload and camp logic. No scenes outside the planned correction set were regenerated.
 - Exterior-style and scale follow-up: generated and retained all train-model passes for 14-04, 14-13 and 14-25. The selected foreground scenes 14-04-08 and 14-25-09 were reframed against the 1.8 m traveler using the 2.0 m passenger-shell height and 3.0 m body length; distant 14-13-07 remains smaller through perspective. Earlier attempts remain catalogued.
 - Added exterior perspective reference 07 for full-consist appearance and camera direction, with charts 05/06 retaining dimensional authority. Regenerated every selected Expedition scene with a visible exterior train: 14-04-09, 14-06-08, 14-13-09, 14-25-10 and 14-27-07. 14-13-09 also keeps the passenger cabin width legible and shows exactly one folded mule aboard, with its partner beside the traveler. The cabin-only scenes remain unchanged.
+- Added 14-11-06 as the selected wardrobe-continuity correction: the traveler now wears the sand-colored technical suit and mantle seen in sibling cave scenes. 14-11-05 remains in the catalog as history.
 
 ## Scope notes
 

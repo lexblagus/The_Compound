@@ -6,7 +6,7 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — The rock-cut refuge. This scene is an illustrative interpretation of the canonical route.
 
-**Outputs:** [14-11](../../generated/14-the-expedition/14-11-01-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-02-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png), [14-11-04-rock-cut-refuge.png](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png), [14-11-05-rock-cut-refuge](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png)
+**Outputs:** [14-11](../../generated/14-the-expedition/14-11-01-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-02-rock-cut-refuge.png), [14-11](../../generated/14-the-expedition/14-11-03-rock-cut-refuge.png), [14-11-04-rock-cut-refuge.png](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png), [14-11-05-rock-cut-refuge](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png), [14-11-06-rock-cut-refuge](../../generated/14-the-expedition/14-11-06-rock-cut-refuge.png)
 
 ## Prompt — variation 01
 
@@ -55,3 +55,12 @@ Create one horizontal 3:2 cinematic documentary photograph approaching the same 
 
 - Attach [14-11-04](../../generated/14-the-expedition/14-11-04-rock-cut-refuge.png) for the cave composition and architecture only; its visible devices are not the target.
 - Attach [14-13-04](../../generated/14-the-expedition/14-13-04-cargo-robot-handoff.png) for the tiny, unobtrusive beacon scale and appearance. Attach [me-face-10](../references/people/me-face-10.png), [me-body-08](../references/people/me-body-08.png) and [me-technical-gear-04](../references/people/me-technical-gear-04.png) for the traveler.
+
+### New prompt — variation 06 (wardrobe continuity correction)
+
+Create one horizontal 3:2 cinematic documentary photograph using 14-11-05 as the exact scene and composition base. Preserve its rock-cut refuge, camera position, framing, light, traveler scale, walking pose, red hair and backpack. Correct only the traveler's clothing to match the integrated sand-colored technical expedition suit worn in sibling scene 14-12-04: warm sand, taupe and muted ochre tones, with the coordinated airy woven mantle draped from the shoulders. Keep the garment practical for walking and consistent with the established desert outfit. Do not change the architecture, background, figure position or size, equipment, or any other scene detail. No text, logos, collage or overlays.
+
+### Reference guidance for variation 06
+
+- Attach [14-11-05](../../generated/14-the-expedition/14-11-05-rock-cut-refuge.png) as the exact composition and setting reference.
+- Attach [14-12-04](../../generated/14-the-expedition/14-12-04-from-constructed-halls-to-natural-caves.png) for wardrobe continuity only. Do not copy its camera or cave layout.

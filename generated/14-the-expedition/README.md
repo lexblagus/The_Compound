@@ -159,6 +159,10 @@ Prompt: [14-11 — The rock-cut refuge](../../framework/prompts/14-11-rock-cut-r
 | --- | --- | --- |
 | <a href="14-11-05-rock-cut-refuge.png"><img src="14-11-05-rock-cut-refuge.png" alt="14-11 — variation 05" width="300"></a><br><code>14-11-05-rock-cut-refuge.png</code> |  |  |
 
+| Variation 06 |  |  |
+| --- | --- | --- |
+| <a href="14-11-06-rock-cut-refuge.png"><img src="14-11-06-rock-cut-refuge.png" alt="14-11 — variation 06, sand-suit continuity correction" width="300"></a><br><code>14-11-06-rock-cut-refuge.png</code> |  |  |
+
 <a id="14-12"></a>
 ## 14-12 — From constructed halls to natural caves
 
