@@ -27,7 +27,7 @@ People may choose a settled life or a time-nomadic life. These are respected way
 
 ## Autonomous Industry
 
-![People collect finished goods beside an autonomous workshop and its repair and logistics equipment.](../../generated/10-specs/10-01-02-shared-autonomous-production.png)
+![People collect finished goods beside an autonomous workshop and its repair and logistics equipment.](../../generated/10-specs/10-01-02-01-shared-autonomous-production.png)
 
 *Production responds to human needs and maintains practical inventories; goods are freely available without a sales scene.*
 
@@ -47,7 +47,7 @@ The society's defining feature is not technological acceleration or centralized 
 
 ### Settled people and time nomads
 
-![A returning traveler reunites with relatives after the home world has advanced further.](../../generated/10-specs/10-01-07-time-nomad-reunion.png)
+![A returning traveler reunites with relatives after the home world has advanced further.](../../generated/10-specs/10-01-07-01-time-nomad-reunion.png)
 
 
 *The traveler’s own elapsed time can be much shorter than the time passed at home.*
@@ -64,7 +64,7 @@ Do not assume that everyone wants to travel through time, that settled people ar
 
 ### Turnstiles and temporal travel
 
-![One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.](../../generated/10-specs/10-01-03-turnstile-receiving-buffer.png)
+![One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.](../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png)
 
 *A turnstile connects mapped points in space through a one-person buffer; it is not a dial-a-date machine.*
 
@@ -110,7 +110,7 @@ People may make these journeys at different times and for different reasons. The
 
 ### Planetary Exodus
 
-![Autonomous machines maintain a settlement and restore a watershed during a long human absence.](../../generated/10-specs/10-01-08-planetary-exodus-restoration.png)
+![Autonomous machines maintain a settlement and restore a watershed during a long human absence.](../../generated/10-specs/10-01-08-01-planetary-exodus-restoration.png)
 
 
 *A possible post-Exodus interval can include patient ecological and infrastructure care.*

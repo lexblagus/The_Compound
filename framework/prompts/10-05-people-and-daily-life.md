@@ -12,7 +12,7 @@ Show human activity as ordinary life inside an extraordinary but workable enviro
 
 ## 10-05-01 — The library overlooking the workshop
 
-- **Output:** [10-05-01-library-overlooking-workshop.png](../../generated/10-specs/10-05-01-library-overlooking-workshop.png)
+- **Output:** [10-05-01-01-library-overlooking-workshop.png](../../generated/10-specs/10-05-01-01-library-overlooking-workshop.png)
 - **Placement:** Library, Study and Lounge.
 - **Alt text:** A quiet personal library with books and drawing tables overlooks the railway and workshops below.
 - **Caption:** The library is a quiet intellectual space connected visually and physically to the working Compound.
@@ -27,9 +27,17 @@ Apply **Library, Study and Lounge** and **Personal Compound topology**. The libr
 
 ---
 
+### Variation 02
+
+- **Output:** [10-05-01-02-library-overlooking-workshop.png](../../generated/10-specs/10-05-01-02-library-overlooking-workshop.png)
+- **Review:** Featured. Featured. The held page and occupied lift connect the reading room with the workshop below.
+- **Attached references:** [10-05-01-01-library-overlooking-workshop.png](../../generated/10-specs/10-05-01-01-library-overlooking-workshop.png), [her-face-00.png](../../framework/references/people/her-face-00.png), [her-body-04.png](../../framework/references/people/her-body-04.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Quiet home library on a ledge, in close three-quarter side view. She is the adult with the dark face and body identity references, whose likeness and build carry over, wearing an everyday elegant knit top and practical lounge trousers. She keeps her place in a worn ochre book with one finger, eyes drawn toward a small workshop lift moving below behind the full-height window. Both hand and eyes are unforced. Frame her, low shelves, a drawn-in side table and the monumental stone-and-concrete workshop below on different planes. Cool silvery day, softer gold lamp close to the reader. Emphasis on scale and the human habit of keeping a page while looking out.
+
 ## 10-05-02 — A private mirror and wardrobe room
 
-- **Output:** [10-05-02-private-mirror-wardrobe.png](../../generated/10-specs/10-05-02-private-mirror-wardrobe.png)
+- **Output:** [10-05-02-01-private-mirror-wardrobe.png](../../generated/10-specs/10-05-02-01-private-mirror-wardrobe.png)
 - **Placement:** Personal / Intimate Areas and Wall of Mirrors.
 - **Alt text:** A warm dressing room combines a full-height mirror wall, varied clothes and a private view toward tropical landscape.
 - **Caption:** Intimate personal rooms contrast with the enormous Compound while remaining tailored and lived-in.
@@ -44,9 +52,17 @@ Apply **Personal / Intimate Areas**, **Wall of mirrors**, and **Fashion / sewing
 
 ---
 
+### Variation 02
+
+- **Output:** [10-05-02-02-private-mirror-wardrobe.png](../../generated/10-specs/10-05-02-02-private-mirror-wardrobe.png)
+- **Review:** Featured. Featured. The posed reflection and the partly drawn curtain show the private room in use.
+- **Attached references:** [10-05-02-01-private-mirror-wardrobe.png](../../generated/10-specs/10-05-02-01-private-mirror-wardrobe.png), [me-face-10.png](../../framework/references/people/me-face-10.png), [me-body-08.png](../../framework/references/people/me-body-08.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Intimate documentary fashion photograph in my fixed private dressing room overlooking dense trees, a world of soft tan timber, stone and good daylight. I am the adult red-haired woman in the identity references. Compose just over my shoulder so the one large mirror shows the same woman in three-quarter view fastening one small earring with one hand, the other relaxed beside the vanity. Only one reflected person, physically consistent reflected posture with the actual figure and clear natural hands. I wear a structured dark green day dress. A partly drawn linen curtain and two sets of tried shoes sit under the dressing bench. Tailored, subtly glamorous, everyday self-possessed pose. No rails or wagon hardware, no competing faces or mismatched mirror room.
+
 ## 10-05-03 — The working textile atelier
 
-- **Output:** [10-05-03-textile-atelier.png](../../generated/10-specs/10-05-03-textile-atelier.png)
+- **Output:** [10-05-03-01-textile-atelier.png](../../generated/10-specs/10-05-03-01-textile-atelier.png)
 - **Placement:** Fashion / sewing.
 - **Alt text:** Makers work among cutting tables, sewing machines, dress forms and varied fabrics in a warm textile workshop.
 - **Caption:** Clothing is made and maintained in a practical atelier with craft tools and a broad range of personal styles.
@@ -61,9 +77,17 @@ Apply **Fashion / sewing**, **Population and personal style**, and the technical
 
 ---
 
+### Variation 02
+
+- **Output:** [10-05-03-02-textile-atelier.png](../../generated/10-specs/10-05-03-02-textile-atelier.png)
+- **Review:** Featured. Featured. The cloth runs visibly from the maker’s hands to the open sleeve, bringing the work into the foreground.
+- **Attached references:** [10-05-03-01-textile-atelier.png](../../generated/10-specs/10-05-03-01-textile-atelier.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. In a well-lit public textile workshop, a maker guides one continuous length of deep rust fabric along her wide cutting table to a half-made garment lying open. The close sleeve opening reveals its pale lining and precise line of stitches. Show the adult maker's two naturally posed hands and their contact with cloth, another resident at a real sewing machine and bolts of various matter-of-fact fabric. Use soft sidelight from a high window to read weave and matte steel tools. Rectangular timber tables, concrete beams and traces of cave behind. Dry work surface, lived-in, no retail signs, high-fashion posing or humanoid robots.
+
 ## 10-05-04 — The cave market as an ordinary neighborhood
 
-- **Output:** [10-05-04-cave-market-neighborhood.png](../../generated/10-specs/10-05-04-cave-market-neighborhood.png)
+- **Output:** [10-05-04-01-cave-market-neighborhood.png](../../generated/10-specs/10-05-04-01-cave-market-neighborhood.png)
 - **Placement:** Public commercial life.
 - **Alt text:** Residents walk between movable shop wagons in a monumental cave district with safe pedestrian routes and supported terraces.
 - **Caption:** Public life combines human-scale commerce with movable infrastructure and monumental cave architecture.
@@ -77,6 +101,14 @@ Photograph a candid moment in a public neighborhood inside a vast natural cave. 
 Apply **Public commercial life**, **Population and personal style**, **Human Presence**, and **Rail surface by context** in [Transportation](../specs/06_TRANSPORTATION.md). “Shopping” is browsing and choosing in a moneyless society. Keep the pedestrian route safe and the rails flush, continuous and sparse.
 
 ---
+
+### Variation 02
+
+- **Output:** [10-05-04-02-cave-market-neighborhood.png](../../generated/10-specs/10-05-04-02-cave-market-neighborhood.png)
+- **Review:** Featured. Featured. The greeting and raised shutter give the terraces a social purpose, with the fjord visible beyond.
+- **Attached references:** [08-11-02-09-shopping-cave-labyrinth.png](../../generated/08-daily-closeups/08-11-02-09-shopping-cave-labyrinth.png), [14-03-13-selecting-expedition-equipment.png](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png).
+
+Wide landscape editorial photograph of a lived-in, busy cave market facing daylight and forested fjord through the mouth of a vast protected grotto. At eye level from beside a low upholstered sofa and planted parapet, a local resident waves across a staggered landing to a friend, both engaged and unposed. In the sharp nearby midground a maker raises the shutter of a parked rail wagon stocked with expedition electronics in orderly displays. Through a short vacant bay the straight pair of flush rails is visible in paving, aligned beneath the adjacent shop wagon. Several more distinct rectangular wagon stores share the stepped concrete landings with shoppers and occupied lounges. Staggered straight stair and escalator runs with brass handrails and clear landings lead through the view; timber, ochre light and greenery soften the raw concrete. From shelter, look outward to misty fjord and cliff greenery. Use attached mall views for terraced organization, rolling storefront function and human scale. Geometric flat soffits, subdued mineral colors, warm practical lighting. No blue architectural accents, ceiling webs, prices or text, humanoid robots or round balconies.
 
 ## Output record
 

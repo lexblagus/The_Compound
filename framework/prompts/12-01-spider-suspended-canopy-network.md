@@ -21,7 +21,7 @@ Keep the scale dramatic but physically credible: multiple chambers, shafts, side
 
 ### Reference guidance
 
-- Use [10-02-03 — Underground Canopy](../../generated/10-specs/10-02-03-underground-canopy.png) as the primary visual starting point for a cave-scale suspended access network. Expand it into several connected platform levels, but do not copy the image's exact layout or infer new canonical measurements from it.
-- Use [10-04-01 — Construction spider at a cave anchor](../../generated/10-specs/10-04-01-construction-spider-cave-work.png) for a task-built machine installing a cable anchor. Follow [07 · Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) for distinct robot functions and non-anthropomorphic design.
+- Use [10-02-03 — Underground Canopy](../../generated/10-specs/10-02-03-01-underground-canopy.png) as the primary visual starting point for a cave-scale suspended access network. Expand it into several connected platform levels, but do not copy the image's exact layout or infer new canonical measurements from it.
+- Use [10-04-01 — Construction spider at a cave anchor](../../generated/10-specs/10-04-01-01-construction-spider-cave-work.png) for a task-built machine installing a cable anchor. Follow [07 · Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) for distinct robot functions and non-anthropomorphic design.
 - Apply [03 · Planetary World](../specs/03_PLANETARY_WORLD.md) and [05 · Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md) for natural chambers connected by engineered galleries, rock-dominant geology, drainage and supported structures.
 - The cable system carries platforms; it does not replace the railway's paired rails or the rail supports. Use a single clearly traceable mini-train route in this wide view.

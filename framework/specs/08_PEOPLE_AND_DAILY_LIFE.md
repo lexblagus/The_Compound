@@ -36,9 +36,9 @@ Space is modular and reservable. The resident may rent one parking spot, a large
 
 ## Library, Study and Lounge
 
-![A quiet personal library with books and drawing tables overlooks the railway and workshops below.](../../generated/10-specs/10-05-01-library-overlooking-workshop.png)
+![A woman keeps a finger in an ochre book as she looks through the library window at a workshop lift.](../../generated/10-specs/10-05-01-02-library-overlooking-workshop.png)
 
-*The library is a quiet intellectual space connected visually and physically to the working Compound.*
+*A book and a workshop lift occupy the same quiet moment in the library above the work floor.*
 
 The library is the intellectual counterpoint to the machinery.
 
@@ -93,9 +93,9 @@ The room should be visually quieter than the workshops while still belonging unm
 
 ## Personal / Intimate Areas
 
-![A warm dressing room combines a full-height mirror wall, varied clothes and a private view toward tropical landscape.](../../generated/10-specs/10-05-02-private-mirror-wardrobe.png)
+![A red-haired woman fastens an earring before a single full-height mirror in a green dress, with a tree-covered slope beyond the window.](../../generated/10-specs/10-05-02-02-private-mirror-wardrobe.png)
 
-*Intimate personal rooms contrast with the enormous Compound while remaining tailored and lived-in.*
+*The dressing room opens toward the trees while the mirror catches an ordinary moment at the vanity.*
 
 These areas are deliberately small compared with the industrial spaces.
 
@@ -133,9 +133,9 @@ Personal intimacy also extends to the owner's mobile home distributed among larg
 
 ## Fashion / sewing
 
-![Makers work among cutting tables, sewing machines, dress forms and varied fabrics in a warm textile workshop.](../../generated/10-specs/10-05-03-textile-atelier.png)
+![A maker draws rust-colored cloth across a cutting table beside the pale lining of an unfinished sleeve.](../../generated/10-specs/10-05-03-02-textile-atelier.png)
 
-*Clothing is made and maintained in a practical atelier with craft tools and a broad range of personal styles.*
+*The unfinished sleeve shows its lining as the maker arranges fabric on the cutting table.*
 
 Includes:
 
@@ -244,9 +244,9 @@ The Compound's population is genuinely multicultural and varied in age, body, sk
 
 ## Public commercial life
 
-![Residents walk between movable shop wagons in a monumental cave district with safe pedestrian routes and supported terraces.](../../generated/10-specs/10-05-04-cave-market-neighborhood.png)
+![From sofas inside a stepped cave mall, a resident waves across landings lined with wagon shops beside a green fjord.](../../generated/10-specs/10-05-04-02-cave-market-neighborhood.png)
 
-*Public life combines human-scale commerce with movable infrastructure and monumental cave architecture.*
+*Wagon shops, fixed lounges and staggered stairs share the terraces at the mouth of a fjord cave.*
 
 Public commercial spaces are built from sliding freight and shop wagons. A wagon can be a clothing atelier, electronics or tool shop, produce market, bookshop, repair service, café, restaurant, art or craft stall, or another small business. Wagons slide, couple, uncouple, reserve parking and compose new routes. Each retains freight logic—couplers, shutters, bogies, ventilation, drainage and service access—while its maker customizes the interior. Some businesses are highly automated; human makers and shopkeepers remain important where craft, care and social presence matter.
 

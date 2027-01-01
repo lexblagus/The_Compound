@@ -2,7 +2,7 @@
 
 - **Source chapter:** [07 — Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md)
 - **Prompt role:** Derived illustrations; robot ecology and industrial canon remain authoritative.
-- **Set:** Four independent images, each showing a specific task in a continuous space.
+- **Set:** Five independent images, each showing a specific task in a continuous space.
 
 ## Shared visual direction
 
@@ -13,7 +13,7 @@ Grounded cinematic documentary photography of autonomous systems at work. Robots
 <a id="10-04-01"></a>
 ## 10-04-01 — A construction spider secures a cave canopy
 
-- **Output:** [10-04-01-construction-spider-cave-work.png](../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
+- **Output:** [10-04-01-01-construction-spider-cave-work.png](../../generated/10-specs/10-04-01-01-construction-spider-cave-work.png)
 - **Placement:** Robot ecology / Spider construction ecology.
 - **Alt text:** A task-built spider robot installs a cable anchor into natural cave rock above a supported platform.
 - **Caption:** Spider morphology is a functional engineering choice for difficult terrain, with visible tools and an understandable task.
@@ -28,10 +28,18 @@ Apply **Robot taxonomy and anti-anthropomorphism**, **Construction spiders**, **
 
 ---
 
+### Variation 02
+
+- **Output:** [10-04-01-02-construction-spider-cave-work.png](../../generated/10-specs/10-04-01-02-construction-spider-cave-work.png)
+- **Review:** Featured. Featured. The cable, rock anchor and machine footing are visible together.
+- **Attached references:** [10-04-01-01-construction-spider-cave-work.png](../../generated/10-specs/10-04-01-01-construction-spider-cave-work.png), [08-10-03-08-robot-families-construction-spiders.png](../../generated/08-daily-closeups/08-10-03-08-robot-families-construction-spiders.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Near a precisely cut gallery where grey-brown raw rock continues into a dark natural cavity, one mid-sized construction spider tensions a single load-bearing wire rope fixed to a believable bolted anchor plate. From a safe protected gallery at the level of the tool, focus on the point of contact and show rope leading visibly into its hard clamp, with the next cable running straight to the edge of a real supported platform. Show broad angular multipoint machine feet pressed onto rock and the planned work platform, several plausible weight-bearing stances, and the compact central machine chassis. Use last reference for task-built machine with functional industrial geometry, avoiding any resemblance to animal eyes or a humanoid body. Late morning from a shaft illuminates tool and cable, while distant natural cavern stays dark.
+
 <a id="10-04-02"></a>
 ## 10-04-02 — Human auxiliary at a precision bench
 
-- **Output:** [10-04-02-human-auxiliary-workbench.png](../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
+- **Output:** [10-04-02-01-human-auxiliary-workbench.png](../../generated/10-specs/10-04-02-01-human-auxiliary-workbench.png)
 - **Placement:** Robot ecology and design — Human auxiliaries.
 - **Alt text:** A compact square articulated robot positions a component beside a person working at a precision electronics bench.
 - **Caption:** Human auxiliaries support skilled work while the person retains judgment and responsibility.
@@ -46,10 +54,18 @@ Apply **Human auxiliaries**, **Electronics**, **Visual character** and **Utilita
 
 ---
 
+### Variation 02
+
+- **Output:** [10-04-02-02-human-auxiliary-workbench.png](../../generated/10-specs/10-04-02-02-human-auxiliary-workbench.png)
+- **Review:** Alternate. Regenerated with a single visible hand and a simpler loupe grip. Variation 01 shows the articulated auxiliary more clearly.
+- **Attached references:** [08-03-09-engineering-lab.png](../../generated/08-daily-closeups/08-03-09-engineering-lab.png), [08-10-02-08-robot-families-human-auxiliary.png](../../generated/08-daily-closeups/08-10-02-08-robot-families-human-auxiliary.png), [me-face-10.png](../../framework/references/people/me-face-10.png), [me-body-08.png](../../framework/references/people/me-body-08.png).
+
+Create one wide documentary photograph in The Compound’s electronics lab. Across my bench, light the small board, joint and work as clearly as my concentration. I am the adult woman in the two identity sheets, used only for face and physique, wearing a neat practical dark fitted work top with sleeves clear of the bench. Match the lab reference’s believable light and tools and use the robot reference for the shape of the human auxiliary. A small fixed square instrument base with a short precise clamp arm holds one wired connector motionless against the board. I hold a small inspection loupe above the solder joint in one relaxed grip, with the wrist and forearm in full view. My other arm rests below the bench. Show the robot jaw physically holding the connector and the seated connector against the board. Single task lamp with directional warm light, dull metal and stone around the lab; humans inhabit the space naturally. The auxiliary is an instrument with one task, no anthropomorphic face, eyes or body. Keep the composition clear at reading size, no lettering, floating tools, stray arms, split panels or graphics.
+
 <a id="10-04-03"></a>
 ## 10-04-03 — The hydroelectric cascade at work
 
-- **Output:** [10-04-03-hydroelectric-cascade.png](../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
+- **Output:** [10-04-03-01-hydroelectric-cascade.png](../../generated/10-specs/10-04-03-01-hydroelectric-cascade.png)
 - **Placement:** Water and Hydroelectric System.
 - **Alt text:** A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.
 - **Caption:** Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.
@@ -67,7 +83,7 @@ Apply **Hydrology and freshwater** and **Energy and autonomous production** in [
 <a id="10-04-04"></a>
 ## 10-04-04 — Railway wagon production
 
-- **Output:** [10-04-04-rail-wagon-assembly.png](../../generated/10-specs/10-04-04-rail-wagon-assembly.png)  \
+- **Output:** [10-04-04-01-rail-wagon-assembly.png](../../generated/10-specs/10-04-04-01-rail-wagon-assembly.png)  \
 - **Placement:** The Autonomous Industrial World — Production and logistics.
 - **Alt text:** Non-humanoid industrial robots assemble a freight wagon body in a maintained factory bay while a technician inspects the work.
 - **Caption:** Autonomous production includes specialized railway equipment and visible inspection, maintenance and material handling.
@@ -85,10 +101,18 @@ Apply **Industrial geography**, **Production and logistics**, and **Visual chara
 
 ---
 
+### Variation 02
+
+- **Output:** [10-04-04-02-rail-wagon-assembly.png](../../generated/10-specs/10-04-04-02-rail-wagon-assembly.png)
+- **Review:** Featured. Featured. The fixture and visible bogie make the assembly task clear, with a finished wagon behind them.
+- **Attached references:** [10-04-04-01-rail-wagon-assembly.png](../../generated/10-specs/10-04-04-01-rail-wagon-assembly.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. A clean but used industrial rail factory in the mountain. Frame a short flanged bogie in a low alignment fixture as it meets the underside of a 5 m-wide standard room's powered support wagon, defining the 0.5 m base and available suspension space. Show the locating pins and mounted wheel rims, and the finished 3 m rail-to-roof wagon in another bay. In side aisle a compact quadruped inspection machine with flat plate sensor head and one directed inspection light measures a flange at floor height, physically outside the fixture. Two human technicians in ordinary work clothes establish scale. No humanoid machines, expressive robot eyes or impossible rail alignments. Straight supported track continues into the adjacent bay.
+
 <a id="10-04-05"></a>
 ## 10-04-05 — An autonomous spider-robot assembly cell
 
-- **Output:** [10-04-05-spider-robot-assembly-cell.png](../../generated/10-specs/10-04-05-spider-robot-assembly-cell.png)
+- **Output:** [10-04-05-01-spider-robot-assembly-cell.png](../../generated/10-specs/10-04-05-01-spider-robot-assembly-cell.png)
 - **Placement:** 07 · Technology and Industry — Autonomous Industry and Robotics.
 - **Alt text:** Non-humanoid industrial robots assemble a task-built spider machine at a maintained production cell.
 - **Caption:** The world’s autonomous industry manufactures specialized machines for its own infrastructure and work.
@@ -110,3 +134,4 @@ Apply **Autonomous Industry**, **Robotics**, **Machine families**, and **Factori
 | 10-04-02 | Human auxiliary | Human auxiliaries; Electronics | Human-machine work |
 | 10-04-03 | Hydroelectric cascade | Water and Hydroelectric System | Industrial infrastructure |
 | 10-04-04 | Railway wagon production | Industrial geography; Production and logistics | World-specific production |
+| 10-04-05 | Construction spider assembly | Robot production and assembly | Industrial infrastructure |

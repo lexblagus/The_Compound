@@ -53,7 +53,7 @@ They have sensors rather than eyes or faces. Avoid expressive heads, pet-like be
 
 ### Human auxiliaries
 
-![A compact square articulated robot positions a component beside a person working at a precision electronics bench.](../../generated/10-specs/10-04-02-human-auxiliary-workbench.png)
+![A compact square articulated robot positions a component beside a person working at a precision electronics bench.](../../generated/10-specs/10-04-02-01-human-auxiliary-workbench.png)
 
 *Human auxiliaries support skilled work while the person retains judgment and responsibility.*
 
@@ -61,9 +61,9 @@ Smaller than an adult human and designed for human workspaces, these units are e
 
 ### Construction spiders
 
-![A task-built spider robot installs a cable anchor into natural cave rock above a supported platform.](../../generated/10-specs/10-04-01-construction-spider-cave-work.png)
+![A yellow construction spider braces on rock while tensioning a cable at a bolted anchor beside a guarded platform.](../../generated/10-specs/10-04-01-02-construction-spider-cave-work.png)
 
-*Spider morphology is a functional engineering choice for difficult terrain, with visible tools and an understandable task.*
+*Work lights pick out the anchored cable and the machine’s points of support against the rock.*
 
 Specialized multi-legged machines use angular housings, mechanical joints, hydraulic or electric actuators, replaceable tools, gripping or magnetic feet, cable reels, safety systems and task-specific bodies. Their engineering language may be inspired by DeWalt, Fluke and Caterpillar without copying logos or products. They range from maintenance units to enormous systems for dams, auto industries, shipyards and cave works. Spider-like morphology is functional, not a pet or animal identity.
 
@@ -128,9 +128,9 @@ The overall industrial landscape should feel coherent but not monotonous. Each p
 
 ### Production and logistics
 
-![Non-humanoid industrial robots assemble a freight wagon body in a maintained factory bay while a technician inspects the work.](../../generated/10-specs/10-04-04-rail-wagon-assembly.png)
+![A technician checks a bogie in an alignment fixture beneath a wagon body while a low inspection quadruped works beside the track.](../../generated/10-specs/10-04-04-02-rail-wagon-assembly.png)
 
-*Autonomous production includes specialized railway equipment and visible inspection, maintenance and material handling.*
+*The fixture brings the bogie to the wagon body. The inspection machine works from the adjacent aisle.*
 
 
 Production responds to social demand and maintains practical inventory buffers. Goods are freely available rather than purchased. The system is autonomous and self-sustaining, but not magical: materials, components, energy, storage, maintenance and transport remain real operational concerns.
@@ -151,7 +151,7 @@ Avoid portraying every factory as a single automated assembly line. Different pr
 
 ### The robot ecology
 
-![Industrial robots assemble a task-built construction spider machine in a maintained production cell.](../../generated/10-specs/10-04-05-spider-robot-assembly-cell.png)
+![Industrial robots assemble a task-built construction spider machine in a maintained production cell.](../../generated/10-specs/10-04-05-01-spider-robot-assembly-cell.png)
 
 
 *Autonomous production includes specialized machines for the world’s own infrastructure.*
@@ -184,7 +184,7 @@ The industrial world is a functioning part of the planet's social and material s
 
 ## Water and Hydroelectric System
 
-![A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.](../../generated/10-specs/10-04-03-hydroelectric-cascade.png)
+![A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.](../../generated/10-specs/10-04-03-01-hydroelectric-cascade.png)
 
 *Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.*
 

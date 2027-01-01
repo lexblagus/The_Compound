@@ -2,7 +2,7 @@
 
 - **Source chapter:** [06 — Transportation](../specs/06_TRANSPORTATION.md)
 - **Prompt role:** Derived illustrations; railway dimensions and topology in the source chapter remain authoritative.
-- **Set:** Four independent images, each focused on one legible transport situation. Generate no collages, diagrams or multi-panel layouts.
+- **Set:** Six independent images, each focused on one legible transport situation. Generate no collages, diagrams or multi-panel layouts.
 
 ## Shared visual direction
 
@@ -13,7 +13,7 @@ Documentary photographs of working infrastructure integrated into lived landscap
 <a id="10-03-01"></a>
 ## 10-03-01 — Mini-train exploration across open country
 
-- **Output:** [10-03-01-mini-train-open-landscape.png](../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
+- **Output:** [10-03-01-01-mini-train-open-landscape.png](../../generated/10-specs/10-03-01-01-mini-train-open-landscape.png)
 - **Placement:** Transportation Network / Mini-train exploration.
 - **Alt text:** A single-person mini-train follows a supported railway through a green mountain valley toward a connected station.
 - **Caption:** The railway is both practical transport and a way to explore the planet.
@@ -28,10 +28,18 @@ Apply **Mini-train exploration**, **The railway as landscape**, **Standard dimen
 
 ---
 
+### Variation 02
+
+- **Output:** [10-03-01-02-mini-train-open-landscape.png](../../generated/10-specs/10-03-01-02-mini-train-open-landscape.png)
+- **Review:** Featured. Featured. The open doorway and nearby passenger give the vehicle and platform a shared scale.
+- **Attached references:** [10-03-01-01-mini-train-open-landscape.png](../../generated/10-specs/10-03-01-01-mini-train-open-landscape.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Rail-level three-quarter photograph beside a neat rural boarding platform in a lush valley. One city-type one-seat mini-train stopped, clearly 2 m long, 1.5 m wide and 2 m rail to roof, on one continuous visibly supported 1.25 m pair. It looks wide enough for adult shoulders and modest luggage, low and compact alongside the casually dressed adult reaching the open side doorway. Neutral charcoal angular body, panoramic glass and simple functional doors. Visible flanged wheels seat on the parallel steel pair with less than a handspan body overhang at either side. The only train route continues past the platform and across the open landscape, preserved as a single coherent line. River fields and green hills behind. Check train-family sheet city mini, no attached wagons, no Expedition-specific profile.
+
 <a id="10-03-02"></a>
 ## 10-03-02 — Flush tramway through a public district
 
-- **Output:** [10-03-02-public-embedded-tramway.png](../../generated/10-specs/10-03-02-public-embedded-tramway.png)
+- **Output:** [10-03-02-01-public-embedded-tramway.png](../../generated/10-specs/10-03-02-01-public-embedded-tramway.png)
 - **Placement:** Rail surface by context; social railway life.
 - **Alt text:** A compact tram-like wagon train crosses a busy public plaza on flush rails set into level paving.
 - **Caption:** In people-populated places, embedded rails preserve easy pedestrian crossings while remaining continuous and mechanically legible.
@@ -46,10 +54,18 @@ Apply **Rail surface by context**, **Visual continuity for railway depictions**,
 
 ---
 
+### Variation 02
+
+- **Output:** [10-03-02-02-public-embedded-tramway.png](../../generated/10-specs/10-03-02-02-public-embedded-tramway.png)
+- **Review:** Featured. Featured. The stroller and drain make the flush crossing easy to read.
+- **Attached references:** [10-03-02-01-public-embedded-tramway.png](../../generated/10-specs/10-03-02-01-public-embedded-tramway.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Wet afternoon at a busy civil cave district with a rainy opening to foliage. From near a pedestrian's waist height catch a parent guiding a stroller over a marked, level public crossing after a boxy standard wagon has cleared it. Put the parent and stroller on the walking route between metal guardposts. Wet paving is flush with the two continuous parallel tram railheads. A straight shallow drainage channel is alongside and distinct from the two rails, with the pair visibly continuing under the wagon in the midground. The wagon is a broad 5 m module on a 0.5 m bogie base, dimension sheet for scale. At street level, warm parked shop displays, a couple sheltering from light drizzle and a broad visible walkway. Unforced spontaneous body language and enough detail to read flat foot and wheel contact.
+
 <a id="10-03-03"></a>
 ## 10-03-03 — Mobile homes at a scenic siding
 
-- **Output:** [10-03-03-mobile-homes-scenic-siding.png](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
+- **Output:** [10-03-03-01-mobile-homes-scenic-siding.png](../../generated/10-specs/10-03-03-01-mobile-homes-scenic-siding.png)
 - **Placement:** The Nomadic Railway World — Mobile living and destinations.
 - **Alt text:** A few distinct mobile homes stand on coupled carrier wagons beside a supported railway in a broad mountain landscape.
 - **Caption:** Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.
@@ -64,10 +80,18 @@ Apply **The Nomadic Railway World**, **Mobile living**, **Destinations and tempo
 
 ---
 
+### Variation 02
+
+- **Output:** [10-03-03-02-mobile-homes-scenic-siding.png](../../generated/10-specs/10-03-03-02-mobile-homes-scenic-siding.png)
+- **Review:** Alternate. Alternate. The side-by-side living spaces are clear, but extra rails appear under the carrier.
+- **Attached references:** [10-03-03-01-mobile-homes-scenic-siding.png](../../generated/10-specs/10-03-03-01-mobile-homes-scenic-siding.png), [train-family-07.png](../../framework/references/trains/train-family-07.png), [hybrid-rail-layout-04.png](../../framework/references/trains/hybrid-rail-layout-04.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. An oblique end view down a quiet scenic siding with green mountain slopes and mist. Wide low 12 m moving-home carrier has two side-by-side 5 m clear lanes with a 1 m gap above the deck. One lane carries a comfortable glazed single-level home body, the other a sheltered breakfast terrace with real roof posts and two residents in conversation at a small table. One shared, continuous low steel deck supports both, with separate flanged bogies below each lane. Put wheels on exactly four distinct continuous supported rails, with two wide pairs and narrow central gap. Rail spacing in transverse direction is 4.75 m / 1.25 m / 4.75 m; both pairs visible, running straight under their respective lanes and toward camera. Use attached sheets to locate rails and give believable scale, use the original for mountain setting. Human and furniture proportions are ordinary, 3 m overall rail-to-roof. No spare vehicles, curves beside the carrier or ceiling webs.
+
 <a id="10-03-04"></a>
 ## 10-03-04 — Private bedroom platform and personal trainset
 
-- **Output:** [10-03-04-private-domestic-railway.png](../../generated/10-specs/10-03-04-private-domestic-railway.png)
+- **Output:** [10-03-04-01-private-domestic-railway.png](../../generated/10-specs/10-03-04-01-private-domestic-railway.png)
 - **Placement:** Private domestic railway.
 - **Alt text:** A cozy bedroom hall opens onto a protected underground platform where a personal service wagon docks on supported track.
 - **Caption:** Private domestic trains arrive through a permission-controlled tunnel block and extend the resident’s intimate home.
@@ -85,10 +109,18 @@ Apply **Private domestic railway** and **The owner's dispersed personal railway 
 
 ---
 
+### Variation 02
+
+- **Output:** [10-03-04-02-private-domestic-railway.png](../../generated/10-specs/10-03-04-02-private-domestic-railway.png)
+- **Review:** Featured. Featured. The rug, sill and visible wheel put the room and its train in the same space.
+- **Attached references:** [08-09-02-11-morning-train-arrival.png](../../generated/08-daily-closeups/08-09-02-11-morning-train-arrival.png).
+
+Create a widescreen editorial architectural photograph after the personal morning train has docked at the bedroom’s private cave platform. Camera stands just inside the threshold, looking slightly down as well as along the short boarding deck. A rumpled runner rug ends at a worn metal sill. Closest is the stationary burgundy bath wagon with a discreet screen and condensation catching warm dawn light; the deep-green wardrobe wagon and a lit vanity wagon recede toward the gated portal through the dark limestone. The cars are broad usable single-level rooms with level deck access. Use the attached morning-train picture for the wagon order, colors and restrained domestic finish. Leave one narrow, visible inspection strip beneath the outer edge of the stationary wagons so a flanged wheel visibly rests on its continuous supported steel rail, with the matching rail parallel in the unobstructed approach. Keep rails going directly under the aligned cars, with nobody on the track. A lip and dock step protect the boarding area. Sparse lived-in details, a real private room and functioning rail system, slate and timber, warm lamps against cool grey cave light. No people, signage or captions.
+
 <a id="10-03-05"></a>
 ## 10-03-05 — Four railway scales, one product-catalog view
 
-- **Output:** [10-03-05-railway-scale-comparison.png](../../generated/10-specs/10-03-05-railway-scale-comparison.png)
+- **Output:** [10-03-05-01-railway-scale-comparison.png](../../generated/10-specs/10-03-05-01-railway-scale-comparison.png)
 - **Placement:** 06 · Transportation — Standard dimensions and gauges.
 - **Alt text:** Four railway vehicles are shown at separate stations with their supported track pairs, from a micro-freight pod to a large carrier.
 - **Caption:** Distinct vehicle classes and gauge choices make the railway system legible at a glance.
@@ -103,10 +135,18 @@ Apply **Standard dimensions and gauges**, **Visual continuity for railway depict
 
 ---
 
+### Variation 02
+
+- **Output:** [10-03-05-02-railway-scale-comparison.png](../../generated/10-specs/10-03-05-02-railway-scale-comparison.png)
+- **Review:** Catalog study. Catalog study. The shared baseline clarifies relative sizes. Use the chart for dimensions and running-pair spacing.
+- **Attached references:** [10-03-05-01-railway-scale-comparison.png](../../generated/10-specs/10-03-05-01-railway-scale-comparison.png), [train-family-07.png](../../framework/references/trains/train-family-07.png), [hybrid-rail-layout-04.png](../../framework/references/trains/hybrid-rail-layout-04.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. One photograph of four separate straight, level test berths in a railway facility. Slightly raised oblique front view from a guarded gallery, four near vehicle ends on the same baseline with ample berth separation. Left to right: a 0.5 m cube freight pod sitting on its own 0.25 m pair, a 2 × 1.5 × 2 m one-person city car on a 1.25 m pair, an enclosed 5 × 5 × 2.5 m standard body on a 0.5 m base on 4.75 m pair, and one very wide low 12 m carrier carrying two separate 5 m square rooms on a shared deck with open daylight slot between them. The large car alone has four support rails, two 4.75 m pairs centered 6 m apart, with a 1.25 m gap between the two inner rails. Each set is independently supported and visible as the rails reach the wheel contact. Use the charts to establish proportions and avoid common found images of conventional locomotives. Technician near the wagon at 1.75 m, subdued concrete and indirect daylight.
+
 <a id="10-03-06"></a>
 ## 10-03-06 — A standard module carrier in transit
 
-- **Output:** [10-03-06-module-carrier-side-guideways.png](../../generated/10-specs/10-03-06-module-carrier-side-guideways.png)
+- **Output:** [10-03-06-01-module-carrier-side-guideways.png](../../generated/10-specs/10-03-06-01-module-carrier-side-guideways.png)
 - **Placement:** 06 · Transportation — Heavy module and carrier gauge.
 - **Alt text:** Historical generated view of a wide carrier and room module; its old track arrangement is superseded.
 - **Caption:** Retained as a carrier-shape study only; use hybrid-rail-layout-04 for current track geometry. Treat train-transfer-04 as an inception-era engineering study and historical visual reference, not as an operational track drawing.
@@ -119,6 +159,14 @@ Photograph one large carrier moving slowly through a broad, straight, well-suppo
 
 Apply **Standard dimensions and gauges**, **Large carrier**, **Hybrid rail-centerline layout**, **Visual continuity for railway depictions**, and **Rail surface by context** in 06 · Transportation. Follow canonical layout 04 in 06 · Transportation: 0.25 m pod gauge, 1.25 m mini-train gauge and 4.75 m standard-module gauge. The large carrier uses two 4.75 m pairs 6 m apart.
 
+### Variation 02
+
+- **Output:** [10-03-06-02-twin-pair-large-carrier.png](../../generated/10-specs/10-03-06-02-twin-pair-large-carrier.png)
+- **Review:** Catalog study. Catalog study. The near end makes the four supports clearer. The window bands leave the body height ambiguous, so the dimensional chart remains the reference.
+- **Attached references:** [hybrid-rail-layout-04.png](../../framework/references/trains/hybrid-rail-layout-04.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Create one new widescreen landscape editorial photograph for The Compound's transportation specification. A plausible 12 m wide autonomous large carrier creeps toward the camera on a supported straight test approach in a monumental rock-cut concrete gallery. Almost end-on with a small lateral offset, camera low on protected side walkway, looking under the deck with soft side daylight. The scene has one very wide shallow dark-charcoal platform, 0.5 m rail-to-deck, supporting two separate grounded broad rectangular 5 m wide × 5 m long rooms abeam, each 2.5 m body height, with a clear 1 m daylight slot between the rooms above the continuous deck, 0.5 m outer deck margins. At the near end resolve the actual supporting wheel to rail interfaces: four running rails only, two separate broad pairs under the deck, with the middle two closer together. Left to right spacing 4.75 m, 1.25 m, 4.75 m. Each pair is centered under one room; visible steel flanged wheel treads sit directly on the corresponding four railheads. Four perfectly straight, continuous steel lines on one structural bed from foreground to beneath the platform, no crossings, no guideways above the deck, no extra vehicles, no pavement obscuring the railheads. Plain 1.75 m technician behind the side walkway handrail establishes scale. Modern understated industrial finish, concrete and grey-brown rock, neutral tonal daylight, modest signs of use. Neutral rectilinear photography, no text or graphics. Use the supplied charts for the large-carrier geometry only, rendering a natural photograph.
+
 
 ## Output record
 
@@ -128,3 +176,5 @@ Apply **Standard dimensions and gauges**, **Large carrier**, **Hybrid rail-cente
 | 10-03-02 | Public embedded tramway | Rail surface by context; Social railway life | Public transport |
 | 10-03-03 | Mobile homes at siding | Nomadic Railway World | Mobile living |
 | 10-03-04 | Private domestic railway | Private domestic railway | Personal transport |
+| 10-03-05 | Four railway scales | Standard dimensions and gauges | Catalog study |
+| 10-03-06 | Large carrier | Module trams; large carriers | Catalog study |

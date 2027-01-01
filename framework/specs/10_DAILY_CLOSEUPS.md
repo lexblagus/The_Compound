@@ -10,9 +10,9 @@
 
 ## Daily Closeups: scope and visual register
 
-![From an inhabitant’s eye level, a quiet bedroom opens into a vast engineered cave with a private railway platform.](../../generated/10-specs/10-07-01-bedroom-cave-pov.png)
+![A pillow-level view past a rumpled quilt to an empty private platform and a small glow in a gated rock tunnel.](../../generated/10-specs/10-07-01-02-bedroom-cave-pov.png)
 
-*A familiar morning interior can coexist with monumental cave infrastructure while keeping the view private.*
+*From my pillow, I see the empty platform and the approaching light at the far end of the tunnel.*
 
 Daily Closeups documents my life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
 
@@ -34,9 +34,9 @@ Use one visual mode deliberately for each prompt:
 
 The camera should remain at human scale unless a wider industrial context is necessary. Even wide views need human routes, tools, doors, platforms or gestures to anchor scale.
 
-![From a workbench, tools and a half-finished project share a view with a mountain waterfall feeding a turbine hall.](../../generated/10-specs/10-07-02-workshop-waterfall-pov.png)
+![A red-haired woman adjusts a brass test instrument at a workbench overlooking a waterfall, intake and turbine hall.](../../generated/10-specs/10-07-02-02-workshop-waterfall-pov.png)
 
-*An ordinary task is framed by a functioning hydroelectric cascade and the mountain that contains it.*
+*At the workbench, I turn the instrument toward the light while water runs through the plant beyond.*
 
 ### Identity pinning and reference use
 
@@ -60,6 +60,6 @@ For generation, attach my appearance references from the [visual-reference catal
 
 Retain every generated result, including unused variations, under a unique filename. Never delete, replace or overwrite an existing image in `generated/`; see the [generated-image retention rule](../../generated/README.md).
 
-![From a sheltered ledge, a supported railway crosses a misty fjord while rain moves over open water and distant cliffs.](../../generated/10-specs/10-07-03-fjord-railway-rain-pov.png)
+![Two women in rain gear keep a map and two mugs steady under a shelter overlooking a railway bridge across a rain-swept fjord.](../../generated/10-specs/10-07-03-02-fjord-railway-rain-pov.png)
 
-*Daily Closeups sometimes leave the gigantic cave and place an ordinary pause in the exposed planetary landscape.*
+*We steady a map and two mugs under the shelter. The fjord railway carries on across the rain.*

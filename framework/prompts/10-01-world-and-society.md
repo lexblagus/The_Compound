@@ -2,7 +2,7 @@
 
 - **Canon source:** [02 · World and Society](../specs/02_WORLD_AND_SOCIETY.md), a cross-cutting overview linking [01 · Concept](../specs/01_CONCEPT.md), [03 · Planetary World](../specs/03_PLANETARY_WORLD.md), and [04 · Society and Time](../specs/04_SOCIETY_AND_TIME.md).
 - **Prompt role:** Derived illustrations; canonical text remains authoritative.
-- **Set:** Four independent images. Generate each as a single continuous photograph, never a collage, contact sheet, map or infographic.
+- **Set:** Eight independent images. Generate each as a single continuous photograph, never a collage, contact sheet, map or infographic.
 
 ## Shared visual direction
 
@@ -13,7 +13,7 @@ Cinematic documentary photography, physically legible natural environments and h
 <a id="10-01-01"></a>
 ## 10-01-01 — A habitable tropical mountain world
 
-- **Output:** [10-01-01-habitable-tropical-mountain-world.png](../../generated/10-specs/10-01-01-habitable-tropical-mountain-world.png)
+- **Output:** [10-01-01-01-habitable-tropical-mountain-world.png](../../generated/10-specs/10-01-01-01-habitable-tropical-mountain-world.png)
 - **Placement:** Planetary Specification, climate / hydrology.
 - **Alt text:** A humid tropical mountain watershed descends through forest, waterfalls and rivers toward a broad coast.
 - **Caption:** The planet is habitable and environmentally varied; this tropical watershed is one regional landscape.
@@ -31,7 +31,7 @@ Apply **Planetary design philosophy**, **Climate and environmental diversity**, 
 <a id="10-01-02"></a>
 ## 10-01-02 — Shared production in a moneyless society
 
-- **Output:** [10-01-02-shared-autonomous-production.png](../../generated/10-specs/10-01-02-shared-autonomous-production.png)
+- **Output:** [10-01-02-01-shared-autonomous-production.png](../../generated/10-specs/10-01-02-01-shared-autonomous-production.png)
 - **Placement:** 01 Concept and 04 Autonomous Industry.
 - **Alt text:** People collect useful finished goods beside an autonomous workshop and visible repair and logistics equipment.
 - **Caption:** Production responds to human needs and maintains practical inventories; goods are freely available without a sales scene.
@@ -49,7 +49,7 @@ Apply **Society and Time**, **Autonomous Industry**, and **Production responds t
 <a id="10-01-03"></a>
 ## 10-01-03 — A spatially addressed turnstile
 
-- **Output:** [10-01-03-turnstile-receiving-buffer.png](../../generated/10-specs/10-01-03-turnstile-receiving-buffer.png)
+- **Output:** [10-01-03-01-turnstile-receiving-buffer.png](../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png)
 - **Placement:** 04 Society and Time — Turnstiles and temporal travel.
 - **Alt text:** One traveler enters a compact controlled transfer vestibule beside a sealed spatial gateway.
 - **Caption:** A turnstile connects mapped points in space through a one-person buffer; it is not a dial-a-date machine.
@@ -67,7 +67,7 @@ Apply **Turnstiles and temporal travel**, **Comparing destination and Compound t
 <a id="10-01-04"></a>
 ## 10-01-04 — A sky with two moons
 
-- **Output:** [10-01-04-two-moons-over-the-habitable-world.png](../../generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png)
+- **Output:** [10-01-04-01-two-moons-over-the-habitable-world.png](../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png)
 - **Placement:** 03 Planetary World — Astronomy and the sky.
 - **Alt text:** Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.
 - **Caption:** The planetary sky is distinctive but physically integrated into an otherwise familiar habitable landscape.
@@ -88,7 +88,7 @@ Apply **Baseline planetary parameters**, **Astronomy and the sky**, **Tidal effe
 <a id="10-01-05"></a>
 ## 10-01-05 — A temperate fjord region
 
-- **Output:** [10-01-05-temperate-fjord-region.png](../../generated/10-specs/10-01-05-temperate-fjord-region.png)
+- **Output:** [10-01-05-01-temperate-fjord-region.png](../../generated/10-specs/10-01-05-01-temperate-fjord-region.png)
 - **Placement:** 03 · Planetary World — Climate and environmental diversity.
 - **Alt text:** A cool temperate fjord region combines steep forested slopes, broad water and settlements on sheltered ground.
 - **Caption:** The tropical Compound region is one part of a planet with sharply different, habitable biomes.
@@ -106,7 +106,7 @@ Apply **Climate and environmental diversity**, **Geology and natural cave system
 <a id="10-01-06"></a>
 ## 10-01-06 — A karst cave province open to the sky
 
-- **Output:** [10-01-06-karst-cave-province.png](../../generated/10-specs/10-01-06-karst-cave-province.png)
+- **Output:** [10-01-06-01-karst-cave-province.png](../../generated/10-specs/10-01-06-01-karst-cave-province.png)
 - **Placement:** 03 · Planetary World — Geology and natural cave systems.
 - **Alt text:** Several natural cave chambers and shafts form a karst landscape, with a large roof opening admitting daylight and vegetation.
 - **Caption:** A cave network can feel immense through connected chambers, shafts, openings and engineered routes without one endless unsupported void.
@@ -124,7 +124,7 @@ Apply **Geology and natural cave systems** in 03 · Planetary World and **Caves 
 <a id="10-01-07"></a>
 ## 10-01-07 — Reunion after a time-nomad journey
 
-- **Output:** [10-01-07-time-nomad-reunion.png](../../generated/10-specs/10-01-07-time-nomad-reunion.png)
+- **Output:** [10-01-07-01-time-nomad-reunion.png](../../generated/10-specs/10-01-07-01-time-nomad-reunion.png)
 - **Placement:** 04 · Society and Time — Settled people and time nomads.
 - **Alt text:** A returning traveler exits a safe turnstile buffer and reunites quietly with people who have aged more during the separation.
 - **Caption:** Time nomads experience their own elapsed time while the Compound world may advance much further.
@@ -142,7 +142,7 @@ Apply **Settled people and time nomads**, **Turnstiles and temporal travel**, an
 <a id="10-01-08"></a>
 ## 10-01-08 — Autonomous care during a planetary Exodus interval
 
-- **Output:** [10-01-08-planetary-exodus-restoration.png](../../generated/10-specs/10-01-08-planetary-exodus-restoration.png)
+- **Output:** [10-01-08-01-planetary-exodus-restoration.png](../../generated/10-specs/10-01-08-01-planetary-exodus-restoration.png)
 - **Placement:** 04 · Society and Time — Planetary Exodus.
 - **Alt text:** Autonomous maintenance machines monitor a quiet settlement and restore a planted watershed during a long human absence.
 - **Caption:** A possible interval after a voluntary Exodus can include patient ecological and infrastructure care.
@@ -164,3 +164,7 @@ Apply **Planetary Exodus** and its possible recovery interval in 04 · Society a
 | 10-01-02 | Autonomous shared production | Society; autonomous industry | Society and material system |
 | 10-01-03 | Turnstile buffer | Turnstiles; receiving environments | Spatial travel |
 | 10-01-04 | Two-moon sky | Astronomy; visual implications | Planetary setting |
+| 10-01-05 | Temperate fjord region | Climate; watersheds | Regional landscape |
+| 10-01-06 | Karst cave province | Geology; caves | Regional landscape |
+| 10-01-07 | Time-nomad reunion | Temporal travel; community | Society and travel |
+| 10-01-08 | Exodus and restoration | Planetary Exodus; autonomous operations | Planetary interval |

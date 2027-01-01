@@ -14,7 +14,7 @@ This is the index for visual-reference material. The assets remain in three flat
 
 - Attach the specific canonical image sheets themselves whenever a recurring person or vehicle is visibly depicted; a link alone is not an image input.
 - Preserve numbered history and do not overwrite or delete earlier reference sheets. Higher suffixes are newer.
-- Keep Markdown image tables to at most three columns.
+- Use one scrollable preview row per reference family, starting at the newest variation on the right.
 - Written specifications govern; reference sheets guide visual continuity and do not establish new canon by themselves.
 
 **Related specifications:** [Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md), [Transportation](../specs/06_TRANSPORTATION.md), [People and Daily Life](../specs/08_PEOPLE_AND_DAILY_LIFE.md), and [Daily Closeups](../specs/10_DAILY_CLOSEUPS.md).

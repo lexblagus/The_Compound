@@ -12,7 +12,7 @@
 
 ## 10-07-01 — First-person view from the bedroom into the cave
 
-- **Output:** [10-07-01-bedroom-cave-pov.png](../../generated/10-specs/10-07-01-bedroom-cave-pov.png)
+- **Output:** [10-07-01-01-bedroom-cave-pov.png](../../generated/10-specs/10-07-01-01-bedroom-cave-pov.png)
 - **Placement:** Daily Closeups — Everyday extraordinary; Viewpoint.
 - **Alt text:** From an inhabitant’s eye level, a quiet bedroom opens into a vast engineered cave with a private railway platform.
 - **Caption:** A familiar morning interior can coexist with monumental cave infrastructure while keeping the view private.
@@ -27,9 +27,17 @@ Apply **Everyday extraordinary**, **Direct POV**, **Identity pinning and referen
 
 ---
 
+### Variation 02
+
+- **Output:** [10-07-01-02-bedroom-cave-pov.png](../../generated/10-specs/10-07-01-02-bedroom-cave-pov.png)
+- **Review:** Featured. Featured. The bedding and distant glow establish a direct viewpoint and an approaching train outside the frame.
+- **Attached references:** [10-07-01-01-bedroom-cave-pov.png](../../generated/10-specs/10-07-01-01-bedroom-cave-pov.png), [08-09-02-11-morning-train-arrival.png](../../generated/08-daily-closeups/08-09-02-11-morning-train-arrival.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Strict first-person optical view at eye height while my head rests on my pillow, with only the nearby pillow and rumpled duvet in frame, no hand, feet, face, reflection, or other person. Find a graceful composition sweeping past the bed toward the still-empty private railway platform along a rocky gated portal. The supported pair runs on a level protected bed alongside the boarding surface and continues through the gate. Train stays beyond the bend, a faint glowing patch from its lights catches the real rock just beyond the gate. Warm low bedside lamp, cool cavern and hints of dark timber bedroom furniture. In the morning train reference use only private platform and domestic material language. View from a pillow, close quiet texture and a place about to change.
+
 ## 10-07-02 — A workshop beside the waterfall and turbine
 
-- **Output:** [10-07-02-workshop-waterfall-pov.png](../../generated/10-specs/10-07-02-workshop-waterfall-pov.png)
+- **Output:** [10-07-02-01-workshop-waterfall-pov.png](../../generated/10-specs/10-07-02-01-workshop-waterfall-pov.png)
 - **Placement:** Daily Closeups — Everyday extraordinary; scene examples.
 - **Alt text:** From a workbench, tools and a half-finished project share a view with a mountain waterfall feeding a turbine hall.
 - **Caption:** An ordinary task is framed by a functioning hydroelectric cascade and the mountain that contains it.
@@ -44,9 +52,17 @@ Apply **Everyday extraordinary**, **Direct POV**, and **Water and Hydroelectric 
 
 ---
 
+### Variation 02
+
+- **Output:** [10-07-02-02-workshop-waterfall-pov.png](../../generated/10-specs/10-07-02-02-workshop-waterfall-pov.png)
+- **Review:** Featured. Featured. The visible person and instrument establish an outside viewpoint, with the hydroelectric sequence still legible.
+- **Attached references:** [10-07-02-01-workshop-waterfall-pov.png](../../generated/10-specs/10-07-02-01-workshop-waterfall-pov.png), [me-face-10.png](../../framework/references/people/me-face-10.png), [me-body-08.png](../../framework/references/people/me-body-08.png), [08-03-09-engineering-lab.png](../../generated/08-daily-closeups/08-03-09-engineering-lab.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. From just across my workbench in a cliff workshop, observe this scene externally. I am the adult red-haired woman in the two identity sheets, in practical technical attire, turning a small test instrument in a steady grip into a shaft of natural light. One natural hand supports it, the other fingertips adjust its bezel, physically clear. Through the large weatherproof framed opening just beyond me, compose the water path as a legible sequence in the same perspective: distant natural waterfall descends into a constructed intake basin, a defined conduit runs toward the turbine hall below, outflow passes through a lower concrete spillway into the river. Show believable workshop tools and sensible edge conditions, no gravity-defying plumbing. Scale comes from me and a distant lit opening. Water is real, not a diagram.
+
 ## 10-07-03 — A rain shelter above the open fjord railway
 
-- **Output:** [10-07-03-fjord-railway-rain-pov.png](../../generated/10-specs/10-07-03-fjord-railway-rain-pov.png)
+- **Output:** [10-07-03-01-fjord-railway-rain-pov.png](../../generated/10-specs/10-07-03-01-fjord-railway-rain-pov.png)
 - **Placement:** Daily Closeups — External landscape requirement.
 - **Alt text:** From a sheltered ledge, a supported railway crosses a misty fjord while rain moves over open water and distant cliffs.
 - **Caption:** Daily Closeups sometimes leave the gigantic cave and place an ordinary pause in the exposed planetary landscape.
@@ -60,6 +76,14 @@ Create a direct first-person documentary photograph from beneath a small practic
 Apply **Everyday extraordinary**, **External landscape requirement**, **The railway as landscape** in [Transportation](../specs/06_TRANSPORTATION.md), and **Rainfall and monsoons** in [Planetary World](../specs/03_PLANETARY_WORLD.md#rainfall-and-monsoons). This is a supported external route; keep the railway connection and grade believable.
 
 ---
+
+### Variation 02
+
+- **Output:** [10-07-03-02-fjord-railway-rain-pov.png](../../generated/10-specs/10-07-03-02-fjord-railway-rain-pov.png)
+- **Review:** Featured. Featured. Both residents and the bridge share the frame. I steady the map while she moves the mugs.
+- **Attached references:** [me-face-10.png](../../framework/references/people/me-face-10.png), [me-body-08.png](../../framework/references/people/me-body-08.png), [her-face-00.png](../../framework/references/people/her-face-00.png), [her-body-04.png](../../framework/references/people/her-body-04.png), [me-her-body-04.png](../../framework/references/people/me-her-body-04.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Behind the shelter the scene opens onto a vast grey-green fjord between steep forested cliffs. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. An unposed shared moment sheltered from driving rain in a modest landing above the fjord. From a slightly oblique close spectator viewpoint, we, the adult women in the attached references, naturally give each other room around a small table. She holds down one corner of a paper map against the wind with one hand; I gently move two real ceramic mugs back under the straight shelter roof, true-to-life expressions and distinct bodies, plausible hands in separate areas. Travel clothes and modern technical rain layers suit the weather. Use the paired identity sheet for relative height and build. Under the eave we can see one engineered supported railway bridge with stable piers, its continuous parallel rails crossing the water with a visible destination on the far shore. Matte overcast light, silver rain outside, amber ambient under the roof, no floating track or illegible broken bridge.
 
 ## Output record
 

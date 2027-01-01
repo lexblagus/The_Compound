@@ -19,9 +19,12 @@ Together, the plans aim for agent-compatible source documents that also read as 
 - **[07 — Reference Charts and Expedition Revision](07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md)** — Organize references, specify train charts and prepare selected Expedition fixes for review.
 - **[08 — Expedition Continuity and Cabin Reference](08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md)** — Refine the Expedition cabin viewpoint before the next scene refresh, then apply continuity fixes and split the final gathering into arrival and workshop scenes.
 - **[09 — Daily Closeups Story Page and Image Refresh](09_DAILY_CLOSEUPS_STORY_AND_IMAGE_REFRESH.md)** — Read the [illustrated story](../stories/01-daily-closeups.md) and trace the refresh of all 20 prompts and photographs.
+- **[10 — New Variations for the Specs Illustrations](10_SPECS_IMAGE_VARIATIONS.md)** — Executed. The project uses single-row previews, and Series 10 contains 71 files across 52 subjects. The plan records the 14 new chapter selections.
 
 ## Order and dependencies
 
-Plan 01 established the chapter map. Plan 02 is complete: 52 selected chapter and exploratory illustrations are generated, embedded and indexed locally. Plan 03 is complete: generated-image folders and visual references now have linked catalogs. Plan 05 records 43 generated images across 43 audited prompts. Visual review remains open.
+Plan 01 established the chapter map. Plan 02 created 52 illustrations for the [Specs catalog](../../generated/10-specs/README.md). The specification currently features 49 of them. Plan 03 is complete: generated-image folders and visual references now have linked catalogs. Plan 05 records 43 generated images across 43 audited prompts. Visual review remains open.
 
-Plan 09 is complete and ready for review. The Daily Closeups catalog retains all 143 earlier images alongside 20 new story photographs and four alternate takes. The draft passages and images draw on the character, train and setting references developed for The Expedition.
+Plan 09 is complete and ready for review. The Daily Closeups catalog retains all 143 earlier images alongside 20 new story photographs and ten alternate takes. The draft passages and images draw on the character, train and setting references developed for The Expedition.
+
+Plan 10 draws on the illustrations from Plan 02 and the references refined in Plans 07–09. Its preview layout replaces the three-column convention introduced with the catalogs in Plan 03. Both stories and the master hero retain their selections.

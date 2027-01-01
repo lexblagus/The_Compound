@@ -19,6 +19,6 @@ The scene reveals detailed industrial engineering against irregular natural cave
 
 ### Reference guidance
 
-- Use [10-04-01 — Construction spider at a cave anchor](../../generated/10-specs/10-04-01-construction-spider-cave-work.png) for practical mechanical spider morphology and a clear anchor task; do not repeat that image's exact action or camera angle.
-- Use [10-02-03 — Underground Canopy](../../generated/10-specs/10-02-03-underground-canopy.png) for the relationship between cable-supported access and cave geology.
+- Use [10-04-01 — Construction spider at a cave anchor](../../generated/10-specs/10-04-01-01-construction-spider-cave-work.png) for practical mechanical spider morphology and a clear anchor task; do not repeat that image's exact action or camera angle.
+- Use [10-02-03 — Underground Canopy](../../generated/10-specs/10-02-03-01-underground-canopy.png) for the relationship between cable-supported access and cave geology.
 - Follow [07 · Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) for cable maintenance, task-built spider design and non-anthropomorphism. Follow [06 · Transportation](../specs/06_TRANSPORTATION.md#transportation-and-parking) for supported mini-train routes.

@@ -26,7 +26,7 @@
 
 ## Core Thesis
 
-![A monumental concrete habitat grows from a steep tropical mountain, with level terraces, bridges, and jungle-covered rock.](../../generated/10-specs/10-02-01-mountain-integrated-architecture.png)
+![A monumental concrete habitat grows from a steep tropical mountain, with level terraces, bridges, and jungle-covered rock.](../../generated/10-specs/10-02-01-01-mountain-integrated-architecture.png)
 
 *The Compound’s permanent structure merges with the mountain; its terraces and routes follow engineered levels rather than the raw slope.*
 
@@ -56,9 +56,9 @@ This skeleton is permanent.
 
 ### Interchangeable modules
 
-![A low industrial module tram aligns a standardized room module with a bay in a concrete-and-rock transfer corridor.](../../generated/10-specs/10-02-02-interchangeable-module-transfer.png)
+![A glazed room approaches an empty module bay at the same level as the receiver rails and beside an exposed service interface.](../../generated/10-specs/10-02-02-02-interchangeable-module-transfer.png)
 
-*The permanent structural grid stays in place while standardized rooms can be disconnected, moved, and installed elsewhere.*
+*The permanent frame and the receiving bay remain in place as the room aligns with them.*
 
 Inside that permanent framework are standardized, interchangeable modules.
 
@@ -90,10 +90,9 @@ This distinction is crucial.
 
 ## Modular Logic
 
-![A room module moves through a mountain transfer hall with clear rail bays, lifts and inspection access.](../../generated/10-specs/10-02-05-modular-transfer-hall.png)
+![From a guarded walkway, an interchangeable room on a rail sled approaches a lift in a tall rock-cut hall.](../../generated/10-specs/10-02-05-02-modular-transfer-hall.png)
 
-
-*This visualizes a possible transfer hall; the specific layout remains exploratory in chapter 11.*
+*A room approaches a level lift in one possible transfer hall. The hall layout remains exploratory in chapter 11.*
 [Prompt](../prompts/10-02-architecture-and-sites.md#10-02-05)
 
 The modular system should feel physically possible.
@@ -285,7 +284,7 @@ They should disappear into darkness and imply an underground world extending far
 
 ### Roof-open chambers and inhabited districts
 
-![A populated cave district gathers around a broad natural roof opening with terraces and supported routes.](../../generated/10-specs/10-02-06-cenote-social-compound.png)
+![A populated cave district gathers around a broad natural roof opening with terraces and supported routes.](../../generated/10-specs/10-02-06-01-cenote-social-compound.png)
 
 
 *Roof-open chambers can combine cave geology, daylight and social life.*
@@ -361,7 +360,7 @@ The built environment should visibly dissolve into the geological environment. I
 
 ## Technical Aquatic Facilities / Poolrooms
 
-![A deep rectangular engineering test pool sits within a quiet, maintained concrete chamber inside the mountain.](../../generated/10-specs/10-02-04-technical-poolrooms.png)
+![A deep rectangular engineering test pool sits within a quiet, maintained concrete chamber inside the mountain.](../../generated/10-specs/10-02-04-01-technical-poolrooms.png)
 
 *The Poolrooms are technical testing spaces with geometric water, service access and maintained equipment—not resort pools.*
 
@@ -447,7 +446,7 @@ Avoid giant continuous inclined floors where objects would realistically slide d
 
 ## The Underground Canopy — Suspended Cave Infrastructure
 
-![Cable-supported bridges and level platforms cling to rock anchors across a vast natural cave chamber.](../../generated/10-specs/10-02-03-underground-canopy.png)
+![Cable-supported bridges and level platforms cling to rock anchors across a vast natural cave chamber.](../../generated/10-specs/10-02-03-01-underground-canopy.png)
 
 *A selective suspended network makes one enormous cave chamber accessible while leaving the geology dominant.*
 

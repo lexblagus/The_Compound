@@ -2,7 +2,7 @@
 
 - **Source chapter:** [09 — Visual Language](../specs/09_VISUAL_LANGUAGE.md)
 - **Prompt role:** Visual demonstrations of the chapter's image principles; not new world canon.
-- **Set:** Three independent photographs. These are deliberately distinct examples, not three versions of the canonical hero image.
+- **Set:** Five distinct subjects demonstrating different principles of visual language.
 
 ## Shared visual direction
 
@@ -13,7 +13,7 @@ Cinematic photographic realism, credible camera placement, tactile material resp
 <a id="10-06-01"></a>
 ## 10-06-01 — The Compound as one machine for living
 
-- **Output:** [10-06-01-compound-visual-hero.png](../../generated/10-specs/10-06-01-compound-visual-hero.png)
+- **Output:** [10-06-01-01-compound-visual-hero.png](../../generated/10-specs/10-06-01-01-compound-visual-hero.png)
 - **Placement:** Visual Language chapter opener; an illustrative overview, distinct from the canonical master hero.
 - **Alt text:** A continuous view links tropical landscape, intimate home, workshops, railway and deep mountain caves.
 - **Caption:** The visual flow moves from home through making and infrastructure toward wilderness.
@@ -31,7 +31,7 @@ Apply **Composition of the Canonical Hero View**, **Materials**, **Lighting**, *
 <a id="10-06-02"></a>
 ## 10-06-02 — The material and light gradient
 
-- **Output:** [10-06-02-material-and-light-gradient.png](../../generated/10-specs/10-06-02-material-and-light-gradient.png)
+- **Output:** [10-06-02-01-material-and-light-gradient.png](../../generated/10-specs/10-06-02-01-material-and-light-gradient.png)
 - **Placement:** Visual Language — Materials and Lighting.
 - **Alt text:** A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.
 - **Caption:** The project’s visual gradient moves through motivated light and material changes, not artificial effects.
@@ -49,7 +49,7 @@ Apply **Materials**, **Lighting**, **Cinematic rendering**, and **Atmospheric mo
 <a id="10-06-03"></a>
 ## 10-06-03 — Intimate human scale inside monumental space
 
-- **Output:** [10-06-03-intimacy-and-scale.png](../../generated/10-specs/10-06-03-intimacy-and-scale.png)
+- **Output:** [10-06-03-01-intimacy-and-scale.png](../../generated/10-specs/10-06-03-01-intimacy-and-scale.png)
 - **Placement:** The Desired Emotional Quality; Structural Scale and Human Detail.
 - **Alt text:** A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.
 - **Caption:** Personal traces make an enormous engineered environment feel inhabited rather than corporate.
@@ -70,7 +70,7 @@ Apply **Structural scale and human detail**, **The Desired Emotional Quality**, 
 <a id="10-06-04"></a>
 ## 10-06-04 — Wardrobe diversity in an ordinary public place
 
-- **Output:** [10-06-04-diverse-public-wardrobe.png](../../generated/10-specs/10-06-04-diverse-public-wardrobe.png)
+- **Output:** [10-06-04-01-diverse-public-wardrobe.png](../../generated/10-specs/10-06-04-01-diverse-public-wardrobe.png)
 - **Placement:** 09 · Visual Language — People and clothing.
 - **Alt text:** A diverse group in a public railway hall wears practical clothing from varied eras, functions and color palettes.
 - **Caption:** Ordinary public life includes varied personal styles, from simple daily clothes to occasional elegance.
@@ -85,10 +85,18 @@ Apply **People**, **Clothing and fashion**, **Visual Density**, and **Cross-gene
 
 ---
 
+### Variation 02
+
+- **Output:** [10-06-04-02-diverse-public-wardrobe.png](../../generated/10-specs/10-06-04-02-diverse-public-wardrobe.png)
+- **Review:** Alternate. Alternate. The concourse and activity are vivid, while variation 01 offers a wider range of clothing colors and silhouettes.
+- **Attached references:** [10-06-04-01-diverse-public-wardrobe.png](../../generated/10-specs/10-06-04-01-diverse-public-wardrobe.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Two streams of local residents cross wide fixed pedestrian routes in a cave-fjord concourse just after rain. Show a clear range of adult genders, ages, silhouettes and materials, cyclists walking their bikes, a trader in a practical apron and school-aged pedestrians in ordinary clothes with adult family. Invent local people. Individual outfits feel used and chosen, with layered knit, waterproof coat, structured dress, long skirt, workwear and occasional elegant tailoring, in browns, subdued greens, ochre, rust and burgundy. Natural walking patterns and candid glances, nobody looking at camera. Amber lamps on textured stone and restrained wet reflections, broad level concourse, rectangular architectural lines. If shop tracks are glimpsed, they are recessed flush outside main crossing path. No crowd clones or theatre uniforms.
+
 <a id="10-06-05"></a>
 ## 10-06-05 — A distant railway in atmospheric weather
 
-- **Output:** [10-06-05-atmospheric-fjord-railway.png](../../generated/10-specs/10-06-05-atmospheric-fjord-railway.png)
+- **Output:** [10-06-05-01-atmospheric-fjord-railway.png](../../generated/10-specs/10-06-05-01-atmospheric-fjord-railway.png)
 - **Placement:** 09 · Visual Language — Atmospheric mood and structural scale.
 - **Alt text:** A supported railway crosses a distant fjord beneath layered cloud while small human details anchor the foreground.
 - **Caption:** Scale and atmosphere emerge from real landscape, motivated light and clear infrastructure.
@@ -109,3 +117,5 @@ Apply **Atmospheric mood**, **Structural scale and human detail**, **Lighting**,
 | 10-06-01 | Compound visual flow | Hero composition; density; materials | Chapter opener |
 | 10-06-02 | Material/light gradient | Materials; lighting; cinematic rendering | Visual treatment |
 | 10-06-03 | Intimacy and scale | Structural scale; emotional quality | Human detail |
+| 10-06-04 | Public wardrobe diversity | Wardrobe diversity | Visual treatment |
+| 10-06-05 | Fjord railway in layered weather | Atmosphere and scale | Visual treatment |

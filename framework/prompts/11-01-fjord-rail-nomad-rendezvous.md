@@ -22,7 +22,7 @@ The mood is welcoming and anticipatory rather than a crowded festival. The saloo
 ### Reference guidance
 
 - Use [04-02-01 — Rainforest Railway Civilization](../../generated/04-world-overview-rail-nomads-and-canopy/04-02-01-Rainforest%20Railway%20Civilization.png) only as a precedent for mobile communities in a planetary landscape; do not copy its tropical setting or composition.
-- Use [10-03-03 — Mobile homes at a scenic siding](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png) for the distinction between a mobile home carrier and an ordinary passenger train, while preserving the exact 06 · Transportation dimensions above.
+- Use [10-03-03 — Mobile homes at a scenic siding](../../generated/10-specs/10-03-03-01-mobile-homes-scenic-siding.png) for the distinction between a mobile home carrier and an ordinary passenger train, while preserving the exact 06 · Transportation dimensions above.
 - Attach [me-face-10](../references/people/me-face-10.png) and [her-face-00](../references/people/her-face-00.png) for our current identities. Use [me-body-08](../references/people/me-body-08.png) for my body proportions and slightly slimmer arms; use [me-her-body-04](../references/people/me-her-body-04.png) only for our relative build and 3 cm height difference. Do not copy studio backgrounds, clothing, poses, or lighting.
 - Apply the transportation chapter's continuous paired-track, separate-gauge, level-platform, and supported-track guidance. The large carrier is stopped for boarding; do not depict people transferring between moving trains.
 - Apply the people chapter's clothing diversity and the visual-language chapter's grounded documentary approach. This scene explores one social occasion and does not establish a universal dress code.

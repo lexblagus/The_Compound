@@ -10,23 +10,37 @@ These are the current canonical visual references. Earlier generations remain in
 
 ## Identity, proportions and scale
 
-| Me · face and makeup | Me · body proportions | Me · scale silhouette |
-|---|---|---|
-| <a href="people/me-face-10.png"><img src="people/me-face-10.png" alt="Current face identity and makeup guide: cherry-red hair, dark-brown eyes and opaque matte-black eyeliner." width="260"></a><br><small><a href="people/me-face-10.png">me-face-10.png</a></small> | <a href="people/me-body-08.png"><img src="people/me-body-08.png" alt="Current body-proportion guide with the approved slender build and slightly slimmer arms." width="260"></a><br><small><a href="people/me-body-08.png">me-body-08.png</a></small> | <a href="people/me-shadow-01.png"><img src="people/me-shadow-01.png" alt="Featureless 1.8 m scale silhouette derived from me-body-08." width="220"></a><br><small><a href="people/me-shadow-01.png">me-shadow-01.png</a></small> |
+<table class="image-preview-row" dir="rtl">
+<caption>Identity, proportions and scale</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Me · face and makeup</strong><br><a href="people/me-face-10.png"><img src="people/me-face-10.png" alt="Current face identity and makeup guide: cherry-red hair, dark-brown eyes and opaque matte-black eyeliner." width="260"></a><br><small><a href="people/me-face-10.png">me-face-10.png</a></small></td>
+<td dir="ltr"><strong>Me · body proportions</strong><br><a href="people/me-body-08.png"><img src="people/me-body-08.png" alt="Current body-proportion guide with the approved slender build and slightly slimmer arms." width="260"></a><br><small><a href="people/me-body-08.png">me-body-08.png</a></small></td>
+<td dir="ltr"><strong>Me · scale silhouette</strong><br><a href="people/me-shadow-01.png"><img src="people/me-shadow-01.png" alt="Featureless 1.8 m scale silhouette derived from me-body-08." width="220"></a><br><small><a href="people/me-shadow-01.png">me-shadow-01.png</a></small></td>
+</tr></tbody>
+</table>
 
 <a id="her"></a>
 
-| Her · face identity | Her · body proportions | Together · relative build |
-|---|---|---|
-| <a href="people/her-face-00.png"><img src="people/her-face-00.png" alt="Current face identity guide for her." width="240"></a><br><small><a href="people/her-face-00.png">her-face-00.png</a></small> | <a href="people/her-body-04.png"><img src="people/her-body-04.png" alt="Current body-proportion guide for her." width="240"></a><br><small><a href="people/her-body-04.png">her-body-04.png</a></small> | <a href="people/me-her-body-04.png"><img src="people/me-her-body-04.png" alt="Current paired body guide, showing similar builds and a 3 cm height difference." width="260"></a><br><small><a href="people/me-her-body-04.png">me-her-body-04.png</a></small> |
+<table class="image-preview-row" dir="rtl">
+<caption>Identity, proportions and scale</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Her · face identity</strong><br><a href="people/her-face-00.png"><img src="people/her-face-00.png" alt="Current face identity guide for her." width="240"></a><br><small><a href="people/her-face-00.png">her-face-00.png</a></small></td>
+<td dir="ltr"><strong>Her · body proportions</strong><br><a href="people/her-body-04.png"><img src="people/her-body-04.png" alt="Current body-proportion guide for her." width="240"></a><br><small><a href="people/her-body-04.png">her-body-04.png</a></small></td>
+<td dir="ltr"><strong>Together · relative build</strong><br><a href="people/me-her-body-04.png"><img src="people/me-her-body-04.png" alt="Current paired body guide, showing similar builds and a 3 cm height difference." width="260"></a><br><small><a href="people/me-her-body-04.png">me-her-body-04.png</a></small></td>
+</tr></tbody>
+</table>
 
 Use the individual face sheets for identity. Use the paired sheet only for relative build and height: 1.80 m for me and 1.77 m for her.
 
 ## Style references
 
-| Flexible city and business wardrobe | Technical clothing and equipment |
-|---|---|
-| <a href="people/me-wardrobe-06.png"><img src="people/me-wardrobe-06.png" alt="Current flexible wardrobe style guide, with dresses and separates from mild weather to tropical warmth." width="380"></a><br><small><a href="people/me-wardrobe-06.png">me-wardrobe-06.png</a></small><br><small>Style guide, not a fixed wardrobe.</small> | <a href="people/me-technical-gear-04.png"><img src="people/me-technical-gear-04.png" alt="Current six-look technical guide: dry caving, cave diving, sand trekking, tropical trekking, vertical work and industrial workwear." width="380"></a><br><small><a href="people/me-technical-gear-04.png">me-technical-gear-04.png</a></small><br><small>Choose equipment for the actual activity.</small> |
+<table class="image-preview-row" dir="rtl">
+<caption>Style references</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Flexible city and business wardrobe</strong><br><a href="people/me-wardrobe-06.png"><img src="people/me-wardrobe-06.png" alt="Current flexible wardrobe style guide, with dresses and separates from mild weather to tropical warmth." width="380"></a><br><small><a href="people/me-wardrobe-06.png">me-wardrobe-06.png</a></small><br><small>Style guide, not a fixed wardrobe.</small></td>
+<td dir="ltr"><strong>Technical clothing and equipment</strong><br><a href="people/me-technical-gear-04.png"><img src="people/me-technical-gear-04.png" alt="Current six-look technical guide: dry caving, cave diving, sand trekking, tropical trekking, vertical work and industrial workwear." width="380"></a><br><small><a href="people/me-technical-gear-04.png">me-technical-gear-04.png</a></small><br><small>Choose equipment for the actual activity.</small></td>
+</tr></tbody>
+</table>
 
 The wardrobe sheet is a flexible style guide, not a fixed uniform. Victorian and boho elements may appear occasionally but are not default. The technical sheet covers six activity-specific looks; it does not define ordinary city or social clothing.
 

@@ -12,11 +12,16 @@ The canon joins three scales: the personal Compound; a habitable, environmentall
 
 These existing images summarize the overview's three connected scales and subjects; detailed rules remain in the linked chapters.
 
-| Concept and shared production | Planetary setting | Turnstiles and time |
-|---|---|---|
-| ![People collect useful goods beside autonomous production and repair equipment.](../../generated/10-specs/10-01-02-shared-autonomous-production.png) | ![Two moons above a mountain-and-coast landscape.](../../generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png) | ![A one-person turnstile receiving buffer in a controlled station.](../../generated/10-specs/10-01-03-turnstile-receiving-buffer.png) |
+<table class="image-preview-row" dir="rtl">
+<caption>World and Society overview</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Concept and shared production</strong><br><a href="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png"><img src="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png" alt="People collect useful goods beside autonomous production and repair equipment."></a><br><small><code>10-01-02-01-shared-autonomous-production.png</code></small></td>
+<td dir="ltr"><strong>Planetary setting</strong><br><a href="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png"><img src="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png" alt="Two moons above a mountain-and-coast landscape."></a><br><small><code>10-01-04-01-two-moons-over-the-habitable-world.png</code></small></td>
+<td dir="ltr"><strong>Turnstiles and time</strong><br><a href="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png"><img src="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png" alt="A one-person turnstile receiving buffer in a controlled station."></a><br><small><code>10-01-03-01-turnstile-receiving-buffer.png</code></small></td>
+</tr></tbody>
+</table>
 
-![A humid tropical watershed descends through forest and waterfalls toward the coast.](../../generated/10-specs/10-01-01-habitable-tropical-mountain-world.png)
+![A humid tropical watershed descends through forest and waterfalls toward the coast.](../../generated/10-specs/10-01-01-01-habitable-tropical-mountain-world.png)
 
 ## Related canon chapters
 

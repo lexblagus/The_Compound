@@ -28,7 +28,7 @@ Potential exploration subjects include:
 
 ### A. The Modular Transfer Hall / Transfer Terminal
 
-![A module moves through a mountain transfer hall between supported rail bays, service platforms and a freight lift.](../../generated/10-specs/10-08-01-modular-transfer-hall-transfer-terminal.png)
+![A module moves through a mountain transfer hall between supported rail bays, service platforms and a freight lift.](../../generated/10-specs/10-08-01-01-modular-transfer-hall-transfer-terminal.png)
 
 *Visual exploration only; [prompt 10-08-01](../prompts/10-08-future-explorations.md#10-08-01); this proposal remains provisional.*
 
@@ -352,7 +352,7 @@ Purpose: establish the physical logistics system that allows The Compound's inte
 
 ### B. The Electronics Quarter
 
-![An electronics lab combines precision benches, test instruments and organized component storage.](../../generated/10-specs/10-08-02-electronics-quarter.png)
+![An electronics lab combines precision benches, test instruments and organized component storage.](../../generated/10-specs/10-08-02-01-electronics-quarter.png)
 
 *Visual exploration only; [prompt 10-08-02](../prompts/10-08-future-explorations.md#10-08-02); this proposal remains provisional.*
 
@@ -362,7 +362,7 @@ Purpose: explore precision engineering and the obsessive organization of small p
 
 ### C. The Metalworking / Fabrication Bay
 
-![A heavy fabrication bay brings machining, welding, material stock and rail logistics together.](../../generated/10-specs/10-08-03-metalworking-fabrication-bay.png)
+![A heavy fabrication bay brings machining, welding, material stock and rail logistics together.](../../generated/10-specs/10-08-03-01-metalworking-fabrication-bay.png)
 
 *Visual exploration only; [prompt 10-08-03](../prompts/10-08-future-explorations.md#10-08-03); this proposal remains provisional.*
 
@@ -372,7 +372,7 @@ Purpose: explore the heavy industrial heart of The Compound.
 
 ### D. The Fashion / Sewing Module
 
-![Makers work among cutting tables, sewing machines, dress forms and varied fabrics.](../../generated/10-specs/10-08-04-fashion-sewing-module.png)
+![Makers work among cutting tables, sewing machines, dress forms and varied fabrics.](../../generated/10-specs/10-08-04-01-fashion-sewing-module.png)
 
 *Visual exploration only; [prompt 10-08-04](../prompts/10-08-future-explorations.md#10-08-04); this proposal remains provisional.*
 
@@ -382,7 +382,7 @@ Purpose: explore the contrast between industrial architecture and fashion/design
 
 ### E. The Adventure Base
 
-![An expedition base connects organized cave and climbing equipment with a forest trail.](../../generated/10-specs/10-08-05-adventure-base.png)
+![An expedition base connects organized cave and climbing equipment with a forest trail.](../../generated/10-specs/10-08-05-01-adventure-base.png)
 
 *Visual exploration only; [prompt 10-08-05](../prompts/10-08-future-explorations.md#10-08-05); this proposal remains provisional.*
 
@@ -392,7 +392,7 @@ Purpose: establish the direct transition from domestic life to wilderness explor
 
 ### F. The Caves
 
-![A bounded cave chamber with a roof opening connects to smaller natural passages and an engineered access gallery.](../../generated/10-specs/10-08-06-caves.png)
+![A bounded cave chamber with a roof opening connects to smaller natural passages and an engineered access gallery.](../../generated/10-specs/10-08-06-01-caves.png)
 
 *Visual exploration only; [prompt 10-08-06](../prompts/10-08-future-explorations.md#10-08-06); this proposal remains provisional.*
 
@@ -402,7 +402,7 @@ Purpose: explore the subterranean world and its mysterious depth.
 
 ### G. The Poolrooms
 
-![A geometric technical pool sits inside a maintained concrete chamber deep in the mountain.](../../generated/10-specs/10-08-07-poolrooms.png)
+![A geometric technical pool sits inside a maintained concrete chamber deep in the mountain.](../../generated/10-specs/10-08-07-01-poolrooms.png)
 
 *Visual exploration only; [prompt 10-08-07](../prompts/10-08-future-explorations.md#10-08-07); this proposal remains provisional.*
 
@@ -412,7 +412,7 @@ Purpose: explore the uncanny beauty of geometric underwater spaces.
 
 ### H. The Hydroelectric Cascades
 
-![Water descends through reinforced channels and visible turbine halls into the lower watershed.](../../generated/10-specs/10-08-08-hydroelectric-cascades.png)
+![Water descends through reinforced channels and visible turbine halls into the lower watershed.](../../generated/10-specs/10-08-08-01-hydroelectric-cascades.png)
 
 *Visual exploration only; [prompt 10-08-08](../prompts/10-08-future-explorations.md#10-08-08); this proposal remains provisional.*
 
@@ -422,7 +422,7 @@ Purpose: show how the Compound generates power from the mountain.
 
 ### I. The Library
 
-![A quiet library with books and drawing tables overlooks railway galleries and workshops.](../../generated/10-specs/10-08-09-library.png)
+![A quiet library with books and drawing tables overlooks railway galleries and workshops.](../../generated/10-specs/10-08-09-01-library.png)
 
 *Visual exploration only; [prompt 10-08-09](../prompts/10-08-future-explorations.md#10-08-09); this proposal remains provisional.*
 
@@ -432,7 +432,7 @@ Purpose: explore the intellectual side of the owner.
 
 ### J. The Wardrobe / Makeup Room
 
-![A private room combines mirrors, useful lighting, cosmetics, shoes and an organized range of clothing.](../../generated/10-specs/10-08-10-wardrobe-makeup-room.png)
+![A private room combines mirrors, useful lighting, cosmetics, shoes and an organized range of clothing.](../../generated/10-specs/10-08-10-01-wardrobe-makeup-room.png)
 
 *Visual exploration only; [prompt 10-08-10](../prompts/10-08-future-explorations.md#10-08-10); this proposal remains provisional.*
 
@@ -442,7 +442,7 @@ Purpose: explore the intimate and feminine side of the Compound.
 
 ### K. The Garage and Vehicle Deck
 
-![A vehicle deck holds a few distinct personal vehicles, bicycles, repair tools and railway access.](../../generated/10-specs/10-08-11-garage-vehicle-deck.png)
+![A vehicle deck holds a few distinct personal vehicles, bicycles, repair tools and railway access.](../../generated/10-specs/10-08-11-01-garage-vehicle-deck.png)
 
 *Visual exploration only; [prompt 10-08-11](../prompts/10-08-future-explorations.md#10-08-11); this proposal remains provisional.*
 
@@ -452,7 +452,7 @@ Purpose: establish personal mobility within the Compound.
 
 ### L. The Deep Infrastructure
 
-![A maintained service corridor reveals rail, lifts, water pipes, power and ventilation systems.](../../generated/10-specs/10-08-12-deep-infrastructure.png)
+![A maintained service corridor reveals rail, lifts, water pipes, power and ventilation systems.](../../generated/10-specs/10-08-12-01-deep-infrastructure.png)
 
 *Visual exploration only; [prompt 10-08-12](../prompts/10-08-future-explorations.md#10-08-12); this proposal remains provisional.*
 
@@ -462,7 +462,7 @@ Purpose: explore the hidden machinery of the building.
 
 ### M. The Exterior Geometric Playground
 
-![Concrete stairs, terraces and angular platforms merge with exposed rock, vegetation and open sky.](../../generated/10-specs/10-08-13-exterior-geometric-playground.png)
+![Concrete stairs, terraces and angular platforms merge with exposed rock, vegetation and open sky.](../../generated/10-specs/10-08-13-01-exterior-geometric-playground.png)
 
 *Visual exploration only; [prompt 10-08-13](../prompts/10-08-future-explorations.md#10-08-13); this proposal remains provisional.*
 
@@ -472,7 +472,7 @@ Purpose: explore the parts of the building that exist simply because its archite
 
 ### N. The Private Mini-Cinema
 
-![An intimate stepped cinema has warm wood, individual seats, cushions and discreet projection equipment.](../../generated/10-specs/10-08-14-private-mini-cinema.png)
+![An intimate stepped cinema has warm wood, individual seats, cushions and discreet projection equipment.](../../generated/10-specs/10-08-14-01-private-mini-cinema.png)
 
 *Visual exploration only; [prompt 10-08-14](../prompts/10-08-future-explorations.md#10-08-14); this proposal remains provisional.*
 
@@ -486,66 +486,92 @@ Purpose: explore the owner's passion for cinema and the quiet domestic character
 
 Rail nomadism, moving homes, shared carriers, visits aboard a moving carrier, and synchronized mini-train docking to a moving carrier are established in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-side-transfers). These images explore one possible social event and its visual setting; a party aboard a carrier is not a new universal rule or dress code. The lower-side view illustrates the canon docking system, not a new transfer procedure.
 
-| Fjord-side arrival | Gathering in motion | Saloon portrait |
-|---|---|---|
-| <a href="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png" alt="Guests arrive in mini-trains at a stopped carrier's fjord-side saloon." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png" alt="A social gathering travels inside a large carrier crossing a dry highland steppe." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png" alt="A close portrait of me inside the moving saloon, with her in the background." width="240"></a> |
-| *Visual exploration only; [prompt 11-01](../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01).* | *Visual exploration only; [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* | *Visual exploration only; [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* |
+<table class="image-preview-row" dir="rtl">
+<caption>O. Rail Nomad Gatherings</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Fjord-side arrival</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-01-fjord-rail-nomad-rendezvous.png" alt="Guests arrive in mini-trains at a stopped carrier's fjord-side saloon." width="240"></a><br><small><code>11-01-01-fjord-rail-nomad-rendezvous.png</code></small><br><em>Visual exploration only; <a href="../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01">prompt 11-01</a>.</em></td>
+<td dir="ltr"><strong>Gathering in motion</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-01-steppe-gathering-in-motion.png" alt="A social gathering travels inside a large carrier crossing a dry highland steppe." width="240"></a><br><small><code>11-02-01-steppe-gathering-in-motion.png</code></small><br><em>Visual exploration only; <a href="../prompts/11-02-steppe-gathering-in-motion.md#11-02">prompt 11-02</a>.</em></td>
+<td dir="ltr"><strong>Saloon portrait</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-01-saloon-portrait-in-motion.png" alt="A close portrait of me inside the moving saloon, with her in the background." width="240"></a><br><small><code>11-03-01-saloon-portrait-in-motion.png</code></small><br><em>Visual exploration only; <a href="../prompts/11-03-saloon-portrait-in-motion.md#11-03">prompt 11-03</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 11-01 · Fjord-side arrival variations
 
-| Fjord arrival · 02 | Fjord arrival · 03 |
-|---|---|
-| <a href="../../generated/11-rail-nomad-gatherings/11-01-02-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-02-fjord-rail-nomad-rendezvous.png" alt="Guests gather beside the warm saloon as mini-trains arrive at a fjord stop." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-01-03-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-03-fjord-rail-nomad-rendezvous.png" alt="A stopped saloon carrier and arriving mini-trains sit beside a broad, misty fjord." width="240"></a> |
-| *Variation of [prompt 11-01](../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01).* | *Variation of [prompt 11-01](../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01).* |
+<table class="image-preview-row" dir="rtl">
+<caption>11-01 · Fjord-side arrival variations</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Fjord arrival · 03</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-01-03-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-03-fjord-rail-nomad-rendezvous.png" alt="A stopped saloon carrier and arriving mini-trains sit beside a broad, misty fjord." width="240"></a><br><small><code>11-01-03-fjord-rail-nomad-rendezvous.png</code></small><br><em>Variation of <a href="../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01">prompt 11-01</a>.</em></td>
+<td dir="ltr"><strong>Fjord arrival · 02</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-01-02-fjord-rail-nomad-rendezvous.png"><img src="../../generated/11-rail-nomad-gatherings/11-01-02-fjord-rail-nomad-rendezvous.png" alt="Guests gather beside the warm saloon as mini-trains arrive at a fjord stop." width="240"></a><br><small><code>11-01-02-fjord-rail-nomad-rendezvous.png</code></small><br><em>Variation of <a href="../prompts/11-01-fjord-rail-nomad-rendezvous.md#11-01">prompt 11-01</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 11-02 · Mini-trains approaching beneath the freight deck
 
 These variations show one-person mini-trains approaching the dedicated 1.25 m-gauge mini-train approach and side receiving ramp beside the large carrier. The synchronized dock and passenger-safety rules are defined in [06 · Transportation](06_TRANSPORTATION.md#module-trams-large-carriers-and-side-transfers); the generated views are not technical references for the exact docking interface.
 
-| Side arrival · 02 | Side arrival · 03 |
-|---|---|
-| <a href="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png" alt="A one-person mini-train approaches along a lower guideway beside the moving freight carrier." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png" alt="Mini-trains travel beside and below the freight platform on a separate supported rail pair." width="240"></a> |
-| *Variation of [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* | *Variation of [prompt 11-02](../prompts/11-02-steppe-gathering-in-motion.md#11-02).* |
+<table class="image-preview-row" dir="rtl">
+<caption>11-02 · Mini-trains approaching beneath the freight deck</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Side arrival · 03</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-03-steppe-side-arrival.png" alt="Mini-trains travel beside and below the freight platform on a separate supported rail pair." width="240"></a><br><small><code>11-02-03-steppe-side-arrival.png</code></small><br><em>Variation of <a href="../prompts/11-02-steppe-gathering-in-motion.md#11-02">prompt 11-02</a>.</em></td>
+<td dir="ltr"><strong>Side arrival · 02</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png"><img src="../../generated/11-rail-nomad-gatherings/11-02-02-steppe-side-arrival.png" alt="A one-person mini-train approaches along a lower guideway beside the moving freight carrier." width="240"></a><br><small><code>11-02-02-steppe-side-arrival.png</code></small><br><em>Variation of <a href="../prompts/11-02-steppe-gathering-in-motion.md#11-02">prompt 11-02</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 11-03 · Wider saloon portraits
 
 These variations frame me as part of the shared saloon, with the room, other travelers, and passing landscape visible. The wardrobe guidance favors a well-cut dress and excludes boho styling.
 
-| Saloon setting · 02 | Saloon setting · 03 |
-|---|---|
-| <a href="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png" alt="Me in a well-cut dress inside the moving saloon, with its travelers and windowed interior in view." width="240"></a> | <a href="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png" alt="A wider view of me in a dress within the shared saloon as the tropical valley passes outside." width="240"></a> |
-| *Variation of [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* | *Variation of [prompt 11-03](../prompts/11-03-saloon-portrait-in-motion.md#11-03).* |
+<table class="image-preview-row" dir="rtl">
+<caption>11-03 · Wider saloon portraits</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Saloon setting · 03</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-03-saloon-dress-and-environment.png" alt="A wider view of me in a dress within the shared saloon as the tropical valley passes outside." width="240"></a><br><small><code>11-03-03-saloon-dress-and-environment.png</code></small><br><em>Variation of <a href="../prompts/11-03-saloon-portrait-in-motion.md#11-03">prompt 11-03</a>.</em></td>
+<td dir="ltr"><strong>Saloon setting · 02</strong><br><a href="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png"><img src="../../generated/11-rail-nomad-gatherings/11-03-02-saloon-dress-and-environment.png" alt="Me in a well-cut dress inside the moving saloon, with its travelers and windowed interior in view." width="240"></a><br><small><code>11-03-02-saloon-dress-and-environment.png</code></small><br><em>Variation of <a href="../prompts/11-03-saloon-portrait-in-motion.md#11-03">prompt 11-03</a>.</em></td>
+</tr></tbody>
+</table>
 
 ### P. Spider-Suspended Cave Canopy
 
 The [Underground Canopy](06_TRANSPORTATION.md#transportation-and-parking) and spider construction ecology are established concepts. This proposal explores a particular multi-level cable network and a suspended mini-train route across connected natural chambers, passages, and engineered tunnels. The cantilever-like rail extension is an image study only; it does not set new span lengths, cable specifications, or track dimensions.
 
-| Cave platform network | Suspended mini-train crossing | Cable maintenance |
-|---|---|---|
-| <a href="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png" alt="Several cable-supported platforms connect bounded cave chambers, with spiders installing anchors." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png"><img src="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png" alt="A single-person mini-train follows supported paired rails from a cave chamber into a tunnel." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png" alt="A task-built spider robot adjusts a tensioner at a cave-platform cable anchor." width="240"></a> |
-| *Visual exploration only; [prompt 12-01](../prompts/12-01-spider-suspended-canopy-network.md#12-01).* | *Visual exploration only; [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* | *Visual exploration only; [prompt 12-03](../prompts/12-03-spider-cable-maintenance.md#12-03).* |
+<table class="image-preview-row" dir="rtl">
+<caption>P. Spider-Suspended Cave Canopy</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Cave platform network</strong><br><a href="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-01-spider-suspended-canopy-network.png" alt="Several cable-supported platforms connect bounded cave chambers, with spiders installing anchors." width="240"></a><br><small><code>12-01-01-spider-suspended-canopy-network.png</code></small><br><em>Visual exploration only; <a href="../prompts/12-01-spider-suspended-canopy-network.md#12-01">prompt 12-01</a>.</em></td>
+<td dir="ltr"><strong>Suspended mini-train crossing</strong><br><a href="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png"><img src="../../generated/12-spider-suspended-canopy/12-02-01-suspended-mini-train-crossing.png" alt="A single-person mini-train follows supported paired rails from a cave chamber into a tunnel." width="240"></a><br><small><code>12-02-01-suspended-mini-train-crossing.png</code></small><br><em>Visual exploration only; <a href="../prompts/12-02-suspended-mini-train-crossing.md#12-02">prompt 12-02</a>.</em></td>
+<td dir="ltr"><strong>Cable maintenance</strong><br><a href="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png" alt="A task-built spider robot adjusts a tensioner at a cave-platform cable anchor." width="240"></a><br><small><code>12-03-01-spider-cable-maintenance.png</code></small><br><em>Visual exploration only; <a href="../prompts/12-03-spider-cable-maintenance.md#12-03">prompt 12-03</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 12-01 · Suspended platform-network variations
 
-| Canopy network · 02 | Canopy network · 03 |
-|---|---|
-| <a href="../../generated/12-spider-suspended-canopy/12-01-02-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-02-spider-suspended-canopy-network.png" alt="Cable-supported cave platforms, rail route and construction spiders span connected rock chambers." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-01-03-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-03-spider-suspended-canopy-network.png" alt="A layered suspended platform network and mini-train route cross a bounded cave system." width="240"></a> |
-| *Variation of [prompt 12-01](../prompts/12-01-spider-suspended-canopy-network.md#12-01).* | *Variation of [prompt 12-01](../prompts/12-01-spider-suspended-canopy-network.md#12-01).* |
+<table class="image-preview-row" dir="rtl">
+<caption>12-01 · Suspended platform-network variations</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Canopy network · 03</strong><br><a href="../../generated/12-spider-suspended-canopy/12-01-03-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-03-spider-suspended-canopy-network.png" alt="A layered suspended platform network and mini-train route cross a bounded cave system." width="240"></a><br><small><code>12-01-03-spider-suspended-canopy-network.png</code></small><br><em>Variation of <a href="../prompts/12-01-spider-suspended-canopy-network.md#12-01">prompt 12-01</a>.</em></td>
+<td dir="ltr"><strong>Canopy network · 02</strong><br><a href="../../generated/12-spider-suspended-canopy/12-01-02-spider-suspended-canopy-network.png"><img src="../../generated/12-spider-suspended-canopy/12-01-02-spider-suspended-canopy-network.png" alt="Cable-supported cave platforms, rail route and construction spiders span connected rock chambers." width="240"></a><br><small><code>12-01-02-spider-suspended-canopy-network.png</code></small><br><em>Variation of <a href="../prompts/12-01-spider-suspended-canopy-network.md#12-01">prompt 12-01</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 12-02 · Cantilever-like railway into the cave
 
-These variations bring the suspended railway closer to the scale and framing of the [Underground Canopy reference](../../generated/10-specs/10-02-03-underground-canopy.png): a paired-rail truss projects from an anchored rock ledge over a deep, bounded cave chamber.
+These variations bring the suspended railway closer to the scale and framing of the [Underground Canopy reference](../../generated/10-specs/10-02-03-01-underground-canopy.png): a paired-rail truss projects from an anchored rock ledge over a deep, bounded cave chamber.
 
-| Cantilever-like route · 02 | Cantilever-like route · 03 |
-|---|---|
-| <a href="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png" alt="A supported mini-train track projects from a rock-anchored truss over the cave void." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png" alt="A cantilever-like paired-rail bridge extends from the cave wall into a shadowed chamber." width="240"></a> |
-| *Variation of [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* | *Variation of [prompt 12-02](../prompts/12-02-suspended-mini-train-crossing.md#12-02).* |
+<table class="image-preview-row" dir="rtl">
+<caption>12-02 · Cantilever-like railway into the cave</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Cantilever-like route · 03</strong><br><a href="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-03-cantilever-cave-railway.png" alt="A cantilever-like paired-rail bridge extends from the cave wall into a shadowed chamber." width="240"></a><br><small><code>12-02-03-cantilever-cave-railway.png</code></small><br><em>Variation of <a href="../prompts/12-02-suspended-mini-train-crossing.md#12-02">prompt 12-02</a>.</em></td>
+<td dir="ltr"><strong>Cantilever-like route · 02</strong><br><a href="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png"><img src="../../generated/12-spider-suspended-canopy/12-02-02-cantilever-cave-railway.png" alt="A supported mini-train track projects from a rock-anchored truss over the cave void." width="240"></a><br><small><code>12-02-02-cantilever-cave-railway.png</code></small><br><em>Variation of <a href="../prompts/12-02-suspended-mini-train-crossing.md#12-02">prompt 12-02</a>.</em></td>
+</tr></tbody>
+</table>
 
 #### 12-03 · Spider cable-maintenance variations
 
-| Cable maintenance · 02 | Cable maintenance · 03 |
-|---|---|
-| <a href="../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png" alt="A construction spider robot adjusts a cable tensioner at a cave anchor." width="240"></a> | <a href="../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png" alt="A mechanical spider works on a cable junction above the suspended cave platforms." width="240"></a> |
-| *Variation of [prompt 12-03](../prompts/12-03-spider-cable-maintenance.md#12-03).* | *Variation of [prompt 12-03](../prompts/12-03-spider-cable-maintenance.md#12-03).* |
+<table class="image-preview-row" dir="rtl">
+<caption>12-03 · Spider cable-maintenance variations</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Cable maintenance · 03</strong><br><a href="../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png" alt="A mechanical spider works on a cable junction above the suspended cave platforms." width="240"></a><br><small><code>12-03-03-spider-cable-maintenance.png</code></small><br><em>Variation of <a href="../prompts/12-03-spider-cable-maintenance.md#12-03">prompt 12-03</a>.</em></td>
+<td dir="ltr"><strong>Cable maintenance · 02</strong><br><a href="../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png"><img src="../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png" alt="A construction spider robot adjusts a cable tensioner at a cave anchor." width="240"></a><br><small><code>12-03-02-spider-cable-maintenance.png</code></small><br><em>Variation of <a href="../prompts/12-03-spider-cable-maintenance.md#12-03">prompt 12-03</a>.</em></td>
+</tr></tbody>
+</table>
 
 ---

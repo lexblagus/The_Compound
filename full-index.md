@@ -27,6 +27,9 @@ Every repository document is linked below, nested to match its folder structure.
     - [05 — Prompt Image Refresh](framework/plans/05_PROMPT_IMAGE_REFRESH.md)
     - [06 — Expedition Narrative and Image Revision](framework/plans/06_EXPEDITION_IMAGE_REVISION.md)
     - [07 — Reference Charts and Expedition Revision](framework/plans/07_REFERENCE_CHARTS_AND_EXPEDITION_REVISION.md)
+    - [08 — Expedition Continuity and Cabin Reference](framework/plans/08_EXPEDITION_CONTINUITY_AND_CABIN_REFERENCE.md)
+    - [09 — Daily Closeups Story Page and Image Refresh](framework/plans/09_DAILY_CLOSEUPS_STORY_AND_IMAGE_REFRESH.md)
+    - [10 — New Variations for the Specs Illustrations](framework/plans/10_SPECS_IMAGE_VARIATIONS.md)
   - prompts/
     - [01-01 — The Compound](framework/prompts/01-01-the-compound-prompt.md)
     - [01-02 — The Compound](framework/prompts/01-02-the-compound-prompt.md)

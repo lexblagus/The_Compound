@@ -2,7 +2,7 @@
 
 - **Source chapter:** [05 — Architecture and Sites](../specs/05_ARCHITECTURE_AND_SITES.md)
 - **Prompt role:** Derived image-generation instructions; the source chapter remains authoritative.
-- **Set:** Four separate illustrations for the digital planetary encyclopedia. Generate each prompt as its own image; never combine them into a contact sheet or multi-panel layout.
+- **Set:** Six separate illustrations for the digital planetary encyclopedia. Generate each prompt as its own image; never combine them into a contact sheet or multi-panel layout.
 
 ## Shared visual direction
 
@@ -13,7 +13,7 @@ Use cinematic documentary photography for one coherent, physically legible place
 <a id="10-02-01"></a>
 ## 10-02-01 — The mountain and the building are one system
 
-- **Output:** [10-02-01-mountain-integrated-architecture.png](../../generated/10-specs/10-02-01-mountain-integrated-architecture.png)
+- **Output:** [10-02-01-01-mountain-integrated-architecture.png](../../generated/10-specs/10-02-01-01-mountain-integrated-architecture.png)
 - **Placement:** Chapter opener for 05_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A monumental concrete habitat grows from a steep tropical mountain, with level terraces, bridges, and jungle-covered rock.
 - **Caption:** The Compound’s permanent structure merges with the mountain; its terraces and routes follow engineered levels rather than the raw slope.
@@ -31,7 +31,7 @@ Apply The Mountain and the Building Are One System, Site & Landscape, and Floor 
 <a id="10-02-02"></a>
 ## 10-02-02 — Interchangeable rooms inside the mountain
 
-- **Output:** [10-02-02-interchangeable-module-transfer.png](../../generated/10-specs/10-02-02-interchangeable-module-transfer.png)
+- **Output:** [10-02-02-01-interchangeable-module-transfer.png](../../generated/10-specs/10-02-02-01-interchangeable-module-transfer.png)
 - **Placement:** Near Core Thesis and Modular Logic in 05_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A low industrial module tram aligns a standardized room module with a bay in a concrete-and-rock transfer corridor.
 - **Caption:** The permanent structural grid stays in place while standardized rooms can be disconnected, moved, and installed elsewhere.
@@ -46,10 +46,18 @@ Apply Core Thesis, Modular Logic, Caves and Tunnels, and Floor and Terrain Reali
 
 ---
 
+### Variation 02
+
+- **Output:** [10-02-02-02-interchangeable-module-transfer.png](../../generated/10-specs/10-02-02-02-interchangeable-module-transfer.png)
+- **Review:** Featured. Featured. The view from inside the receiving bay places its edge and the approaching module together.
+- **Attached references:** [10-02-02-01-interchangeable-module-transfer.png](../../generated/10-specs/10-02-02-01-interchangeable-module-transfer.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. Look out from inside a vacant concrete and steel structural bay in the mountain. A single 5 m square interchangeable enclosed living room of 2.5 m exterior height rides a short 0.5 m high powered transfer sled, aligning to enter the empty bay. Across the near jamb, show one of the module’s standardized square corners lining up to the receiver rails at the same height, and one adjacent socket panel. Show the uninterrupted permanent frame beyond and partial soft lighting inside the room. The camera is safely clear along the bay wall, with a small technician behind a barrier for scale. Continuous clearly supported parallel rails meet the wheels in line; level structural pads. The train-family sheet provides envelope dimensions, not a layout or a graphic style. Room has ceiling, floor and walls, flat roof, modest windows. Avoid visual clutter, gantries hovering in the air and extra rolling stock.
+
 <a id="10-02-03"></a>
 ## 10-02-03 — The underground canopy
 
-- **Output:** [10-02-03-underground-canopy.png](../../generated/10-specs/10-02-03-underground-canopy.png)
+- **Output:** [10-02-03-01-underground-canopy.png](../../generated/10-specs/10-02-03-01-underground-canopy.png)
 - **Placement:** Near The Underground Canopy — Suspended Cave Infrastructure in 05_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** Cable-supported bridges and level platforms cling to rock anchors across a vast natural cave chamber.
 - **Caption:** A selective suspended network makes one enormous cave chamber accessible while leaving the geology dominant.
@@ -67,7 +75,7 @@ Apply Caves and Tunnels, The Underground Canopy — Suspended Cave Infrastructur
 <a id="10-02-04"></a>
 ## 10-02-04 — The technical poolrooms
 
-- **Output:** [10-02-04-technical-poolrooms.png](../../generated/10-specs/10-02-04-technical-poolrooms.png)
+- **Output:** [10-02-04-01-technical-poolrooms.png](../../generated/10-specs/10-02-04-01-technical-poolrooms.png)
 - **Placement:** Near Technical Aquatic Facilities / Poolrooms in 05_ARCHITECTURE_AND_SITES.md.
 - **Alt text:** A deep rectangular engineering test pool sits within a quiet, maintained concrete chamber inside the mountain.
 - **Caption:** The Poolrooms are technical testing spaces with geometric water, service access and maintained equipment—not resort pools.
@@ -88,7 +96,7 @@ Apply Technical Aquatic Facilities / Poolrooms, Poolrooms influence, and Movable
 <a id="10-02-05"></a>
 ## 10-02-05 — The modular transfer hall
 
-- **Output:** [10-02-05-modular-transfer-hall.png](../../generated/10-specs/10-02-05-modular-transfer-hall.png)
+- **Output:** [10-02-05-01-modular-transfer-hall.png](../../generated/10-specs/10-02-05-01-modular-transfer-hall.png)
 - **Placement:** 05 · Architecture and Sites — Modular architecture and transfer logistics.
 - **Alt text:** A tall transfer hall routes standardized room modules through distinct service bays, lifts and inspection spaces.
 - **Caption:** The architecture makes module movement visible and organized without turning the Compound into a warehouse.
@@ -103,10 +111,18 @@ Apply **Modular architecture**, **Module movement**, **Visible reconfiguration**
 
 ---
 
+### Variation 02
+
+- **Output:** [10-02-05-02-modular-transfer-hall.png](../../generated/10-specs/10-02-05-02-modular-transfer-hall.png)
+- **Review:** Featured. Featured. The open approach and clearly bounded lift make the proposed route easier to follow.
+- **Attached references:** [10-02-05-01-modular-transfer-hall.png](../../generated/10-specs/10-02-05-01-modular-transfer-hall.png), [train-family-07.png](../../framework/references/trains/train-family-07.png).
+
+Generate one widescreen landscape editorial photograph for The Compound’s illustrated planetary specification. Use the original illustration as a setting reference. Preserve a plausible lived-in rocky and wet planet, with deliberate architecture, warm practical lighting and realistic documentary photography. Do not include lettering, captions, diagram elements or collage panels. An inspection-gallery angle down along a real enormous rock-cut transfer hall. Show one 5 m by 5 m box-shaped interchangeable room traveling on a 0.5 m tall autonomous sled straight along the 4.75 m pair toward an open heavy level lift. The continuous 4.75 m paired steel rails are visibly fixed to the concrete approaches with matching rails aligned on the lift table. See wheels under both sides of the sled with each nearest wheel centered over its corresponding rail. Large vertical enclosed guide columns and bearing deck establish a real lift. One adjacent broad service bay sits vacant. A couple of maintenance workers stand on the guarded side gallery. Correct flat slabs, darker natural rock, balanced dusty light and hints of warm light in room. No stray tracks, track intersections, suspended platform, crane overload or parallel approach within the swept envelope.
+
 <a id="10-02-06"></a>
 ## 10-02-06 — A social compound beneath a roof opening
 
-- **Output:** [10-02-06-cenote-social-compound.png](../../generated/10-specs/10-02-06-cenote-social-compound.png)
+- **Output:** [10-02-06-01-cenote-social-compound.png](../../generated/10-specs/10-02-06-01-cenote-social-compound.png)
 - **Placement:** 05 · Architecture and Sites — Caves and Canopies.
 - **Alt text:** A populated cave district gathers around a large natural roof opening with terraces, bridges and supported rail access.
 - **Caption:** A cenote-like opening lets a cave neighborhood share daylight and weather with the landscape above.
@@ -128,3 +144,5 @@ Apply **Caves and Tunnels**, **Canopies**, **Landscapes**, and the contextual tr
 | 10-02-02 | Interchangeable room transfer | Core Thesis; Modular Logic; Caves and Tunnels | Subsection illustration |
 | 10-02-03 | Underground Canopy | Underground Canopy; Structural and operational credibility | Subsection illustration |
 | 10-02-04 | Technical Poolrooms | Technical Aquatic Facilities / Poolrooms | Subsection illustration |
+| 10-02-05 | Modular transfer hall | Module Transfer and Large Halls | Infrastructure |
+| 10-02-06 | Social cave beneath roof opening | Caves and Tunnels; Human Spaces | Public life |

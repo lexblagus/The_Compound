@@ -20,6 +20,8 @@ Use one root index, not parallel README and 00_INDEX files for generated/. READM
 
 ## Catalog layout
 
+[Plan 10](10_SPECS_IMAGE_VARIATIONS.md#project-wide-image-previews) supersedes the thumbnail grid convention below.
+
 - Group entries by prompt, scene or subject ID, in natural numeric order. Do not flatten the whole library into one giant table. In headings and table rows, write series labels with the number first: **08 · Daily Closeups** and **10 · Specs**. Use “Daily Closeups” in ordinary prose; retain 08 in filenames.
 - Use compact Markdown tables with a few thumbnail columns per row. Each thumbnail links to the full image and is accompanied by its stable filename and a short scene or purpose caption.
 - Include raster images and vector infographics, including PNG, JPEG and SVG files; add other image formats found during inventory.

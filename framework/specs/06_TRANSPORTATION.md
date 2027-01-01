@@ -34,7 +34,7 @@ Railways are deeply integrated into life across the planet, connecting Compounds
 ![Canonical top-view rail-centerline layout with all 16 lines, their spacings, and the nested 8–4–2–1 vehicle groupings.](../references/trains/hybrid-rail-layout-04.png)
 
 *Layout 04 is the dimensional authority for rail-centerline topology. The horizontal cross-track geometry is to scale; vehicle rows are alternate operating modes.*
-[Prompt](../prompts/10-03-transportation.md#10-03-05)
+[Separate four-scale comparison study](../prompts/10-03-transportation.md#10-03-05)
 
 All railway dimensions use metres. Vehicle dimensions are nominal exterior envelopes; running gear, transfer decks and operating clearances are additional unless specified. For a body-aligned local rail pair, `gauge = body width − 2e`, with canonical edge inset `e = 0.125 m`; the large carrier combines two standard-gauge pairs instead of using a single body-width gauge.
 
@@ -81,9 +81,9 @@ Keep end views truly end-on, with wheelsets edge-on; show wheel faces in side el
 
 #### Rail surface by context
 
-![A compact tram-like wagon route crosses a public cave district on rails set into level paving.](../../generated/10-specs/10-03-02-public-embedded-tramway.png)
+![A person pushes a stroller at a wet pedestrian crossing where paired rails sit flush with the pavement behind a departing wagon.](../../generated/10-specs/10-03-02-02-public-embedded-tramway.png)
 
-*In people-populated places, embedded rails preserve easy pedestrian crossings while remaining continuous and mechanically legible.*
+*Flush rails and a separate drain let people cross the wagon route on a continuous walking surface.*
 
 The railway has two deliberately different visual modes:
 
@@ -269,9 +269,9 @@ These spaces allow people to stop, explore and temporarily occupy the cave rathe
 
 ## Mini-train exploration
 
-![A single-person mini-train follows a supported railway through a green mountain valley toward a connected station.](../../generated/10-specs/10-03-01-mini-train-open-landscape.png)
+![A passenger stands at the doorway of a compact one-person rail car beside a supported rural track in a green river valley.](../../generated/10-specs/10-03-01-02-mini-train-open-landscape.png)
 
-*The railway is both practical transport and a way to explore the planet.*
+*At the rural platform, the doorway and passenger give the one-person car a recognizable scale.*
 
 Mini-trains are a natural way to experience the industrial world. They can travel through factory corridors, pass machinery, stop at inspection platforms and explore spaces that are not intended as ordinary pedestrian routes.
 
@@ -291,7 +291,7 @@ This is not simply a railway with passenger trains. It is a mobile culture suppo
 
 ### Mobile living
 
-![A mobile home is secured to a carrier wagon on one straight supported railway beside a mountain valley.](../../generated/10-specs/10-03-03-mobile-homes-scenic-siding.png)
+![A mobile home is secured to a carrier wagon on one straight supported railway beside a mountain valley.](../../generated/10-specs/10-03-03-01-mobile-homes-scenic-siding.png)
 
 *Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.*
 
@@ -360,9 +360,9 @@ The essential idea is freedom of movement: people can carry meaningful parts of 
 
 ## Private domestic railway
 
-![A cozy bedroom hall opens onto a protected underground platform where a personal service wagon docks on supported track.](../../generated/10-specs/10-03-04-private-domestic-railway.png)
+![A burgundy bath wagon, green wardrobe wagon and lit vanity wagon stand beside a private bedroom platform on supported track.](../../generated/10-specs/10-03-04-02-private-domestic-railway.png)
 
-*Private domestic trains arrive through a permission-controlled tunnel block and extend the resident’s intimate home.*
+*The bath, wardrobe and vanity wagons dock beside the bedroom. The boarding sill marks the transition from the house to the train.*
 
 The bedroom is part of a single large private hall, or a linked set of intimate halls, carved deep inside the mountain. Immediately outside it is a private railway platform resembling a small, cozy subway station: a conventional supported track enters from sealed tunnels, the bedroom platform has a sliding deck, and the entire block is permission-controlled. Other people, public trains and ordinary walkers cannot enter without my permission; an unauthorized person on foot would trigger an alert. Show this through protected geometry, gates, boundary hardware or an empty guarded approach rather than intrusive interface text.
 

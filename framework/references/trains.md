@@ -24,9 +24,14 @@ Transfer 04 is presented as an early engineering study from the planetary railwa
 
 ## Expedition train exterior
 
-| Side elevation · 05 | Front and rear end elevations · 06 | Exterior perspective · 07 |
-|---|---|---|
-| [![Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon.](trains/expedition-mini-train-05.png)](trains/expedition-mini-train-05.png) | [![Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure.](trains/expedition-mini-train-06.png)](trains/expedition-mini-train-06.png) | [![Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette.](trains/expedition-mini-train-07.png)](trains/expedition-mini-train-07.png) |
+<table class="image-preview-row" dir="rtl">
+<caption>Expedition train exterior</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Exterior perspective · 07</strong><br><a href="trains/expedition-mini-train-07.png"><img src="trains/expedition-mini-train-07.png" alt="Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette."></a><br><small><code>expedition-mini-train-07.png</code></small></td>
+<td dir="ltr"><strong>Front and rear end elevations · 06</strong><br><a href="trains/expedition-mini-train-06.png"><img src="trains/expedition-mini-train-06.png" alt="Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure."></a><br><small><code>expedition-mini-train-06.png</code></small></td>
+<td dir="ltr"><strong>Side elevation · 05</strong><br><a href="trains/expedition-mini-train-05.png"><img src="trains/expedition-mini-train-05.png" alt="Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon."></a><br><small><code>expedition-mini-train-05.png</code></small></td>
+</tr></tbody>
+</table>
 
 Charts 05 and 06 establish the recurring dark-charcoal Expedition consist and its passenger-car envelope. Perspective 07 is an appearance and camera reference, not a dimensional drawing. Chart 05 shows one enclosed passenger car followed by two matching open freight wagons. The first freight wagon is the variable gear carrier; the second is the mule carrier. All three cars are independently motorized and autonomous.
 
@@ -36,9 +41,13 @@ Exterior chart 04 remains in the history as the earlier consist study; its passe
 
 ## Expedition cabin
 
-| Cabin 29 · front-left, seat mode | Cabin 31 · rear-right, berth mode |
-|---|---|
-| [![Front-left isometric cutaway with the seat upright and berth stowed.](trains/mini-train-cabin-29.png)](trains/mini-train-cabin-29.png) | [![Opposite rear-right isometric cutaway with the berth deployed and dashboard at lower right.](trains/mini-train-cabin-31.png)](trains/mini-train-cabin-31.png) |
+<table class="image-preview-row" dir="rtl">
+<caption>Expedition cabin</caption>
+<tbody><tr>
+<td dir="ltr"><strong>Cabin 31 · rear-right, berth mode</strong><br><a href="trains/mini-train-cabin-31.png"><img src="trains/mini-train-cabin-31.png" alt="Opposite rear-right isometric cutaway with the berth deployed and dashboard at lower right."></a><br><small><code>mini-train-cabin-31.png</code></small></td>
+<td dir="ltr"><strong>Cabin 29 · front-left, seat mode</strong><br><a href="trains/mini-train-cabin-29.png"><img src="trains/mini-train-cabin-29.png" alt="Front-left isometric cutaway with the seat upright and berth stowed."></a><br><small><code>mini-train-cabin-29.png</code></small></td>
+</tr></tbody>
+</table>
 
 Cabin 29 and 31 are the canonical paired views of the same Expedition passenger car. Cabin 29 shows the front-left seat-mode view; cabin 31 shows the opposite rear-right berth-mode view, with the dashboard at lower right. They establish a single 3.0 m long × 1.5 m wide × 2.0 m high shell, a clear interior about 2.8 m × 1.3 m, and a 2.3 m × 0.8 m berth. Both long walls have a side-entry door and a full-size operable window. The two sides have different physical cabinets with different contents; do not mirror the entire interior when changing camera angle. The cabin has one seat that folds into the berth, a route/control tablet, one or two short levers, a few tactile buttons, outlets, task lighting and secured storage. A fold-away toilet is used only when the berth is stowed and remains hidden in ordinary views. There is no steering wheel. The finish is modern and technical with enough warmth for long travel, not vintage or Victorian. Earlier cabin generations remain in the [train history](trains/README.md).
 

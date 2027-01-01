@@ -284,14 +284,16 @@ function wrapTables(root) {
     walk(table, (node) => {
       if (node.tagName === 'img') containsImage = true;
     });
+    const previewRow = getAttribute(table, 'class')?.split(/\s+/).includes('image-preview-row');
     const caption = table.childNodes?.find((child) => child.tagName === 'caption');
     const label = caption ? nodeText(caption).trim() : 'Scrollable table';
     const wrapper = defaultTreeAdapter.createElement('div', HTML_NS, [
-      { name: 'class', value: containsImage ? 'table-scroll image-catalog-table' : 'table-scroll' },
+      { name: 'class', value: previewRow ? 'table-scroll image-preview-scroll' : containsImage ? 'table-scroll image-catalog-table' : 'table-scroll' },
       { name: 'role', value: 'region' },
       { name: 'aria-label', value: label || 'Scrollable table' },
       { name: 'tabindex', value: '0' },
     ]);
+    if (previewRow) setAttribute(wrapper, 'dir', 'rtl');
     defaultTreeAdapter.insertBefore(parent, wrapper, table);
     defaultTreeAdapter.detachNode(table);
     defaultTreeAdapter.appendChild(wrapper, table);
@@ -359,6 +361,7 @@ function sanitizeAndRewrite(sourceDocument, sourcePath, outputPagePath) {
 }
 
 function configureLightboxLinks(root, outputPagePath) {
+  const previewGroups = new Map();
   walk(root, (node) => {
     if (node.tagName !== 'a') return;
     const image = node.childNodes?.find((child) => child.tagName === 'img');
@@ -366,7 +369,15 @@ function configureLightboxLinks(root, outputPagePath) {
     if (!image || !href || !/\.(?:png|jpe?g|svg|webp|gif|avif)(?:[?#]|$)/i.test(href)) return;
 
     const caption = getAttribute(image, 'alt') || getAttribute(node, 'title') || 'Full-size image';
-    setAttribute(node, 'data-lightbox', outputPagePath);
+    let table = node.parentNode;
+    while (table && table.tagName !== 'table') table = table.parentNode;
+    let group = outputPagePath;
+    if (getAttribute(table ?? {}, 'class')?.split(/\s+/).includes('image-preview-row')) {
+      if (!previewGroups.has(table)) previewGroups.set(table, previewGroups.size + 1);
+      group += '#preview-' + previewGroups.get(table);
+      if (getAttribute(table, 'dir') === 'rtl') setAttribute(node, 'data-lightbox-direction', 'rtl');
+    }
+    setAttribute(node, 'data-lightbox', group);
     setAttribute(node, 'data-lightbox-caption', caption);
     setAttribute(node, 'aria-haspopup', 'dialog');
     setAttribute(node, 'aria-label', `Open full-size image: ${caption}`);

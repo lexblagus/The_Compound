@@ -8,7 +8,7 @@
 
 ## Concept
 
-![A high-altitude panorama links the tropical mountain Compound to cities, caves, railways and industry across the wider planet.](../../generated/10-specs/10-00-01-world-atlas-overview.png)
+![A high-altitude panorama links the tropical mountain Compound to cities, caves, railways and industry across the wider planet.](../../generated/10-specs/10-00-01-01-world-atlas-overview.png)
 
 
 *The Compound is one inhabited place in a much wider world.*

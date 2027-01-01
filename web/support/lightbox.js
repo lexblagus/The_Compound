@@ -10,6 +10,7 @@ if (dialog) {
   const nextButton = dialog.querySelector('.lightbox-next');
   let gallery = [];
   let currentIndex = 0;
+  let rightToLeft = false;
 
   const showImage = (index) => {
     currentIndex = (index + gallery.length) % gallery.length;
@@ -33,6 +34,11 @@ if (dialog) {
 
     event.preventDefault();
     const group = trigger.dataset.lightbox;
+    rightToLeft = trigger.dataset.lightboxDirection === 'rtl';
+    previousButton.textContent = rightToLeft ? '→' : '←';
+    nextButton.textContent = rightToLeft ? '←' : '→';
+    previousButton.setAttribute('aria-label', rightToLeft ? 'Previous preview' : 'Previous image');
+    nextButton.setAttribute('aria-label', rightToLeft ? 'Next preview' : 'Next image');
     gallery = [...document.querySelectorAll('a[data-lightbox]')]
       .filter((anchor) => anchor.dataset.lightbox === group);
     const index = gallery.indexOf(trigger);
@@ -52,11 +58,11 @@ if (dialog) {
   dialog.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft' && gallery.length > 1) {
       event.preventDefault();
-      showImage(currentIndex - 1);
+      showImage(currentIndex + (rightToLeft ? 1 : -1));
     }
     if (event.key === 'ArrowRight' && gallery.length > 1) {
       event.preventDefault();
-      showImage(currentIndex + 1);
+      showImage(currentIndex + (rightToLeft ? -1 : 1));
     }
   });
 

@@ -44,7 +44,7 @@ The strongest established visual language is:
 
 ### Lighting
 
-![A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.](../../generated/10-specs/10-06-02-material-and-light-gradient.png)
+![A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.](../../generated/10-specs/10-06-02-01-material-and-light-gradient.png)
 
 *The project’s visual gradient moves through motivated light and material changes, not artificial effects.*
 
@@ -66,7 +66,7 @@ Use motivated light sources and preserve a clear exposure hierarchy. Cool ambien
 
 ### Atmospheric mood
 
-![A supported railway crosses a distant fjord beneath layered cloud and soft late-afternoon light.](../../generated/10-specs/10-06-05-atmospheric-fjord-railway.png)
+![A supported railway crosses a distant fjord beneath layered cloud and soft late-afternoon light.](../../generated/10-specs/10-06-05-01-atmospheric-fjord-railway.png)
 
 
 *Weather and distance create atmosphere while the infrastructure stays legible.*
@@ -78,7 +78,7 @@ The planet's atmospheric optics may be tuned to create a distinctive but modest 
 
 ### Structural scale and human detail
 
-![A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.](../../generated/10-specs/10-06-03-intimacy-and-scale.png)
+![A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.](../../generated/10-specs/10-06-03-01-intimacy-and-scale.png)
 
 *Personal traces make an enormous engineered environment feel inhabited rather than corporate.*
 
@@ -135,7 +135,7 @@ This gradient is one of the project’s most important compositional ideas.
 
 ## Visual Density
 
-![A diverse group crosses a public concourse in practical clothes from varied eras and color palettes.](../../generated/10-specs/10-06-04-diverse-public-wardrobe.png)
+![A diverse group crosses a public concourse in practical clothes from varied eras and color palettes.](../../generated/10-specs/10-06-04-01-diverse-public-wardrobe.png)
 
 
 *Everyday clothing can range from simple and modern to vintage, technical and occasional elegance.*
@@ -315,7 +315,7 @@ Avoid:
 
 ## Documentation and image catalogs
 
-Keep Markdown image tables to at most three columns. For larger catalogs, add rows rather than columns; keep filenames and status notes with each image.
+Use a single scrollable preview row for each subject, scene or reference family. Place the highest variation number in the first cell at the right edge, with earlier numbers extending left. Keep editorial sequences for mixed or unnumbered sets. Link each scaled preview to its full-resolution file and keep the caption, filename and status in the same cell.
 
 ---
 

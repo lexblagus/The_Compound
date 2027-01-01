@@ -25,7 +25,7 @@ The world includes autonomous infrastructure, specialized machines, planetary ra
 
 ## Planetary Specification
 
-![A humid tropical mountain watershed descends through forest, waterfalls and rivers toward a broad coast.](../../generated/10-specs/10-01-01-habitable-tropical-mountain-world.png)
+![A humid tropical mountain watershed descends through forest, waterfalls and rivers toward a broad coast.](../../generated/10-specs/10-01-01-01-habitable-tropical-mountain-world.png)
 
 *The planet is habitable and environmentally varied; this tropical watershed is one regional landscape.*
 
@@ -92,7 +92,7 @@ Atmospheric optical character is a visual design opportunity, not yet a fixed ch
 
 ### Astronomy and the sky
 
-![Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.](../../generated/10-specs/10-01-04-two-moons-over-the-habitable-world.png)
+![Two differently sized natural moons hang above a familiar mountain-and-coast landscape at dusk.](../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png)
 
 *The planetary sky is distinctive but physically integrated into an otherwise familiar habitable landscape.*
 
@@ -112,7 +112,7 @@ The planet orbits in an astronomical setting that includes a black hole. The bla
 
 ### Climate and environmental diversity
 
-![A cool temperate fjord region with forested slopes, broad water and a supported railway.](../../generated/10-specs/10-01-05-temperate-fjord-region.png)
+![A cool temperate fjord region with forested slopes, broad water and a supported railway.](../../generated/10-specs/10-01-05-01-temperate-fjord-region.png)
 
 
 *The Compound’s tropical region is one part of a planet with distinct habitable biomes.*
@@ -184,7 +184,7 @@ Hydroelectric power is important in suitable regions. Its availability depends o
 
 ### Geology and natural cave systems
 
-![Connected natural cave chambers, shafts and streams open to daylight through a large roof collapse.](../../generated/10-specs/10-01-06-karst-cave-province.png)
+![Connected natural cave chambers, shafts and streams open to daylight through a large roof collapse.](../../generated/10-specs/10-01-06-01-karst-cave-province.png)
 
 
 *A network of chambers and openings creates depth without one unsupported void.*
