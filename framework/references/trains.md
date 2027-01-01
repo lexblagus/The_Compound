@@ -4,7 +4,7 @@
 
 **Governing guidance:** [Transportation](../specs/06_TRANSPORTATION.md).
 
-These are the current canonical train charts. Earlier generations remain in the [trains folder](trains/) and are cataloged in the [train generation history](trains/README.md).
+This page collects measured train charts and selected appearance references. Earlier generations are cataloged in the [train generation history](trains/README.md).
 
 ## Standard train family
 
@@ -27,17 +27,17 @@ Transfer 04 is presented as an early engineering study from the planetary railwa
 <table class="image-preview-row">
 <caption>Expedition train exterior</caption>
 <tbody><tr>
-<td><strong>Exterior perspective · 07</strong><br><a href="trains/expedition-mini-train-07.png"><img src="trains/expedition-mini-train-07.png" alt="Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette."></a><br><small><code>expedition-mini-train-07.png</code></small></td>
-<td><strong>Front and rear end elevations · 06</strong><br><a href="trains/expedition-mini-train-06.png"><img src="trains/expedition-mini-train-06.png" alt="Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure."></a><br><small><code>expedition-mini-train-06.png</code></small></td>
-<td><strong>Side elevation · 05</strong><br><a href="trains/expedition-mini-train-05.png"><img src="trains/expedition-mini-train-05.png" alt="Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon."></a><br><small><code>expedition-mini-train-05.png</code></small></td>
+<td><strong>Three-quarter view of the complete train · 10</strong><br><a href="trains/expedition-mini-train-10.png"><img src="trains/expedition-mini-train-10.png" alt="Front-left studio view of the complete Expedition train, with the extended passenger car, gear wagon, two folded mules and a human scale figure." width="420"></a><br><small><code>expedition-mini-train-10.png</code></small></td>
+<td><strong>Front and rear elevations · 09</strong><br><a href="trains/expedition-mini-train-09.png"><img src="trains/expedition-mini-train-09.png" alt="Front and rear elevations of the charcoal and ochre passenger car, with body dimensions and human scale figures." width="420"></a><br><small><code>expedition-mini-train-09.png</code></small></td>
+<td><strong>Side elevation and payloads · 08</strong><br><a href="trains/expedition-mini-train-08.png"><img src="trains/expedition-mini-train-08.png" alt="Side elevation of the Expedition passenger car, gear wagon and wagon with two folded mules, with body dimensions and a human scale figure." width="420"></a><br><small><code>expedition-mini-train-08.png</code></small></td>
 </tr></tbody>
 </table>
 
-Charts 05 and 06 establish the recurring dark-charcoal Expedition consist and its passenger-car envelope. Perspective 07 is an appearance and camera reference, not a dimensional drawing. Chart 05 shows one enclosed passenger car followed by two matching open freight wagons. The first freight wagon is the variable gear carrier; the second is the mule carrier. All three cars are independently motorized and autonomous.
+Sheets 08–10 carry the selected exterior across all three views. The design combines option 1's rectilinear graphite shell, option 4's tall panoramic glazing and option 5's ochre service panels. The city mini-train and the longer Expedition cabin share this exterior design and standard running gear. Owners can theme the finish and replaceable panels. The Expedition uses the stretched passenger body, travel interior and two mission-specific freight wagons.
 
-The passenger car is 3.0 m long × 1.5 m wide × 2.0 m high, with the same shell shown from both ends in chart 06. Use cabin charts 29 and 31 for its interior and view-specific details. The two freight wagons share the standard mini-train freight envelope and running gear, but carry different roles. The gear wagon's load changes with the expedition stage; the chart's secured equipment is illustrative, not a fixed inventory. In transit, the mule wagon can carry the two identical mules with their legs folded and restrained. When the mules are deployed, it can carry one or be empty. The expedition still has exactly two matching mules.
+Sheet 08 shows the full side elevation, passenger body dimensions and the two freight roles. The first wagon carries the variable equipment load. The second carries the two matching folded cargo mules when both are aboard. Sheet 09 shows the front headlamps, rear tail lamps and low end couplers alongside a 1.8 m scale figure. Sheet 10 shows all three coupled cars in perspective.
 
-Exterior chart 04 remains in the history as the earlier consist study; its passenger-car proportions predate the approved wider cabin. The Expedition configuration does not redefine the standard city carrier.
+The new sheets show the proposed 4.0 × 1.5 × 2.0 m double-length body for the standard 1.25 m gauge. The [current Transportation dimensions](../specs/06_TRANSPORTATION.md#standard-dimensions-and-gauges), the measured 3.0 m side and end drawings (05 and 06), and the [cabin charts below](#expedition-cabin) document the existing configuration. Use the written dimensions for dimensional work and the new views for the selected exterior appearance. [Earlier exterior charts and the prior perspective](trains/README.md#expedition-train-exterior) remain available for comparison.
 
 ## Expedition cabin
 
@@ -62,7 +62,7 @@ Across train classes, chassis, running gear and mechanical coupling interfaces a
 ## Use boundaries
 
 - Use train-family-07 for measured family proportions and train appearance. Use the written dimensions and hybrid-rail-layout-04 for current track geometry.
-- Use expedition-mini-train-05 for the side elevation, consist order, and sample freight roles; use expedition-mini-train-06 for the passenger-car front and rear proportions. Use cabin-29 plus cabin-31 for the interior, matching the seat or berth state and camera side.
+- Use expedition-mini-train-08 for the selected side view and freight roles, 09 for the end views, and 10 for the complete train in perspective. Use the written Transportation dimensions and the measured charts 05 and 06 for the existing envelope. Use cabin-29 and cabin-31 for the interior, matching the seat or berth state and camera side.
 - Use hybrid-rail-layout-04 for canonical track-centerline topology and dimensions; use train-transfer-04 as an inception-era engineering study and historical visual reference, not as an operational track drawing. Treat hybrid-rail-layout-00 and train-transfer-00 as historical.
 - Use train-coupler-00 only for compact end couplers and the retractable service connector.
 - Browse the [complete train generation history](trains/README.md) for earlier versions; do not use historical sheets as default references.
