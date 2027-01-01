@@ -315,7 +315,7 @@ Avoid:
 
 ## Documentation and image catalogs
 
-Use a single scrollable preview row for each subject, scene or reference family. Place the highest variation number in the first cell at the right edge, with earlier numbers extending left. Keep editorial sequences for mixed or unnumbered sets. Link each scaled preview to its full-resolution file and keep the caption, filename and status in the same cell.
+Use a single scrollable preview row for each subject, scene or reference family. Place the highest variation number in the first cell on the left, followed by earlier variations to its right. Keep editorial sequences for mixed or unnumbered sets. Link each scaled preview to its full-resolution file and keep the caption, filename and status in the same cell.
 
 ---
 

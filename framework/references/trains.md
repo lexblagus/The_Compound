@@ -24,12 +24,12 @@ Transfer 04 is presented as an early engineering study from the planetary railwa
 
 ## Expedition train exterior
 
-<table class="image-preview-row" dir="rtl">
+<table class="image-preview-row">
 <caption>Expedition train exterior</caption>
 <tbody><tr>
-<td dir="ltr"><strong>Exterior perspective · 07</strong><br><a href="trains/expedition-mini-train-07.png"><img src="trains/expedition-mini-train-07.png" alt="Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette."></a><br><small><code>expedition-mini-train-07.png</code></small></td>
-<td dir="ltr"><strong>Front and rear end elevations · 06</strong><br><a href="trains/expedition-mini-train-06.png"><img src="trains/expedition-mini-train-06.png" alt="Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure."></a><br><small><code>expedition-mini-train-06.png</code></small></td>
-<td dir="ltr"><strong>Side elevation · 05</strong><br><a href="trains/expedition-mini-train-05.png"><img src="trains/expedition-mini-train-05.png" alt="Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon."></a><br><small><code>expedition-mini-train-05.png</code></small></td>
+<td><strong>Exterior perspective · 07</strong><br><a href="trains/expedition-mini-train-07.png"><img src="trains/expedition-mini-train-07.png" alt="Front-left three-quarter exterior perspective of the complete Expedition mini-train with a scale silhouette."></a><br><small><code>expedition-mini-train-07.png</code></small></td>
+<td><strong>Front and rear end elevations · 06</strong><br><a href="trains/expedition-mini-train-06.png"><img src="trains/expedition-mini-train-06.png" alt="Front and rear end elevations of the Expedition passenger car, each with a 1.8 m shadow scale figure."></a><br><small><code>expedition-mini-train-06.png</code></small></td>
+<td><strong>Side elevation · 05</strong><br><a href="trains/expedition-mini-train-05.png"><img src="trains/expedition-mini-train-05.png" alt="Dark-charcoal Expedition mini-train in side elevation: passenger car, gear wagon, and mule wagon."></a><br><small><code>expedition-mini-train-05.png</code></small></td>
 </tr></tbody>
 </table>
 
@@ -41,11 +41,11 @@ Exterior chart 04 remains in the history as the earlier consist study; its passe
 
 ## Expedition cabin
 
-<table class="image-preview-row" dir="rtl">
+<table class="image-preview-row">
 <caption>Expedition cabin</caption>
 <tbody><tr>
-<td dir="ltr"><strong>Cabin 31 · rear-right, berth mode</strong><br><a href="trains/mini-train-cabin-31.png"><img src="trains/mini-train-cabin-31.png" alt="Opposite rear-right isometric cutaway with the berth deployed and dashboard at lower right."></a><br><small><code>mini-train-cabin-31.png</code></small></td>
-<td dir="ltr"><strong>Cabin 29 · front-left, seat mode</strong><br><a href="trains/mini-train-cabin-29.png"><img src="trains/mini-train-cabin-29.png" alt="Front-left isometric cutaway with the seat upright and berth stowed."></a><br><small><code>mini-train-cabin-29.png</code></small></td>
+<td><strong>Cabin 31 · rear-right, berth mode</strong><br><a href="trains/mini-train-cabin-31.png"><img src="trains/mini-train-cabin-31.png" alt="Opposite rear-right isometric cutaway with the berth deployed and dashboard at lower right."></a><br><small><code>mini-train-cabin-31.png</code></small></td>
+<td><strong>Cabin 29 · front-left, seat mode</strong><br><a href="trains/mini-train-cabin-29.png"><img src="trains/mini-train-cabin-29.png" alt="Front-left isometric cutaway with the seat upright and berth stowed."></a><br><small><code>mini-train-cabin-29.png</code></small></td>
 </tr></tbody>
 </table>
 

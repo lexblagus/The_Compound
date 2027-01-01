@@ -293,7 +293,6 @@ function wrapTables(root) {
       { name: 'aria-label', value: label || 'Scrollable table' },
       { name: 'tabindex', value: '0' },
     ]);
-    if (previewRow) setAttribute(wrapper, 'dir', 'rtl');
     defaultTreeAdapter.insertBefore(parent, wrapper, table);
     defaultTreeAdapter.detachNode(table);
     defaultTreeAdapter.appendChild(wrapper, table);
@@ -375,7 +374,6 @@ function configureLightboxLinks(root, outputPagePath) {
     if (getAttribute(table ?? {}, 'class')?.split(/\s+/).includes('image-preview-row')) {
       if (!previewGroups.has(table)) previewGroups.set(table, previewGroups.size + 1);
       group += '#preview-' + previewGroups.get(table);
-      if (getAttribute(table, 'dir') === 'rtl') setAttribute(node, 'data-lightbox-direction', 'rtl');
     }
     setAttribute(node, 'data-lightbox', group);
     setAttribute(node, 'data-lightbox-caption', caption);

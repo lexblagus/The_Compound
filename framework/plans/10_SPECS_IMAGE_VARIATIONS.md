@@ -86,19 +86,19 @@ Use **`10-<theme-group>-<subject-shot>-<serial-variation>`** before the descript
 
 ## Project-wide image previews
 
-Replace the three-column grids with **one horizontal row per subject, scene or reference family**. The first cell is the newest variation, on the **far right**. Open the row there. Scroll left to see older versions.
+Replace the three-column grids with **one horizontal row per subject, scene or reference family**. Start each row on the left with the newest variation. Scroll right to see older versions.
 
 ```text
 Left edge                                  Right edge
-oldest                                      newest
-[ 01 ]   [ 02 ]   [ 03 ]   [ 04 ]   [ 05 ]   [ 06 ]
-                        ← browse older       start here
+newest                                         oldest
+[ 06 ]   [ 05 ]   [ 04 ]   [ 03 ]   [ 02 ]   [ 01 ]
+start here             browse older →
 ```
 
 - **Group first, then sort.** Keep subjects in their existing reading order. Within each row, put the highest numeric variation first in the source and continue down to the lowest. Use each series’ own identifiers. For example, `14-03-13` starts the equipment row, `08-09-02-11` starts the morning train row and each `10-GG-SS` subject gets its own row under its theme. Selection status and file dates never affect ordering. Keep related formats of the same take together.
 - **Apply across the project.** Cover all 24 image catalogs under [Generated](../../generated/README.md), the [people](../references/people/README.md) and [train](../references/trains/README.md) histories, and preview tables in guides, prompts, specifications and stories. Include the O and P variations in [Future Explorations](../specs/11_FUTURE_EXPLORATIONS.md). For mixed subjects and unnumbered collections, keep each meaningful set in one row and preserve its editorial sequence. Leave ordinary data tables, standalone illustrations and story order intact.
 - **Keep each preview self-contained.** Scale the original for display and link directly to the full-resolution file. Keep alt text, filename, caption, status and relevant links with the image. One image gets one cell. Remove empty cells and repeated headers.
-- **Make the row usable on the reading site.** Use a single table row with right-to-left direction on the preview table and its scroll area. Keep text and filenames left-to-right inside cells. Reuse the site’s focusable scroll area so a long row scrolls locally by keyboard, trackpad or touch. Keep previews legible without wrapping the row or widening the page. The full-size viewer should follow the same newest-to-oldest sequence within the row.
+- **Make the row usable on the reading site.** Use a single table row in the site’s standard left-to-right reading order. Reuse the site’s focusable scroll area so a long row scrolls locally by keyboard, trackpad or touch. Keep previews legible without wrapping the row or widening the page. The full-size viewer should follow the same newest-to-oldest sequence within the row.
 - **Update the standing instructions.** Replace the three-column limit in [Visual Language](../specs/09_VISUAL_LANGUAGE.md#documentation-and-image-catalogs), the [reference guide](../references/README.md) and the people history. Align `skills/compound-image-catalog/SKILL.md` with this rule. It supersedes the grid guidance in [Plan 03](03_GENERATED_IMAGE_CATALOGS.md#catalog-layout) and earlier refresh plans. Keep their historical results intact.
 
 ## References for the later shoot
@@ -111,9 +111,9 @@ oldest                                      newest
 ## Execution and review
 
 1. **Prepare only when requested.** Recheck the [source chapters](../specs/README.md), prompts and current files. The set summaries and output records in 10-01, 10-02, 10-03, 10-04 and 10-06 still reflect the first wave. Reconcile them to 8, 6, 6, 5 and 5 subjects respectively. Keep subject counts separate from file counts. Correct the description of 10-08 coverage to A–N.
-2. **Migrate and check the library.** Apply the Series 10 naming map, then the preview layout. Compare each gallery’s inventory before and after, accounting for renamed files. Run `npm run site:build` and check desktop and phone views. Test a single image, two images, a gap in the numbers, an older featured take and the long [14-03 row](../../generated/14-the-expedition/README.md#14-03). Confirm the newest is immediately visible at right, `11` precedes `10` and `09` when browsing left, and the oldest is reachable at the far left. Check captions, full-size links, viewer order and keyboard access.
+2. **Migrate and check the library.** Apply the Series 10 naming map, then the preview layout. Compare each gallery’s inventory before and after, accounting for renamed files. Run `npm run site:build` and check desktop and phone views. Test a single image, two images, a gap in the numbers, an older featured take and the long [14-03 row](../../generated/14-the-expedition/README.md#14-03). Confirm the newest is immediately visible at the left, `11` precedes `10` and `09` when browsing right, and the oldest is reachable at the far right. Check captions, full-size links, viewer order and keyboard access.
 3. **Make one candidate per listed subject**, starting with the four trials. Follow the [still-image workflow](../README.md#still-image-generation-workflow). Compile a standalone prompt for each, supply its actual references and record the variation beside its original prompt. Keep captions editable. Resolve conflicting original instructions explicitly, especially the empty mirror, the three viewpoints and the historical side guideways.
-4. **Keep every result** in [10 · Specs](../../generated/10-specs/README.md). Add each new variation at the right edge of its subject’s row. Catalogue all retries and record which image is featured, alternate or historical.
+4. **Keep every result** in [10 · Specs](../../generated/10-specs/README.md). Add each new variation as the first cell on the left of its subject’s row. Catalogue all retries and record which image is featured, alternate or historical.
 5. **Select by what the picture explains.** Compare each candidate with the original alongside the exact paragraph. Check the route, contact points, scale and human action. Keep the original if the candidate is weaker. Change only selected embeds, captions, alt text and relevant prompt links. Keep the story selections and narrative, wallpaper folder, measured charts and world rules intact.
 6. **Verify and record.** Reconcile prompt links, [series catalog](../../generated/10-specs/README.md), [generated index](../../generated/README.md) and plan status. With one result per subject and no retries the catalog would hold **71 files across 52 subjects**. Count actual files. Run `npm run site:build`, check the selected pictures and full-size links on the reading site, and record the selections and any unresolved issues for review.
 

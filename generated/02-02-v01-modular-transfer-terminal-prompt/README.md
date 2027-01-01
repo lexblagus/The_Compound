@@ -9,12 +9,12 @@
 
 Prompt: [02-02 — V01 modular transfer terminal](../../framework/prompts/02-02-v01-modular-transfer-terminal-prompt.md)
 
-<table class="image-preview-row" dir="rtl">
+<table class="image-preview-row">
 <caption>02-02 — V01 modular transfer terminal</caption>
 <tbody><tr>
-<td dir="ltr"><a href="02-02-10-v01-modular-transfer-terminal-prompt.png"><img src="02-02-10-v01-modular-transfer-terminal-prompt.png" alt="02-02 — V01 modular transfer terminal, variation 10" width="190"></a><br><small><a href="02-02-10-v01-modular-transfer-terminal-prompt.png">02-02-10-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Plan 05 refresh.</small></td>
-<td dir="ltr"><a href="02-02-09-v01-modular-transfer-terminal-prompt.png"><img src="02-02-09-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 09" width="190"></a><br><small><a href="02-02-09-v01-modular-transfer-terminal-prompt.png">02-02-09-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
-<td dir="ltr"><a href="02-02-08-v01-modular-transfer-terminal-prompt.png"><img src="02-02-08-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 08" width="190"></a><br><small><a href="02-02-08-v01-modular-transfer-terminal-prompt.png">02-02-08-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
-<td dir="ltr"><a href="02-02-07-v01-modular-transfer-terminal-prompt.png"><img src="02-02-07-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 07" width="190"></a><br><small><a href="02-02-07-v01-modular-transfer-terminal-prompt.png">02-02-07-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
+<td><a href="02-02-10-v01-modular-transfer-terminal-prompt.png"><img src="02-02-10-v01-modular-transfer-terminal-prompt.png" alt="02-02 — V01 modular transfer terminal, variation 10" width="190"></a><br><small><a href="02-02-10-v01-modular-transfer-terminal-prompt.png">02-02-10-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Plan 05 refresh.</small></td>
+<td><a href="02-02-09-v01-modular-transfer-terminal-prompt.png"><img src="02-02-09-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 09" width="190"></a><br><small><a href="02-02-09-v01-modular-transfer-terminal-prompt.png">02-02-09-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
+<td><a href="02-02-08-v01-modular-transfer-terminal-prompt.png"><img src="02-02-08-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 08" width="190"></a><br><small><a href="02-02-08-v01-modular-transfer-terminal-prompt.png">02-02-08-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
+<td><a href="02-02-07-v01-modular-transfer-terminal-prompt.png"><img src="02-02-07-v01-modular-transfer-terminal-prompt.png" alt="V01 modular transfer terminal, variation 07" width="190"></a><br><small><a href="02-02-07-v01-modular-transfer-terminal-prompt.png">02-02-07-v01-modular-transfer-terminal-prompt.png</a></small><br><small>Filename title: v01-modular-transfer-terminal-prompt.</small></td>
 </tr></tbody>
 </table>

@@ -12,12 +12,12 @@ The canon joins three scales: the personal Compound; a habitable, environmentall
 
 These existing images summarize the overview's three connected scales and subjects; detailed rules remain in the linked chapters.
 
-<table class="image-preview-row" dir="rtl">
+<table class="image-preview-row">
 <caption>World and Society overview</caption>
 <tbody><tr>
-<td dir="ltr"><strong>Concept and shared production</strong><br><a href="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png"><img src="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png" alt="People collect useful goods beside autonomous production and repair equipment."></a><br><small><code>10-01-02-01-shared-autonomous-production.png</code></small></td>
-<td dir="ltr"><strong>Planetary setting</strong><br><a href="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png"><img src="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png" alt="Two moons above a mountain-and-coast landscape."></a><br><small><code>10-01-04-01-two-moons-over-the-habitable-world.png</code></small></td>
-<td dir="ltr"><strong>Turnstiles and time</strong><br><a href="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png"><img src="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png" alt="A one-person turnstile receiving buffer in a controlled station."></a><br><small><code>10-01-03-01-turnstile-receiving-buffer.png</code></small></td>
+<td><strong>Concept and shared production</strong><br><a href="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png"><img src="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png" alt="People collect useful goods beside autonomous production and repair equipment."></a><br><small><code>10-01-02-01-shared-autonomous-production.png</code></small></td>
+<td><strong>Planetary setting</strong><br><a href="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png"><img src="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png" alt="Two moons above a mountain-and-coast landscape."></a><br><small><code>10-01-04-01-two-moons-over-the-habitable-world.png</code></small></td>
+<td><strong>Turnstiles and time</strong><br><a href="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png"><img src="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png" alt="A one-person turnstile receiving buffer in a controlled station."></a><br><small><code>10-01-03-01-turnstile-receiving-buffer.png</code></small></td>
 </tr></tbody>
 </table>
 

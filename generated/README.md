@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **752 image files** in PNG, JPEG/JPG and SVG formats. Each catalog groups its previews by prompt or subject. A numbered row opens at the newest variation on the right and scrolls left to earlier images. The Expedition files were renumbered in travel order while retaining every image.
+This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **752 image files** in PNG, JPEG/JPG and SVG formats. Each catalog groups its previews by prompt or subject. A numbered row starts with the newest variation on the left. Scroll right to see earlier images. The Expedition files were renumbered in travel order while retaining every image.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
