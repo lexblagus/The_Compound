@@ -2,13 +2,13 @@
 
 ↖ [Home](../../README.md) ← [Prompts](../prompts/README.md)
 
-This is the index for visual-reference material. The assets remain in three flat folders: `people/` for identity, body, wardrobe and technical-gear sheets; `trains/` for railway vehicles and cabins; and `etc/` for environmental and other one-off references. Do not add folders within these categories.
+This is the index for visual-reference material. Use `people/` for identity, body, wardrobe and technical-gear sheets, `trains/` for railway vehicles and cabins, and `etc/` for environmental references and existing mood collections.
 
 ## Reference pages
 
 - [People](people.md) — current identity, proportions, wardrobe and technical-gear canons; [generation history](people/README.md).
 - [Trains](trains.md) — current standard-family, coupling, Expedition exterior and cabin canons; [generation history](trains/README.md).
-- [Other references](etc.md) — environment and one-off visual references.
+- [Other references](etc.md) — environmental references and mood studies.
 
 ## Shared use rules
 

@@ -91,4 +91,6 @@ Prompts are derived production artifacts. The canonical specification and media 
 
 ## Use
 
-Personal appearance references are identity anchors only when recurring people are visible. The reference catalog separates people, train-family charts and one-off environmental references; use written specifications for setting, materials, circulation and machine rules.
+Use the written specifications for setting, materials, circulation and machine rules. Attach project reference images directly when they govern a visible recurring person or vehicle. Give each input a role in the prompt so a geometry sheet, an identity reference and a mood image can each guide the relevant part of the result.
+
+For alternate takes, choose the approach in [Revising an image](../specs/09_VISUAL_LANGUAGE.md#revising-an-image). A fresh generation needs a self-contained written view with camera position, spatial relationships, activity and light. A localized edit needs its target image and a clear description of the change. Include the same information when preparing a standalone prompt to use in another generator.

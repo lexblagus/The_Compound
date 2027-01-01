@@ -16,6 +16,7 @@
 - [The Desired Emotional Quality](#the-desired-emotional-quality)
 - [Canonical Hero Image](#canonical-hero-image)
 - [Prompt Generation Principles](#prompt-generation-principles)
+  - [Revising an image](#revising-an-image)
 - [Non-Negotiable Rules for Future Images](#non-negotiable-rules-for-future-images)
 - [Generated image preservation](#generated-image-preservation)
 - [Project Tagline](#project-tagline)
@@ -48,21 +49,15 @@ The strongest established visual language is:
 
 *The project’s visual gradient moves through motivated light and material changes, not artificial effects.*
 
-The preferred hero lighting is late afternoon / early evening.
+Late afternoon and early evening are preferred for the hero view. Other scenes take their time of day, weather and light from the place and the action. The hero's lighting can move from warm tropical daylight through neutral industrial light to cool water and cave shadow.
 
-A visual gradient is desirable:
-
-> warm tropical daylight → neutral industrial light → cool aquatic blue → dark cave shadows
-
-Large glazed openings and skylights should allow natural light deep into the structure.
-
-Industrial lighting supports the spaces rather than replacing daylight.
+Place the dominant light source first. Windows, skylights and cave mouths can bring daylight deep into an interior. A lamp, wagon display or occupied room can hold a small pool of warmth. Let brightness fall away with distance from those sources, and let exposed and sheltered surfaces respond differently. Keep reflections where surface finish, wetness and angle support them. Preserve enough shadow detail for the activity and structure to read.
 
 ### Cinematic rendering
 
-The preferred treatment is cinematic photographic realism, not a polished illustration, concept-art plate or glossy architectural product render. Use a credible camera position and lens perspective, naturally varied exposure, convincing material response, atmospheric depth and controlled highlights. Fine detail should resolve into believable surfaces rather than uniform crispness everywhere. A restrained film-like softness or subtle halation around practical lights is acceptable; avoid heavy bloom, artificial edge glow, plastic-looking surfaces and excessive sharpening.
+The preferred treatment is cinematic photographic realism. Place the camera somewhere a photographer could stand and define the lens character, framing and focus. Use stable perspective to show relative scale. Allow nearby objects to overlap more distant ones and let the view imply rooms, routes and terrain beyond the frame.
 
-Use motivated light sources and preserve a clear exposure hierarchy. Cool ambient daylight and shadow may contrast with warm interior or task lighting, but warm light should remain localized rather than turning every window and surface gold. Keep concrete, rock and foliage within a natural, restrained range of color and luminance.
+Give the most resolved detail to the scene's subject and the surfaces it touches. The texture of skin, woven fabric, damp stone and used metal should respond to the same exposure. Reduce fine contrast with distance as the lens and the air warrant. Allow a soft transition into highlights and a small halo around a practical light where appropriate. Avoid uniform sharpening, inflated local contrast, broad bloom, plastic surfaces and repeated showroom reflections.
 
 ### Atmospheric mood
 
@@ -72,7 +67,9 @@ Use motivated light sources and preserve a clear exposure hierarchy. Cool ambien
 *Weather and distance create atmosphere while the infrastructure stays legible.*
 [Prompt](../prompts/10-06-visual-language.md#10-06-05)
 
-The world may produce a subtly eerie, almost mystical atmosphere while remaining physically credible. Favor immense scale, isolation, stillness, humid haze, long sightlines, softened distance, restrained color shifts and carefully controlled light. These effects come from the environment and composition, not supernatural forces or impossible architecture.
+Quiet, familiar activity can make an extraordinary place feel intimate. A guest greeting someone at a saloon door or a traveler taking a moment to check a route can carry that feeling even in a busy space. Let scale, stillness, distance and legible weather support the scene. Some settings can feel subtly uncanny through their size, isolation or geology.
+
+Show what the air feels like through light, wind, surfaces and clothing. A warm tropical afternoon can have luminous foliage, breathable clothing and deep shade. A cool fjord can have damp stone and layers of low cloud. Dry cold can show through clear air and seasonally appropriate layers in a region that supports it. Desert light can be bright with softened highlights while the terrain and protective kit still communicate heat and exposure. Use the regional and seasonal conditions in [Planetary World](03_PLANETARY_WORLD.md#climate-and-environmental-diversity).
 
 The planet's atmospheric optics may be tuned to create a distinctive but modest quality of daylight: gentle wavelength-dependent color shifts, layered haze, and occasional subtle distortion near the horizon under suitable conditions. Keep the sky and landscape recognizable and habitable. Do not imply that the ozone layer acts as a strong refractive lens; the exact atmospheric composition and optical mechanism remain open pending a physically coherent planetary profile.
 
@@ -141,11 +138,9 @@ This gradient is one of the project’s most important compositional ideas.
 *Everyday clothing can range from simple and modern to vintage, technical and occasional elegance.*
 [Prompt](../prompts/10-06-visual-language.md#10-06-04)
 
-The image should be extremely sharp and detailed, but not chaotic.
+Detail follows the subject and the camera. A tailored garment can show seam tension and fabric weight. A service robot can show the joints, access panels and working surfaces that explain its task. Worn edges and personal objects suggest use, while quiet surfaces and shadows give the eye room. A close-up can lead with the hands, garment or mechanism and let the setting recede.
 
-The first successful image had too much noise, so later prompts should preserve its detail while reducing unnecessary object density.
-
-Use strong hierarchy:
+In a wide view of the Compound, use this hierarchy.
 
 1. overall Compound and landscape
 2. structural megaframe
@@ -264,6 +259,14 @@ Different image generators can interpret the same prompt as different visual gen
 When a continuous cinematic view is intended, say so directly. Do not rely on terms such as *sectional*, *cutaway* or *architectural study* without defining the desired result; some generators may turn them into an exploded diagram, isolated room panels, a miniature model or black voids between spaces. Show interiors through actual openings, galleries, glazing and connected corridors—not as detached vignettes—unless a diagrammatic cutaway is specifically wanted.
 
 Separate stable world invariants from rendering preferences. Evaluate outputs for spatial continuity, believable structure, mood, color and legibility rather than expecting different generators to reproduce identical images from identical text. Revise the individual prompt to correct generator-specific misreadings without promoting those corrections into new world facts.
+
+### Revising an image
+
+- **Keep or finish a successful frame.** Use a small edit when the camera, composition and mood already work. Attach the image as the edit target and specify the bounded change, such as highlight rolloff, localized warmth or distant contrast. The [desert walk 03 → 04](../../generated/14-the-expedition/README.md#14-08) and [wardrobe mirror 02 → 03](../../generated/10-specs/README.md#10-05-02-private-mirror-wardrobe) are examples.
+- **Generate a fresh frame for a larger change.** When a scene needs a different photographic feel or successive edits keep reinforcing an illustrated look, build the prompt from the scene and the written specification. Describe the camera's position, the action, what sits in each depth plane, the structures and routes that make the place recognizable, and the light direction. Specify the constraints that matter, such as garment, vehicle proportions, rail alignment or payload. Attach independent references with individual roles, such as identity, engineering geometry, architectural organization or light and atmosphere. Leave earlier finished images of the scene out of the input stack for this pass. The [Expedition market 15](../prompts/14-03-selecting-expedition-equipment.md#new-prompt-variation-15-eye-level-photographic-study) is an example of a fresh frame built from a written layout.
+- **Use stronger mood studies by choice.** Push color separation, air, the feel of practical light and the character of materials when a scene calls for a more pronounced treatment. The Retrofutura studies pair those cues with the Compound's contemporary tailoring, modular rail engineering, task-built machines and physically grounded architecture. Keep the regional climate and the scene's activity in view. For the reference images and their uses, see [Retrofutura mood references](../references/etc.md#retrofutura-mood-references).
+
+Compare the result with the existing scene for story beat, spatial continuity, identity, scale and the intended visual change. Record the prompt, the specific inputs and the result in the scene history. Save tests as numbered alternates and treat selection for a story or specification as a separate editorial decision.
 
 ---
 

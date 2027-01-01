@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [11 · Rail Nomad Gatherings](../11-rail-nomad-gatherings/README.md) → [99 · Miscellaneous images](../99-etc/README.md)
 
-These nine images explore cable-supported platforms and a mini-train route within a connected regional cave system. The Underground Canopy and construction spiders are established concepts; these particular compositions and structures are visual proposals. Each preview links to its full image.
+These ten images explore cable-supported platforms and a mini-train route within a connected regional cave system. The Underground Canopy and construction spiders are established concepts; these particular compositions and structures are visual proposals. Each preview links to its full image.
 
 <a id="12-01"></a>
 ## 12-01 — Suspended cave-platform network
@@ -40,6 +40,7 @@ Prompt: [12-03 — A Spider Maintains the Suspended Canopy](../../framework/prom
 <table class="image-preview-row">
 <caption>12-03 — Spider cable maintenance</caption>
 <tbody><tr>
+<td><strong>Variation 04 · Visual treatment study</strong><br><a href="12-03-04-spider-cable-maintenance.png"><img src="12-03-04-spider-cable-maintenance.png" alt="A yellow construction spider works on a rock-anchored cable tensioner beside a cave railway." width="240"></a><br><code>12-03-04-spider-cable-maintenance.png</code><br>A single warm work lamp picks out the cable junction against damp rock and cooler cave air.</td>
 <td><a href="12-03-03-spider-cable-maintenance.png"><img src="12-03-03-spider-cable-maintenance.png" alt="A mechanical spider works on a cable junction above the suspended cave platforms." width="240"></a><br><code>12-03-03-spider-cable-maintenance.png</code><br>A low side angle places the service task against the cave rail network.</td>
 <td><a href="12-03-02-spider-cable-maintenance.png"><img src="12-03-02-spider-cable-maintenance.png" alt="A construction spider robot adjusts a cable tensioner at a cave anchor." width="240"></a><br><code>12-03-02-spider-cable-maintenance.png</code><br>A close engineering view of the tensioner and its anchor load path.</td>
 <td><a href="12-03-01-spider-cable-maintenance.png"><img src="12-03-01-spider-cable-maintenance.png" alt="An industrial spider robot adjusts a cable tensioner beside a suspended cave platform." width="240"></a><br><code>12-03-01-spider-cable-maintenance.png</code><br>A close view of a specific maintenance task with the wider rail network behind it.</td>

@@ -6,7 +6,7 @@
 
 **Proposal context:** [11 · Future Explorations — Spider-Suspended Cave Canopy](../specs/11_FUTURE_EXPLORATIONS.md#p-spider-suspended-cave-canopy).
 
-**Outputs:** [12-03-01](../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png), [12-03-02](../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png), [12-03-03](../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png)
+**Outputs:** [12-03-01](../../generated/12-spider-suspended-canopy/12-03-01-spider-cable-maintenance.png), [12-03-02](../../generated/12-spider-suspended-canopy/12-03-02-spider-cable-maintenance.png), [12-03-03](../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png), [12-03-04-spider-cable-maintenance.png](../../generated/12-spider-suspended-canopy/12-03-04-spider-cable-maintenance.png)
 
 <a id="12-03"></a>
 ## Prompt
@@ -22,3 +22,11 @@ The scene reveals detailed industrial engineering against irregular natural cave
 - Use [10-04-01 — Construction spider at a cave anchor](../../generated/10-specs/10-04-01-01-construction-spider-cave-work.png) for practical mechanical spider morphology and a clear anchor task; do not repeat that image's exact action or camera angle.
 - Use [10-02-03 — Underground Canopy](../../generated/10-specs/10-02-03-01-underground-canopy.png) for the relationship between cable-supported access and cave geology.
 - Follow [07 · Technology and Industry](../specs/07_TECHNOLOGY_AND_INDUSTRY.md#spider-construction-ecology) for cable maintenance, task-built spider design and non-anthropomorphism. Follow [06 · Transportation](../specs/06_TRANSPORTATION.md#transportation-and-parking) for supported mini-train routes.
+
+## Prompt — variation 04 · visual treatment study
+
+- **Output:** [12-03-04-spider-cable-maintenance.png](../../generated/12-spider-suspended-canopy/12-03-04-spider-cable-maintenance.png)
+- **Status:** Alternate for review. A single warm work lamp picks out the cable junction against damp rock and cooler cave air.
+- **Attached references:** [12-03-03-spider-cable-maintenance.png](../../generated/12-spider-suspended-canopy/12-03-03-spider-cable-maintenance.png).
+
+Give this exact image a documentary photographic finish as if a real industrial photographer took it beside the maintenance deck. Image 1 alone is the edit target and geometry reference. Keep the original 16:9 frame, viewpoint, industrial spider and all its limb geometry, the arm engaging the tensioner at the rock anchor, cable reel, boxes, support members, grating, yellow guardrail, river and mini-train on the paired supported track in the same places. Keep the cool, damp cave ambient light with natural distance falloff and subtle moisture. The one work lamp makes a contained warm pool over the tensioner; elsewhere the yellow paint and galvanised steel have nuanced, mostly matte, believable response. Localized scratches at contact surfaces, browsable bolt geometry, zinc grain and distinct dampness on the cave wall. Gently take the polished edge sheen off floor and metal, lose some contrast in the distant bridge and rock, and leave the point of tool contact clear. Preserve occasional wet reflections where physically appropriate and enough shadow detail to read the construction. The faceless angular machine is heavy, task-specific equipment. Do not alter parts, rail alignments, framing or load paths, add people or robots, shift to a historical or fantasy look, crush the shadows, or use edge glow.

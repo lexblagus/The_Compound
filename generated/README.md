@@ -2,7 +2,7 @@
 
 ↖ [Home](../README.md)
 
-This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **752 image files** in PNG, JPEG/JPG and SVG formats. Each catalog groups its previews by prompt or subject. A numbered row starts with the newest variation on the left. Scroll right to see earlier images. The Expedition files were renumbered in travel order while retaining every image.
+This index links to the visual catalog in each of the **24 image-bearing folders**. The folders contain **765 image files** in PNG, JPEG/JPG and SVG formats. Each catalog groups its previews by prompt or subject. A numbered row starts with the newest variation on the left. Scroll right to see earlier images. The Expedition files were renumbered in travel order while retaining every image.
 
 Catalogs are a browsing aid, not a source of canon. Generated illustrations support the written specification. The contents of `99-etc` remain unclassified where provenance cannot be established from project records and filenames.
 
@@ -36,15 +36,15 @@ Catalogs are a browsing aid, not a source of canon. Generated illustrations supp
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
-| 10 · Specs | [10-specs/](<./10-specs/README.md>) | 71 |
+| 10 · Specs | [10-specs/](<./10-specs/README.md>) | 72 |
 
 ## Exploratory image series
 
 | Series / topic | Image folder catalog | Files |
 |---|---|---:|
-| 11 · Rail Nomad Gatherings | [11-rail-nomad-gatherings/](<./11-rail-nomad-gatherings/README.md>) | 9 |
-| 12 · Spider-Suspended Canopy | [12-spider-suspended-canopy/](<./12-spider-suspended-canopy/README.md>) | 9 |
-| 14 · The Expedition | [14-the-expedition/](<./14-the-expedition/README.md>) | 129 |
+| 11 · Rail Nomad Gatherings | [11-rail-nomad-gatherings/](<./11-rail-nomad-gatherings/README.md>) | 11 |
+| 12 · Spider-Suspended Canopy | [12-spider-suspended-canopy/](<./12-spider-suspended-canopy/README.md>) | 10 |
+| 14 · The Expedition | [14-the-expedition/](<./14-the-expedition/README.md>) | 138 |
 
 ## Other image folders
 

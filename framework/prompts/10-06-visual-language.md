@@ -6,7 +6,7 @@
 
 ## Shared visual direction
 
-Cinematic photographic realism, credible camera placement, tactile material response, motivated light and restrained color. Organize each image by focal hierarchy and negative space. Let the world feel ambitious but lived in, technically capable but intimate, dreamlike through scale and atmosphere rather than impossible physics. Avoid concept-art gloss, heavy bloom, plastic materials, uniform sharpness, clutter, infographic overlays and large readable signs.
+Use a credible camera position and rectilinear perspective for architectural views. Set the dominant light and let practical lamps illuminate nearby activity and materials. Resolve detail where the viewer needs it and let architecture and landscape recede through optics and weather. Allow quiet surfaces and everyday traces of use. Keep the image grounded in the place's climate and the visible function of its systems. Avoid concept-art gloss, heavy bloom, plastic materials, uniform sharpening, infographic overlays and large readable signs.
 
 ---
 

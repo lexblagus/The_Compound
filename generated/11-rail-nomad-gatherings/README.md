@@ -2,7 +2,7 @@
 
 ↖ [Home](../../README.md) ↖ [Generated images](../README.md) ← [10 · Specs illustrations](../10-specs/README.md) → [12 · Spider-Suspended Canopy](../12-spider-suspended-canopy/README.md)
 
-These nine images explore a social encounter across different regions and stages of a rail-nomad journey. Rail nomadism and moving-carrier docking are established in the specification; this particular event and its visual treatment are exploratory. Each preview links to its full image.
+These eleven images explore a social encounter across different regions and stages of a rail-nomad journey. Rail nomadism and moving-carrier docking are established in the specification; this particular event and its visual treatment are exploratory. Each preview links to its full image.
 
 <a id="11-01"></a>
 ## 11-01 — Fjord-side rendezvous
@@ -12,6 +12,8 @@ Prompt: [11-01 — A Fjord-Side Rail Nomad Rendezvous](../../framework/prompts/1
 <table class="image-preview-row">
 <caption>11-01 — Fjord-side rendezvous</caption>
 <tbody><tr>
+<td><strong>Variation 05 · Retrofutura lighting study</strong><br><a href="11-01-05-fjord-rail-nomad-rendezvous.png"><img src="11-01-05-fjord-rail-nomad-rendezvous.png" alt="Rail nomads greet friends outside a warmly lit timber saloon, with mini-trains and a cool fjord in the distance." width="240"></a><br><code>11-01-05-fjord-rail-nomad-rendezvous.png</code><br>Cool layers of fjord and forest lead toward the warm saloon and the guests greeting each other on the platform.</td>
+<td><strong>Variation 04 · Photographic study</strong><br><a href="11-01-04-fjord-rail-nomad-rendezvous.png"><img src="11-01-04-fjord-rail-nomad-rendezvous.png" alt="Guests greet each other at a timber saloon beside a stopped mini-train and a misty fjord." width="240"></a><br><code>11-01-04-fjord-rail-nomad-rendezvous.png</code><br>A view from the shore path after rain, with dusk over the fjord and warm light at the saloon door.</td>
 <td><a href="11-01-03-fjord-rail-nomad-rendezvous.png"><img src="11-01-03-fjord-rail-nomad-rendezvous.png" alt="A stopped saloon carrier and arriving mini-trains sit beside a broad, misty fjord." width="240"></a><br><code>11-01-03-fjord-rail-nomad-rendezvous.png</code><br>A wider waterside view of the scenic siding and its approaching vehicles.</td>
 <td><a href="11-01-02-fjord-rail-nomad-rendezvous.png"><img src="11-01-02-fjord-rail-nomad-rendezvous.png" alt="Guests gather beside the warm saloon as mini-trains arrive at a fjord stop." width="240"></a><br><code>11-01-02-fjord-rail-nomad-rendezvous.png</code><br>A blue-hour view places the arrival platform below the glowing saloon.</td>
 <td><a href="11-01-01-fjord-rail-nomad-rendezvous.png"><img src="11-01-01-fjord-rail-nomad-rendezvous.png" alt="Guests gather beside a warm shared saloon at a forested fjord stop as compact mini-trains arrive." width="240"></a><br><code>11-01-01-fjord-rail-nomad-rendezvous.png</code><br>A wide view of a stopped carrier, its saloon, guests and the fjord landscape.</td>
