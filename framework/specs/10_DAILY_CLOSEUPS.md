@@ -10,9 +10,9 @@
 
 ## Daily Closeups: scope and visual register
 
-![A pillow-level view past a rumpled quilt to an empty private platform and a small glow in a gated rock tunnel.](../../generated/10-specs/10-07-01-02-bedroom-cave-pov.png)
+![From the bed, a warm bedside light frames a private cave platform and track.](../../generated/10-specs/10-07-01-03-bedroom-cave-pov.png)
 
-*From my pillow, I see the empty platform and the approaching light at the far end of the tunnel.*
+*From my pillow, I see the empty platform and the rails leading into the cave.*
 
 Daily Closeups documents my life as an inhabitant of this world. Its visual rule is **everyday extraordinary**: ordinary domestic, social and working activities are framed by monumental geology, infrastructure, railways, waterfalls, caves and autonomous industry. A room should not read as generic coziness when its intimate foreground can coexist with a giant fjord, jungle, cave, cascade, power plant, shipyard or active construction site.
 
@@ -37,6 +37,10 @@ The camera should remain at human scale unless a wider industrial context is nec
 ![A red-haired woman adjusts a brass test instrument at a workbench overlooking a waterfall, intake and turbine hall.](../../generated/10-specs/10-07-02-02-workshop-waterfall-pov.png)
 
 *At the workbench, I turn the instrument toward the light while water runs through the plant beyond.*
+
+![A workbench with a notebook and tools looks onto a mountain waterfall and pressure pipes.](../../generated/10-specs/10-07-02-03-workshop-waterfall-pov.png)
+
+*From the bench, a direct viewpoint puts the open notebook and tools in the foreground.*
 
 ### Identity pinning and reference use
 
@@ -63,3 +67,7 @@ Retain every generated result, including unused variations, under a unique filen
 ![Two women in rain gear keep a map and two mugs steady under a shelter overlooking a railway bridge across a rain-swept fjord.](../../generated/10-specs/10-07-03-02-fjord-railway-rain-pov.png)
 
 *We steady a map and two mugs under the shelter. The fjord railway carries on across the rain.*
+
+![A bench beneath a rain shelter overlooks a supported railway bridge crossing a misty fjord.](../../generated/10-specs/10-07-03-03-fjord-railway-rain-pov.png)
+
+*From under the shelter, a direct viewpoint follows the rail bridge into the rain.*

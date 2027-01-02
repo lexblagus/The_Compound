@@ -1,6 +1,6 @@
 # The Compound
 
-![The Compound’s canonical master hero: rainforest and domestic terraces lead through the mountain-integrated habitat to workshops, railways, waterfalls and deep caves.](generated/00-master-hero/the-compound-canonical-master-hero.png)
+![The Compound rises from a rainforest cliff, with a warm library above workshops, a railway entering the mountain, and a cascade beside the turbine house and technical pool.](generated/00-master-hero/the-compound-canonical-master-hero-02.png)
 
 **An illustrated planetary encyclopedia and world manual for a habitable world shaped by one monumental, mountain-integrated Compound.**
 

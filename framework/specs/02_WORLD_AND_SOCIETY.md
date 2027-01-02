@@ -15,13 +15,13 @@ These existing images summarize the overview's three connected scales and subjec
 <table class="image-preview-row">
 <caption>World and Society overview</caption>
 <tbody><tr>
-<td><strong>Concept and shared production</strong><br><a href="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png"><img src="../../generated/10-specs/10-01-02-01-shared-autonomous-production.png" alt="People collect useful goods beside autonomous production and repair equipment."></a><br><small><code>10-01-02-01-shared-autonomous-production.png</code></small></td>
-<td><strong>Planetary setting</strong><br><a href="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png"><img src="../../generated/10-specs/10-01-04-01-two-moons-over-the-habitable-world.png" alt="Two moons above a mountain-and-coast landscape."></a><br><small><code>10-01-04-01-two-moons-over-the-habitable-world.png</code></small></td>
-<td><strong>Turnstiles and time</strong><br><a href="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png"><img src="../../generated/10-specs/10-01-03-01-turnstile-receiving-buffer.png" alt="A one-person turnstile receiving buffer in a controlled station."></a><br><small><code>10-01-03-01-turnstile-receiving-buffer.png</code></small></td>
+<td><strong>Concept and shared production</strong><br><a href="../../generated/10-specs/10-01-02-02-shared-autonomous-production.png"><img src="../../generated/10-specs/10-01-02-02-shared-autonomous-production.png" alt="A visitor examines a metal vessel beside shelves of goods in a shared production hall."></a><br><small><code>10-01-02-02-shared-autonomous-production.png</code></small></td>
+<td><strong>Planetary setting</strong><br><a href="../../generated/10-specs/10-01-04-02-two-moons-over-the-habitable-world.png"><img src="../../generated/10-specs/10-01-04-02-two-moons-over-the-habitable-world.png" alt="Two moons appear above a forested ridge and inland basin at dusk."></a><br><small><code>10-01-04-02-two-moons-over-the-habitable-world.png</code></small></td>
+<td><strong>Turnstiles and time</strong><br><a href="../../generated/10-specs/10-01-03-02-turnstile-receiving-buffer.png"><img src="../../generated/10-specs/10-01-03-02-turnstile-receiving-buffer.png" alt="A traveler with a suitcase enters a guarded one-person receiving vestibule."></a><br><small><code>10-01-03-02-turnstile-receiving-buffer.png</code></small></td>
 </tr></tbody>
 </table>
 
-![A humid tropical watershed descends through forest and waterfalls toward the coast.](../../generated/10-specs/10-01-01-01-habitable-tropical-mountain-world.png)
+![A trail overlooks a humid mountain valley with a waterfall, river, and coastal plain.](../../generated/10-specs/10-01-01-02-habitable-tropical-mountain-world.png)
 
 ## Related canon chapters
 

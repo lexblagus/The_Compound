@@ -53,7 +53,7 @@ They have sensors rather than eyes or faces. Avoid expressive heads, pet-like be
 
 ### Human auxiliaries
 
-![A compact square articulated robot positions a component beside a person working at a precision electronics bench.](../../generated/10-specs/10-04-02-01-human-auxiliary-workbench.png)
+![A red-haired technician works on a circuit board beside a compact articulated auxiliary robot.](../../generated/10-specs/10-04-02-03-human-auxiliary-workbench.png)
 
 *Human auxiliaries support skilled work while the person retains judgment and responsibility.*
 
@@ -61,7 +61,7 @@ Smaller than an adult human and designed for human workspaces, these units are e
 
 ### Construction spiders
 
-![A yellow construction spider braces on rock while tensioning a cable at a bolted anchor beside a guarded platform.](../../generated/10-specs/10-04-01-02-construction-spider-cave-work.png)
+![A guarded walkway overlooks a construction spider working at an anchor on a rock face.](../../generated/10-specs/10-04-01-03-construction-spider-cave-work.png)
 
 *Work lights pick out the anchored cable and the machine’s points of support against the rock.*
 
@@ -128,9 +128,9 @@ The overall industrial landscape should feel coherent but not monotonous. Each p
 
 ### Production and logistics
 
-![A technician checks a bogie in an alignment fixture beneath a wagon body while a low inspection quadruped works beside the track.](../../generated/10-specs/10-04-04-02-rail-wagon-assembly.png)
+![Two assembly arms work beside a raised freight wagon shell and a wheelset on a stand.](../../generated/10-specs/10-04-04-03-rail-wagon-assembly.png)
 
-*The fixture brings the bogie to the wagon body. The inspection machine works from the adjacent aisle.*
+*The wheelset and its fixture stand apart from the wagon body on the assembly line.*
 
 
 Production responds to social demand and maintains practical inventory buffers. Goods are freely available rather than purchased. The system is autonomous and self-sustaining, but not magical: materials, components, energy, storage, maintenance and transport remain real operational concerns.
@@ -151,7 +151,7 @@ Avoid portraying every factory as a single automated assembly line. Different pr
 
 ### The robot ecology
 
-![Industrial robots assemble a task-built construction spider machine in a maintained production cell.](../../generated/10-specs/10-04-05-01-spider-robot-assembly-cell.png)
+![A heavy spider is supported on an assembly fixture while robots and a technician check its components.](../../generated/10-specs/10-04-05-03-spider-robot-assembly-cell.png)
 
 
 *Autonomous production includes specialized machines for the world’s own infrastructure.*
@@ -184,7 +184,7 @@ The industrial world is a functioning part of the planet's social and material s
 
 ## Water and Hydroelectric System
 
-![A mountain waterfall enters a reinforced channel and drives visible turbines before continuing into a lower pool.](../../generated/10-specs/10-04-03-01-hydroelectric-cascade.png)
+![A technician overlooks a turbine hall where waterfall channels and pressure pipes feed the cascade.](../../generated/10-specs/10-04-03-02-hydroelectric-cascade.png)
 
 *Natural water and heavy engineering coexist in a cascading power system tied to the local watershed.*
 

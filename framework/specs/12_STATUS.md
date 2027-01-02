@@ -16,7 +16,7 @@ The world supports settled lives and time-nomadic lives, extensive cave explorat
 
 ## Spatial exploration and visual references
 
-The current canonical hero is the [master image](../../generated/00-master-hero/the-compound-canonical-master-hero.png), which carries forward the composition established by The Compound 03-10. V01 — Modular Transfer Hall / Transfer Terminal — established a mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage. Its explored mechanisms include flat tram courts, module trams, pedestrian access to installed modules, a multidimensional transfer elevator, open portals to the tropical landscape, and cave-connected logistics.
+The current canonical hero is the [master image](../../generated/00-master-hero/the-compound-canonical-master-hero-02.png), which carries forward the composition established by The Compound 03-10. V01 — Modular Transfer Hall / Transfer Terminal — established a mountain-embedded labyrinth of corridors, alleys, transfer courts, cave routes and subterranean storage. Its explored mechanisms include flat tram courts, module trams, pedestrian access to installed modules, a multidimensional transfer elevator, open portals to the tropical landscape, and cave-connected logistics.
 
 The wider visual vocabulary includes the central mountain Compound, the nomadic railway world, autonomous industry, rainforest and underground canopies, large natural caves, remote wilderness, plateaus, rivers, lakes, coastlines, settled life and temporal travel. These are different environments within one world, not separate redesigns. V01 images and all other generated works remain references for exploration, not sources of canon.
 

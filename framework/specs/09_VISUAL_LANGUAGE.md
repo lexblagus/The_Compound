@@ -45,7 +45,7 @@ The strongest established visual language is:
 
 ### Lighting
 
-![A real corridor transitions from humid daylight and concrete through warm interiors toward cool water and cave shadow.](../../generated/10-specs/10-06-02-01-material-and-light-gradient.png)
+![A long corridor moves from green daylight to warm rooms and a cool distant pool.](../../generated/10-specs/10-06-02-02-material-and-light-gradient.png)
 
 *The project’s visual gradient moves through motivated light and material changes, not artificial effects.*
 
@@ -61,7 +61,7 @@ Give the most resolved detail to the scene's subject and the surfaces it touches
 
 ### Atmospheric mood
 
-![A supported railway crosses a distant fjord beneath layered cloud and soft late-afternoon light.](../../generated/10-specs/10-06-05-01-atmospheric-fjord-railway.png)
+![A distant railway and tunnel appear through mist beyond a sheltered fjord overlook.](../../generated/10-specs/10-06-05-02-atmospheric-fjord-railway.png)
 
 
 *Weather and distance create atmosphere while the infrastructure stays legible.*
@@ -75,7 +75,7 @@ The planet's atmospheric optics may be tuned to create a distinctive but modest 
 
 ### Structural scale and human detail
 
-![A small used worktable and personal objects sit beneath a monumental concrete structure integrated with dark rock.](../../generated/10-specs/10-06-03-01-intimacy-and-scale.png)
+![A used table and task lamp sit beneath a concrete structure beside a waterfall.](../../generated/10-specs/10-06-03-02-intimacy-and-scale.png)
 
 *Personal traces make an enormous engineered environment feel inhabited rather than corporate.*
 
@@ -132,7 +132,7 @@ This gradient is one of the project’s most important compositional ideas.
 
 ## Visual Density
 
-![A diverse group crosses a public concourse in practical clothes from varied eras and color palettes.](../../generated/10-specs/10-06-04-01-diverse-public-wardrobe.png)
+![People in varied contemporary clothes cross an airy railway concourse.](../../generated/10-specs/10-06-04-03-diverse-public-wardrobe.png)
 
 
 *Everyday clothing can range from simple and modern to vintage, technical and occasional elegance.*
@@ -200,11 +200,11 @@ The ideal result is a place that makes the viewer think:
 
 ## Canonical Hero Image
 
-![The Compound’s canonical master view runs from tropical landscape and domestic terraces through its concrete megastructure to workshops, railway infrastructure, waterfalls and deep caves.](../../generated/00-master-hero/the-compound-canonical-master-hero.png)
+![The Compound rises from a rainforest cliff, with a warm library above workshops, a railway entering the mountain, and a cascade beside the turbine house and technical pool.](../../generated/00-master-hero/the-compound-canonical-master-hero-02.png)
 
 *The canonical master hero carries the eye from home through making and infrastructure toward wilderness.*
 
-The current canonical visual reference is the [master hero image](../../generated/00-master-hero/the-compound-canonical-master-hero.png). Its composition carries forward the successful reference established by **The Compound 03-10**, which remains in the image archive.
+The current canonical visual reference is the [master hero image](../../generated/00-master-hero/the-compound-canonical-master-hero-02.png). Its composition carries forward [The Compound 03-10](../../generated/01-03-the-compound-prompt/01-03-10-the-compound-prompt.png). Late-afternoon light after rain reveals the concrete frame, the depth of the valley, and the water routes into the mountain. The [master hero gallery](../../generated/00-master-hero/README.md) keeps both versions.
 
 Its particularly important successful characteristics are:
 

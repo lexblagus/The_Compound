@@ -81,7 +81,7 @@ Keep end views truly end-on, with wheelsets edge-on; show wheel faces in side el
 
 #### Rail surface by context
 
-![A person pushes a stroller at a wet pedestrian crossing where paired rails sit flush with the pavement behind a departing wagon.](../../generated/10-specs/10-03-02-02-public-embedded-tramway.png)
+![Wagon storefronts and pedestrians share a cave district with rails recessed into the paved promenade.](../../generated/10-specs/10-03-02-03-public-embedded-tramway.png)
 
 *Flush rails and a separate drain let people cross the wagon route on a continuous walking surface.*
 
@@ -269,9 +269,9 @@ These spaces allow people to stop, explore and temporarily occupy the cave rathe
 
 ## Mini-train exploration
 
-![A passenger stands at the doorway of a compact one-person rail car beside a supported rural track in a green river valley.](../../generated/10-specs/10-03-01-02-mini-train-open-landscape.png)
+![A compact one-person railcar follows a supported track past a shelter in a green river valley.](../../generated/10-specs/10-03-01-03-mini-train-open-landscape.png)
 
-*At the rural platform, the doorway and passenger give the one-person car a recognizable scale.*
+*The trackside shelter gives the one-person railcar a familiar scale against the river valley.*
 
 Mini-trains are a natural way to experience the industrial world. They can travel through factory corridors, pass machinery, stop at inspection platforms and explore spaces that are not intended as ordinary pedestrian routes.
 
@@ -291,7 +291,7 @@ This is not simply a railway with passenger trains. It is a mobile culture suppo
 
 ### Mobile living
 
-![A mobile home is secured to a carrier wagon on one straight supported railway beside a mountain valley.](../../generated/10-specs/10-03-03-01-mobile-homes-scenic-siding.png)
+![Two parked mobile homes overlook a fjord while two people share a meal beside the siding.](../../generated/10-specs/10-03-03-03-mobile-homes-scenic-siding.png)
 
 *Rail nomadism joins travel, temporary dwelling and visits without making every railway vehicle a generic passenger train.*
 
@@ -360,9 +360,9 @@ The essential idea is freedom of movement: people can carry meaningful parts of 
 
 ## Private domestic railway
 
-![A burgundy bath wagon, green wardrobe wagon and lit vanity wagon stand beside a private bedroom platform on supported track.](../../generated/10-specs/10-03-04-02-private-domestic-railway.png)
+![A dark personal wagon docks beside a warm private bedroom platform inside a cave.](../../generated/10-specs/10-03-04-03-private-domestic-railway.png)
 
-*The bath, wardrobe and vanity wagons dock beside the bedroom. The boarding sill marks the transition from the house to the train.*
+*A short access deck connects the warm bedroom platform to the parked domestic wagon.*
 
 The bedroom is part of a single large private hall, or a linked set of intimate halls, carved deep inside the mountain. Immediately outside it is a private railway platform resembling a small, cozy subway station: a conventional supported track enters from sealed tunnels, the bedroom platform has a sliding deck, and the entire block is permission-controlled. Other people, public trains and ordinary walkers cannot enter without my permission; an unauthorized person on foot would trigger an alert. Show this through protected geometry, gates, boundary hardware or an empty guarded approach rather than intrusive interface text.
 

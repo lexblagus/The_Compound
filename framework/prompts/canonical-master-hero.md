@@ -2,10 +2,25 @@
 
 - **Source chapter:** [09 — Visual Language](../specs/09_VISUAL_LANGUAGE.md)
 - **Prompt role:** Canonical master image for the project introduction and visual-language chapter.
-- **Reference image:** `generated/01-03-the-compound-prompt/01-03-10-the-compound-prompt.png` — The Compound 03-10, the established canonical composition.
-- **Output:** `generated/00-master-hero/the-compound-canonical-master-hero.png`
+- **Current output:** [Master hero 02](../../generated/00-master-hero/the-compound-canonical-master-hero-02.png)
 
-## Prompt
+## Prompt — master hero 02
+
+- [The Compound 03-10](../../generated/01-03-the-compound-prompt/01-03-10-the-compound-prompt.png) — Canonical left-to-right geography, three-quarter viewpoint, and relative masses.
+- [Hydroelectric Cascades 02](../../generated/10-specs/10-08-08-02-hydroelectric-cascades.png) — Damp concrete, natural water, and the connection between the cascade and turbine galleries.
+
+Create one very wide, approximately 3:1, large-format architectural photograph for The Compound's canonical master hero. It is a fresh exposure of the established place. Image 1, the historical The Compound 03-10, determines the relationship and relative scale of the land, building and cave, the three-quarter angle and the left-to-right sequence. Its rendering, repetitive illumination and small details are incidental. Image 2 guides the physical look of damp concrete and naturally falling water, and how the water and powerhouse are visibly connected. Leave its people, weather and exact layout behind.
+
+Photograph this from an opposing forested rock spur at upper terrace height, using one rectilinear camera and believable perspective with no miniature tilt-shift effect. Keep clear breathing room around the whole silhouette and show the cliff supporting the lowest visible structures. Put a quiet frame of nearby fern and tropical leaves at lower left. Behind it, a large open valley steps toward a distant anonymous Brazilian-character city on a river or bay, subdued behind hazy ridges. High on the left side of the Compound, planted domestic terraces and a warm library occupy projecting concrete galleries. In the middle, the largest visible form is a sober, asymmetrical megaframe of deep board-marked gray concrete beams, retaining walls and anchored piers, with a few glazed or naturally open workshops and modular transfer bays. Show just enough of a real vertical lift and a clear industrial rail route to explain how the inhabited levels connect. One pair of parallel rails for each ordinary route, sitting on a supported, continuous deck with a credible rock portal. Keep freight wagons low, utilitarian and subordinate to the frame. Let opaque walls and recessed, unlit galleries give the open bays room to read. No sliced-off front wall or exploded building. Interior views occur through doors, gallery openings and glazing.
+
+On the right, preserve the dark, deep rock mass and tunnel entries. One prominent natural cascade descends at the edge of the mountain. A grounded concrete hydroelectric structure, pressure pipes, a glimpse of equipment through glazing, a lower tailrace, and a separate rectangular technical basin are visible but secondary. Make power, water and access spatially connected and credible. Let the water continue out of the structure and under the mountain. Bushes and dripping rock grow around structures where soil and daylight allow. The central megaframe and the natural cliff must feel like parts of one enormous site.
+
+The scene is a late afternoon shortly after a tropical rain shower. Broad soft sidelight comes from the upper left, through a pale, partly clouded sky, lifting the fresh foliage and catching exposed concrete edges. Slightly cool gray-green valley shade, a few local areas of amber light in the library and at occupied workstations, deep but readable cave shadows, natural slate-green water with white turbulent spray. Keep most corridors illuminated by reflected day or in shade. The daylight makes a plausible exposure for both the valley and the recessed building. The sun stays outside the frame. Use photographic midtones, soft highlight rolloff, varied exposed-concrete weathering, small natural reflections, air between ridges and crisp focal detail in the near structure. It should look like a real large-scale building and landscape photographed together, refined, maintained and lived in. Empty of people. No text, neon, lit rail edges, fantasy elements, ornate period machinery, oversaturated grading, repeated strip lights, uniform microdetail, concept-art brushwork, CGI showroom sheen or city landmarks.
+
+## Prompt — first master hero
+
+- **Reference image:** [The Compound 03-10](../../generated/01-03-the-compound-prompt/01-03-10-the-compound-prompt.png) — the established canonical composition.
+- **Output:** [First master hero](../../generated/00-master-hero/the-compound-canonical-master-hero.png)
 
 - **Use case:** photorealistic-natural
 - **Asset type:** canonical project hero for the repository's introductory README

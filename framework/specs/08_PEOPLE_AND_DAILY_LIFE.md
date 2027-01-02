@@ -36,9 +36,9 @@ Space is modular and reservable. The resident may rent one parking spot, a large
 
 ## Library, Study and Lounge
 
-![A woman keeps a finger in an ochre book as she looks through the library window at a workshop lift.](../../generated/10-specs/10-05-01-02-library-overlooking-workshop.png)
+![A reader sits at a timber table beside glazing that overlooks a workshop.](../../generated/10-specs/10-05-01-03-library-overlooking-workshop.png)
 
-*A book and a workshop lift occupy the same quiet moment in the library above the work floor.*
+*A reader sits at a timber table above the workshop floor.*
 
 The library is the intellectual counterpoint to the machinery.
 
@@ -93,9 +93,9 @@ The room should be visually quieter than the workshops while still belonging unm
 
 ## Personal / Intimate Areas
 
-![A red-haired woman fastens an earring before a single full-height mirror in a green dress, with a tree-covered slope beyond the window.](../../generated/10-specs/10-05-02-02-private-mirror-wardrobe.png)
+![A red-haired woman in a tailored green dress studies her reflection in soft, directional window light.](../../generated/10-specs/10-05-02-06-private-mirror-wardrobe.png)
 
-*The dressing room opens toward the trees while the mirror catches an ordinary moment at the vanity.*
+*Window light picks out the tailoring as I shift my weight and study the fit in the mirror.*
 
 These areas are deliberately small compared with the industrial spaces.
 
@@ -133,9 +133,9 @@ Personal intimacy also extends to the owner's mobile home distributed among larg
 
 ## Fashion / sewing
 
-![A maker draws rust-colored cloth across a cutting table beside the pale lining of an unfinished sleeve.](../../generated/10-specs/10-05-03-02-textile-atelier.png)
+![A maker works on burgundy fabric at the cutting table while others fit and sew garments.](../../generated/10-specs/10-05-03-03-textile-atelier.png)
 
-*The unfinished sleeve shows its lining as the maker arranges fabric on the cutting table.*
+*One maker marks the cloth at the cutting table while others work at stations farther back.*
 
 Includes:
 
@@ -244,7 +244,7 @@ The Compound's population is genuinely multicultural and varied in age, body, sk
 
 ## Public commercial life
 
-![From sofas inside a stepped cave mall, a resident waves across landings lined with wagon shops beside a green fjord.](../../generated/10-specs/10-05-04-02-cave-market-neighborhood.png)
+![People browse rail-wagon storefronts and sit on sofas along a terrace overlooking a green fjord.](../../generated/10-specs/10-05-04-03-cave-market-neighborhood.png)
 
 *Wagon shops, fixed lounges and staggered stairs share the terraces at the mouth of a fjord cave.*
 

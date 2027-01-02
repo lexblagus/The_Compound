@@ -6,6 +6,8 @@
 
 **Story context:** [02 · The Expedition](../stories/02-the-expedition.md) — Desert walk with cargo mule. This scene illustrates the canonical route.
 
+**Story image** · [14-08-06](../../generated/14-the-expedition/14-08-06-desert-walk-with-cargo-mule.png) — The desert crossing in the expedition sun wrap.
+
 **Outputs:** [14-08](../../generated/14-the-expedition/14-08-01-desert-walk-with-cargo-mule.png), [14-08](../../generated/14-the-expedition/14-08-02-desert-walk-with-cargo-mule.png), [14-08](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png), [14-08-04-desert-walk-with-cargo-mule.png](../../generated/14-the-expedition/14-08-04-desert-walk-with-cargo-mule.png), [14-08-05](../../generated/14-the-expedition/14-08-05-desert-walk-with-cargo-mule.png), [14-08-06](../../generated/14-the-expedition/14-08-06-desert-walk-with-cargo-mule.png)
 
 ## Prompt — variation 01
@@ -65,7 +67,7 @@ Reference roles. Images 1 and 2 protect the traveler's identity and adult propor
 ## Prompt — variation 06 · Bright desert study with the expedition sun wrap
 
 - **Output:** [14-08-06](../../generated/14-the-expedition/14-08-06-desert-walk-with-cargo-mule.png)
-- **Status:** Alternate for review. Pale side light, warm sand and blue-violet distance, with the Expedition sun wrap in place.
+- **Status:** Selected for the story. Pale side light, warm sand and blue-violet distance, with the Expedition sun wrap in place.
 - **Attached references, in order:** [14-08-05-desert-walk-with-cargo-mule](../../generated/14-the-expedition/14-08-05-desert-walk-with-cargo-mule.png), [14-08-03-desert-walk-with-cargo-mule](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png).
 
 Make one very small local wardrobe edit to image 1, the new live-action desert walk photograph. Preserve it as closely as possible everywhere except the traveler's head and immediate neck line: same 3:2 crop, timing, camera, exact strides, trail, mule, packs, all dunes and geology, distinct wind band, muted pale blue dry sky, precise afternoon lighting, long shadows, technical suit, and the entire windblown mantle extending from shoulder to the left. On the small traveler in rear three-quarter view near the right center, pull the existing sand-colored lightweight fabric up over the crown as a practical integrated sun scarf, with a smooth fitted drape that connects downward to the same existing mantle and neck fabric. The reference image 2 is only for that existing Expedition head-wrap construction and anatomy, disregard its blue and gold grade and its composition entirely. Her cherry-red hair is untied and loose underneath the scarf, with a few loose ends at her nape catching the wind; the bun must be gone. Her existing head orientation and profile read remain. Do not add a new garment anywhere else. Keep the entire atmosphere and the latest scene, exact terrain and positions of both figures from image 1. No graphics or text.

@@ -42,7 +42,7 @@ I pass the surfing and sailing wagons on my way to the trekking and desert gear.
 
 At the navigation wagon, I try the same stretch of my route on several rugged GPS units and foldable tablets. With the paper chart open in one hand, I zoom in on each screen until I can read the contours and see how much of the route still fits. I choose a GPS and a communicator to take with me.
 
-[![In my navy dress and black heels, I compare a handheld GPS with a paper chart at an open wagon overlooking the fjord.](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)](../../generated/14-the-expedition/14-03-13-selecting-expedition-equipment.png)
+[![In my navy dress and black heels, I compare a handheld GPS with a paper chart at an open wagon on a sunlit terrace of the fjord mall.](../../generated/14-the-expedition/14-03-16-selecting-expedition-equipment.png)](../../generated/14-the-expedition/14-03-16-selecting-expedition-equipment.png)
 
 *14-03 · Selecting expedition equipment*
 
@@ -52,7 +52,7 @@ My expedition train is waiting on a siding just below the shops. I can still see
 
 On the second wagon, my two identical four-legged cargo mules are folded side by side. I check the restraints on each one. Their articulated legs tuck under the load frames, leaving the sensor housings in view. Either mule can use its survey sensors to scout ahead or find me at a mapped point beyond the rails.
 
-[![I secure a bag on the first freight wagon in the mall’s loading bay. Two folded cargo mules ride on the second wagon.](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-10-train-and-equipment-setup.png)
+[![I tighten a bag strap beside the lit passenger cabin, with two folded cargo mules secured on the rear wagon.](../../generated/14-the-expedition/14-04-12-train-and-equipment-setup.png)](../../generated/14-the-expedition/14-04-12-train-and-equipment-setup.png)
 
 *14-04 · Train and equipment setup*
 
@@ -82,9 +82,9 @@ For several days, the walk is slow. Each evening I pitch my elongated double-wal
 
 The catalog also keeps earlier camp variations; this view shows the night cookout beneath both moons.
 
-After camp, I cross wind-sculpted dunes and bare sandstone under a vast blue sky. Distant canyon walls frame the horizon across the harsh, vegetation-free desert. A few small dark openings hint at caves where the sand meets bare rock. The two identical cargo mules share the heavy supplies and keep pace with me toward the outback. Their matching load frames carry practical expedition packs and equipment.
+After camp, I cross wind-sculpted dunes and bare sandstone under a vast blue sky. Distant canyon walls frame the horizon across the harsh, vegetation-free desert. A few small dark openings hint at caves where the sand meets bare rock. One cargo mule keeps pace with me toward the outback, with my equipment secured to its load frame. Its twin carries the other part of the load and will meet me farther along the route.
 
-[![The cargo mule and I walk across bare dunes toward sandstone canyons.](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png)](../../generated/14-the-expedition/14-08-03-desert-walk-with-cargo-mule.png)
+[![My sun wrap trails in the wind as I cross bare dunes with one loaded cargo mule beneath layered sandstone cliffs.](../../generated/14-the-expedition/14-08-06-desert-walk-with-cargo-mule.png)](../../generated/14-the-expedition/14-08-06-desert-walk-with-cargo-mule.png)
 
 *14-08 · Desert walk with cargo mule*
 
@@ -238,7 +238,7 @@ The prompts and image catalog follow the route in narrative order. Every retaine
 5. **14-05 — Train cabin route review:** The final chart and navigation check before departure.
 6. **14-06 — Arrival in the desert:** The recurring train at the railhead and integrated sand mantle.
 7. **14-07 — Desert camp:** A full-size technical tent beneath the two moons.
-8. **14-08 — Desert walk with cargo mule:** The traveler and matching cargo mules crossing bare dunes.
+8. **14-08 — Desert walk with cargo mule:** The traveler and one loaded cargo mule crossing bare dunes.
 9. **14-09 — Sandstone slot canyons:** Layered water-carved passages and sparse natural detail.
 10. **14-10 — Porous sandstone cave network:** A cargo mule surveys natural hollows beyond the railway.
 11. **14-11 — The rock-cut refuge:** A monumental entrance into linked constructed halls.
